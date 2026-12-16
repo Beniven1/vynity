@@ -1,0 +1,723 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 17.03,
+      "duration": 17.03,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 17.33,
+      "endTime": 26.6,
+      "duration": 9.27,
+      "text": "What are you so afraid of?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 17.33,
+          "endTime": 17.84,
+          "duration": 0.51
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 17.84,
+          "endTime": 18.29,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 18.29,
+          "endTime": 20.36,
+          "duration": 2.07
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 20.36,
+          "endTime": 22.64,
+          "duration": 2.28
+        },
+        {
+          "text": "afraid",
+          "hasTrailingSpace": true,
+          "time": 22.64,
+          "endTime": 23.6,
+          "duration": 0.96
+        },
+        {
+          "text": "of?",
+          "hasTrailingSpace": false,
+          "time": 23.6,
+          "endTime": 26.6,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "time": 26.6,
+      "endTime": 35.87,
+      "duration": 9.27,
+      "text": "Is it love or wasting your time?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 26.6,
+          "endTime": 27.2,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 27.2,
+          "endTime": 27.59,
+          "duration": 0.39
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 27.59,
+          "endTime": 29.54,
+          "duration": 1.95
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 29.54,
+          "endTime": 29.93,
+          "duration": 0.39
+        },
+        {
+          "text": "wasting",
+          "hasTrailingSpace": true,
+          "time": 29.93,
+          "endTime": 31.61,
+          "duration": 1.68
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 31.61,
+          "endTime": 32.12,
+          "duration": 0.51
+        },
+        {
+          "text": "time?",
+          "hasTrailingSpace": false,
+          "time": 32.12,
+          "endTime": 35.87,
+          "duration": 3.75
+        }
+      ]
+    },
+    {
+      "time": 35.87,
+      "endTime": 45.2,
+      "duration": 9.33,
+      "text": "What are you so afraid of?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 35.87,
+          "endTime": 36.38,
+          "duration": 0.51
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 36.38,
+          "endTime": 36.83,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 36.83,
+          "endTime": 38.96,
+          "duration": 2.13
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 38.96,
+          "endTime": 41.24,
+          "duration": 2.28
+        },
+        {
+          "text": "afraid",
+          "hasTrailingSpace": true,
+          "time": 41.24,
+          "endTime": 42.14,
+          "duration": 0.9
+        },
+        {
+          "text": "of?",
+          "hasTrailingSpace": false,
+          "time": 42.14,
+          "endTime": 45.2,
+          "duration": 3.06
+        }
+      ]
+    },
+    {
+      "time": 45.2,
+      "endTime": 55.73,
+      "duration": 10.53,
+      "text": "Is it love or wasting your time?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 45.2,
+          "endTime": 45.77,
+          "duration": 0.57
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 45.77,
+          "endTime": 46.13,
+          "duration": 0.36
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 46.13,
+          "endTime": 48.08,
+          "duration": 1.95
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 48.08,
+          "endTime": 48.5,
+          "duration": 0.42
+        },
+        {
+          "text": "wasting",
+          "hasTrailingSpace": true,
+          "time": 48.5,
+          "endTime": 50.18,
+          "duration": 1.68
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 50.18,
+          "endTime": 50.66,
+          "duration": 0.48
+        },
+        {
+          "text": "time?",
+          "hasTrailingSpace": false,
+          "time": 50.66,
+          "endTime": 55.73,
+          "duration": 5.07
+        }
+      ]
+    },
+    {
+      "time": 55.73,
+      "endTime": 62.24,
+      "duration": 6.51,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 55.73,
+          "endTime": 59.45,
+          "duration": 3.72
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 59.45,
+          "endTime": 62.24,
+          "duration": 2.79
+        }
+      ]
+    },
+    {
+      "time": 62.24,
+      "endTime": 64.58,
+      "duration": 2.34,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 62.24,
+          "endTime": 63.58,
+          "duration": 1.34
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 63.58,
+          "endTime": 64.58,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "time": 66.89,
+      "endTime": 69.23,
+      "duration": 2.34,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 66.89,
+          "endTime": 68.23,
+          "duration": 1.34
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 68.23,
+          "endTime": 69.23,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "time": 69.62,
+      "endTime": 75.17,
+      "duration": 5.55,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 69.62,
+          "endTime": 71.96,
+          "duration": 2.34
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 71.96,
+          "endTime": 75.17,
+          "duration": 3.21
+        }
+      ]
+    },
+    {
+      "time": 75.17,
+      "endTime": 82.25,
+      "duration": 7.08,
+      "text": "What are you so afraid of?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 75.17,
+          "endTime": 75.47,
+          "duration": 0.3
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 75.47,
+          "endTime": 75.5,
+          "duration": 0.03
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 75.5,
+          "endTime": 76.04,
+          "duration": 0.54
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 76.04,
+          "endTime": 78.32,
+          "duration": 2.28
+        },
+        {
+          "text": "afraid",
+          "hasTrailingSpace": true,
+          "time": 78.32,
+          "endTime": 79.25,
+          "duration": 0.93
+        },
+        {
+          "text": "of?",
+          "hasTrailingSpace": false,
+          "time": 79.25,
+          "endTime": 82.25,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "time": 82.25,
+      "endTime": 90.41,
+      "duration": 8.16,
+      "text": "Is it love or wasting your time?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 82.25,
+          "endTime": 82.85,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 82.85,
+          "endTime": 83.21,
+          "duration": 0.36
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 83.21,
+          "endTime": 85.34,
+          "duration": 2.13
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 85.34,
+          "endTime": 85.58,
+          "duration": 0.24
+        },
+        {
+          "text": "wasting",
+          "hasTrailingSpace": true,
+          "time": 85.58,
+          "endTime": 87.26,
+          "duration": 1.68
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 87.26,
+          "endTime": 87.77,
+          "duration": 0.51
+        },
+        {
+          "text": "time?",
+          "hasTrailingSpace": false,
+          "time": 87.77,
+          "endTime": 90.41,
+          "duration": 2.64
+        }
+      ]
+    },
+    {
+      "time": 90.41,
+      "endTime": 100.88,
+      "duration": 10.47,
+      "text": "What are you so afraid of?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 90.41,
+          "endTime": 90.74,
+          "duration": 0.33
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 90.74,
+          "endTime": 90.77,
+          "duration": 0.03
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 90.77,
+          "endTime": 94.64,
+          "duration": 3.87
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 94.64,
+          "endTime": 96.86,
+          "duration": 2.22
+        },
+        {
+          "text": "afraid",
+          "hasTrailingSpace": true,
+          "time": 96.86,
+          "endTime": 97.79,
+          "duration": 0.93
+        },
+        {
+          "text": "of?",
+          "hasTrailingSpace": false,
+          "time": 97.79,
+          "endTime": 100.88,
+          "duration": 3.09
+        }
+      ]
+    },
+    {
+      "time": 100.88,
+      "endTime": 106.97,
+      "duration": 6.09,
+      "text": "Is it love or wasting your time?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 100.88,
+          "endTime": 101.39,
+          "duration": 0.51
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 101.39,
+          "endTime": 101.75,
+          "duration": 0.36
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 101.75,
+          "endTime": 103.82,
+          "duration": 2.07
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 103.82,
+          "endTime": 104.21,
+          "duration": 0.39
+        },
+        {
+          "text": "wasting",
+          "hasTrailingSpace": true,
+          "time": 104.21,
+          "endTime": 105.86,
+          "duration": 1.65
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 105.86,
+          "endTime": 106.31,
+          "duration": 0.45
+        },
+        {
+          "text": "time?",
+          "hasTrailingSpace": false,
+          "time": 106.31,
+          "endTime": 106.97,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 106.97,
+      "endTime": 108.68,
+      "duration": 1.71,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 106.97,
+          "endTime": 107.95,
+          "duration": 0.98
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 107.95,
+          "endTime": 108.68,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 109.04,
+      "endTime": 113.27,
+      "duration": 4.23,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 109.04,
+          "endTime": 111.46,
+          "duration": 2.42
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 111.46,
+          "endTime": 113.27,
+          "duration": 1.81
+        }
+      ]
+    },
+    {
+      "time": 113.75,
+      "endTime": 117.92,
+      "duration": 4.17,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 113.75,
+          "endTime": 116.13,
+          "duration": 2.38
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 116.13,
+          "endTime": 117.92,
+          "duration": 1.79
+        }
+      ]
+    },
+    {
+      "time": 118.31,
+      "endTime": 122.66,
+      "duration": 4.35,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 118.31,
+          "endTime": 120.79,
+          "duration": 2.48
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 120.79,
+          "endTime": 122.66,
+          "duration": 1.87
+        }
+      ]
+    },
+    {
+      "time": 123.05,
+      "endTime": 126.77,
+      "duration": 3.72,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 123.05,
+          "endTime": 125.17,
+          "duration": 2.12
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 125.17,
+          "endTime": 126.77,
+          "duration": 1.6
+        }
+      ]
+    },
+    {
+      "time": 126.8,
+      "endTime": 127.4,
+      "duration": 0.6,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 126.8,
+          "endTime": 127.14,
+          "duration": 0.34
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 127.14,
+          "endTime": 127.4,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 127.55,
+      "endTime": 131.12,
+      "duration": 3.57,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 127.55,
+          "endTime": 129.59,
+          "duration": 2.04
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 129.59,
+          "endTime": 131.12,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 132.98,
+      "endTime": 145.31,
+      "duration": 12.33,
+      "text": "Ooh-ooh, ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh,",
+          "hasTrailingSpace": false,
+          "time": 132.98,
+          "endTime": 140.02,
+          "duration": 7.04
+        },
+        {
+          "text": "ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 140.02,
+          "endTime": 145.31,
+          "duration": 5.29
+        }
+      ]
+    },
+    {
+      "time": 146.15,
+      "endTime": 146.51,
+      "duration": 0.36,
+      "text": "Ooh-ooh",
+      "words": [
+        {
+          "text": "Ooh-ooh",
+          "hasTrailingSpace": false,
+          "time": 146.15,
+          "endTime": 146.51,
+          "duration": 0.36
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nWhat are you so afraid of?\nIs it love or wasting your time?\nWhat are you so afraid of?\nIs it love or wasting your time?\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nWhat are you so afraid of?\nIs it love or wasting your time?\nWhat are you so afraid of?\nIs it love or wasting your time?\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh, ooh-ooh\nOoh-ooh"
+}

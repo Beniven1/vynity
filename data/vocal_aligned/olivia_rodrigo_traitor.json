@@ -1,0 +1,3005 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 19.15,
+      "duration": 19.15,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 19.45,
+      "endTime": 23.3,
+      "duration": 3.85,
+      "text": "Brown guilty eyes and little white lies",
+      "words": [
+        {
+          "text": "Brown",
+          "hasTrailingSpace": true,
+          "time": 19.45,
+          "endTime": 19.67,
+          "duration": 0.22
+        },
+        {
+          "text": "guilty",
+          "hasTrailingSpace": true,
+          "time": 19.67,
+          "endTime": 20.39,
+          "duration": 0.72
+        },
+        {
+          "text": "eyes",
+          "hasTrailingSpace": true,
+          "time": 20.39,
+          "endTime": 20.99,
+          "duration": 0.6
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 20.99,
+          "endTime": 21.56,
+          "duration": 0.57
+        },
+        {
+          "text": "little",
+          "hasTrailingSpace": true,
+          "time": 21.56,
+          "endTime": 22.16,
+          "duration": 0.6
+        },
+        {
+          "text": "white",
+          "hasTrailingSpace": true,
+          "time": 22.16,
+          "endTime": 22.67,
+          "duration": 0.51
+        },
+        {
+          "text": "lies",
+          "hasTrailingSpace": false,
+          "time": 22.67,
+          "endTime": 23.3,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 23.3,
+      "endTime": 26.96,
+      "duration": 3.66,
+      "text": "Yeah, I played dumb but I always knew",
+      "words": [
+        {
+          "text": "Yeah,",
+          "hasTrailingSpace": false,
+          "time": 23.3,
+          "endTime": 23.66,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 23.66,
+          "endTime": 23.75,
+          "duration": 0.09
+        },
+        {
+          "text": "played",
+          "hasTrailingSpace": true,
+          "time": 23.75,
+          "endTime": 24.44,
+          "duration": 0.69
+        },
+        {
+          "text": "dumb",
+          "hasTrailingSpace": true,
+          "time": 24.44,
+          "endTime": 24.89,
+          "duration": 0.45
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 24.89,
+          "endTime": 25.16,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 25.16,
+          "endTime": 25.76,
+          "duration": 0.6
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 25.76,
+          "endTime": 26.51,
+          "duration": 0.75
+        },
+        {
+          "text": "knew",
+          "hasTrailingSpace": false,
+          "time": 26.51,
+          "endTime": 26.96,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 28.61,
+      "endTime": 32.96,
+      "duration": 4.35,
+      "text": "That you talk to her, maybe did even worse",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 28.61,
+          "endTime": 28.88,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 28.88,
+          "endTime": 29.09,
+          "duration": 0.21
+        },
+        {
+          "text": "talk",
+          "hasTrailingSpace": true,
+          "time": 29.09,
+          "endTime": 29.6,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 29.6,
+          "endTime": 29.81,
+          "duration": 0.21
+        },
+        {
+          "text": "her,",
+          "hasTrailingSpace": false,
+          "time": 29.81,
+          "endTime": 30.41,
+          "duration": 0.6
+        },
+        {
+          "text": "maybe",
+          "hasTrailingSpace": true,
+          "time": 30.41,
+          "endTime": 31.22,
+          "duration": 0.81
+        },
+        {
+          "text": "did",
+          "hasTrailingSpace": true,
+          "time": 31.22,
+          "endTime": 31.7,
+          "duration": 0.48
+        },
+        {
+          "text": "even",
+          "hasTrailingSpace": true,
+          "time": 31.7,
+          "endTime": 32.3,
+          "duration": 0.6
+        },
+        {
+          "text": "worse",
+          "hasTrailingSpace": false,
+          "time": 32.3,
+          "endTime": 32.96,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 32.96,
+      "endTime": 36.56,
+      "duration": 3.6,
+      "text": "I kept quiet so I could keep you",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 32.96,
+          "endTime": 33.2,
+          "duration": 0.24
+        },
+        {
+          "text": "kept",
+          "hasTrailingSpace": true,
+          "time": 33.2,
+          "endTime": 33.62,
+          "duration": 0.42
+        },
+        {
+          "text": "quiet",
+          "hasTrailingSpace": true,
+          "time": 33.62,
+          "endTime": 34.31,
+          "duration": 0.69
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 34.31,
+          "endTime": 34.7,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 34.7,
+          "endTime": 35.21,
+          "duration": 0.51
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 35.21,
+          "endTime": 35.42,
+          "duration": 0.21
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 35.42,
+          "endTime": 35.9,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 35.9,
+          "endTime": 36.56,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 37.46,
+      "endTime": 39.5,
+      "duration": 2.04,
+      "text": "And ain't it funny",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 37.46,
+          "endTime": 37.73,
+          "duration": 0.27
+        },
+        {
+          "text": "ain't",
+          "hasTrailingSpace": true,
+          "time": 37.73,
+          "endTime": 38.15,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 38.15,
+          "endTime": 38.27,
+          "duration": 0.12
+        },
+        {
+          "text": "funny",
+          "hasTrailingSpace": false,
+          "time": 38.27,
+          "endTime": 39.5,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 40.04,
+      "endTime": 42.65,
+      "duration": 2.61,
+      "text": "How you ran to her",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 40.04,
+          "endTime": 40.64,
+          "duration": 0.6
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 40.64,
+          "endTime": 41.21,
+          "duration": 0.57
+        },
+        {
+          "text": "ran",
+          "hasTrailingSpace": true,
+          "time": 41.21,
+          "endTime": 41.72,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 41.72,
+          "endTime": 41.84,
+          "duration": 0.12
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 41.84,
+          "endTime": 42.65,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 42.95,
+      "endTime": 47.09,
+      "duration": 4.14,
+      "text": "The second that we called it quits?",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 42.95,
+          "endTime": 43.13,
+          "duration": 0.18
+        },
+        {
+          "text": "second",
+          "hasTrailingSpace": true,
+          "time": 43.13,
+          "endTime": 43.85,
+          "duration": 0.72
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 43.85,
+          "endTime": 44.42,
+          "duration": 0.57
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 44.42,
+          "endTime": 44.66,
+          "duration": 0.24
+        },
+        {
+          "text": "called",
+          "hasTrailingSpace": true,
+          "time": 44.66,
+          "endTime": 45.38,
+          "duration": 0.72
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 45.38,
+          "endTime": 45.59,
+          "duration": 0.21
+        },
+        {
+          "text": "quits?",
+          "hasTrailingSpace": false,
+          "time": 45.59,
+          "endTime": 47.09,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 47.09,
+      "endTime": 49.19,
+      "duration": 2.1,
+      "text": "And ain't it funny",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 47.09,
+          "endTime": 47.3,
+          "duration": 0.21
+        },
+        {
+          "text": "ain't",
+          "hasTrailingSpace": true,
+          "time": 47.3,
+          "endTime": 47.72,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 47.72,
+          "endTime": 47.9,
+          "duration": 0.18
+        },
+        {
+          "text": "funny",
+          "hasTrailingSpace": false,
+          "time": 47.9,
+          "endTime": 49.19,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 49.25,
+      "endTime": 52.43,
+      "duration": 3.18,
+      "text": "How you said you were friends?",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 49.25,
+          "endTime": 50,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 50,
+          "endTime": 50.15,
+          "duration": 0.15
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 50.15,
+          "endTime": 50.87,
+          "duration": 0.72
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 50.87,
+          "endTime": 51.23,
+          "duration": 0.36
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 51.23,
+          "endTime": 51.44,
+          "duration": 0.21
+        },
+        {
+          "text": "friends?",
+          "hasTrailingSpace": false,
+          "time": 51.44,
+          "endTime": 52.43,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 52.43,
+      "endTime": 56.78,
+      "duration": 4.35,
+      "text": "Now it sure as hell don't look like it",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 52.43,
+          "endTime": 52.85,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 52.85,
+          "endTime": 52.97,
+          "duration": 0.12
+        },
+        {
+          "text": "sure",
+          "hasTrailingSpace": true,
+          "time": 52.97,
+          "endTime": 53.57,
+          "duration": 0.6
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 53.57,
+          "endTime": 53.84,
+          "duration": 0.27
+        },
+        {
+          "text": "hell",
+          "hasTrailingSpace": true,
+          "time": 53.84,
+          "endTime": 54.38,
+          "duration": 0.54
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 54.38,
+          "endTime": 54.68,
+          "duration": 0.3
+        },
+        {
+          "text": "look",
+          "hasTrailingSpace": true,
+          "time": 54.68,
+          "endTime": 55.25,
+          "duration": 0.57
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 55.25,
+          "endTime": 56.57,
+          "duration": 1.32
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": false,
+          "time": 56.57,
+          "endTime": 56.78,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 56.81,
+      "endTime": 59.63,
+      "duration": 2.82,
+      "text": "You betrayed me",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 56.81,
+          "endTime": 57.23,
+          "duration": 0.42
+        },
+        {
+          "text": "betrayed",
+          "hasTrailingSpace": true,
+          "time": 57.23,
+          "endTime": 58.88,
+          "duration": 1.65
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 58.88,
+          "endTime": 59.63,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 59.84,
+      "endTime": 64.4,
+      "duration": 4.56,
+      "text": "And I know that you'll never feel sorry",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 59.84,
+          "endTime": 60.11,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 60.11,
+          "endTime": 60.44,
+          "duration": 0.33
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 60.44,
+          "endTime": 60.68,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 60.68,
+          "endTime": 61.07,
+          "duration": 0.39
+        },
+        {
+          "text": "you'll",
+          "hasTrailingSpace": true,
+          "time": 61.07,
+          "endTime": 61.25,
+          "duration": 0.18
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 61.25,
+          "endTime": 61.79,
+          "duration": 0.54
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 61.79,
+          "endTime": 62.3,
+          "duration": 0.51
+        },
+        {
+          "text": "sorry",
+          "hasTrailingSpace": false,
+          "time": 62.3,
+          "endTime": 64.4,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 64.43,
+      "endTime": 67.22,
+      "duration": 2.79,
+      "text": "For the way I hurt, yeah",
+      "words": [
+        {
+          "text": "For",
+          "hasTrailingSpace": true,
+          "time": 64.43,
+          "endTime": 64.82,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 64.82,
+          "endTime": 65.12,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 65.12,
+          "endTime": 65.54,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 65.54,
+          "endTime": 65.81,
+          "duration": 0.27
+        },
+        {
+          "text": "hurt,",
+          "hasTrailingSpace": false,
+          "time": 65.81,
+          "endTime": 66.5,
+          "duration": 0.69
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 66.5,
+          "endTime": 67.22,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 67.22,
+      "endTime": 69.17,
+      "duration": 1.95,
+      "text": "You talk to her",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 67.22,
+          "endTime": 67.58,
+          "duration": 0.36
+        },
+        {
+          "text": "talk",
+          "hasTrailingSpace": true,
+          "time": 67.58,
+          "endTime": 68.06,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 68.06,
+          "endTime": 68.24,
+          "duration": 0.18
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 68.24,
+          "endTime": 69.17,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 69.41,
+      "endTime": 71.6,
+      "duration": 2.19,
+      "text": "When we were together",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 69.41,
+          "endTime": 69.65,
+          "duration": 0.24
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 69.65,
+          "endTime": 70.07,
+          "duration": 0.42
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 70.07,
+          "endTime": 70.52,
+          "duration": 0.45
+        },
+        {
+          "text": "together",
+          "hasTrailingSpace": false,
+          "time": 70.52,
+          "endTime": 71.6,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 71.6,
+      "endTime": 74.18,
+      "duration": 2.58,
+      "text": "Loved you at your worst",
+      "words": [
+        {
+          "text": "Loved",
+          "hasTrailingSpace": true,
+          "time": 71.6,
+          "endTime": 72.05,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 72.05,
+          "endTime": 72.47,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 72.47,
+          "endTime": 72.71,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 72.71,
+          "endTime": 73.04,
+          "duration": 0.33
+        },
+        {
+          "text": "worst",
+          "hasTrailingSpace": false,
+          "time": 73.04,
+          "endTime": 74.18,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 74.21,
+      "endTime": 76.55,
+      "duration": 2.34,
+      "text": "But that didn't matter",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 74.21,
+          "endTime": 74.45,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 74.45,
+          "endTime": 74.84,
+          "duration": 0.39
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 74.84,
+          "endTime": 75.44,
+          "duration": 0.6
+        },
+        {
+          "text": "matter",
+          "hasTrailingSpace": false,
+          "time": 75.44,
+          "endTime": 76.55,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 76.55,
+      "endTime": 78.95,
+      "duration": 2.4,
+      "text": "It took you two weeks",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 76.55,
+          "endTime": 76.73,
+          "duration": 0.18
+        },
+        {
+          "text": "took",
+          "hasTrailingSpace": true,
+          "time": 76.73,
+          "endTime": 77.15,
+          "duration": 0.42
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 77.15,
+          "endTime": 77.36,
+          "duration": 0.21
+        },
+        {
+          "text": "two",
+          "hasTrailingSpace": true,
+          "time": 77.36,
+          "endTime": 78.02,
+          "duration": 0.66
+        },
+        {
+          "text": "weeks",
+          "hasTrailingSpace": false,
+          "time": 78.02,
+          "endTime": 78.95,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 79.07,
+      "endTime": 81.26,
+      "duration": 2.19,
+      "text": "To go off and date her",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 79.07,
+          "endTime": 79.25,
+          "duration": 0.18
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 79.25,
+          "endTime": 79.58,
+          "duration": 0.33
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 79.58,
+          "endTime": 80.15,
+          "duration": 0.57
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 80.15,
+          "endTime": 80.3,
+          "duration": 0.15
+        },
+        {
+          "text": "date",
+          "hasTrailingSpace": true,
+          "time": 80.3,
+          "endTime": 80.99,
+          "duration": 0.69
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 80.99,
+          "endTime": 81.26,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 81.26,
+      "endTime": 83.57,
+      "duration": 2.31,
+      "text": "Guess you didn't cheat",
+      "words": [
+        {
+          "text": "Guess",
+          "hasTrailingSpace": true,
+          "time": 81.26,
+          "endTime": 81.71,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 81.71,
+          "endTime": 82.04,
+          "duration": 0.33
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 82.04,
+          "endTime": 82.7,
+          "duration": 0.66
+        },
+        {
+          "text": "cheat",
+          "hasTrailingSpace": false,
+          "time": 82.7,
+          "endTime": 83.57,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 83.78,
+      "endTime": 86.6,
+      "duration": 2.82,
+      "text": "But you're still a traitor",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 83.78,
+          "endTime": 84.02,
+          "duration": 0.24
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 84.02,
+          "endTime": 84.32,
+          "duration": 0.3
+        },
+        {
+          "text": "still",
+          "hasTrailingSpace": true,
+          "time": 84.32,
+          "endTime": 84.92,
+          "duration": 0.6
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 84.92,
+          "endTime": 85.01,
+          "duration": 0.09
+        },
+        {
+          "text": "traitor",
+          "hasTrailingSpace": false,
+          "time": 85.01,
+          "endTime": 86.6,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 90.35,
+      "endTime": 93.08,
+      "duration": 2.73,
+      "text": "Now you bring her around",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 90.35,
+          "endTime": 90.83,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 90.83,
+          "endTime": 91.13,
+          "duration": 0.3
+        },
+        {
+          "text": "bring",
+          "hasTrailingSpace": true,
+          "time": 91.13,
+          "endTime": 91.64,
+          "duration": 0.51
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 91.64,
+          "endTime": 92.15,
+          "duration": 0.51
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 92.15,
+          "endTime": 93.08,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 93.32,
+      "endTime": 95.21,
+      "duration": 1.89,
+      "text": "Just to shut me down",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 93.32,
+          "endTime": 93.71,
+          "duration": 0.39
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 93.71,
+          "endTime": 93.89,
+          "duration": 0.18
+        },
+        {
+          "text": "shut",
+          "hasTrailingSpace": true,
+          "time": 93.89,
+          "endTime": 94.4,
+          "duration": 0.51
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 94.4,
+          "endTime": 94.64,
+          "duration": 0.24
+        },
+        {
+          "text": "down",
+          "hasTrailingSpace": false,
+          "time": 94.64,
+          "endTime": 95.21,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 95.21,
+      "endTime": 98.93,
+      "duration": 3.72,
+      "text": "Show her off like she's a new trophy",
+      "words": [
+        {
+          "text": "Show",
+          "hasTrailingSpace": true,
+          "time": 95.21,
+          "endTime": 95.69,
+          "duration": 0.48
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 95.69,
+          "endTime": 95.87,
+          "duration": 0.18
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 95.87,
+          "endTime": 96.47,
+          "duration": 0.6
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 96.47,
+          "endTime": 96.74,
+          "duration": 0.27
+        },
+        {
+          "text": "she's",
+          "hasTrailingSpace": true,
+          "time": 96.74,
+          "endTime": 97.22,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 97.22,
+          "endTime": 97.31,
+          "duration": 0.09
+        },
+        {
+          "text": "new",
+          "hasTrailingSpace": true,
+          "time": 97.31,
+          "endTime": 97.79,
+          "duration": 0.48
+        },
+        {
+          "text": "trophy",
+          "hasTrailingSpace": false,
+          "time": 97.79,
+          "endTime": 98.93,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 99.92,
+      "endTime": 102.44,
+      "duration": 2.52,
+      "text": "And I'll know if you were true",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 99.92,
+          "endTime": 100.07,
+          "duration": 0.15
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 100.07,
+          "endTime": 100.46,
+          "duration": 0.39
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 100.46,
+          "endTime": 100.91,
+          "duration": 0.45
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 100.91,
+          "endTime": 101.27,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 101.27,
+          "endTime": 101.48,
+          "duration": 0.21
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 101.48,
+          "endTime": 101.69,
+          "duration": 0.21
+        },
+        {
+          "text": "true",
+          "hasTrailingSpace": false,
+          "time": 101.69,
+          "endTime": 102.44,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 102.47,
+      "endTime": 104.84,
+      "duration": 2.37,
+      "text": "There's no damn way that you",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 102.47,
+          "endTime": 102.68,
+          "duration": 0.21
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 102.68,
+          "endTime": 102.95,
+          "duration": 0.27
+        },
+        {
+          "text": "damn",
+          "hasTrailingSpace": true,
+          "time": 102.95,
+          "endTime": 103.64,
+          "duration": 0.69
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 103.64,
+          "endTime": 103.91,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 103.91,
+          "endTime": 104.3,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 104.3,
+          "endTime": 104.84,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 104.84,
+      "endTime": 109.07,
+      "duration": 4.23,
+      "text": "Could fall in love with somebody that quickly",
+      "words": [
+        {
+          "text": "Could",
+          "hasTrailingSpace": true,
+          "time": 104.84,
+          "endTime": 105.08,
+          "duration": 0.24
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 105.08,
+          "endTime": 105.56,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 105.56,
+          "endTime": 105.68,
+          "duration": 0.12
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 105.68,
+          "endTime": 106.04,
+          "duration": 0.36
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 106.04,
+          "endTime": 106.28,
+          "duration": 0.24
+        },
+        {
+          "text": "somebody",
+          "hasTrailingSpace": true,
+          "time": 106.28,
+          "endTime": 107.21,
+          "duration": 0.93
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 107.21,
+          "endTime": 107.54,
+          "duration": 0.33
+        },
+        {
+          "text": "quickly",
+          "hasTrailingSpace": false,
+          "time": 107.54,
+          "endTime": 109.07,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 109.67,
+      "endTime": 111.77,
+      "duration": 2.1,
+      "text": "Ain't it funny",
+      "words": [
+        {
+          "text": "Ain't",
+          "hasTrailingSpace": true,
+          "time": 109.67,
+          "endTime": 110.12,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 110.12,
+          "endTime": 110.3,
+          "duration": 0.18
+        },
+        {
+          "text": "funny",
+          "hasTrailingSpace": false,
+          "time": 110.3,
+          "endTime": 111.77,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 112.43,
+      "endTime": 114.62,
+      "duration": 2.19,
+      "text": "All the twisted games",
+      "words": [
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 112.43,
+          "endTime": 112.73,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 112.73,
+          "endTime": 113.21,
+          "duration": 0.48
+        },
+        {
+          "text": "twisted",
+          "hasTrailingSpace": true,
+          "time": 113.21,
+          "endTime": 113.93,
+          "duration": 0.72
+        },
+        {
+          "text": "games",
+          "hasTrailingSpace": false,
+          "time": 113.93,
+          "endTime": 114.62,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 114.62,
+      "endTime": 119.24,
+      "duration": 4.62,
+      "text": "All the questions you used to avoid?",
+      "words": [
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 114.62,
+          "endTime": 114.92,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 114.92,
+          "endTime": 115.01,
+          "duration": 0.09
+        },
+        {
+          "text": "questions",
+          "hasTrailingSpace": true,
+          "time": 115.01,
+          "endTime": 115.97,
+          "duration": 0.96
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 115.97,
+          "endTime": 116.45,
+          "duration": 0.48
+        },
+        {
+          "text": "used",
+          "hasTrailingSpace": true,
+          "time": 116.45,
+          "endTime": 116.96,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 116.96,
+          "endTime": 117.44,
+          "duration": 0.48
+        },
+        {
+          "text": "avoid?",
+          "hasTrailingSpace": false,
+          "time": 117.44,
+          "endTime": 119.24,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 119.24,
+      "endTime": 121.46,
+      "duration": 2.22,
+      "text": "Ain't it funny?",
+      "words": [
+        {
+          "text": "Ain't",
+          "hasTrailingSpace": true,
+          "time": 119.24,
+          "endTime": 119.75,
+          "duration": 0.51
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 119.75,
+          "endTime": 119.9,
+          "duration": 0.15
+        },
+        {
+          "text": "funny?",
+          "hasTrailingSpace": false,
+          "time": 119.9,
+          "endTime": 121.46,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 121.46,
+      "endTime": 124.16,
+      "duration": 2.7,
+      "text": "Remember I brought her up",
+      "words": [
+        {
+          "text": "Remember",
+          "hasTrailingSpace": true,
+          "time": 121.46,
+          "endTime": 122.36,
+          "duration": 0.9
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 122.36,
+          "endTime": 122.87,
+          "duration": 0.51
+        },
+        {
+          "text": "brought",
+          "hasTrailingSpace": true,
+          "time": 122.87,
+          "endTime": 123.35,
+          "duration": 0.48
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 123.35,
+          "endTime": 123.56,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 123.56,
+          "endTime": 124.16,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 124.16,
+      "endTime": 128.54,
+      "duration": 4.38,
+      "text": "And you told me I was paranoid",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 124.16,
+          "endTime": 124.49,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 124.49,
+          "endTime": 124.61,
+          "duration": 0.12
+        },
+        {
+          "text": "told",
+          "hasTrailingSpace": true,
+          "time": 124.61,
+          "endTime": 125.27,
+          "duration": 0.66
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 125.27,
+          "endTime": 125.57,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 125.57,
+          "endTime": 126.05,
+          "duration": 0.48
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 126.05,
+          "endTime": 126.44,
+          "duration": 0.39
+        },
+        {
+          "text": "paranoid",
+          "hasTrailingSpace": false,
+          "time": 126.44,
+          "endTime": 128.54,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 128.75,
+      "endTime": 131.51,
+      "duration": 2.76,
+      "text": "You betrayed me",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 128.75,
+          "endTime": 129.2,
+          "duration": 0.45
+        },
+        {
+          "text": "betrayed",
+          "hasTrailingSpace": true,
+          "time": 129.2,
+          "endTime": 130.88,
+          "duration": 1.68
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 130.88,
+          "endTime": 131.51,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 131.81,
+      "endTime": 136.1,
+      "duration": 4.29,
+      "text": "And I know that you'll never feel sorry",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 131.81,
+          "endTime": 132.08,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 132.08,
+          "endTime": 132.41,
+          "duration": 0.33
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 132.41,
+          "endTime": 132.65,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 132.65,
+          "endTime": 133.01,
+          "duration": 0.36
+        },
+        {
+          "text": "you'll",
+          "hasTrailingSpace": true,
+          "time": 133.01,
+          "endTime": 133.19,
+          "duration": 0.18
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 133.19,
+          "endTime": 133.76,
+          "duration": 0.57
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 133.76,
+          "endTime": 134.3,
+          "duration": 0.54
+        },
+        {
+          "text": "sorry",
+          "hasTrailingSpace": false,
+          "time": 134.3,
+          "endTime": 136.1,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 136.34,
+      "endTime": 139.28,
+      "duration": 2.94,
+      "text": "For the way I hurt, yeah",
+      "words": [
+        {
+          "text": "For",
+          "hasTrailingSpace": true,
+          "time": 136.34,
+          "endTime": 136.82,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 136.82,
+          "endTime": 137.09,
+          "duration": 0.27
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 137.09,
+          "endTime": 137.48,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 137.48,
+          "endTime": 137.78,
+          "duration": 0.3
+        },
+        {
+          "text": "hurt,",
+          "hasTrailingSpace": false,
+          "time": 137.78,
+          "endTime": 138.53,
+          "duration": 0.75
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 138.53,
+          "endTime": 139.28,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 139.28,
+      "endTime": 141.14,
+      "duration": 1.86,
+      "text": "You talk to her",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 139.28,
+          "endTime": 139.58,
+          "duration": 0.3
+        },
+        {
+          "text": "talk",
+          "hasTrailingSpace": true,
+          "time": 139.58,
+          "endTime": 140.03,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 140.03,
+          "endTime": 140.27,
+          "duration": 0.24
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 140.27,
+          "endTime": 141.14,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 141.38,
+      "endTime": 143.63,
+      "duration": 2.25,
+      "text": "When we were together",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 141.38,
+          "endTime": 141.65,
+          "duration": 0.27
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 141.65,
+          "endTime": 142.07,
+          "duration": 0.42
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 142.07,
+          "endTime": 142.52,
+          "duration": 0.45
+        },
+        {
+          "text": "together",
+          "hasTrailingSpace": false,
+          "time": 142.52,
+          "endTime": 143.63,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 143.63,
+      "endTime": 145.97,
+      "duration": 2.34,
+      "text": "Loved you at your worst",
+      "words": [
+        {
+          "text": "Loved",
+          "hasTrailingSpace": true,
+          "time": 143.63,
+          "endTime": 144.08,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 144.08,
+          "endTime": 144.47,
+          "duration": 0.39
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 144.47,
+          "endTime": 144.71,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 144.71,
+          "endTime": 145.04,
+          "duration": 0.33
+        },
+        {
+          "text": "worst",
+          "hasTrailingSpace": false,
+          "time": 145.04,
+          "endTime": 145.97,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 146.21,
+      "endTime": 148.58,
+      "duration": 2.37,
+      "text": "But that didn't matter",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 146.21,
+          "endTime": 146.42,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 146.42,
+          "endTime": 146.87,
+          "duration": 0.45
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 146.87,
+          "endTime": 147.47,
+          "duration": 0.6
+        },
+        {
+          "text": "matter",
+          "hasTrailingSpace": false,
+          "time": 147.47,
+          "endTime": 148.58,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 148.58,
+      "endTime": 150.89,
+      "duration": 2.31,
+      "text": "It took you two weeks",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 148.58,
+          "endTime": 148.79,
+          "duration": 0.21
+        },
+        {
+          "text": "took",
+          "hasTrailingSpace": true,
+          "time": 148.79,
+          "endTime": 149.21,
+          "duration": 0.42
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 149.21,
+          "endTime": 149.39,
+          "duration": 0.18
+        },
+        {
+          "text": "two",
+          "hasTrailingSpace": true,
+          "time": 149.39,
+          "endTime": 150.05,
+          "duration": 0.66
+        },
+        {
+          "text": "weeks",
+          "hasTrailingSpace": false,
+          "time": 150.05,
+          "endTime": 150.89,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 151.04,
+      "endTime": 153.26,
+      "duration": 2.22,
+      "text": "To go off and date her",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 151.04,
+          "endTime": 151.22,
+          "duration": 0.18
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 151.22,
+          "endTime": 151.55,
+          "duration": 0.33
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 151.55,
+          "endTime": 152.12,
+          "duration": 0.57
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 152.12,
+          "endTime": 152.27,
+          "duration": 0.15
+        },
+        {
+          "text": "date",
+          "hasTrailingSpace": true,
+          "time": 152.27,
+          "endTime": 152.96,
+          "duration": 0.69
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 152.96,
+          "endTime": 153.26,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 153.26,
+      "endTime": 155.54,
+      "duration": 2.28,
+      "text": "Guess you didn't cheat",
+      "words": [
+        {
+          "text": "Guess",
+          "hasTrailingSpace": true,
+          "time": 153.26,
+          "endTime": 153.68,
+          "duration": 0.42
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 153.68,
+          "endTime": 154.07,
+          "duration": 0.39
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 154.07,
+          "endTime": 154.61,
+          "duration": 0.54
+        },
+        {
+          "text": "cheat",
+          "hasTrailingSpace": false,
+          "time": 154.61,
+          "endTime": 155.54,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 155.78,
+      "endTime": 158.57,
+      "duration": 2.79,
+      "text": "But you're still a traitor",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 155.78,
+          "endTime": 156.08,
+          "duration": 0.3
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 156.08,
+          "endTime": 156.32,
+          "duration": 0.24
+        },
+        {
+          "text": "still",
+          "hasTrailingSpace": true,
+          "time": 156.32,
+          "endTime": 156.92,
+          "duration": 0.6
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 156.92,
+          "endTime": 157.01,
+          "duration": 0.09
+        },
+        {
+          "text": "traitor",
+          "hasTrailingSpace": false,
+          "time": 157.01,
+          "endTime": 158.57,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 163.25,
+      "endTime": 165.5,
+      "duration": 2.25,
+      "text": "God, I wish that you had thought this through",
+      "words": [
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 163.25,
+          "endTime": 163.55,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 163.55,
+          "endTime": 163.61,
+          "duration": 0.06
+        },
+        {
+          "text": "wish",
+          "hasTrailingSpace": true,
+          "time": 163.61,
+          "endTime": 163.88,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 163.88,
+          "endTime": 164.12,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 164.12,
+          "endTime": 164.3,
+          "duration": 0.18
+        },
+        {
+          "text": "had",
+          "hasTrailingSpace": true,
+          "time": 164.3,
+          "endTime": 164.42,
+          "duration": 0.12
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 164.42,
+          "endTime": 164.75,
+          "duration": 0.33
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 164.75,
+          "endTime": 165.11,
+          "duration": 0.36
+        },
+        {
+          "text": "through",
+          "hasTrailingSpace": false,
+          "time": 165.11,
+          "endTime": 165.5,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 165.5,
+      "endTime": 168.62,
+      "duration": 3.12,
+      "text": "Before I went and fell in love with you",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 165.5,
+          "endTime": 165.98,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 165.98,
+          "endTime": 166.04,
+          "duration": 0.06
+        },
+        {
+          "text": "went",
+          "hasTrailingSpace": true,
+          "time": 166.04,
+          "endTime": 166.34,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 166.34,
+          "endTime": 166.43,
+          "duration": 0.09
+        },
+        {
+          "text": "fell",
+          "hasTrailingSpace": true,
+          "time": 166.43,
+          "endTime": 166.73,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 166.73,
+          "endTime": 166.85,
+          "duration": 0.12
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 166.85,
+          "endTime": 167.21,
+          "duration": 0.36
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 167.21,
+          "endTime": 167.6,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 167.6,
+          "endTime": 168.62,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 172.46,
+      "endTime": 174.71,
+      "duration": 2.25,
+      "text": "When she's sleeping in the bed we'd made",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 172.46,
+          "endTime": 172.67,
+          "duration": 0.21
+        },
+        {
+          "text": "she's",
+          "hasTrailingSpace": true,
+          "time": 172.67,
+          "endTime": 172.85,
+          "duration": 0.18
+        },
+        {
+          "text": "sleeping",
+          "hasTrailingSpace": true,
+          "time": 172.85,
+          "endTime": 173.36,
+          "duration": 0.51
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 173.36,
+          "endTime": 173.54,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 173.54,
+          "endTime": 173.63,
+          "duration": 0.09
+        },
+        {
+          "text": "bed",
+          "hasTrailingSpace": true,
+          "time": 173.63,
+          "endTime": 173.9,
+          "duration": 0.27
+        },
+        {
+          "text": "we'd",
+          "hasTrailingSpace": true,
+          "time": 173.9,
+          "endTime": 174.11,
+          "duration": 0.21
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": false,
+          "time": 174.11,
+          "endTime": 174.71,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 174.71,
+      "endTime": 176.87,
+      "duration": 2.16,
+      "text": "Don't you dare forget about the way",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 174.71,
+          "endTime": 174.98,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 174.98,
+          "endTime": 175.19,
+          "duration": 0.21
+        },
+        {
+          "text": "dare",
+          "hasTrailingSpace": true,
+          "time": 175.19,
+          "endTime": 175.61,
+          "duration": 0.42
+        },
+        {
+          "text": "forget",
+          "hasTrailingSpace": true,
+          "time": 175.61,
+          "endTime": 175.97,
+          "duration": 0.36
+        },
+        {
+          "text": "about",
+          "hasTrailingSpace": true,
+          "time": 175.97,
+          "endTime": 176.27,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 176.27,
+          "endTime": 176.42,
+          "duration": 0.15
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": false,
+          "time": 176.42,
+          "endTime": 176.87,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 176.87,
+      "endTime": 179.57,
+      "duration": 2.7,
+      "text": "You betrayed me",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 176.87,
+          "endTime": 177.2,
+          "duration": 0.33
+        },
+        {
+          "text": "betrayed",
+          "hasTrailingSpace": true,
+          "time": 177.2,
+          "endTime": 178.88,
+          "duration": 1.68
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 178.88,
+          "endTime": 179.57,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 179.6,
+      "endTime": 184.37,
+      "duration": 4.77,
+      "text": "'Cause I know that you'll never feel sorry",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 179.6,
+          "endTime": 180.08,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 180.08,
+          "endTime": 180.41,
+          "duration": 0.33
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 180.41,
+          "endTime": 180.68,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 180.68,
+          "endTime": 181.04,
+          "duration": 0.36
+        },
+        {
+          "text": "you'll",
+          "hasTrailingSpace": true,
+          "time": 181.04,
+          "endTime": 181.22,
+          "duration": 0.18
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 181.22,
+          "endTime": 181.79,
+          "duration": 0.57
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 181.79,
+          "endTime": 182.27,
+          "duration": 0.48
+        },
+        {
+          "text": "sorry",
+          "hasTrailingSpace": false,
+          "time": 182.27,
+          "endTime": 184.37,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 184.4,
+      "endTime": 187.28,
+      "duration": 2.88,
+      "text": "For the way I hurt, yeah",
+      "words": [
+        {
+          "text": "For",
+          "hasTrailingSpace": true,
+          "time": 184.4,
+          "endTime": 184.79,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 184.79,
+          "endTime": 185.09,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 185.09,
+          "endTime": 185.48,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 185.48,
+          "endTime": 185.81,
+          "duration": 0.33
+        },
+        {
+          "text": "hurt,",
+          "hasTrailingSpace": false,
+          "time": 185.81,
+          "endTime": 186.53,
+          "duration": 0.72
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 186.53,
+          "endTime": 187.28,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 187.28,
+      "endTime": 189.2,
+      "duration": 1.92,
+      "text": "You talk to her",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 187.28,
+          "endTime": 187.55,
+          "duration": 0.27
+        },
+        {
+          "text": "talk",
+          "hasTrailingSpace": true,
+          "time": 187.55,
+          "endTime": 188.06,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 188.06,
+          "endTime": 188.3,
+          "duration": 0.24
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 188.3,
+          "endTime": 189.2,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 189.41,
+      "endTime": 191.63,
+      "duration": 2.22,
+      "text": "When we were together",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 189.41,
+          "endTime": 189.68,
+          "duration": 0.27
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 189.68,
+          "endTime": 190.07,
+          "duration": 0.39
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 190.07,
+          "endTime": 190.49,
+          "duration": 0.42
+        },
+        {
+          "text": "together",
+          "hasTrailingSpace": false,
+          "time": 190.49,
+          "endTime": 191.63,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 191.63,
+      "endTime": 194.09,
+      "duration": 2.46,
+      "text": "You gave me your word",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 191.63,
+          "endTime": 191.99,
+          "duration": 0.36
+        },
+        {
+          "text": "gave",
+          "hasTrailingSpace": true,
+          "time": 191.99,
+          "endTime": 192.5,
+          "duration": 0.51
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 192.5,
+          "endTime": 192.71,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 192.71,
+          "endTime": 193.22,
+          "duration": 0.51
+        },
+        {
+          "text": "word",
+          "hasTrailingSpace": false,
+          "time": 193.22,
+          "endTime": 194.09,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 194.21,
+      "endTime": 196.55,
+      "duration": 2.34,
+      "text": "But that didn't matter",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 194.21,
+          "endTime": 194.42,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 194.42,
+          "endTime": 194.84,
+          "duration": 0.42
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 194.84,
+          "endTime": 195.47,
+          "duration": 0.63
+        },
+        {
+          "text": "matter",
+          "hasTrailingSpace": false,
+          "time": 195.47,
+          "endTime": 196.55,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 196.55,
+      "endTime": 198.98,
+      "duration": 2.43,
+      "text": "It took you two weeks",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 196.55,
+          "endTime": 196.76,
+          "duration": 0.21
+        },
+        {
+          "text": "took",
+          "hasTrailingSpace": true,
+          "time": 196.76,
+          "endTime": 197.15,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 197.15,
+          "endTime": 197.36,
+          "duration": 0.21
+        },
+        {
+          "text": "two",
+          "hasTrailingSpace": true,
+          "time": 197.36,
+          "endTime": 198.05,
+          "duration": 0.69
+        },
+        {
+          "text": "weeks",
+          "hasTrailingSpace": false,
+          "time": 198.05,
+          "endTime": 198.98,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 199.07,
+      "endTime": 201.26,
+      "duration": 2.19,
+      "text": "To go off and date her",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 199.07,
+          "endTime": 199.28,
+          "duration": 0.21
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 199.28,
+          "endTime": 199.58,
+          "duration": 0.3
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 199.58,
+          "endTime": 200.15,
+          "duration": 0.57
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 200.15,
+          "endTime": 200.3,
+          "duration": 0.15
+        },
+        {
+          "text": "date",
+          "hasTrailingSpace": true,
+          "time": 200.3,
+          "endTime": 200.96,
+          "duration": 0.66
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 200.96,
+          "endTime": 201.26,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 201.26,
+      "endTime": 203.54,
+      "duration": 2.28,
+      "text": "Guess you didn't cheat",
+      "words": [
+        {
+          "text": "Guess",
+          "hasTrailingSpace": true,
+          "time": 201.26,
+          "endTime": 201.71,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 201.71,
+          "endTime": 202.04,
+          "duration": 0.33
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 202.04,
+          "endTime": 202.61,
+          "duration": 0.57
+        },
+        {
+          "text": "cheat",
+          "hasTrailingSpace": false,
+          "time": 202.61,
+          "endTime": 203.54,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 203.75,
+      "endTime": 205.07,
+      "duration": 1.32,
+      "text": "But you're still",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 203.75,
+          "endTime": 203.99,
+          "duration": 0.24
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 203.99,
+          "endTime": 204.41,
+          "duration": 0.42
+        },
+        {
+          "text": "still",
+          "hasTrailingSpace": false,
+          "time": 204.41,
+          "endTime": 205.07,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 205.22,
+      "endTime": 207.29,
+      "duration": 2.07,
+      "text": "You're still a traitor",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 205.22,
+          "endTime": 205.67,
+          "duration": 0.45
+        },
+        {
+          "text": "still",
+          "hasTrailingSpace": true,
+          "time": 205.67,
+          "endTime": 206.24,
+          "duration": 0.57
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 206.24,
+          "endTime": 206.3,
+          "duration": 0.06
+        },
+        {
+          "text": "traitor",
+          "hasTrailingSpace": false,
+          "time": 206.3,
+          "endTime": 207.29,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 213.4,
+      "endTime": 216.44,
+      "duration": 3.04,
+      "text": "Yeah, you're still a traitor",
+      "words": [
+        {
+          "text": "Yeah,",
+          "hasTrailingSpace": false,
+          "time": 213.4,
+          "endTime": 213.62,
+          "duration": 0.22
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 213.62,
+          "endTime": 214.07,
+          "duration": 0.45
+        },
+        {
+          "text": "still",
+          "hasTrailingSpace": true,
+          "time": 214.07,
+          "endTime": 214.52,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 214.52,
+          "endTime": 214.58,
+          "duration": 0.06
+        },
+        {
+          "text": "traitor",
+          "hasTrailingSpace": false,
+          "time": 214.58,
+          "endTime": 216.44,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 220.82,
+      "endTime": 223.19,
+      "duration": 2.37,
+      "text": "God, I wish that you had thought this through",
+      "words": [
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 220.82,
+          "endTime": 221.21,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 221.21,
+          "endTime": 221.27,
+          "duration": 0.06
+        },
+        {
+          "text": "wish",
+          "hasTrailingSpace": true,
+          "time": 221.27,
+          "endTime": 221.54,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 221.54,
+          "endTime": 221.75,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 221.75,
+          "endTime": 221.93,
+          "duration": 0.18
+        },
+        {
+          "text": "had",
+          "hasTrailingSpace": true,
+          "time": 221.93,
+          "endTime": 222.11,
+          "duration": 0.18
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 222.11,
+          "endTime": 222.41,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 222.41,
+          "endTime": 222.77,
+          "duration": 0.36
+        },
+        {
+          "text": "through",
+          "hasTrailingSpace": false,
+          "time": 222.77,
+          "endTime": 223.19,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 223.19,
+      "endTime": 226.58,
+      "duration": 3.39,
+      "text": "Before I went and fell in love with you",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 223.19,
+          "endTime": 223.73,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 223.73,
+          "endTime": 223.82,
+          "duration": 0.09
+        },
+        {
+          "text": "went",
+          "hasTrailingSpace": true,
+          "time": 223.82,
+          "endTime": 224.12,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 224.12,
+          "endTime": 224.24,
+          "duration": 0.12
+        },
+        {
+          "text": "fell",
+          "hasTrailingSpace": true,
+          "time": 224.24,
+          "endTime": 224.6,
+          "duration": 0.36
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 224.6,
+          "endTime": 224.78,
+          "duration": 0.18
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 224.78,
+          "endTime": 225.11,
+          "duration": 0.33
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 225.11,
+          "endTime": 225.59,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 225.59,
+          "endTime": 226.58,
+          "duration": 0.99
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nBrown guilty eyes and little white lies\nYeah, I played dumb but I always knew\nThat you talk to her, maybe did even worse\nI kept quiet so I could keep you\nAnd ain't it funny\nHow you ran to her\nThe second that we called it quits?\nAnd ain't it funny\nHow you said you were friends?\nNow it sure as hell don't look like it\nYou betrayed me\nAnd I know that you'll never feel sorry\nFor the way I hurt, yeah\nYou talk to her\nWhen we were together\nLoved you at your worst\nBut that didn't matter\nIt took you two weeks\nTo go off and date her\nGuess you didn't cheat\nBut you're still a traitor\nNow you bring her around\nJust to shut me down\nShow her off like she's a new trophy\nAnd I'll know if you were true\nThere's no damn way that you\nCould fall in love with somebody that quickly\nAin't it funny\nAll the twisted games\nAll the questions you used to avoid?\nAin't it funny?\nRemember I brought her up\nAnd you told me I was paranoid\nYou betrayed me\nAnd I know that you'll never feel sorry\nFor the way I hurt, yeah\nYou talk to her\nWhen we were together\nLoved you at your worst\nBut that didn't matter\nIt took you two weeks\nTo go off and date her\nGuess you didn't cheat\nBut you're still a traitor\nGod, I wish that you had thought this through\nBefore I went and fell in love with you\nWhen she's sleeping in the bed we'd made\nDon't you dare forget about the way\nYou betrayed me\n'Cause I know that you'll never feel sorry\nFor the way I hurt, yeah\nYou talk to her\nWhen we were together\nYou gave me your word\nBut that didn't matter\nIt took you two weeks\nTo go off and date her\nGuess you didn't cheat\nBut you're still\nYou're still a traitor\nYeah, you're still a traitor\nGod, I wish that you had thought this through\nBefore I went and fell in love with you"
+}

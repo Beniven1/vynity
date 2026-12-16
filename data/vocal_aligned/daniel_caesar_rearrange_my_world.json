@@ -1,0 +1,1900 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.93,
+      "endTime": 5.6,
+      "duration": 4.67,
+      "text": "Rearrange my world the way you do",
+      "words": [
+        {
+          "text": "Rearrange",
+          "time": 0.93,
+          "endTime": 2.02,
+          "duration": 1.09
+        },
+        {
+          "text": "my",
+          "time": 2.02,
+          "endTime": 2.29,
+          "duration": 0.27
+        },
+        {
+          "text": "world",
+          "time": 2.29,
+          "endTime": 2.79,
+          "duration": 0.5
+        },
+        {
+          "text": "the",
+          "time": 2.79,
+          "endTime": 2.98,
+          "duration": 0.19
+        },
+        {
+          "text": "way",
+          "time": 2.98,
+          "endTime": 3.39,
+          "duration": 0.41
+        },
+        {
+          "text": "you",
+          "time": 3.39,
+          "endTime": 3.68,
+          "duration": 0.29
+        },
+        {
+          "text": "do",
+          "time": 3.68,
+          "endTime": 5.6,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 6.52,
+      "endTime": 10.93,
+      "duration": 4.41,
+      "text": "Rearrange my world the way you do",
+      "words": [
+        {
+          "text": "Rearrange",
+          "time": 6.52,
+          "endTime": 7.53,
+          "duration": 1.01
+        },
+        {
+          "text": "my",
+          "time": 7.53,
+          "endTime": 7.88,
+          "duration": 0.35
+        },
+        {
+          "text": "world",
+          "time": 7.88,
+          "endTime": 8.4,
+          "duration": 0.52
+        },
+        {
+          "text": "the",
+          "time": 8.4,
+          "endTime": 8.58,
+          "duration": 0.18
+        },
+        {
+          "text": "way",
+          "time": 8.58,
+          "endTime": 8.98,
+          "duration": 0.4
+        },
+        {
+          "text": "you",
+          "time": 8.98,
+          "endTime": 9.35,
+          "duration": 0.37
+        },
+        {
+          "text": "do",
+          "time": 9.35,
+          "endTime": 10.93,
+          "duration": 1.58
+        }
+      ]
+    },
+    {
+      "time": 12.13,
+      "endTime": 18.76,
+      "duration": 6.63,
+      "text": "Rearrange my world the way you do",
+      "words": [
+        {
+          "text": "Rearrange",
+          "time": 12.13,
+          "endTime": 13.19,
+          "duration": 1.06
+        },
+        {
+          "text": "my",
+          "time": 13.19,
+          "endTime": 13.53,
+          "duration": 0.34
+        },
+        {
+          "text": "world",
+          "time": 13.53,
+          "endTime": 14.04,
+          "duration": 0.51
+        },
+        {
+          "text": "the",
+          "time": 14.04,
+          "endTime": 14.21,
+          "duration": 0.17
+        },
+        {
+          "text": "way",
+          "time": 14.21,
+          "endTime": 14.64,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 14.64,
+          "endTime": 14.91,
+          "duration": 0.27
+        },
+        {
+          "text": "do",
+          "time": 14.91,
+          "endTime": 18.76,
+          "duration": 3.85
+        }
+      ]
+    },
+    {
+      "time": 25.88,
+      "endTime": 29.92,
+      "duration": 4.04,
+      "text": "Can we walk until I know who I am?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 25.88,
+          "endTime": 26.22,
+          "duration": 0.34
+        },
+        {
+          "text": "we",
+          "time": 26.22,
+          "endTime": 26.66,
+          "duration": 0.44
+        },
+        {
+          "text": "walk",
+          "time": 26.66,
+          "endTime": 27.01,
+          "duration": 0.35
+        },
+        {
+          "text": "until",
+          "time": 27.01,
+          "endTime": 27.67,
+          "duration": 0.66
+        },
+        {
+          "text": "I",
+          "time": 27.67,
+          "endTime": 27.99,
+          "duration": 0.32
+        },
+        {
+          "text": "know",
+          "time": 27.99,
+          "endTime": 28.39,
+          "duration": 0.4
+        },
+        {
+          "text": "who",
+          "time": 28.39,
+          "endTime": 28.71,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 28.71,
+          "endTime": 28.96,
+          "duration": 0.25
+        },
+        {
+          "text": "am?",
+          "time": 28.96,
+          "endTime": 29.92,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 31.5,
+      "endTime": 35.56,
+      "duration": 4.06,
+      "text": "I live above a bar I've never been",
+      "words": [
+        {
+          "text": "I",
+          "time": 31.5,
+          "endTime": 31.91,
+          "duration": 0.41
+        },
+        {
+          "text": "live",
+          "time": 31.91,
+          "endTime": 32.26,
+          "duration": 0.35
+        },
+        {
+          "text": "above",
+          "time": 32.26,
+          "endTime": 32.96,
+          "duration": 0.7
+        },
+        {
+          "text": "a",
+          "time": 32.96,
+          "endTime": 33.14,
+          "duration": 0.18
+        },
+        {
+          "text": "bar",
+          "time": 33.14,
+          "endTime": 33.68,
+          "duration": 0.54
+        },
+        {
+          "text": "I've",
+          "time": 33.68,
+          "endTime": 33.99,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "time": 33.99,
+          "endTime": 34.58,
+          "duration": 0.59
+        },
+        {
+          "text": "been",
+          "time": 34.58,
+          "endTime": 35.56,
+          "duration": 0.98
+        }
+      ]
+    },
+    {
+      "time": 37.19,
+      "endTime": 41.22,
+      "duration": 4.03,
+      "text": "I think about you more than I can spend",
+      "words": [
+        {
+          "text": "I",
+          "time": 37.19,
+          "endTime": 37.55,
+          "duration": 0.36
+        },
+        {
+          "text": "think",
+          "time": 37.55,
+          "endTime": 37.92,
+          "duration": 0.37
+        },
+        {
+          "text": "about",
+          "time": 37.92,
+          "endTime": 38.6,
+          "duration": 0.68
+        },
+        {
+          "text": "you",
+          "time": 38.6,
+          "endTime": 38.95,
+          "duration": 0.35
+        },
+        {
+          "text": "more",
+          "time": 38.95,
+          "endTime": 39.4,
+          "duration": 0.45
+        },
+        {
+          "text": "than",
+          "time": 39.4,
+          "endTime": 39.68,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 39.68,
+          "endTime": 39.92,
+          "duration": 0.24
+        },
+        {
+          "text": "can",
+          "time": 39.92,
+          "endTime": 40.15,
+          "duration": 0.23
+        },
+        {
+          "text": "spend",
+          "time": 40.15,
+          "endTime": 41.22,
+          "duration": 1.07
+        }
+      ]
+    },
+    {
+      "time": 48.53,
+      "endTime": 52.58,
+      "duration": 4.05,
+      "text": "Apartments rising, but my rent is fixed",
+      "words": [
+        {
+          "text": "Apartments",
+          "time": 48.53,
+          "endTime": 49.56,
+          "duration": 1.03
+        },
+        {
+          "text": "rising,",
+          "time": 49.56,
+          "endTime": 50.27,
+          "duration": 0.71
+        },
+        {
+          "text": "but",
+          "time": 50.29,
+          "endTime": 50.67,
+          "duration": 0.38
+        },
+        {
+          "text": "my",
+          "time": 50.67,
+          "endTime": 50.87,
+          "duration": 0.2
+        },
+        {
+          "text": "rent",
+          "time": 50.87,
+          "endTime": 51.24,
+          "duration": 0.37
+        },
+        {
+          "text": "is",
+          "time": 51.24,
+          "endTime": 51.59,
+          "duration": 0.35
+        },
+        {
+          "text": "fixed",
+          "time": 51.59,
+          "endTime": 52.58,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 54.13,
+      "endTime": 58.18,
+      "duration": 4.05,
+      "text": "If you don't find somewhere, you can move in",
+      "words": [
+        {
+          "text": "If",
+          "time": 54.13,
+          "endTime": 54.51,
+          "duration": 0.38
+        },
+        {
+          "text": "you",
+          "time": 54.51,
+          "endTime": 54.88,
+          "duration": 0.37
+        },
+        {
+          "text": "don't",
+          "time": 54.88,
+          "endTime": 55.21,
+          "duration": 0.33
+        },
+        {
+          "text": "find",
+          "time": 55.21,
+          "endTime": 55.56,
+          "duration": 0.35
+        },
+        {
+          "text": "somewhere,",
+          "time": 55.56,
+          "endTime": 56.25,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "time": 56.25,
+          "endTime": 56.48,
+          "duration": 0.23
+        },
+        {
+          "text": "can",
+          "time": 56.48,
+          "endTime": 56.96,
+          "duration": 0.48
+        },
+        {
+          "text": "move",
+          "time": 56.96,
+          "endTime": 57.29,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "time": 57.29,
+          "endTime": 58.18,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 59.8,
+      "endTime": 63.89,
+      "duration": 4.09,
+      "text": "I'll trade all of your things for all my things",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 59.8,
+          "endTime": 60.09,
+          "duration": 0.29
+        },
+        {
+          "text": "trade",
+          "time": 60.09,
+          "endTime": 60.49,
+          "duration": 0.4
+        },
+        {
+          "text": "all",
+          "time": 60.49,
+          "endTime": 60.89,
+          "duration": 0.4
+        },
+        {
+          "text": "of",
+          "time": 60.89,
+          "endTime": 61.09,
+          "duration": 0.2
+        },
+        {
+          "text": "your",
+          "time": 61.09,
+          "endTime": 61.41,
+          "duration": 0.32
+        },
+        {
+          "text": "things",
+          "time": 61.41,
+          "endTime": 61.98,
+          "duration": 0.57
+        },
+        {
+          "text": "for",
+          "time": 61.98,
+          "endTime": 62.26,
+          "duration": 0.28
+        },
+        {
+          "text": "all",
+          "time": 62.26,
+          "endTime": 62.5,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "time": 62.5,
+          "endTime": 62.84,
+          "duration": 0.34
+        },
+        {
+          "text": "things",
+          "time": 62.84,
+          "endTime": 63.89,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 68.91,
+      "endTime": 74.09,
+      "duration": 5.18,
+      "text": "My mother called me in the early afternoon",
+      "words": [
+        {
+          "text": "My",
+          "time": 68.91,
+          "endTime": 69.3,
+          "duration": 0.39
+        },
+        {
+          "text": "mother",
+          "time": 69.3,
+          "endTime": 69.98,
+          "duration": 0.68
+        },
+        {
+          "text": "called",
+          "time": 69.98,
+          "endTime": 70.44,
+          "duration": 0.46
+        },
+        {
+          "text": "me",
+          "time": 70.44,
+          "endTime": 70.74,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "time": 70.74,
+          "endTime": 71.13,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "time": 71.13,
+          "endTime": 71.31,
+          "duration": 0.18
+        },
+        {
+          "text": "early",
+          "time": 71.31,
+          "endTime": 72.16,
+          "duration": 0.85
+        },
+        {
+          "text": "afternoon",
+          "time": 72.16,
+          "endTime": 74.09,
+          "duration": 1.93
+        }
+      ]
+    },
+    {
+      "time": 74.59,
+      "endTime": 79.52,
+      "duration": 4.93,
+      "text": "Couldn't hear her yelling while I was watching you",
+      "words": [
+        {
+          "text": "Couldn't",
+          "time": 74.59,
+          "endTime": 75.04,
+          "duration": 0.45
+        },
+        {
+          "text": "hear",
+          "time": 75.04,
+          "endTime": 75.37,
+          "duration": 0.33
+        },
+        {
+          "text": "her",
+          "time": 75.37,
+          "endTime": 75.57,
+          "duration": 0.2
+        },
+        {
+          "text": "yelling",
+          "time": 75.57,
+          "endTime": 76.79,
+          "duration": 1.22
+        },
+        {
+          "text": "while",
+          "time": 76.79,
+          "endTime": 77.08,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 77.08,
+          "endTime": 77.49,
+          "duration": 0.41
+        },
+        {
+          "text": "was",
+          "time": 77.49,
+          "endTime": 77.71,
+          "duration": 0.22
+        },
+        {
+          "text": "watching",
+          "time": 77.71,
+          "endTime": 78.41,
+          "duration": 0.7
+        },
+        {
+          "text": "you",
+          "time": 78.41,
+          "endTime": 79.52,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 80.27,
+      "endTime": 83.64,
+      "duration": 3.37,
+      "text": "I told her that I loved her",
+      "words": [
+        {
+          "text": "I",
+          "time": 80.27,
+          "endTime": 80.61,
+          "duration": 0.34
+        },
+        {
+          "text": "told",
+          "time": 80.61,
+          "endTime": 81.06,
+          "duration": 0.45
+        },
+        {
+          "text": "her",
+          "time": 81.06,
+          "endTime": 81.41,
+          "duration": 0.35
+        },
+        {
+          "text": "that",
+          "time": 81.41,
+          "endTime": 81.72,
+          "duration": 0.31
+        },
+        {
+          "text": "I",
+          "time": 81.72,
+          "endTime": 82.01,
+          "duration": 0.29
+        },
+        {
+          "text": "loved",
+          "time": 82.01,
+          "endTime": 82.49,
+          "duration": 0.48
+        },
+        {
+          "text": "her",
+          "time": 82.49,
+          "endTime": 83.64,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 84.52,
+      "endTime": 86.38,
+      "duration": 1.86,
+      "text": "The way I tell you",
+      "words": [
+        {
+          "text": "The",
+          "time": 84.52,
+          "endTime": 84.75,
+          "duration": 0.23
+        },
+        {
+          "text": "way",
+          "time": 84.75,
+          "endTime": 85.12,
+          "duration": 0.37
+        },
+        {
+          "text": "I",
+          "time": 85.12,
+          "endTime": 85.35,
+          "duration": 0.23
+        },
+        {
+          "text": "tell",
+          "time": 85.35,
+          "endTime": 85.84,
+          "duration": 0.49
+        },
+        {
+          "text": "you",
+          "time": 85.84,
+          "endTime": 86.38,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 89.86,
+      "endTime": 95.39,
+      "duration": 5.53,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 89.86,
+          "endTime": 90.55,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "time": 90.55,
+          "endTime": 91.22,
+          "duration": 0.67
+        },
+        {
+          "text": "rearrange",
+          "time": 91.22,
+          "endTime": 92.33,
+          "duration": 1.11
+        },
+        {
+          "text": "my",
+          "time": 92.33,
+          "endTime": 92.63,
+          "duration": 0.3
+        },
+        {
+          "text": "world",
+          "time": 92.63,
+          "endTime": 93.15,
+          "duration": 0.52
+        },
+        {
+          "text": "the",
+          "time": 93.15,
+          "endTime": 93.38,
+          "duration": 0.23
+        },
+        {
+          "text": "way",
+          "time": 93.38,
+          "endTime": 93.78,
+          "duration": 0.4
+        },
+        {
+          "text": "you",
+          "time": 93.78,
+          "endTime": 94.08,
+          "duration": 0.3
+        },
+        {
+          "text": "do?",
+          "time": 94.08,
+          "endTime": 95.39,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 95.39,
+      "endTime": 101.12,
+      "duration": 5.73,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 95.39,
+          "endTime": 96.16,
+          "duration": 0.77
+        },
+        {
+          "text": "you",
+          "time": 96.16,
+          "endTime": 96.86,
+          "duration": 0.7
+        },
+        {
+          "text": "rearrange",
+          "time": 96.86,
+          "endTime": 97.94,
+          "duration": 1.08
+        },
+        {
+          "text": "my",
+          "time": 97.94,
+          "endTime": 98.26,
+          "duration": 0.32
+        },
+        {
+          "text": "world",
+          "time": 98.26,
+          "endTime": 98.73,
+          "duration": 0.47
+        },
+        {
+          "text": "the",
+          "time": 98.73,
+          "endTime": 98.91,
+          "duration": 0.18
+        },
+        {
+          "text": "way",
+          "time": 98.91,
+          "endTime": 99.39,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "time": 99.39,
+          "endTime": 99.81,
+          "duration": 0.42
+        },
+        {
+          "text": "do?",
+          "time": 99.81,
+          "endTime": 101.12,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 101.12,
+      "endTime": 107.68,
+      "duration": 6.56,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 101.12,
+          "endTime": 101.83,
+          "duration": 0.71
+        },
+        {
+          "text": "you",
+          "time": 101.83,
+          "endTime": 102.5,
+          "duration": 0.67
+        },
+        {
+          "text": "rearrange",
+          "time": 102.5,
+          "endTime": 103.57,
+          "duration": 1.07
+        },
+        {
+          "text": "my",
+          "time": 103.57,
+          "endTime": 103.88,
+          "duration": 0.31
+        },
+        {
+          "text": "world",
+          "time": 103.88,
+          "endTime": 104.23,
+          "duration": 0.35
+        },
+        {
+          "text": "the",
+          "time": 104.23,
+          "endTime": 104.55,
+          "duration": 0.32
+        },
+        {
+          "text": "way",
+          "time": 104.55,
+          "endTime": 104.92,
+          "duration": 0.37
+        },
+        {
+          "text": "you",
+          "time": 104.92,
+          "endTime": 105.35,
+          "duration": 0.43
+        },
+        {
+          "text": "do?",
+          "time": 105.35,
+          "endTime": 107.68,
+          "duration": 2.33
+        }
+      ]
+    },
+    {
+      "time": 114.22,
+      "endTime": 117.52,
+      "duration": 3.3,
+      "text": "The people keep moving farther",
+      "words": [
+        {
+          "text": "The",
+          "time": 114.22,
+          "endTime": 114.46,
+          "duration": 0.24
+        },
+        {
+          "text": "people",
+          "time": 114.46,
+          "endTime": 115.26,
+          "duration": 0.8
+        },
+        {
+          "text": "keep",
+          "time": 115.26,
+          "endTime": 115.56,
+          "duration": 0.3
+        },
+        {
+          "text": "moving",
+          "time": 115.56,
+          "endTime": 116.23,
+          "duration": 0.67
+        },
+        {
+          "text": "farther",
+          "time": 116.23,
+          "endTime": 117.52,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 117.97,
+      "endTime": 119.8,
+      "duration": 1.83,
+      "text": "Something's in the air",
+      "words": [
+        {
+          "text": "Something's",
+          "time": 117.97,
+          "endTime": 118.85,
+          "duration": 0.88
+        },
+        {
+          "text": "in",
+          "time": 118.85,
+          "endTime": 119.18,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "time": 119.18,
+          "endTime": 119.39,
+          "duration": 0.21
+        },
+        {
+          "text": "air",
+          "time": 119.39,
+          "endTime": 119.8,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 119.81,
+      "endTime": 123.19,
+      "duration": 3.38,
+      "text": "In light, your hair changes colours",
+      "words": [
+        {
+          "text": "In",
+          "time": 119.81,
+          "endTime": 120.16,
+          "duration": 0.35
+        },
+        {
+          "text": "light,",
+          "time": 120.16,
+          "endTime": 120.51,
+          "duration": 0.35
+        },
+        {
+          "text": "your",
+          "time": 120.51,
+          "endTime": 120.8,
+          "duration": 0.29
+        },
+        {
+          "text": "hair",
+          "time": 120.8,
+          "endTime": 121.2,
+          "duration": 0.4
+        },
+        {
+          "text": "changes",
+          "time": 121.2,
+          "endTime": 121.98,
+          "duration": 0.78
+        },
+        {
+          "text": "colours",
+          "time": 121.98,
+          "endTime": 123.19,
+          "duration": 1.21
+        }
+      ]
+    },
+    {
+      "time": 123.35,
+      "endTime": 125.55,
+      "duration": 2.2,
+      "text": "You can tell me what to wear",
+      "words": [
+        {
+          "text": "You",
+          "time": 123.35,
+          "endTime": 123.57,
+          "duration": 0.22
+        },
+        {
+          "text": "can",
+          "time": 123.57,
+          "endTime": 123.79,
+          "duration": 0.22
+        },
+        {
+          "text": "tell",
+          "time": 123.79,
+          "endTime": 124.16,
+          "duration": 0.37
+        },
+        {
+          "text": "me",
+          "time": 124.16,
+          "endTime": 124.54,
+          "duration": 0.38
+        },
+        {
+          "text": "what",
+          "time": 124.54,
+          "endTime": 124.91,
+          "duration": 0.37
+        },
+        {
+          "text": "to",
+          "time": 124.91,
+          "endTime": 125.06,
+          "duration": 0.15
+        },
+        {
+          "text": "wear",
+          "time": 125.06,
+          "endTime": 125.55,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 126.8,
+      "endTime": 128.99,
+      "duration": 2.19,
+      "text": "You know me well",
+      "words": [
+        {
+          "text": "You",
+          "time": 126.8,
+          "endTime": 127.24,
+          "duration": 0.44
+        },
+        {
+          "text": "know",
+          "time": 127.24,
+          "endTime": 127.62,
+          "duration": 0.38
+        },
+        {
+          "text": "me",
+          "time": 127.62,
+          "endTime": 127.77,
+          "duration": 0.15
+        },
+        {
+          "text": "well",
+          "time": 127.77,
+          "endTime": 128.99,
+          "duration": 1.22
+        }
+      ]
+    },
+    {
+      "time": 130.53,
+      "endTime": 134.74,
+      "duration": 4.21,
+      "text": "It's almost like you love me, I can tell",
+      "words": [
+        {
+          "text": "It's",
+          "time": 130.53,
+          "endTime": 130.8,
+          "duration": 0.27
+        },
+        {
+          "text": "almost",
+          "time": 130.8,
+          "endTime": 131.29,
+          "duration": 0.49
+        },
+        {
+          "text": "like",
+          "time": 131.29,
+          "endTime": 131.84,
+          "duration": 0.55
+        },
+        {
+          "text": "you",
+          "time": 131.84,
+          "endTime": 131.99,
+          "duration": 0.15
+        },
+        {
+          "text": "love",
+          "time": 131.99,
+          "endTime": 132.54,
+          "duration": 0.55
+        },
+        {
+          "text": "me,",
+          "time": 132.54,
+          "endTime": 132.72,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "time": 132.72,
+          "endTime": 133.1,
+          "duration": 0.38
+        },
+        {
+          "text": "can",
+          "time": 133.1,
+          "endTime": 133.4,
+          "duration": 0.3
+        },
+        {
+          "text": "tell",
+          "time": 133.4,
+          "endTime": 134.74,
+          "duration": 1.34
+        }
+      ]
+    },
+    {
+      "time": 136.03,
+      "endTime": 138.74,
+      "duration": 2.71,
+      "text": "I'm catching up to what you know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 136.03,
+          "endTime": 136.36,
+          "duration": 0.33
+        },
+        {
+          "text": "catching",
+          "time": 136.36,
+          "endTime": 137.03,
+          "duration": 0.67
+        },
+        {
+          "text": "up",
+          "time": 137.03,
+          "endTime": 137.48,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "time": 137.48,
+          "endTime": 137.65,
+          "duration": 0.17
+        },
+        {
+          "text": "what",
+          "time": 137.65,
+          "endTime": 138.05,
+          "duration": 0.4
+        },
+        {
+          "text": "you",
+          "time": 138.05,
+          "endTime": 138.35,
+          "duration": 0.3
+        },
+        {
+          "text": "know",
+          "time": 138.35,
+          "endTime": 138.74,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 138.83,
+      "endTime": 141.6,
+      "duration": 2.77,
+      "text": "Don't go upstate before it snows",
+      "words": [
+        {
+          "text": "Don't",
+          "time": 138.83,
+          "endTime": 139.22,
+          "duration": 0.39
+        },
+        {
+          "text": "go",
+          "time": 139.22,
+          "endTime": 139.53,
+          "duration": 0.31
+        },
+        {
+          "text": "upstate",
+          "time": 139.53,
+          "endTime": 140.25,
+          "duration": 0.72
+        },
+        {
+          "text": "before",
+          "time": 140.25,
+          "endTime": 140.78,
+          "duration": 0.53
+        },
+        {
+          "text": "it",
+          "time": 140.78,
+          "endTime": 141.07,
+          "duration": 0.29
+        },
+        {
+          "text": "snows",
+          "time": 141.07,
+          "endTime": 141.6,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 141.65,
+      "endTime": 144.4,
+      "duration": 2.75,
+      "text": "I won't tell you what burdens me",
+      "words": [
+        {
+          "text": "I",
+          "time": 141.65,
+          "endTime": 142.02,
+          "duration": 0.37
+        },
+        {
+          "text": "won't",
+          "time": 142.02,
+          "endTime": 142.38,
+          "duration": 0.36
+        },
+        {
+          "text": "tell",
+          "time": 142.38,
+          "endTime": 142.73,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 142.73,
+          "endTime": 143.08,
+          "duration": 0.35
+        },
+        {
+          "text": "what",
+          "time": 143.08,
+          "endTime": 143.27,
+          "duration": 0.19
+        },
+        {
+          "text": "burdens",
+          "time": 143.27,
+          "endTime": 144.06,
+          "duration": 0.79
+        },
+        {
+          "text": "me",
+          "time": 144.06,
+          "endTime": 144.4,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 144.5,
+      "endTime": 147.24,
+      "duration": 2.74,
+      "text": "I'll wait until the end of week",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 144.5,
+          "endTime": 144.88,
+          "duration": 0.38
+        },
+        {
+          "text": "wait",
+          "time": 144.88,
+          "endTime": 145.2,
+          "duration": 0.32
+        },
+        {
+          "text": "until",
+          "time": 145.2,
+          "endTime": 145.93,
+          "duration": 0.73
+        },
+        {
+          "text": "the",
+          "time": 145.93,
+          "endTime": 146.17,
+          "duration": 0.24
+        },
+        {
+          "text": "end",
+          "time": 146.17,
+          "endTime": 146.48,
+          "duration": 0.31
+        },
+        {
+          "text": "of",
+          "time": 146.48,
+          "endTime": 146.82,
+          "duration": 0.34
+        },
+        {
+          "text": "week",
+          "time": 146.82,
+          "endTime": 147.24,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 147.26,
+      "endTime": 148.76,
+      "duration": 1.5,
+      "text": "I'll fold",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 147.26,
+          "endTime": 147.57,
+          "duration": 0.31
+        },
+        {
+          "text": "fold",
+          "time": 147.57,
+          "endTime": 148.76,
+          "duration": 1.19
+        }
+      ]
+    },
+    {
+      "time": 149.02,
+      "endTime": 151.17,
+      "duration": 2.15,
+      "text": "What are you thinking alone?",
+      "words": [
+        {
+          "text": "What",
+          "time": 149.02,
+          "endTime": 149.32,
+          "duration": 0.3
+        },
+        {
+          "text": "are",
+          "time": 149.32,
+          "endTime": 149.47,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "time": 149.47,
+          "endTime": 149.64,
+          "duration": 0.17
+        },
+        {
+          "text": "thinking",
+          "time": 149.64,
+          "endTime": 150.25,
+          "duration": 0.61
+        },
+        {
+          "text": "alone?",
+          "time": 150.25,
+          "endTime": 151.17,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 151.91,
+      "endTime": 154.22,
+      "duration": 2.31,
+      "text": "Where are you thinking to go?",
+      "words": [
+        {
+          "text": "Where",
+          "time": 151.91,
+          "endTime": 152.18,
+          "duration": 0.27
+        },
+        {
+          "text": "are",
+          "time": 152.18,
+          "endTime": 152.34,
+          "duration": 0.16
+        },
+        {
+          "text": "you",
+          "time": 152.34,
+          "endTime": 152.57,
+          "duration": 0.23
+        },
+        {
+          "text": "thinking",
+          "time": 152.57,
+          "endTime": 153.05,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "time": 153.05,
+          "endTime": 153.22,
+          "duration": 0.17
+        },
+        {
+          "text": "go?",
+          "time": 153.22,
+          "endTime": 154.22,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "time": 154.68,
+      "endTime": 156.71,
+      "duration": 2.03,
+      "text": "Is there room on the road?",
+      "words": [
+        {
+          "text": "Is",
+          "time": 154.68,
+          "endTime": 155.04,
+          "duration": 0.36
+        },
+        {
+          "text": "there",
+          "time": 155.04,
+          "endTime": 155.32,
+          "duration": 0.28
+        },
+        {
+          "text": "room",
+          "time": 155.32,
+          "endTime": 155.69,
+          "duration": 0.37
+        },
+        {
+          "text": "on",
+          "time": 155.69,
+          "endTime": 155.85,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 155.85,
+          "endTime": 156,
+          "duration": 0.15
+        },
+        {
+          "text": "road?",
+          "time": 156,
+          "endTime": 156.71,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 159.29,
+      "endTime": 164.53,
+      "duration": 5.24,
+      "text": "My mother called me in the early afternoon",
+      "words": [
+        {
+          "text": "My",
+          "time": 159.29,
+          "endTime": 159.67,
+          "duration": 0.38
+        },
+        {
+          "text": "mother",
+          "time": 159.67,
+          "endTime": 160.25,
+          "duration": 0.58
+        },
+        {
+          "text": "called",
+          "time": 160.25,
+          "endTime": 160.73,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "time": 160.73,
+          "endTime": 161.07,
+          "duration": 0.34
+        },
+        {
+          "text": "in",
+          "time": 161.07,
+          "endTime": 161.47,
+          "duration": 0.4
+        },
+        {
+          "text": "the",
+          "time": 161.47,
+          "endTime": 161.64,
+          "duration": 0.17
+        },
+        {
+          "text": "early",
+          "time": 161.64,
+          "endTime": 162.43,
+          "duration": 0.79
+        },
+        {
+          "text": "afternoon",
+          "time": 162.43,
+          "endTime": 164.53,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 164.88,
+      "endTime": 169.9,
+      "duration": 5.02,
+      "text": "Couldn't hear her yelling while I was watching you",
+      "words": [
+        {
+          "text": "Couldn't",
+          "time": 164.88,
+          "endTime": 165.37,
+          "duration": 0.49
+        },
+        {
+          "text": "hear",
+          "time": 165.37,
+          "endTime": 165.74,
+          "duration": 0.37
+        },
+        {
+          "text": "her",
+          "time": 165.74,
+          "endTime": 165.92,
+          "duration": 0.18
+        },
+        {
+          "text": "yelling",
+          "time": 165.92,
+          "endTime": 167.17,
+          "duration": 1.25
+        },
+        {
+          "text": "while",
+          "time": 167.17,
+          "endTime": 167.41,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 167.41,
+          "endTime": 167.91,
+          "duration": 0.5
+        },
+        {
+          "text": "was",
+          "time": 167.91,
+          "endTime": 168.12,
+          "duration": 0.21
+        },
+        {
+          "text": "watching",
+          "time": 168.12,
+          "endTime": 168.87,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "time": 168.87,
+          "endTime": 169.9,
+          "duration": 1.03
+        }
+      ]
+    },
+    {
+      "time": 170.55,
+      "endTime": 173.54,
+      "duration": 2.99,
+      "text": "I told her that I loved her",
+      "words": [
+        {
+          "text": "I",
+          "time": 170.55,
+          "endTime": 170.95,
+          "duration": 0.4
+        },
+        {
+          "text": "told",
+          "time": 170.95,
+          "endTime": 171.31,
+          "duration": 0.36
+        },
+        {
+          "text": "her",
+          "time": 171.31,
+          "endTime": 171.71,
+          "duration": 0.4
+        },
+        {
+          "text": "that",
+          "time": 171.71,
+          "endTime": 171.88,
+          "duration": 0.17
+        },
+        {
+          "text": "I",
+          "time": 171.88,
+          "endTime": 172.23,
+          "duration": 0.35
+        },
+        {
+          "text": "loved",
+          "time": 172.23,
+          "endTime": 172.71,
+          "duration": 0.48
+        },
+        {
+          "text": "her",
+          "time": 172.71,
+          "endTime": 173.54,
+          "duration": 0.83
+        }
+      ]
+    },
+    {
+      "time": 174.8,
+      "endTime": 177.53,
+      "duration": 2.73,
+      "text": "The way I tell you",
+      "words": [
+        {
+          "text": "The",
+          "time": 174.8,
+          "endTime": 175.14,
+          "duration": 0.34
+        },
+        {
+          "text": "way",
+          "time": 175.14,
+          "endTime": 175.56,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "time": 175.56,
+          "endTime": 175.79,
+          "duration": 0.23
+        },
+        {
+          "text": "tell",
+          "time": 175.79,
+          "endTime": 176.2,
+          "duration": 0.41
+        },
+        {
+          "text": "you",
+          "time": 176.2,
+          "endTime": 177.53,
+          "duration": 1.33
+        }
+      ]
+    },
+    {
+      "time": 180.04,
+      "endTime": 185.59,
+      "duration": 5.55,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 180.04,
+          "endTime": 180.88,
+          "duration": 0.84
+        },
+        {
+          "text": "you",
+          "time": 180.88,
+          "endTime": 181.51,
+          "duration": 0.63
+        },
+        {
+          "text": "rearrange",
+          "time": 181.55,
+          "endTime": 182.6,
+          "duration": 1.05
+        },
+        {
+          "text": "my",
+          "time": 182.6,
+          "endTime": 182.96,
+          "duration": 0.36
+        },
+        {
+          "text": "world",
+          "time": 182.96,
+          "endTime": 183.38,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "time": 183.38,
+          "endTime": 183.68,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "time": 183.68,
+          "endTime": 184.03,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 184.03,
+          "endTime": 184.41,
+          "duration": 0.38
+        },
+        {
+          "text": "do?",
+          "time": 184.41,
+          "endTime": 185.59,
+          "duration": 1.18
+        }
+      ]
+    },
+    {
+      "time": 185.64,
+      "endTime": 191.74,
+      "duration": 6.1,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 185.64,
+          "endTime": 186.5,
+          "duration": 0.86
+        },
+        {
+          "text": "you",
+          "time": 186.5,
+          "endTime": 187.21,
+          "duration": 0.71
+        },
+        {
+          "text": "rearrange",
+          "time": 187.25,
+          "endTime": 188.3,
+          "duration": 1.05
+        },
+        {
+          "text": "my",
+          "time": 188.3,
+          "endTime": 188.64,
+          "duration": 0.34
+        },
+        {
+          "text": "world",
+          "time": 188.64,
+          "endTime": 189.1,
+          "duration": 0.46
+        },
+        {
+          "text": "the",
+          "time": 189.1,
+          "endTime": 189.29,
+          "duration": 0.19
+        },
+        {
+          "text": "way",
+          "time": 189.29,
+          "endTime": 189.64,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 189.64,
+          "endTime": 190,
+          "duration": 0.36
+        },
+        {
+          "text": "do?",
+          "time": 190,
+          "endTime": 191.74,
+          "duration": 1.74
+        }
+      ]
+    },
+    {
+      "time": 191.37,
+      "endTime": 198.41,
+      "duration": 7.04,
+      "text": "Can you rearrange my world the way you do?",
+      "words": [
+        {
+          "text": "Can",
+          "time": 191.37,
+          "endTime": 192.11,
+          "duration": 0.74
+        },
+        {
+          "text": "you",
+          "time": 192.11,
+          "endTime": 192.86,
+          "duration": 0.75
+        },
+        {
+          "text": "rearrange",
+          "time": 192.86,
+          "endTime": 193.86,
+          "duration": 1
+        },
+        {
+          "text": "my",
+          "time": 193.86,
+          "endTime": 194.2,
+          "duration": 0.34
+        },
+        {
+          "text": "world",
+          "time": 194.2,
+          "endTime": 194.68,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "time": 194.68,
+          "endTime": 194.9,
+          "duration": 0.22
+        },
+        {
+          "text": "way",
+          "time": 194.9,
+          "endTime": 195.23,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "time": 195.23,
+          "endTime": 195.72,
+          "duration": 0.49
+        },
+        {
+          "text": "do?",
+          "time": 195.72,
+          "endTime": 198.41,
+          "duration": 2.69
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Rearrange my world the way you do\nRearrange my world the way you do\nRearrange my world the way you do\nCan we walk until I know who I am?\nI live above a bar I've never been\nI think about you more than I can spend\nApartments rising, but my rent is fixed\nIf you don't find somewhere, you can move in\nI'll trade all of your things for all my things\nMy mother called me in the early afternoon\nCouldn't hear her yelling while I was watching you\nI told her that I loved her\nThe way I tell you\nCan you rearrange my world the way you do?\nCan you rearrange my world the way you do?\nCan you rearrange my world the way you do?\nThe people keep moving farther\nSomething's in the air\nIn light, your hair changes colours\nYou can tell me what to wear\nYou know me well\nIt's almost like you love me, I can tell\nI'm catching up to what you know\nDon't go upstate before it snows\nI won't tell you what burdens me\nI'll wait until the end of week\nI'll fold\nWhat are you thinking alone?\nWhere are you thinking to go?\nIs there room on the road?\nMy mother called me in the early afternoon\nCouldn't hear her yelling while I was watching you\nI told her that I loved her\nThe way I tell you\nCan you rearrange my world the way you do?\nCan you rearrange my world the way you do?\nCan you rearrange my world the way you do?"
+}

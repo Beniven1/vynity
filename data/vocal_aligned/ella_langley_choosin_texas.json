@@ -1,0 +1,2228 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 16.93,
+      "duration": 16.93,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 17.23,
+      "endTime": 23.56,
+      "duration": 6.33,
+      "text": "Just when I thought I got him to fall in love with Tennessee",
+      "words": [
+        {
+          "text": "Just",
+          "time": 17.23,
+          "endTime": 17.62,
+          "duration": 0.39
+        },
+        {
+          "text": "when",
+          "time": 17.62,
+          "endTime": 17.87,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 17.87,
+          "endTime": 18.19,
+          "duration": 0.32
+        },
+        {
+          "text": "thought",
+          "time": 18.19,
+          "endTime": 18.9,
+          "duration": 0.71
+        },
+        {
+          "text": "I",
+          "time": 18.9,
+          "endTime": 19.2,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "time": 19.2,
+          "endTime": 19.75,
+          "duration": 0.55
+        },
+        {
+          "text": "him",
+          "time": 19.75,
+          "endTime": 20.05,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "time": 20.05,
+          "endTime": 20.3,
+          "duration": 0.25
+        },
+        {
+          "text": "fall",
+          "time": 20.3,
+          "endTime": 21.05,
+          "duration": 0.75
+        },
+        {
+          "text": "in",
+          "time": 21.05,
+          "endTime": 21.35,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "time": 21.35,
+          "endTime": 21.84,
+          "duration": 0.49
+        },
+        {
+          "text": "with",
+          "time": 21.84,
+          "endTime": 22.14,
+          "duration": 0.3
+        },
+        {
+          "text": "Tennessee",
+          "time": 22.14,
+          "endTime": 23.56,
+          "duration": 1.42
+        }
+      ]
+    },
+    {
+      "time": 25.66,
+      "endTime": 31.97,
+      "duration": 6.31,
+      "text": "I shoulda known better than to take him back to Abilene",
+      "words": [
+        {
+          "text": "I",
+          "time": 25.66,
+          "endTime": 25.89,
+          "duration": 0.23
+        },
+        {
+          "text": "shoulda",
+          "time": 25.89,
+          "endTime": 26.41,
+          "duration": 0.52
+        },
+        {
+          "text": "known",
+          "time": 26.41,
+          "endTime": 26.91,
+          "duration": 0.5
+        },
+        {
+          "text": "better",
+          "time": 26.91,
+          "endTime": 27.76,
+          "duration": 0.85
+        },
+        {
+          "text": "than",
+          "time": 27.76,
+          "endTime": 28.53,
+          "duration": 0.77
+        },
+        {
+          "text": "to",
+          "time": 28.53,
+          "endTime": 28.83,
+          "duration": 0.3
+        },
+        {
+          "text": "take",
+          "time": 28.83,
+          "endTime": 29.32,
+          "duration": 0.49
+        },
+        {
+          "text": "him",
+          "time": 29.36,
+          "endTime": 29.89,
+          "duration": 0.53
+        },
+        {
+          "text": "back",
+          "time": 29.89,
+          "endTime": 30.41,
+          "duration": 0.52
+        },
+        {
+          "text": "to",
+          "time": 30.41,
+          "endTime": 30.71,
+          "duration": 0.3
+        },
+        {
+          "text": "Abilene",
+          "time": 30.71,
+          "endTime": 31.97,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 34.24,
+      "endTime": 38.34,
+      "duration": 4.1,
+      "text": "I put him right back into her arms",
+      "words": [
+        {
+          "text": "I",
+          "time": 34.24,
+          "endTime": 34.51,
+          "duration": 0.27
+        },
+        {
+          "text": "put",
+          "time": 34.51,
+          "endTime": 34.74,
+          "duration": 0.23
+        },
+        {
+          "text": "him",
+          "time": 34.74,
+          "endTime": 35.29,
+          "duration": 0.55
+        },
+        {
+          "text": "right",
+          "time": 35.29,
+          "endTime": 35.81,
+          "duration": 0.52
+        },
+        {
+          "text": "back",
+          "time": 35.81,
+          "endTime": 36.31,
+          "duration": 0.5
+        },
+        {
+          "text": "into",
+          "time": 36.31,
+          "endTime": 37.11,
+          "duration": 0.8
+        },
+        {
+          "text": "her",
+          "time": 37.11,
+          "endTime": 37.41,
+          "duration": 0.3
+        },
+        {
+          "text": "arms",
+          "time": 37.41,
+          "endTime": 38.34,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 38.65,
+      "endTime": 42.36,
+      "duration": 3.71,
+      "text": "I wasn't a match for that kinda spark",
+      "words": [
+        {
+          "text": "I",
+          "time": 38.65,
+          "endTime": 38.8,
+          "duration": 0.15
+        },
+        {
+          "text": "wasn't",
+          "time": 38.8,
+          "endTime": 39.3,
+          "duration": 0.5
+        },
+        {
+          "text": "a",
+          "time": 39.3,
+          "endTime": 39.57,
+          "duration": 0.27
+        },
+        {
+          "text": "match",
+          "time": 39.57,
+          "endTime": 40.4,
+          "duration": 0.83
+        },
+        {
+          "text": "for",
+          "time": 40.63,
+          "endTime": 40.9,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "time": 40.9,
+          "endTime": 41.18,
+          "duration": 0.28
+        },
+        {
+          "text": "kinda",
+          "time": 41.18,
+          "endTime": 41.7,
+          "duration": 0.52
+        },
+        {
+          "text": "spark",
+          "time": 41.7,
+          "endTime": 42.36,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 42.36,
+      "endTime": 46.69,
+      "duration": 4.33,
+      "text": "She's from Texas, I can tell by the way",
+      "words": [
+        {
+          "text": "She's",
+          "time": 42.36,
+          "endTime": 42.75,
+          "duration": 0.39
+        },
+        {
+          "text": "from",
+          "time": 42.75,
+          "endTime": 43.03,
+          "duration": 0.28
+        },
+        {
+          "text": "Texas,",
+          "time": 43.03,
+          "endTime": 43.56,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 43.56,
+          "endTime": 43.84,
+          "duration": 0.28
+        },
+        {
+          "text": "can",
+          "time": 43.84,
+          "endTime": 44.13,
+          "duration": 0.29
+        },
+        {
+          "text": "tell",
+          "time": 44.13,
+          "endTime": 45.16,
+          "duration": 1.03
+        },
+        {
+          "text": "by",
+          "time": 45.16,
+          "endTime": 45.96,
+          "duration": 0.8
+        },
+        {
+          "text": "the",
+          "time": 45.96,
+          "endTime": 46.26,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "time": 46.26,
+          "endTime": 46.69,
+          "duration": 0.43
+        }
+      ]
+    },
+    {
+      "time": 46.69,
+      "endTime": 49.53,
+      "duration": 2.84,
+      "text": "He's two- steppin' 'round the room",
+      "words": [
+        {
+          "text": "He's",
+          "time": 46.69,
+          "endTime": 47.06,
+          "duration": 0.37
+        },
+        {
+          "text": "two-",
+          "time": 47.06,
+          "endTime": 47.33,
+          "duration": 0.27
+        },
+        {
+          "text": "steppin'",
+          "time": 47.33,
+          "endTime": 47.88,
+          "duration": 0.55
+        },
+        {
+          "text": "'round",
+          "time": 47.88,
+          "endTime": 48.14,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 48.14,
+          "endTime": 48.44,
+          "duration": 0.3
+        },
+        {
+          "text": "room",
+          "time": 48.44,
+          "endTime": 49.53,
+          "duration": 1.09
+        }
+      ]
+    },
+    {
+      "time": 50.71,
+      "endTime": 55.49,
+      "duration": 4.78,
+      "text": "And judgin' by the smile that's written on his face",
+      "words": [
+        {
+          "text": "And",
+          "time": 50.71,
+          "endTime": 51.06,
+          "duration": 0.35
+        },
+        {
+          "text": "judgin'",
+          "time": 51.06,
+          "endTime": 51.61,
+          "duration": 0.55
+        },
+        {
+          "text": "by",
+          "time": 51.61,
+          "endTime": 51.9,
+          "duration": 0.29
+        },
+        {
+          "text": "the",
+          "time": 51.9,
+          "endTime": 52.16,
+          "duration": 0.26
+        },
+        {
+          "text": "smile",
+          "time": 52.16,
+          "endTime": 52.43,
+          "duration": 0.27
+        },
+        {
+          "text": "that's",
+          "time": 52.43,
+          "endTime": 52.71,
+          "duration": 0.28
+        },
+        {
+          "text": "written",
+          "time": 52.71,
+          "endTime": 53.74,
+          "duration": 1.03
+        },
+        {
+          "text": "on",
+          "time": 53.74,
+          "endTime": 54.5,
+          "duration": 0.76
+        },
+        {
+          "text": "his",
+          "time": 54.5,
+          "endTime": 54.83,
+          "duration": 0.33
+        },
+        {
+          "text": "face",
+          "time": 54.83,
+          "endTime": 55.49,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 55.51,
+      "endTime": 58.59,
+      "duration": 3.08,
+      "text": "There's nothin' I can do",
+      "words": [
+        {
+          "text": "There's",
+          "time": 55.51,
+          "endTime": 55.89,
+          "duration": 0.38
+        },
+        {
+          "text": "nothin'",
+          "time": 55.89,
+          "endTime": 56.43,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "time": 56.43,
+          "endTime": 56.71,
+          "duration": 0.28
+        },
+        {
+          "text": "can",
+          "time": 56.71,
+          "endTime": 56.96,
+          "duration": 0.25
+        },
+        {
+          "text": "do",
+          "time": 56.96,
+          "endTime": 58.59,
+          "duration": 1.63
+        }
+      ]
+    },
+    {
+      "time": 59.81,
+      "endTime": 63.89,
+      "duration": 4.08,
+      "text": "It doesn't take a crystal ball to see",
+      "words": [
+        {
+          "text": "It",
+          "time": 59.81,
+          "endTime": 60.19,
+          "duration": 0.38
+        },
+        {
+          "text": "doesn't",
+          "time": 60.19,
+          "endTime": 60.73,
+          "duration": 0.54
+        },
+        {
+          "text": "take",
+          "time": 60.73,
+          "endTime": 60.98,
+          "duration": 0.25
+        },
+        {
+          "text": "a",
+          "time": 60.98,
+          "endTime": 61.26,
+          "duration": 0.28
+        },
+        {
+          "text": "crystal",
+          "time": 61.26,
+          "endTime": 62.34,
+          "duration": 1.08
+        },
+        {
+          "text": "ball",
+          "time": 62.34,
+          "endTime": 63.08,
+          "duration": 0.74
+        },
+        {
+          "text": "to",
+          "time": 63.08,
+          "endTime": 63.38,
+          "duration": 0.3
+        },
+        {
+          "text": "see",
+          "time": 63.38,
+          "endTime": 63.89,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 64.07,
+      "endTime": 68.12,
+      "duration": 4.05,
+      "text": "A cowboy always finds a way to leave",
+      "words": [
+        {
+          "text": "A",
+          "time": 64.07,
+          "endTime": 64.45,
+          "duration": 0.38
+        },
+        {
+          "text": "cowboy",
+          "time": 64.45,
+          "endTime": 65,
+          "duration": 0.55
+        },
+        {
+          "text": "always",
+          "time": 65,
+          "endTime": 65.55,
+          "duration": 0.55
+        },
+        {
+          "text": "finds",
+          "time": 65.55,
+          "endTime": 66.31,
+          "duration": 0.76
+        },
+        {
+          "text": "a",
+          "time": 66.31,
+          "endTime": 66.6,
+          "duration": 0.29
+        },
+        {
+          "text": "way",
+          "time": 66.6,
+          "endTime": 67.37,
+          "duration": 0.77
+        },
+        {
+          "text": "to",
+          "time": 67.37,
+          "endTime": 67.71,
+          "duration": 0.34
+        },
+        {
+          "text": "leave",
+          "time": 67.71,
+          "endTime": 68.12,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 68.27,
+      "endTime": 71.27,
+      "duration": 3,
+      "text": "Drinkin' Jack all by myself",
+      "words": [
+        {
+          "text": "Drinkin'",
+          "time": 68.27,
+          "endTime": 68.76,
+          "duration": 0.49
+        },
+        {
+          "text": "Jack",
+          "time": 68.76,
+          "endTime": 69.04,
+          "duration": 0.28
+        },
+        {
+          "text": "all",
+          "time": 69.04,
+          "endTime": 69.29,
+          "duration": 0.25
+        },
+        {
+          "text": "by",
+          "time": 69.29,
+          "endTime": 69.57,
+          "duration": 0.28
+        },
+        {
+          "text": "myself",
+          "time": 69.57,
+          "endTime": 71.27,
+          "duration": 1.7
+        }
+      ]
+    },
+    {
+      "time": 72.13,
+      "endTime": 75.53,
+      "duration": 3.4,
+      "text": "He's choosin' Texas, I can tell",
+      "words": [
+        {
+          "text": "He's",
+          "time": 72.13,
+          "endTime": 72.47,
+          "duration": 0.34
+        },
+        {
+          "text": "choosin'",
+          "time": 72.47,
+          "endTime": 73.03,
+          "duration": 0.56
+        },
+        {
+          "text": "Texas,",
+          "time": 73.03,
+          "endTime": 73.56,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 73.56,
+          "endTime": 73.83,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 73.83,
+          "endTime": 74.12,
+          "duration": 0.29
+        },
+        {
+          "text": "tell",
+          "time": 74.12,
+          "endTime": 75.53,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 83.36,
+      "endTime": 89.2,
+      "duration": 5.84,
+      "text": "Well, I guess he forgot about the Smoky Mountain rain",
+      "words": [
+        {
+          "text": "Well,",
+          "time": 83.36,
+          "endTime": 83.66,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 83.66,
+          "endTime": 83.83,
+          "duration": 0.17
+        },
+        {
+          "text": "guess",
+          "time": 83.83,
+          "endTime": 84.05,
+          "duration": 0.22
+        },
+        {
+          "text": "he",
+          "time": 84.05,
+          "endTime": 84.28,
+          "duration": 0.23
+        },
+        {
+          "text": "forgot",
+          "time": 84.28,
+          "endTime": 85.33,
+          "duration": 1.05
+        },
+        {
+          "text": "about",
+          "time": 85.33,
+          "endTime": 86.4,
+          "duration": 1.07
+        },
+        {
+          "text": "the",
+          "time": 86.4,
+          "endTime": 86.7,
+          "duration": 0.3
+        },
+        {
+          "text": "Smoky",
+          "time": 86.7,
+          "endTime": 87.73,
+          "duration": 1.03
+        },
+        {
+          "text": "Mountain",
+          "time": 87.73,
+          "endTime": 88.56,
+          "duration": 0.83
+        },
+        {
+          "text": "rain",
+          "time": 88.56,
+          "endTime": 89.2,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 92.09,
+      "endTime": 97.91,
+      "duration": 5.82,
+      "text": "Them old Hank tunes, the Memphis blues we used to sing",
+      "words": [
+        {
+          "text": "Them",
+          "time": 92.09,
+          "endTime": 92.29,
+          "duration": 0.2
+        },
+        {
+          "text": "old",
+          "time": 92.29,
+          "endTime": 92.62,
+          "duration": 0.33
+        },
+        {
+          "text": "Hank",
+          "time": 92.62,
+          "endTime": 93.12,
+          "duration": 0.5
+        },
+        {
+          "text": "tunes,",
+          "time": 93.12,
+          "endTime": 93.9,
+          "duration": 0.78
+        },
+        {
+          "text": "the",
+          "time": 93.9,
+          "endTime": 94.19,
+          "duration": 0.29
+        },
+        {
+          "text": "Memphis",
+          "time": 94.19,
+          "endTime": 95.24,
+          "duration": 1.05
+        },
+        {
+          "text": "blues",
+          "time": 95.24,
+          "endTime": 95.79,
+          "duration": 0.55
+        },
+        {
+          "text": "we",
+          "time": 95.79,
+          "endTime": 96.52,
+          "duration": 0.73
+        },
+        {
+          "text": "used",
+          "time": 96.52,
+          "endTime": 96.81,
+          "duration": 0.29
+        },
+        {
+          "text": "to",
+          "time": 96.81,
+          "endTime": 97.1,
+          "duration": 0.29
+        },
+        {
+          "text": "sing",
+          "time": 97.1,
+          "endTime": 97.91,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 100.81,
+      "endTime": 104.77,
+      "duration": 3.96,
+      "text": "He always loved Amarillo By Morning",
+      "words": [
+        {
+          "text": "He",
+          "time": 100.81,
+          "endTime": 101.16,
+          "duration": 0.35
+        },
+        {
+          "text": "always",
+          "time": 101.16,
+          "endTime": 101.69,
+          "duration": 0.53
+        },
+        {
+          "text": "loved",
+          "time": 101.69,
+          "endTime": 102.21,
+          "duration": 0.52
+        },
+        {
+          "text": "Amarillo",
+          "time": 102.21,
+          "endTime": 103.56,
+          "duration": 1.35
+        },
+        {
+          "text": "By",
+          "time": 103.56,
+          "endTime": 103.83,
+          "duration": 0.27
+        },
+        {
+          "text": "Morning",
+          "time": 103.83,
+          "endTime": 104.77,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 105.03,
+      "endTime": 108.81,
+      "duration": 3.78,
+      "text": "I shoulda taken that as a warning",
+      "words": [
+        {
+          "text": "I",
+          "time": 105.03,
+          "endTime": 105.44,
+          "duration": 0.41
+        },
+        {
+          "text": "shoulda",
+          "time": 105.44,
+          "endTime": 105.99,
+          "duration": 0.55
+        },
+        {
+          "text": "taken",
+          "time": 105.99,
+          "endTime": 107.02,
+          "duration": 1.03
+        },
+        {
+          "text": "that",
+          "time": 107.02,
+          "endTime": 107.54,
+          "duration": 0.52
+        },
+        {
+          "text": "as",
+          "time": 107.54,
+          "endTime": 107.82,
+          "duration": 0.28
+        },
+        {
+          "text": "a",
+          "time": 107.82,
+          "endTime": 108.1,
+          "duration": 0.28
+        },
+        {
+          "text": "warning",
+          "time": 108.1,
+          "endTime": 108.81,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 108.81,
+      "endTime": 113.1,
+      "duration": 4.29,
+      "text": "She's from Texas, I can tell by the way",
+      "words": [
+        {
+          "text": "She's",
+          "time": 108.81,
+          "endTime": 109.18,
+          "duration": 0.37
+        },
+        {
+          "text": "from",
+          "time": 109.18,
+          "endTime": 109.46,
+          "duration": 0.28
+        },
+        {
+          "text": "Texas,",
+          "time": 109.46,
+          "endTime": 109.98,
+          "duration": 0.52
+        },
+        {
+          "text": "I",
+          "time": 109.98,
+          "endTime": 110.26,
+          "duration": 0.28
+        },
+        {
+          "text": "can",
+          "time": 110.26,
+          "endTime": 110.53,
+          "duration": 0.27
+        },
+        {
+          "text": "tell",
+          "time": 110.53,
+          "endTime": 111.59,
+          "duration": 1.06
+        },
+        {
+          "text": "by",
+          "time": 111.59,
+          "endTime": 112.36,
+          "duration": 0.77
+        },
+        {
+          "text": "the",
+          "time": 112.36,
+          "endTime": 112.66,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "time": 112.66,
+          "endTime": 113.1,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 113.11,
+      "endTime": 115.78,
+      "duration": 2.67,
+      "text": "He's two- steppin' 'round the room",
+      "words": [
+        {
+          "text": "He's",
+          "time": 113.11,
+          "endTime": 113.51,
+          "duration": 0.4
+        },
+        {
+          "text": "two-",
+          "time": 113.51,
+          "endTime": 113.78,
+          "duration": 0.27
+        },
+        {
+          "text": "steppin'",
+          "time": 113.78,
+          "endTime": 114.31,
+          "duration": 0.53
+        },
+        {
+          "text": "'round",
+          "time": 114.31,
+          "endTime": 114.58,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 114.58,
+          "endTime": 114.85,
+          "duration": 0.27
+        },
+        {
+          "text": "room",
+          "time": 114.85,
+          "endTime": 115.78,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 117.16,
+      "endTime": 121.91,
+      "duration": 4.75,
+      "text": "And judgin' by the smile that's written on his face",
+      "words": [
+        {
+          "text": "And",
+          "time": 117.16,
+          "endTime": 117.53,
+          "duration": 0.37
+        },
+        {
+          "text": "judgin'",
+          "time": 117.53,
+          "endTime": 118.04,
+          "duration": 0.51
+        },
+        {
+          "text": "by",
+          "time": 118.04,
+          "endTime": 118.29,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 118.29,
+          "endTime": 118.58,
+          "duration": 0.29
+        },
+        {
+          "text": "smile",
+          "time": 118.58,
+          "endTime": 118.84,
+          "duration": 0.26
+        },
+        {
+          "text": "that's",
+          "time": 118.84,
+          "endTime": 119.15,
+          "duration": 0.31
+        },
+        {
+          "text": "written",
+          "time": 119.15,
+          "endTime": 120.2,
+          "duration": 1.05
+        },
+        {
+          "text": "on",
+          "time": 120.2,
+          "endTime": 120.95,
+          "duration": 0.75
+        },
+        {
+          "text": "his",
+          "time": 120.95,
+          "endTime": 121.26,
+          "duration": 0.31
+        },
+        {
+          "text": "face",
+          "time": 121.26,
+          "endTime": 121.91,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 121.94,
+      "endTime": 124.95,
+      "duration": 3.01,
+      "text": "There's nothin' I can do",
+      "words": [
+        {
+          "text": "There's",
+          "time": 121.94,
+          "endTime": 122.32,
+          "duration": 0.38
+        },
+        {
+          "text": "nothin'",
+          "time": 122.32,
+          "endTime": 122.85,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 122.85,
+          "endTime": 123.12,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 123.12,
+          "endTime": 123.39,
+          "duration": 0.27
+        },
+        {
+          "text": "do",
+          "time": 123.39,
+          "endTime": 124.95,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 126.21,
+      "endTime": 130.49,
+      "duration": 4.28,
+      "text": "It doesn't take a crystal ball to see",
+      "words": [
+        {
+          "text": "It",
+          "time": 126.21,
+          "endTime": 126.58,
+          "duration": 0.37
+        },
+        {
+          "text": "doesn't",
+          "time": 126.58,
+          "endTime": 127.15,
+          "duration": 0.57
+        },
+        {
+          "text": "take",
+          "time": 127.15,
+          "endTime": 127.42,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "time": 127.42,
+          "endTime": 127.69,
+          "duration": 0.27
+        },
+        {
+          "text": "crystal",
+          "time": 127.69,
+          "endTime": 128.77,
+          "duration": 1.08
+        },
+        {
+          "text": "ball",
+          "time": 128.77,
+          "endTime": 129.52,
+          "duration": 0.75
+        },
+        {
+          "text": "to",
+          "time": 129.52,
+          "endTime": 129.85,
+          "duration": 0.33
+        },
+        {
+          "text": "see",
+          "time": 129.85,
+          "endTime": 130.49,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 130.54,
+      "endTime": 134.55,
+      "duration": 4.01,
+      "text": "A cowboy always finds a way to leave",
+      "words": [
+        {
+          "text": "A",
+          "time": 130.54,
+          "endTime": 130.91,
+          "duration": 0.37
+        },
+        {
+          "text": "cowboy",
+          "time": 130.91,
+          "endTime": 131.44,
+          "duration": 0.53
+        },
+        {
+          "text": "always",
+          "time": 131.44,
+          "endTime": 131.99,
+          "duration": 0.55
+        },
+        {
+          "text": "finds",
+          "time": 131.99,
+          "endTime": 132.73,
+          "duration": 0.74
+        },
+        {
+          "text": "a",
+          "time": 132.73,
+          "endTime": 133.06,
+          "duration": 0.33
+        },
+        {
+          "text": "way",
+          "time": 133.06,
+          "endTime": 133.78,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "time": 133.78,
+          "endTime": 134.09,
+          "duration": 0.31
+        },
+        {
+          "text": "leave",
+          "time": 134.09,
+          "endTime": 134.55,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 134.55,
+      "endTime": 137.49,
+      "duration": 2.94,
+      "text": "Drinkin' Jack all by myself",
+      "words": [
+        {
+          "text": "Drinkin'",
+          "time": 134.55,
+          "endTime": 135.2,
+          "duration": 0.65
+        },
+        {
+          "text": "Jack",
+          "time": 135.2,
+          "endTime": 135.47,
+          "duration": 0.27
+        },
+        {
+          "text": "all",
+          "time": 135.47,
+          "endTime": 135.74,
+          "duration": 0.27
+        },
+        {
+          "text": "by",
+          "time": 135.74,
+          "endTime": 136,
+          "duration": 0.26
+        },
+        {
+          "text": "myself",
+          "time": 136,
+          "endTime": 137.49,
+          "duration": 1.49
+        }
+      ]
+    },
+    {
+      "time": 138.54,
+      "endTime": 142.38,
+      "duration": 3.84,
+      "text": "He's choosin' Texas, I can tell",
+      "words": [
+        {
+          "text": "He's",
+          "time": 138.54,
+          "endTime": 138.92,
+          "duration": 0.38
+        },
+        {
+          "text": "choosin'",
+          "time": 138.92,
+          "endTime": 139.47,
+          "duration": 0.55
+        },
+        {
+          "text": "Texas,",
+          "time": 139.47,
+          "endTime": 140.02,
+          "duration": 0.55
+        },
+        {
+          "text": "I",
+          "time": 140.02,
+          "endTime": 140.29,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 140.29,
+          "endTime": 140.54,
+          "duration": 0.25
+        },
+        {
+          "text": "tell",
+          "time": 140.54,
+          "endTime": 142.38,
+          "duration": 1.84
+        }
+      ]
+    },
+    {
+      "time": 143.9,
+      "endTime": 148.26,
+      "duration": 4.36,
+      "text": "When I'm eastbound and down and I can't help but cry",
+      "words": [
+        {
+          "text": "When",
+          "time": 143.9,
+          "endTime": 144.26,
+          "duration": 0.36
+        },
+        {
+          "text": "I'm",
+          "time": 144.26,
+          "endTime": 144.57,
+          "duration": 0.31
+        },
+        {
+          "text": "eastbound",
+          "time": 144.57,
+          "endTime": 145.38,
+          "duration": 0.81
+        },
+        {
+          "text": "and",
+          "time": 145.38,
+          "endTime": 145.63,
+          "duration": 0.25
+        },
+        {
+          "text": "down",
+          "time": 145.63,
+          "endTime": 146.15,
+          "duration": 0.52
+        },
+        {
+          "text": "and",
+          "time": 146.15,
+          "endTime": 146.43,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 146.43,
+          "endTime": 146.7,
+          "duration": 0.27
+        },
+        {
+          "text": "can't",
+          "time": 146.7,
+          "endTime": 147.2,
+          "duration": 0.5
+        },
+        {
+          "text": "help",
+          "time": 147.2,
+          "endTime": 147.48,
+          "duration": 0.28
+        },
+        {
+          "text": "but",
+          "time": 147.48,
+          "endTime": 147.76,
+          "duration": 0.28
+        },
+        {
+          "text": "cry",
+          "time": 147.76,
+          "endTime": 148.26,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 148.26,
+      "endTime": 152.5,
+      "duration": 4.24,
+      "text": "'Cause I- 40 gets lonelier with every mile",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 148.26,
+          "endTime": 148.57,
+          "duration": 0.31
+        },
+        {
+          "text": "I-",
+          "time": 148.57,
+          "endTime": 148.84,
+          "duration": 0.27
+        },
+        {
+          "text": "40",
+          "time": 148.84,
+          "endTime": 149.89,
+          "duration": 1.05
+        },
+        {
+          "text": "gets",
+          "time": 149.89,
+          "endTime": 150.14,
+          "duration": 0.25
+        },
+        {
+          "text": "lonelier",
+          "time": 150.14,
+          "endTime": 150.98,
+          "duration": 0.84
+        },
+        {
+          "text": "with",
+          "time": 150.98,
+          "endTime": 151.23,
+          "duration": 0.25
+        },
+        {
+          "text": "every",
+          "time": 151.23,
+          "endTime": 152.03,
+          "duration": 0.8
+        },
+        {
+          "text": "mile",
+          "time": 152.03,
+          "endTime": 152.5,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 152.5,
+      "endTime": 156.8,
+      "duration": 4.3,
+      "text": "I'll know that his mind wasn't ever gonna change",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 152.5,
+          "endTime": 153.13,
+          "duration": 0.63
+        },
+        {
+          "text": "know",
+          "time": 153.13,
+          "endTime": 153.67,
+          "duration": 0.54
+        },
+        {
+          "text": "that",
+          "time": 153.67,
+          "endTime": 154.2,
+          "duration": 0.53
+        },
+        {
+          "text": "his",
+          "time": 154.2,
+          "endTime": 154.47,
+          "duration": 0.27
+        },
+        {
+          "text": "mind",
+          "time": 154.47,
+          "endTime": 155,
+          "duration": 0.53
+        },
+        {
+          "text": "wasn't",
+          "time": 155,
+          "endTime": 155.55,
+          "duration": 0.55
+        },
+        {
+          "text": "ever",
+          "time": 155.55,
+          "endTime": 155.85,
+          "duration": 0.3
+        },
+        {
+          "text": "gonna",
+          "time": 155.85,
+          "endTime": 156.3,
+          "duration": 0.45
+        },
+        {
+          "text": "change",
+          "time": 156.3,
+          "endTime": 156.8,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 156.8,
+      "endTime": 161.76,
+      "duration": 4.96,
+      "text": "'Cause his heart still belongs to the Lone Star State",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 156.8,
+          "endTime": 157.25,
+          "duration": 0.45
+        },
+        {
+          "text": "his",
+          "time": 157.25,
+          "endTime": 157.63,
+          "duration": 0.38
+        },
+        {
+          "text": "heart",
+          "time": 157.63,
+          "endTime": 158.08,
+          "duration": 0.45
+        },
+        {
+          "text": "still",
+          "time": 158.08,
+          "endTime": 158.38,
+          "duration": 0.3
+        },
+        {
+          "text": "belongs",
+          "time": 158.38,
+          "endTime": 159,
+          "duration": 0.62
+        },
+        {
+          "text": "to",
+          "time": 159,
+          "endTime": 159.39,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "time": 159.65,
+          "endTime": 159.87,
+          "duration": 0.22
+        },
+        {
+          "text": "Lone",
+          "time": 159.87,
+          "endTime": 160.24,
+          "duration": 0.37
+        },
+        {
+          "text": "Star",
+          "time": 160.24,
+          "endTime": 160.85,
+          "duration": 0.61
+        },
+        {
+          "text": "State",
+          "time": 160.85,
+          "endTime": 161.76,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 164.46,
+      "endTime": 168.84,
+      "duration": 4.38,
+      "text": "She's from Texas, I can tell by the way",
+      "words": [
+        {
+          "text": "She's",
+          "time": 164.46,
+          "endTime": 164.91,
+          "duration": 0.45
+        },
+        {
+          "text": "from",
+          "time": 164.91,
+          "endTime": 165.2,
+          "duration": 0.29
+        },
+        {
+          "text": "Texas,",
+          "time": 165.2,
+          "endTime": 165.73,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 165.73,
+          "endTime": 166,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 166,
+          "endTime": 166.28,
+          "duration": 0.28
+        },
+        {
+          "text": "tell",
+          "time": 166.28,
+          "endTime": 167.3,
+          "duration": 1.02
+        },
+        {
+          "text": "by",
+          "time": 167.3,
+          "endTime": 168.06,
+          "duration": 0.76
+        },
+        {
+          "text": "the",
+          "time": 168.06,
+          "endTime": 168.36,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "time": 168.36,
+          "endTime": 168.84,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 168.84,
+      "endTime": 171.46,
+      "duration": 2.62,
+      "text": "He's two- steppin' 'round the room",
+      "words": [
+        {
+          "text": "He's",
+          "time": 168.84,
+          "endTime": 169.19,
+          "duration": 0.35
+        },
+        {
+          "text": "two-",
+          "time": 169.19,
+          "endTime": 169.47,
+          "duration": 0.28
+        },
+        {
+          "text": "steppin'",
+          "time": 169.47,
+          "endTime": 170.01,
+          "duration": 0.54
+        },
+        {
+          "text": "'round",
+          "time": 170.01,
+          "endTime": 170.29,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "time": 170.29,
+          "endTime": 170.56,
+          "duration": 0.27
+        },
+        {
+          "text": "room",
+          "time": 170.56,
+          "endTime": 171.46,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 172.87,
+      "endTime": 177.65,
+      "duration": 4.78,
+      "text": "And judgin' by the smile that's written on his face",
+      "words": [
+        {
+          "text": "And",
+          "time": 172.87,
+          "endTime": 173.23,
+          "duration": 0.36
+        },
+        {
+          "text": "judgin'",
+          "time": 173.23,
+          "endTime": 173.78,
+          "duration": 0.55
+        },
+        {
+          "text": "by",
+          "time": 173.78,
+          "endTime": 174.03,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 174.03,
+          "endTime": 174.28,
+          "duration": 0.25
+        },
+        {
+          "text": "smile",
+          "time": 174.28,
+          "endTime": 174.57,
+          "duration": 0.29
+        },
+        {
+          "text": "that's",
+          "time": 174.57,
+          "endTime": 174.85,
+          "duration": 0.28
+        },
+        {
+          "text": "written",
+          "time": 174.85,
+          "endTime": 175.92,
+          "duration": 1.07
+        },
+        {
+          "text": "on",
+          "time": 175.92,
+          "endTime": 176.6,
+          "duration": 0.68
+        },
+        {
+          "text": "his",
+          "time": 176.6,
+          "endTime": 176.97,
+          "duration": 0.37
+        },
+        {
+          "text": "face",
+          "time": 176.97,
+          "endTime": 177.65,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 177.66,
+      "endTime": 182.24,
+      "duration": 4.58,
+      "text": "There's nothin' I can do, naw, yeah",
+      "words": [
+        {
+          "text": "There's",
+          "time": 177.66,
+          "endTime": 178.03,
+          "duration": 0.37
+        },
+        {
+          "text": "nothin'",
+          "time": 178.03,
+          "endTime": 178.56,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 178.56,
+          "endTime": 178.81,
+          "duration": 0.25
+        },
+        {
+          "text": "can",
+          "time": 178.81,
+          "endTime": 179.1,
+          "duration": 0.29
+        },
+        {
+          "text": "do,",
+          "time": 179.1,
+          "endTime": 180.93,
+          "duration": 1.83
+        },
+        {
+          "text": "naw,",
+          "time": 180.93,
+          "endTime": 181.71,
+          "duration": 0.78
+        },
+        {
+          "text": "yeah",
+          "time": 181.71,
+          "endTime": 182.24,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 182.24,
+      "endTime": 186.05,
+      "duration": 3.81,
+      "text": "Doesn't take a crystal ball to see",
+      "words": [
+        {
+          "text": "Doesn't",
+          "time": 182.24,
+          "endTime": 182.86,
+          "duration": 0.62
+        },
+        {
+          "text": "take",
+          "time": 182.86,
+          "endTime": 183.14,
+          "duration": 0.28
+        },
+        {
+          "text": "a",
+          "time": 183.14,
+          "endTime": 183.41,
+          "duration": 0.27
+        },
+        {
+          "text": "crystal",
+          "time": 183.41,
+          "endTime": 184.44,
+          "duration": 1.03
+        },
+        {
+          "text": "ball",
+          "time": 184.44,
+          "endTime": 185.19,
+          "duration": 0.75
+        },
+        {
+          "text": "to",
+          "time": 185.19,
+          "endTime": 185.52,
+          "duration": 0.33
+        },
+        {
+          "text": "see",
+          "time": 185.52,
+          "endTime": 186.05,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 186.25,
+      "endTime": 190.29,
+      "duration": 4.04,
+      "text": "A cowboy always finds a way to leave",
+      "words": [
+        {
+          "text": "A",
+          "time": 186.25,
+          "endTime": 186.61,
+          "duration": 0.36
+        },
+        {
+          "text": "cowboy",
+          "time": 186.61,
+          "endTime": 187.14,
+          "duration": 0.53
+        },
+        {
+          "text": "always",
+          "time": 187.14,
+          "endTime": 187.67,
+          "duration": 0.53
+        },
+        {
+          "text": "finds",
+          "time": 187.67,
+          "endTime": 188.42,
+          "duration": 0.75
+        },
+        {
+          "text": "a",
+          "time": 188.42,
+          "endTime": 188.74,
+          "duration": 0.32
+        },
+        {
+          "text": "way",
+          "time": 188.74,
+          "endTime": 189.47,
+          "duration": 0.73
+        },
+        {
+          "text": "to",
+          "time": 189.47,
+          "endTime": 189.79,
+          "duration": 0.32
+        },
+        {
+          "text": "leave",
+          "time": 189.79,
+          "endTime": 190.29,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 190.29,
+      "endTime": 193.47,
+      "duration": 3.18,
+      "text": "Drinkin' Jack all by myself",
+      "words": [
+        {
+          "text": "Drinkin'",
+          "time": 190.29,
+          "endTime": 190.88,
+          "duration": 0.59
+        },
+        {
+          "text": "Jack",
+          "time": 190.88,
+          "endTime": 191.13,
+          "duration": 0.25
+        },
+        {
+          "text": "all",
+          "time": 191.13,
+          "endTime": 191.4,
+          "duration": 0.27
+        },
+        {
+          "text": "by",
+          "time": 191.4,
+          "endTime": 191.67,
+          "duration": 0.27
+        },
+        {
+          "text": "myself",
+          "time": 191.67,
+          "endTime": 193.47,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 194.27,
+      "endTime": 198.79,
+      "duration": 4.52,
+      "text": "He's choosin' Texas, I can tell, no",
+      "words": [
+        {
+          "text": "He's",
+          "time": 194.27,
+          "endTime": 194.64,
+          "duration": 0.37
+        },
+        {
+          "text": "choosin'",
+          "time": 194.64,
+          "endTime": 195.17,
+          "duration": 0.53
+        },
+        {
+          "text": "Texas,",
+          "time": 195.17,
+          "endTime": 195.7,
+          "duration": 0.53
+        },
+        {
+          "text": "I",
+          "time": 195.7,
+          "endTime": 195.97,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 195.97,
+          "endTime": 196.24,
+          "duration": 0.27
+        },
+        {
+          "text": "tell,",
+          "time": 196.24,
+          "endTime": 197.58,
+          "duration": 1.34
+        },
+        {
+          "text": "no",
+          "time": 197.58,
+          "endTime": 198.79,
+          "duration": 1.21
+        }
+      ]
+    },
+    {
+      "time": 198.79,
+      "endTime": 202.39,
+      "duration": 3.6,
+      "text": "Drinkin' Jack all by myself",
+      "words": [
+        {
+          "text": "Drinkin'",
+          "time": 198.79,
+          "endTime": 199.48,
+          "duration": 0.69
+        },
+        {
+          "text": "Jack",
+          "time": 199.48,
+          "endTime": 199.8,
+          "duration": 0.32
+        },
+        {
+          "text": "all",
+          "time": 199.8,
+          "endTime": 200.28,
+          "duration": 0.48
+        },
+        {
+          "text": "by",
+          "time": 200.28,
+          "endTime": 200.78,
+          "duration": 0.5
+        },
+        {
+          "text": "myself",
+          "time": 200.78,
+          "endTime": 202.39,
+          "duration": 1.61
+        }
+      ]
+    },
+    {
+      "time": 202.85,
+      "endTime": 206.35,
+      "duration": 3.5,
+      "text": "He's choosin' Texas, I can tell",
+      "words": [
+        {
+          "text": "He's",
+          "time": 202.85,
+          "endTime": 203.21,
+          "duration": 0.36
+        },
+        {
+          "text": "choosin'",
+          "time": 203.21,
+          "endTime": 203.73,
+          "duration": 0.52
+        },
+        {
+          "text": "Texas,",
+          "time": 203.73,
+          "endTime": 204.24,
+          "duration": 0.51
+        },
+        {
+          "text": "I",
+          "time": 204.24,
+          "endTime": 204.49,
+          "duration": 0.25
+        },
+        {
+          "text": "can",
+          "time": 204.49,
+          "endTime": 204.81,
+          "duration": 0.32
+        },
+        {
+          "text": "tell",
+          "time": 204.81,
+          "endTime": 206.35,
+          "duration": 1.54
+        }
+      ]
+    },
+    {
+      "time": 207.07,
+      "endTime": 208.1,
+      "duration": 1.03,
+      "text": "Come on, baby",
+      "words": [
+        {
+          "text": "Come",
+          "time": 207.07,
+          "endTime": 207.28,
+          "duration": 0.21
+        },
+        {
+          "text": "on,",
+          "time": 207.28,
+          "endTime": 207.51,
+          "duration": 0.23
+        },
+        {
+          "text": "baby",
+          "time": 207.51,
+          "endTime": 208.1,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 212.46,
+      "endTime": 214.16,
+      "duration": 1.7,
+      "text": "Oh, yeah",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 212.46,
+          "endTime": 213.6,
+          "duration": 1.14
+        },
+        {
+          "text": "yeah",
+          "time": 213.6,
+          "endTime": 214.16,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 216.49,
+      "endTime": 224.16,
+      "duration": 7.67,
+      "text": "Just when I thought I got him to fall in love with Tennessee",
+      "words": [
+        {
+          "text": "Just",
+          "time": 216.49,
+          "endTime": 216.87,
+          "duration": 0.38
+        },
+        {
+          "text": "when",
+          "time": 216.87,
+          "endTime": 217.16,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 217.16,
+          "endTime": 217.42,
+          "duration": 0.26
+        },
+        {
+          "text": "thought",
+          "time": 217.42,
+          "endTime": 218.21,
+          "duration": 0.79
+        },
+        {
+          "text": "I",
+          "time": 218.21,
+          "endTime": 218.49,
+          "duration": 0.28
+        },
+        {
+          "text": "got",
+          "time": 218.49,
+          "endTime": 219.02,
+          "duration": 0.53
+        },
+        {
+          "text": "him",
+          "time": 219.02,
+          "endTime": 219.31,
+          "duration": 0.29
+        },
+        {
+          "text": "to",
+          "time": 219.31,
+          "endTime": 219.56,
+          "duration": 0.25
+        },
+        {
+          "text": "fall",
+          "time": 219.56,
+          "endTime": 220.34,
+          "duration": 0.78
+        },
+        {
+          "text": "in",
+          "time": 220.34,
+          "endTime": 220.62,
+          "duration": 0.28
+        },
+        {
+          "text": "love",
+          "time": 220.62,
+          "endTime": 221.17,
+          "duration": 0.55
+        },
+        {
+          "text": "with",
+          "time": 221.17,
+          "endTime": 221.5,
+          "duration": 0.33
+        },
+        {
+          "text": "Tennessee",
+          "time": 221.5,
+          "endTime": 224.16,
+          "duration": 2.66
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nJust when I thought I got him to fall in love with Tennessee\nI shoulda known better than to take him back to Abilene\nI put him right back into her arms\nI wasn't a match for that kinda spark\nShe's from Texas, I can tell by the way\nHe's two- steppin' 'round the room\nAnd judgin' by the smile that's written on his face\nThere's nothin' I can do\nIt doesn't take a crystal ball to see\nA cowboy always finds a way to leave\nDrinkin' Jack all by myself\nHe's choosin' Texas, I can tell\nWell, I guess he forgot about the Smoky Mountain rain\nThem old Hank tunes, the Memphis blues we used to sing\nHe always loved Amarillo By Morning\nI shoulda taken that as a warning\nShe's from Texas, I can tell by the way\nHe's two- steppin' 'round the room\nAnd judgin' by the smile that's written on his face\nThere's nothin' I can do\nIt doesn't take a crystal ball to see\nA cowboy always finds a way to leave\nDrinkin' Jack all by myself\nHe's choosin' Texas, I can tell\nWhen I'm eastbound and down and I can't help but cry\n'Cause I- 40 gets lonelier with every mile\nI'll know that his mind wasn't ever gonna change\n'Cause his heart still belongs to the Lone Star State\nShe's from Texas, I can tell by the way\nHe's two- steppin' 'round the room\nAnd judgin' by the smile that's written on his face\nThere's nothin' I can do, naw, yeah\nDoesn't take a crystal ball to see\nA cowboy always finds a way to leave\nDrinkin' Jack all by myself\nHe's choosin' Texas, I can tell, no\nDrinkin' Jack all by myself\nHe's choosin' Texas, I can tell\nCome on, baby\nOh, yeah\nJust when I thought I got him to fall in love with Tennessee"
+}

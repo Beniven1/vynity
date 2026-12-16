@@ -1,0 +1,2358 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.98,
+      "duration": 14.98,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.28,
+      "endTime": 16.62,
+      "duration": 1.34,
+      "text": "I was blindsided",
+      "words": [
+        {
+          "text": "I",
+          "time": 15.28,
+          "endTime": 15.54,
+          "duration": 0.26
+        },
+        {
+          "text": "was",
+          "time": 15.56,
+          "endTime": 15.7,
+          "duration": 0.14
+        },
+        {
+          "text": "blindsided",
+          "time": 15.72,
+          "endTime": 16.62,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 16.98,
+      "endTime": 20.36,
+      "duration": 3.38,
+      "text": "Couldn't see it coming, too young to be treated like that",
+      "words": [
+        {
+          "text": "Couldn't",
+          "time": 16.98,
+          "endTime": 17.42,
+          "duration": 0.44
+        },
+        {
+          "text": "see",
+          "time": 17.44,
+          "endTime": 17.64,
+          "duration": 0.2
+        },
+        {
+          "text": "it",
+          "time": 17.66,
+          "endTime": 17.8,
+          "duration": 0.14
+        },
+        {
+          "text": "coming,",
+          "time": 17.82,
+          "endTime": 18.13,
+          "duration": 0.31
+        },
+        {
+          "text": "too",
+          "time": 18.18,
+          "endTime": 18.4,
+          "duration": 0.22
+        },
+        {
+          "text": "young",
+          "time": 18.49,
+          "endTime": 18.82,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "time": 18.84,
+          "endTime": 19,
+          "duration": 0.16
+        },
+        {
+          "text": "be",
+          "time": 19.02,
+          "endTime": 19.2,
+          "duration": 0.18
+        },
+        {
+          "text": "treated",
+          "time": 19.22,
+          "endTime": 19.54,
+          "duration": 0.32
+        },
+        {
+          "text": "like",
+          "time": 19.56,
+          "endTime": 19.9,
+          "duration": 0.34
+        },
+        {
+          "text": "that",
+          "time": 19.92,
+          "endTime": 20.36,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 20.85,
+      "endTime": 22.35,
+      "duration": 1.5,
+      "text": "You were on something",
+      "words": [
+        {
+          "text": "You",
+          "time": 20.85,
+          "endTime": 21.09,
+          "duration": 0.24
+        },
+        {
+          "text": "were",
+          "time": 21.11,
+          "endTime": 21.29,
+          "duration": 0.18
+        },
+        {
+          "text": "on",
+          "time": 21.31,
+          "endTime": 21.59,
+          "duration": 0.28
+        },
+        {
+          "text": "something",
+          "time": 21.61,
+          "endTime": 22.35,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 22.53,
+      "endTime": 26.03,
+      "duration": 3.5,
+      "text": "Cut me down to nothing, and your knife's still stuck in my back",
+      "words": [
+        {
+          "text": "Cut",
+          "time": 22.53,
+          "endTime": 22.81,
+          "duration": 0.28
+        },
+        {
+          "text": "me",
+          "time": 22.83,
+          "endTime": 23.01,
+          "duration": 0.18
+        },
+        {
+          "text": "down",
+          "time": 23.03,
+          "endTime": 23.17,
+          "duration": 0.14
+        },
+        {
+          "text": "to",
+          "time": 23.19,
+          "endTime": 23.37,
+          "duration": 0.18
+        },
+        {
+          "text": "nothing,",
+          "time": 23.39,
+          "endTime": 23.69,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "time": 23.71,
+          "endTime": 23.89,
+          "duration": 0.18
+        },
+        {
+          "text": "your",
+          "time": 23.91,
+          "endTime": 24.05,
+          "duration": 0.14
+        },
+        {
+          "text": "knife's",
+          "time": 24.07,
+          "endTime": 24.39,
+          "duration": 0.32
+        },
+        {
+          "text": "still",
+          "time": 24.41,
+          "endTime": 24.71,
+          "duration": 0.3
+        },
+        {
+          "text": "stuck",
+          "time": 24.73,
+          "endTime": 24.93,
+          "duration": 0.2
+        },
+        {
+          "text": "in",
+          "time": 24.95,
+          "endTime": 25.11,
+          "duration": 0.16
+        },
+        {
+          "text": "my",
+          "time": 25.13,
+          "endTime": 25.49,
+          "duration": 0.36
+        },
+        {
+          "text": "back",
+          "time": 25.51,
+          "endTime": 26.03,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 26.45,
+      "endTime": 28.75,
+      "duration": 2.3,
+      "text": "Keep saying one day I'll regret it",
+      "words": [
+        {
+          "text": "Keep",
+          "time": 26.45,
+          "endTime": 26.81,
+          "duration": 0.36
+        },
+        {
+          "text": "saying",
+          "time": 26.83,
+          "endTime": 27.17,
+          "duration": 0.34
+        },
+        {
+          "text": "one",
+          "time": 27.19,
+          "endTime": 27.49,
+          "duration": 0.3
+        },
+        {
+          "text": "day",
+          "time": 27.51,
+          "endTime": 27.79,
+          "duration": 0.28
+        },
+        {
+          "text": "I'll",
+          "time": 27.81,
+          "endTime": 28.13,
+          "duration": 0.32
+        },
+        {
+          "text": "regret",
+          "time": 28.13,
+          "endTime": 28.43,
+          "duration": 0.3
+        },
+        {
+          "text": "it",
+          "time": 28.45,
+          "endTime": 28.75,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 28.87,
+      "endTime": 31.45,
+      "duration": 2.58,
+      "text": "But I don't",
+      "words": [
+        {
+          "text": "But",
+          "time": 28.87,
+          "endTime": 29.17,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 29.19,
+          "endTime": 29.69,
+          "duration": 0.5
+        },
+        {
+          "text": "don't",
+          "time": 30.51,
+          "endTime": 31.45,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 32.01,
+      "endTime": 34.29,
+      "duration": 2.28,
+      "text": "Probably think one day I'll forget it",
+      "words": [
+        {
+          "text": "Probably",
+          "time": 32.01,
+          "endTime": 32.37,
+          "duration": 0.36
+        },
+        {
+          "text": "think",
+          "time": 32.41,
+          "endTime": 32.75,
+          "duration": 0.34
+        },
+        {
+          "text": "one",
+          "time": 32.77,
+          "endTime": 33.03,
+          "duration": 0.26
+        },
+        {
+          "text": "day",
+          "time": 33.05,
+          "endTime": 33.35,
+          "duration": 0.3
+        },
+        {
+          "text": "I'll",
+          "time": 33.37,
+          "endTime": 33.61,
+          "duration": 0.24
+        },
+        {
+          "text": "forget",
+          "time": 33.63,
+          "endTime": 33.97,
+          "duration": 0.34
+        },
+        {
+          "text": "it",
+          "time": 33.99,
+          "endTime": 34.29,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 34.38,
+      "endTime": 37,
+      "duration": 2.62,
+      "text": "But I won't",
+      "words": [
+        {
+          "text": "But",
+          "time": 34.38,
+          "endTime": 34.76,
+          "duration": 0.38
+        },
+        {
+          "text": "I",
+          "time": 34.78,
+          "endTime": 36,
+          "duration": 1.22
+        },
+        {
+          "text": "won't",
+          "time": 36.18,
+          "endTime": 37,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 37.17,
+      "endTime": 42.63,
+      "duration": 5.46,
+      "text": "Oh, I gave you everything that I couldn't afford to lose",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 37.17,
+          "endTime": 37.57,
+          "duration": 0.4
+        },
+        {
+          "text": "I",
+          "time": 37.59,
+          "endTime": 37.95,
+          "duration": 0.36
+        },
+        {
+          "text": "gave",
+          "time": 37.97,
+          "endTime": 38.31,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 38.33,
+          "endTime": 38.7,
+          "duration": 0.37
+        },
+        {
+          "text": "everything",
+          "time": 38.7,
+          "endTime": 39.66,
+          "duration": 0.96
+        },
+        {
+          "text": "that",
+          "time": 39.66,
+          "endTime": 40.03,
+          "duration": 0.37
+        },
+        {
+          "text": "I",
+          "time": 40.05,
+          "endTime": 40.37,
+          "duration": 0.32
+        },
+        {
+          "text": "couldn't",
+          "time": 40.39,
+          "endTime": 41.25,
+          "duration": 0.86
+        },
+        {
+          "text": "afford",
+          "time": 41.35,
+          "endTime": 41.75,
+          "duration": 0.4
+        },
+        {
+          "text": "to",
+          "time": 41.77,
+          "endTime": 42.09,
+          "duration": 0.32
+        },
+        {
+          "text": "lose",
+          "time": 42.11,
+          "endTime": 42.63,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 42.66,
+      "endTime": 48.16,
+      "duration": 5.5,
+      "text": "Now, I pull myself together and you come out of the blue",
+      "words": [
+        {
+          "text": "Now,",
+          "time": 42.66,
+          "endTime": 43.14,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "time": 43.16,
+          "endTime": 43.44,
+          "duration": 0.28
+        },
+        {
+          "text": "pull",
+          "time": 43.46,
+          "endTime": 43.84,
+          "duration": 0.38
+        },
+        {
+          "text": "myself",
+          "time": 43.86,
+          "endTime": 44.51,
+          "duration": 0.65
+        },
+        {
+          "text": "together",
+          "time": 44.54,
+          "endTime": 45.54,
+          "duration": 1
+        },
+        {
+          "text": "and",
+          "time": 45.58,
+          "endTime": 45.88,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "time": 45.9,
+          "endTime": 46.2,
+          "duration": 0.3
+        },
+        {
+          "text": "come",
+          "time": 46.22,
+          "endTime": 46.62,
+          "duration": 0.4
+        },
+        {
+          "text": "out",
+          "time": 46.64,
+          "endTime": 46.9,
+          "duration": 0.26
+        },
+        {
+          "text": "of",
+          "time": 46.92,
+          "endTime": 47.22,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "time": 47.24,
+          "endTime": 47.64,
+          "duration": 0.4
+        },
+        {
+          "text": "blue",
+          "time": 47.68,
+          "endTime": 48.16,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 48.26,
+      "endTime": 53.72,
+      "duration": 5.46,
+      "text": "Taking all the better parts of me is all you ever do",
+      "words": [
+        {
+          "text": "Taking",
+          "time": 48.26,
+          "endTime": 49.08,
+          "duration": 0.82
+        },
+        {
+          "text": "all",
+          "time": 49.14,
+          "endTime": 49.4,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 49.42,
+          "endTime": 49.66,
+          "duration": 0.24
+        },
+        {
+          "text": "better",
+          "time": 49.68,
+          "endTime": 50.32,
+          "duration": 0.64
+        },
+        {
+          "text": "parts",
+          "time": 50.38,
+          "endTime": 50.74,
+          "duration": 0.36
+        },
+        {
+          "text": "of",
+          "time": 50.76,
+          "endTime": 51.1,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 51.12,
+          "endTime": 51.46,
+          "duration": 0.34
+        },
+        {
+          "text": "is",
+          "time": 51.48,
+          "endTime": 51.86,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 51.88,
+          "endTime": 52.2,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 52.22,
+          "endTime": 52.54,
+          "duration": 0.32
+        },
+        {
+          "text": "ever",
+          "time": 52.56,
+          "endTime": 53.16,
+          "duration": 0.6
+        },
+        {
+          "text": "do",
+          "time": 53.18,
+          "endTime": 53.72,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 53.79,
+      "endTime": 58.19,
+      "duration": 4.4,
+      "text": "Now, the second I find something good, I know that",
+      "words": [
+        {
+          "text": "Now,",
+          "time": 53.79,
+          "endTime": 54.25,
+          "duration": 0.46
+        },
+        {
+          "text": "the",
+          "time": 54.27,
+          "endTime": 54.53,
+          "duration": 0.26
+        },
+        {
+          "text": "second",
+          "time": 54.55,
+          "endTime": 55.27,
+          "duration": 0.72
+        },
+        {
+          "text": "I",
+          "time": 55.29,
+          "endTime": 55.59,
+          "duration": 0.3
+        },
+        {
+          "text": "find",
+          "time": 55.65,
+          "endTime": 55.89,
+          "duration": 0.24
+        },
+        {
+          "text": "something",
+          "time": 55.93,
+          "endTime": 56.57,
+          "duration": 0.64
+        },
+        {
+          "text": "good,",
+          "time": 56.73,
+          "endTime": 57.03,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 57.05,
+          "endTime": 57.31,
+          "duration": 0.26
+        },
+        {
+          "text": "know",
+          "time": 57.33,
+          "endTime": 57.71,
+          "duration": 0.38
+        },
+        {
+          "text": "that",
+          "time": 57.73,
+          "endTime": 58.19,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 58.7,
+      "endTime": 60.74,
+      "duration": 2.04,
+      "text": "You're gonna want that too",
+      "words": [
+        {
+          "text": "You're",
+          "time": 58.7,
+          "endTime": 59.12,
+          "duration": 0.42
+        },
+        {
+          "text": "gonna",
+          "time": 59.14,
+          "endTime": 59.46,
+          "duration": 0.32
+        },
+        {
+          "text": "want",
+          "time": 59.48,
+          "endTime": 59.84,
+          "duration": 0.36
+        },
+        {
+          "text": "that",
+          "time": 59.86,
+          "endTime": 60.14,
+          "duration": 0.28
+        },
+        {
+          "text": "too",
+          "time": 60.16,
+          "endTime": 60.74,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 62.12,
+      "endTime": 63.5,
+      "duration": 1.38,
+      "text": "Mmm -mmm",
+      "words": [
+        {
+          "text": "Mmm",
+          "time": 62.12,
+          "endTime": 62.71,
+          "duration": 0.59
+        },
+        {
+          "text": "-mmm",
+          "time": 62.81,
+          "endTime": 63.5,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 64.16,
+      "endTime": 66.3,
+      "duration": 2.14,
+      "text": "You're gonna want that too",
+      "words": [
+        {
+          "text": "You're",
+          "time": 64.16,
+          "endTime": 64.58,
+          "duration": 0.42
+        },
+        {
+          "text": "gonna",
+          "time": 64.6,
+          "endTime": 64.98,
+          "duration": 0.38
+        },
+        {
+          "text": "want",
+          "time": 65,
+          "endTime": 65.3,
+          "duration": 0.3
+        },
+        {
+          "text": "that",
+          "time": 65.32,
+          "endTime": 65.6,
+          "duration": 0.28
+        },
+        {
+          "text": "too",
+          "time": 65.62,
+          "endTime": 66.3,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 67.74,
+      "endTime": 69.58,
+      "duration": 1.84,
+      "text": "Mmm -mmm",
+      "words": [
+        {
+          "text": "Mmm",
+          "time": 67.74,
+          "endTime": 68.41,
+          "duration": 0.67
+        },
+        {
+          "text": "-mmm",
+          "time": 68.58,
+          "endTime": 69.58,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "time": 71.17,
+      "endTime": 73.35,
+      "duration": 2.18,
+      "text": "Heard you're throwing shots, watch them ricochet",
+      "words": [
+        {
+          "text": "Heard",
+          "time": 71.17,
+          "endTime": 71.37,
+          "duration": 0.2
+        },
+        {
+          "text": "you're",
+          "time": 71.41,
+          "endTime": 71.55,
+          "duration": 0.14
+        },
+        {
+          "text": "throwing",
+          "time": 71.57,
+          "endTime": 71.85,
+          "duration": 0.28
+        },
+        {
+          "text": "shots,",
+          "time": 71.89,
+          "endTime": 72.29,
+          "duration": 0.4
+        },
+        {
+          "text": "watch",
+          "time": 72.31,
+          "endTime": 72.43,
+          "duration": 0.12
+        },
+        {
+          "text": "them",
+          "time": 72.45,
+          "endTime": 72.63,
+          "duration": 0.18
+        },
+        {
+          "text": "ricochet",
+          "time": 72.65,
+          "endTime": 73.35,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 73.58,
+      "endTime": 76.16,
+      "duration": 2.58,
+      "text": "I got time for everything but your shit today",
+      "words": [
+        {
+          "text": "I",
+          "time": 73.58,
+          "endTime": 73.82,
+          "duration": 0.24
+        },
+        {
+          "text": "got",
+          "time": 73.84,
+          "endTime": 74,
+          "duration": 0.16
+        },
+        {
+          "text": "time",
+          "time": 74.02,
+          "endTime": 74.19,
+          "duration": 0.17
+        },
+        {
+          "text": "for",
+          "time": 74.22,
+          "endTime": 74.44,
+          "duration": 0.22
+        },
+        {
+          "text": "everything",
+          "time": 74.46,
+          "endTime": 75.02,
+          "duration": 0.56
+        },
+        {
+          "text": "but",
+          "time": 75.04,
+          "endTime": 75.19,
+          "duration": 0.15
+        },
+        {
+          "text": "your",
+          "time": 75.22,
+          "endTime": 75.36,
+          "duration": 0.14
+        },
+        {
+          "text": "shit",
+          "time": 75.38,
+          "endTime": 75.6,
+          "duration": 0.22
+        },
+        {
+          "text": "today",
+          "time": 75.61,
+          "endTime": 76.16,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 76.33,
+      "endTime": 79.09,
+      "duration": 2.76,
+      "text": "I'm not waiting for your call, but I know you will",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 76.33,
+          "endTime": 76.59,
+          "duration": 0.26
+        },
+        {
+          "text": "not",
+          "time": 76.61,
+          "endTime": 76.79,
+          "duration": 0.18
+        },
+        {
+          "text": "waiting",
+          "time": 76.81,
+          "endTime": 77.09,
+          "duration": 0.28
+        },
+        {
+          "text": "for",
+          "time": 77.11,
+          "endTime": 77.29,
+          "duration": 0.18
+        },
+        {
+          "text": "your",
+          "time": 77.31,
+          "endTime": 77.45,
+          "duration": 0.14
+        },
+        {
+          "text": "call,",
+          "time": 77.47,
+          "endTime": 77.85,
+          "duration": 0.38
+        },
+        {
+          "text": "but",
+          "time": 77.87,
+          "endTime": 78.01,
+          "duration": 0.14
+        },
+        {
+          "text": "I",
+          "time": 78.03,
+          "endTime": 78.17,
+          "duration": 0.14
+        },
+        {
+          "text": "know",
+          "time": 78.19,
+          "endTime": 78.39,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 78.41,
+          "endTime": 78.55,
+          "duration": 0.14
+        },
+        {
+          "text": "will",
+          "time": 78.57,
+          "endTime": 79.09,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 79.1,
+      "endTime": 81.76,
+      "duration": 2.66,
+      "text": "That's the only hand left that you got to play",
+      "words": [
+        {
+          "text": "That's",
+          "time": 79.1,
+          "endTime": 79.36,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 79.38,
+          "endTime": 79.6,
+          "duration": 0.22
+        },
+        {
+          "text": "only",
+          "time": 79.62,
+          "endTime": 79.92,
+          "duration": 0.3
+        },
+        {
+          "text": "hand",
+          "time": 79.94,
+          "endTime": 80.26,
+          "duration": 0.32
+        },
+        {
+          "text": "left",
+          "time": 80.28,
+          "endTime": 80.6,
+          "duration": 0.32
+        },
+        {
+          "text": "that",
+          "time": 80.62,
+          "endTime": 80.78,
+          "duration": 0.16
+        },
+        {
+          "text": "you",
+          "time": 80.8,
+          "endTime": 80.94,
+          "duration": 0.14
+        },
+        {
+          "text": "got",
+          "time": 80.96,
+          "endTime": 81.14,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 81.16,
+          "endTime": 81.3,
+          "duration": 0.14
+        },
+        {
+          "text": "play",
+          "time": 81.32,
+          "endTime": 81.76,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 81.95,
+      "endTime": 84.35,
+      "duration": 2.4,
+      "text": "Keep saying one day I'll regret it",
+      "words": [
+        {
+          "text": "Keep",
+          "time": 81.95,
+          "endTime": 82.25,
+          "duration": 0.3
+        },
+        {
+          "text": "saying",
+          "time": 82.29,
+          "endTime": 82.67,
+          "duration": 0.38
+        },
+        {
+          "text": "one",
+          "time": 82.69,
+          "endTime": 82.95,
+          "duration": 0.26
+        },
+        {
+          "text": "day",
+          "time": 82.97,
+          "endTime": 83.25,
+          "duration": 0.28
+        },
+        {
+          "text": "I'll",
+          "time": 83.27,
+          "endTime": 83.56,
+          "duration": 0.29
+        },
+        {
+          "text": "regret",
+          "time": 83.56,
+          "endTime": 83.91,
+          "duration": 0.35
+        },
+        {
+          "text": "it",
+          "time": 83.93,
+          "endTime": 84.35,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 84.36,
+      "endTime": 86.84,
+      "duration": 2.48,
+      "text": "But I don't",
+      "words": [
+        {
+          "text": "But",
+          "time": 84.36,
+          "endTime": 84.64,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 84.66,
+          "endTime": 85.15,
+          "duration": 0.49
+        },
+        {
+          "text": "don't",
+          "time": 86,
+          "endTime": 86.84,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 87.48,
+      "endTime": 89.88,
+      "duration": 2.4,
+      "text": "Probably think one day I'll forget it",
+      "words": [
+        {
+          "text": "Probably",
+          "time": 87.48,
+          "endTime": 87.84,
+          "duration": 0.36
+        },
+        {
+          "text": "think",
+          "time": 87.86,
+          "endTime": 88.24,
+          "duration": 0.38
+        },
+        {
+          "text": "one",
+          "time": 88.28,
+          "endTime": 88.52,
+          "duration": 0.24
+        },
+        {
+          "text": "day",
+          "time": 88.56,
+          "endTime": 88.82,
+          "duration": 0.26
+        },
+        {
+          "text": "I'll",
+          "time": 88.84,
+          "endTime": 89.1,
+          "duration": 0.26
+        },
+        {
+          "text": "forget",
+          "time": 89.12,
+          "endTime": 89.48,
+          "duration": 0.36
+        },
+        {
+          "text": "it",
+          "time": 89.5,
+          "endTime": 89.88,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 90.25,
+      "endTime": 92.49,
+      "duration": 2.24,
+      "text": "But I promise you now I won't",
+      "words": [
+        {
+          "text": "But",
+          "time": 90.25,
+          "endTime": 90.47,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 90.49,
+          "endTime": 90.65,
+          "duration": 0.16
+        },
+        {
+          "text": "promise",
+          "time": 90.69,
+          "endTime": 91.01,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 91.03,
+          "endTime": 91.35,
+          "duration": 0.32
+        },
+        {
+          "text": "now",
+          "time": 91.37,
+          "endTime": 91.61,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 91.63,
+          "endTime": 91.95,
+          "duration": 0.32
+        },
+        {
+          "text": "won't",
+          "time": 91.97,
+          "endTime": 92.49,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 92.66,
+      "endTime": 98.14,
+      "duration": 5.48,
+      "text": "Oh, I gave you everything that I couldn't afford to lose",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 92.66,
+          "endTime": 93.06,
+          "duration": 0.4
+        },
+        {
+          "text": "I",
+          "time": 93.06,
+          "endTime": 93.35,
+          "duration": 0.29
+        },
+        {
+          "text": "gave",
+          "time": 93.35,
+          "endTime": 93.78,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 93.8,
+          "endTime": 94.24,
+          "duration": 0.44
+        },
+        {
+          "text": "everything",
+          "time": 94.26,
+          "endTime": 95.16,
+          "duration": 0.9
+        },
+        {
+          "text": "that",
+          "time": 95.18,
+          "endTime": 95.56,
+          "duration": 0.38
+        },
+        {
+          "text": "I",
+          "time": 95.58,
+          "endTime": 95.86,
+          "duration": 0.28
+        },
+        {
+          "text": "couldn't",
+          "time": 95.88,
+          "endTime": 96.62,
+          "duration": 0.74
+        },
+        {
+          "text": "afford",
+          "time": 96.82,
+          "endTime": 97.22,
+          "duration": 0.4
+        },
+        {
+          "text": "to",
+          "time": 97.24,
+          "endTime": 97.52,
+          "duration": 0.28
+        },
+        {
+          "text": "lose",
+          "time": 97.54,
+          "endTime": 98.14,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 98.17,
+      "endTime": 103.65,
+      "duration": 5.48,
+      "text": "Now, I pull myself together and you come out of the blue",
+      "words": [
+        {
+          "text": "Now,",
+          "time": 98.17,
+          "endTime": 98.63,
+          "duration": 0.46
+        },
+        {
+          "text": "I",
+          "time": 98.65,
+          "endTime": 98.93,
+          "duration": 0.28
+        },
+        {
+          "text": "pull",
+          "time": 98.95,
+          "endTime": 99.31,
+          "duration": 0.36
+        },
+        {
+          "text": "myself",
+          "time": 99.35,
+          "endTime": 100.01,
+          "duration": 0.66
+        },
+        {
+          "text": "together",
+          "time": 100.03,
+          "endTime": 100.99,
+          "duration": 0.96
+        },
+        {
+          "text": "and",
+          "time": 101.03,
+          "endTime": 101.37,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 101.39,
+          "endTime": 101.69,
+          "duration": 0.3
+        },
+        {
+          "text": "come",
+          "time": 101.71,
+          "endTime": 102.1,
+          "duration": 0.39
+        },
+        {
+          "text": "out",
+          "time": 102.13,
+          "endTime": 102.43,
+          "duration": 0.3
+        },
+        {
+          "text": "of",
+          "time": 102.45,
+          "endTime": 102.69,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 102.71,
+          "endTime": 103.13,
+          "duration": 0.42
+        },
+        {
+          "text": "blue",
+          "time": 103.15,
+          "endTime": 103.65,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 103.72,
+      "endTime": 109.2,
+      "duration": 5.48,
+      "text": "Taking all the better parts of me is all you ever do",
+      "words": [
+        {
+          "text": "Taking",
+          "time": 103.72,
+          "endTime": 104.58,
+          "duration": 0.86
+        },
+        {
+          "text": "all",
+          "time": 104.64,
+          "endTime": 104.88,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 104.9,
+          "endTime": 105.22,
+          "duration": 0.32
+        },
+        {
+          "text": "better",
+          "time": 105.24,
+          "endTime": 105.86,
+          "duration": 0.62
+        },
+        {
+          "text": "parts",
+          "time": 105.88,
+          "endTime": 106.26,
+          "duration": 0.38
+        },
+        {
+          "text": "of",
+          "time": 106.28,
+          "endTime": 106.58,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "time": 106.6,
+          "endTime": 106.96,
+          "duration": 0.36
+        },
+        {
+          "text": "is",
+          "time": 106.98,
+          "endTime": 107.36,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 107.38,
+          "endTime": 107.7,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 107.72,
+          "endTime": 108.02,
+          "duration": 0.3
+        },
+        {
+          "text": "ever",
+          "time": 108.04,
+          "endTime": 108.66,
+          "duration": 0.62
+        },
+        {
+          "text": "do",
+          "time": 108.68,
+          "endTime": 109.2,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 109.23,
+      "endTime": 113.65,
+      "duration": 4.42,
+      "text": "Now, the second I found something good, I know that",
+      "words": [
+        {
+          "text": "Now,",
+          "time": 109.23,
+          "endTime": 109.71,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "time": 109.73,
+          "endTime": 110.01,
+          "duration": 0.28
+        },
+        {
+          "text": "second",
+          "time": 110.03,
+          "endTime": 110.75,
+          "duration": 0.72
+        },
+        {
+          "text": "I",
+          "time": 110.77,
+          "endTime": 111.07,
+          "duration": 0.3
+        },
+        {
+          "text": "found",
+          "time": 111.09,
+          "endTime": 111.43,
+          "duration": 0.34
+        },
+        {
+          "text": "something",
+          "time": 111.45,
+          "endTime": 112.07,
+          "duration": 0.62
+        },
+        {
+          "text": "good,",
+          "time": 112.17,
+          "endTime": 112.51,
+          "duration": 0.34
+        },
+        {
+          "text": "I",
+          "time": 112.53,
+          "endTime": 112.79,
+          "duration": 0.26
+        },
+        {
+          "text": "know",
+          "time": 112.81,
+          "endTime": 113.19,
+          "duration": 0.38
+        },
+        {
+          "text": "that",
+          "time": 113.21,
+          "endTime": 113.65,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 114.16,
+      "endTime": 116.28,
+      "duration": 2.12,
+      "text": "You're gonna want that too",
+      "words": [
+        {
+          "text": "You're",
+          "time": 114.16,
+          "endTime": 114.64,
+          "duration": 0.48
+        },
+        {
+          "text": "gonna",
+          "time": 114.66,
+          "endTime": 114.96,
+          "duration": 0.3
+        },
+        {
+          "text": "want",
+          "time": 114.98,
+          "endTime": 115.32,
+          "duration": 0.34
+        },
+        {
+          "text": "that",
+          "time": 115.36,
+          "endTime": 115.64,
+          "duration": 0.28
+        },
+        {
+          "text": "too",
+          "time": 115.66,
+          "endTime": 116.28,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 117.66,
+      "endTime": 119.52,
+      "duration": 1.86,
+      "text": "Mmm -mmm",
+      "words": [
+        {
+          "text": "Mmm",
+          "time": 117.66,
+          "endTime": 118.28,
+          "duration": 0.62
+        },
+        {
+          "text": "-mmm",
+          "time": 118.49,
+          "endTime": 119.52,
+          "duration": 1.03
+        }
+      ]
+    },
+    {
+      "time": 119.66,
+      "endTime": 121.84,
+      "duration": 2.18,
+      "text": "You're gonna want that too",
+      "words": [
+        {
+          "text": "You're",
+          "time": 119.66,
+          "endTime": 120.08,
+          "duration": 0.42
+        },
+        {
+          "text": "gonna",
+          "time": 120.1,
+          "endTime": 120.42,
+          "duration": 0.32
+        },
+        {
+          "text": "want",
+          "time": 120.44,
+          "endTime": 120.76,
+          "duration": 0.32
+        },
+        {
+          "text": "that",
+          "time": 120.78,
+          "endTime": 121.12,
+          "duration": 0.34
+        },
+        {
+          "text": "too",
+          "time": 121.14,
+          "endTime": 121.84,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 123.28,
+      "endTime": 125,
+      "duration": 1.72,
+      "text": "Mmm -mmm",
+      "words": [
+        {
+          "text": "Mmm",
+          "time": 123.28,
+          "endTime": 123.86,
+          "duration": 0.58
+        },
+        {
+          "text": "-mmm",
+          "time": 124.06,
+          "endTime": 125,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 124.21,
+      "endTime": 125.85,
+      "duration": 1.64,
+      "text": "No, no, no, no",
+      "words": [
+        {
+          "text": "No,",
+          "time": 124.21,
+          "endTime": 124.61,
+          "duration": 0.4
+        },
+        {
+          "text": "no,",
+          "time": 124.61,
+          "endTime": 124.97,
+          "duration": 0.36
+        },
+        {
+          "text": "no,",
+          "time": 125.01,
+          "endTime": 125.25,
+          "duration": 0.24
+        },
+        {
+          "text": "no",
+          "time": 125.27,
+          "endTime": 125.85,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 125.89,
+      "endTime": 128.69,
+      "duration": 2.8,
+      "text": "Take my innocence for weakness",
+      "words": [
+        {
+          "text": "Take",
+          "time": 125.89,
+          "endTime": 126.33,
+          "duration": 0.44
+        },
+        {
+          "text": "my",
+          "time": 126.35,
+          "endTime": 126.77,
+          "duration": 0.42
+        },
+        {
+          "text": "innocence",
+          "time": 126.79,
+          "endTime": 127.57,
+          "duration": 0.78
+        },
+        {
+          "text": "for",
+          "time": 127.59,
+          "endTime": 128.11,
+          "duration": 0.52
+        },
+        {
+          "text": "weakness",
+          "time": 128.13,
+          "endTime": 128.69,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 128.73,
+      "endTime": 131.49,
+      "duration": 2.76,
+      "text": "Take my money, I don't need it",
+      "words": [
+        {
+          "text": "Take",
+          "time": 128.73,
+          "endTime": 129.11,
+          "duration": 0.38
+        },
+        {
+          "text": "my",
+          "time": 129.13,
+          "endTime": 129.51,
+          "duration": 0.38
+        },
+        {
+          "text": "money,",
+          "time": 129.53,
+          "endTime": 130.21,
+          "duration": 0.68
+        },
+        {
+          "text": "I",
+          "time": 130.23,
+          "endTime": 130.49,
+          "duration": 0.26
+        },
+        {
+          "text": "don't",
+          "time": 130.53,
+          "endTime": 130.89,
+          "duration": 0.36
+        },
+        {
+          "text": "need",
+          "time": 130.93,
+          "endTime": 131.19,
+          "duration": 0.26
+        },
+        {
+          "text": "it",
+          "time": 131.21,
+          "endTime": 131.49,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 131.52,
+      "endTime": 134.22,
+      "duration": 2.7,
+      "text": "'Cause that's all you ever wanted",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 131.52,
+          "endTime": 131.9,
+          "duration": 0.38
+        },
+        {
+          "text": "that's",
+          "time": 131.92,
+          "endTime": 132.26,
+          "duration": 0.34
+        },
+        {
+          "text": "all",
+          "time": 132.32,
+          "endTime": 132.64,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 132.66,
+          "endTime": 132.94,
+          "duration": 0.28
+        },
+        {
+          "text": "ever",
+          "time": 132.96,
+          "endTime": 133.62,
+          "duration": 0.66
+        },
+        {
+          "text": "wanted",
+          "time": 133.66,
+          "endTime": 134.22,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 134.26,
+      "endTime": 137.02,
+      "duration": 2.76,
+      "text": "Didn't you?",
+      "words": [
+        {
+          "text": "Didn't",
+          "time": 134.26,
+          "endTime": 134.68,
+          "duration": 0.42
+        },
+        {
+          "text": "you?",
+          "time": 134.7,
+          "endTime": 137.02,
+          "duration": 2.32
+        }
+      ]
+    },
+    {
+      "time": 137.11,
+      "endTime": 139.79,
+      "duration": 2.68,
+      "text": "Take my youth and fuck me over",
+      "words": [
+        {
+          "text": "Take",
+          "time": 137.11,
+          "endTime": 137.47,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "time": 137.49,
+          "endTime": 137.83,
+          "duration": 0.34
+        },
+        {
+          "text": "youth",
+          "time": 137.85,
+          "endTime": 138.17,
+          "duration": 0.32
+        },
+        {
+          "text": "and",
+          "time": 138.19,
+          "endTime": 138.49,
+          "duration": 0.3
+        },
+        {
+          "text": "fuck",
+          "time": 138.51,
+          "endTime": 138.81,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "time": 138.83,
+          "endTime": 139.25,
+          "duration": 0.42
+        },
+        {
+          "text": "over",
+          "time": 139.29,
+          "endTime": 139.79,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 139.81,
+      "endTime": 142.55,
+      "duration": 2.74,
+      "text": "Made me realize now I'm older",
+      "words": [
+        {
+          "text": "Made",
+          "time": 139.81,
+          "endTime": 140.15,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 140.17,
+          "endTime": 140.6,
+          "duration": 0.43
+        },
+        {
+          "text": "realize",
+          "time": 140.64,
+          "endTime": 141.22,
+          "duration": 0.58
+        },
+        {
+          "text": "now",
+          "time": 141.33,
+          "endTime": 141.57,
+          "duration": 0.24
+        },
+        {
+          "text": "I'm",
+          "time": 141.59,
+          "endTime": 141.97,
+          "duration": 0.38
+        },
+        {
+          "text": "older",
+          "time": 142.02,
+          "endTime": 142.55,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 142.58,
+      "endTime": 147.92,
+      "duration": 5.34,
+      "text": "Never wanna be anything like you",
+      "words": [
+        {
+          "text": "Never",
+          "time": 142.58,
+          "endTime": 143.3,
+          "duration": 0.72
+        },
+        {
+          "text": "wanna",
+          "time": 143.32,
+          "endTime": 143.96,
+          "duration": 0.64
+        },
+        {
+          "text": "be",
+          "time": 143.98,
+          "endTime": 144.4,
+          "duration": 0.42
+        },
+        {
+          "text": "anything",
+          "time": 144.42,
+          "endTime": 145.42,
+          "duration": 1
+        },
+        {
+          "text": "like",
+          "time": 145.44,
+          "endTime": 145.76,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 145.78,
+          "endTime": 147.92,
+          "duration": 2.14
+        }
+      ]
+    },
+    {
+      "time": 148.22,
+      "endTime": 153.52,
+      "duration": 5.3,
+      "text": "Oh, I gave you everything that I couldn't afford to lose",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 148.22,
+          "endTime": 148.54,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 148.56,
+          "endTime": 148.94,
+          "duration": 0.38
+        },
+        {
+          "text": "gave",
+          "time": 148.96,
+          "endTime": 149.24,
+          "duration": 0.28
+        },
+        {
+          "text": "you",
+          "time": 149.26,
+          "endTime": 149.68,
+          "duration": 0.42
+        },
+        {
+          "text": "everything",
+          "time": 149.68,
+          "endTime": 150.57,
+          "duration": 0.89
+        },
+        {
+          "text": "that",
+          "time": 150.7,
+          "endTime": 150.94,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 150.96,
+          "endTime": 151.25,
+          "duration": 0.29
+        },
+        {
+          "text": "couldn't",
+          "time": 151.25,
+          "endTime": 152.07,
+          "duration": 0.82
+        },
+        {
+          "text": "afford",
+          "time": 152.07,
+          "endTime": 152.68,
+          "duration": 0.61
+        },
+        {
+          "text": "to",
+          "time": 152.79,
+          "endTime": 153.08,
+          "duration": 0.29
+        },
+        {
+          "text": "lose",
+          "time": 153.1,
+          "endTime": 153.52,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 153.65,
+      "endTime": 159.13,
+      "duration": 5.48,
+      "text": "And I pull myself together, you come out of the blue",
+      "words": [
+        {
+          "text": "And",
+          "time": 153.65,
+          "endTime": 154.01,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "time": 154.03,
+          "endTime": 154.37,
+          "duration": 0.34
+        },
+        {
+          "text": "pull",
+          "time": 154.39,
+          "endTime": 154.82,
+          "duration": 0.43
+        },
+        {
+          "text": "myself",
+          "time": 154.82,
+          "endTime": 155.59,
+          "duration": 0.77
+        },
+        {
+          "text": "together,",
+          "time": 155.62,
+          "endTime": 156.64,
+          "duration": 1.02
+        },
+        {
+          "text": "you",
+          "time": 156.89,
+          "endTime": 157.17,
+          "duration": 0.28
+        },
+        {
+          "text": "come",
+          "time": 157.19,
+          "endTime": 157.59,
+          "duration": 0.4
+        },
+        {
+          "text": "out",
+          "time": 157.61,
+          "endTime": 157.93,
+          "duration": 0.32
+        },
+        {
+          "text": "of",
+          "time": 157.95,
+          "endTime": 158.19,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 158.21,
+          "endTime": 158.53,
+          "duration": 0.32
+        },
+        {
+          "text": "blue",
+          "time": 158.55,
+          "endTime": 159.13,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 159.17,
+      "endTime": 164.75,
+      "duration": 5.58,
+      "text": "Taking all the better parts of me is all you ever do",
+      "words": [
+        {
+          "text": "Taking",
+          "time": 159.17,
+          "endTime": 160.01,
+          "duration": 0.84
+        },
+        {
+          "text": "all",
+          "time": 160.15,
+          "endTime": 160.35,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 160.37,
+          "endTime": 160.61,
+          "duration": 0.24
+        },
+        {
+          "text": "better",
+          "time": 160.63,
+          "endTime": 161.23,
+          "duration": 0.6
+        },
+        {
+          "text": "parts",
+          "time": 161.37,
+          "endTime": 161.83,
+          "duration": 0.46
+        },
+        {
+          "text": "of",
+          "time": 161.85,
+          "endTime": 162.11,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 162.13,
+          "endTime": 162.37,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "time": 162.62,
+          "endTime": 162.81,
+          "duration": 0.19
+        },
+        {
+          "text": "all",
+          "time": 162.83,
+          "endTime": 163.19,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "time": 163.21,
+          "endTime": 163.53,
+          "duration": 0.32
+        },
+        {
+          "text": "ever",
+          "time": 163.55,
+          "endTime": 164.17,
+          "duration": 0.62
+        },
+        {
+          "text": "do",
+          "time": 164.21,
+          "endTime": 164.75,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 164.79,
+      "endTime": 169.21,
+      "duration": 4.42,
+      "text": "Now, the second I found something good, I know that",
+      "words": [
+        {
+          "text": "Now,",
+          "time": 164.79,
+          "endTime": 165.17,
+          "duration": 0.38
+        },
+        {
+          "text": "the",
+          "time": 165.19,
+          "endTime": 165.53,
+          "duration": 0.34
+        },
+        {
+          "text": "second",
+          "time": 165.55,
+          "endTime": 166.21,
+          "duration": 0.66
+        },
+        {
+          "text": "I",
+          "time": 166.23,
+          "endTime": 166.55,
+          "duration": 0.32
+        },
+        {
+          "text": "found",
+          "time": 166.57,
+          "endTime": 166.87,
+          "duration": 0.3
+        },
+        {
+          "text": "something",
+          "time": 166.92,
+          "endTime": 167.72,
+          "duration": 0.8
+        },
+        {
+          "text": "good,",
+          "time": 167.72,
+          "endTime": 168.15,
+          "duration": 0.43
+        },
+        {
+          "text": "I",
+          "time": 168.17,
+          "endTime": 168.35,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "time": 168.37,
+          "endTime": 168.69,
+          "duration": 0.32
+        },
+        {
+          "text": "that",
+          "time": 168.71,
+          "endTime": 169.21,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 169.63,
+      "endTime": 172.15,
+      "duration": 2.52,
+      "text": "You're gonna want that too",
+      "words": [
+        {
+          "text": "You're",
+          "time": 169.63,
+          "endTime": 170.09,
+          "duration": 0.46
+        },
+        {
+          "text": "gonna",
+          "time": 170.11,
+          "endTime": 170.43,
+          "duration": 0.32
+        },
+        {
+          "text": "want",
+          "time": 170.45,
+          "endTime": 170.77,
+          "duration": 0.32
+        },
+        {
+          "text": "that",
+          "time": 170.79,
+          "endTime": 171.47,
+          "duration": 0.68
+        },
+        {
+          "text": "too",
+          "time": 171.49,
+          "endTime": 172.15,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 173.14,
+      "endTime": 177.6,
+      "duration": 4.46,
+      "text": "Oh -oh, you're gonna want that too",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 173.14,
+          "endTime": 173.65,
+          "duration": 0.51
+        },
+        {
+          "text": "-oh,",
+          "time": 173.72,
+          "endTime": 174.29,
+          "duration": 0.57
+        },
+        {
+          "text": "you're",
+          "time": 175.28,
+          "endTime": 175.68,
+          "duration": 0.4
+        },
+        {
+          "text": "gonna",
+          "time": 175.68,
+          "endTime": 176.03,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 176.03,
+          "endTime": 176.32,
+          "duration": 0.29
+        },
+        {
+          "text": "that",
+          "time": 176.32,
+          "endTime": 176.75,
+          "duration": 0.43
+        },
+        {
+          "text": "too",
+          "time": 177.02,
+          "endTime": 177.6,
+          "duration": 0.58
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI was blindsided\nCouldn't see it coming, too young to be treated like that\nYou were on something\nCut me down to nothing, and your knife's still stuck in my back\nKeep saying one day I'll regret it\nBut I don't\nProbably think one day I'll forget it\nBut I won't\nOh, I gave you everything that I couldn't afford to lose\nNow, I pull myself together and you come out of the blue\nTaking all the better parts of me is all you ever do\nNow, the second I find something good, I know that\nYou're gonna want that too\nMmm -mmm\nYou're gonna want that too\nMmm -mmm\nHeard you're throwing shots, watch them ricochet\nI got time for everything but your shit today\nI'm not waiting for your call, but I know you will\nThat's the only hand left that you got to play\nKeep saying one day I'll regret it\nBut I don't\nProbably think one day I'll forget it\nBut I promise you now I won't\nOh, I gave you everything that I couldn't afford to lose\nNow, I pull myself together and you come out of the blue\nTaking all the better parts of me is all you ever do\nNow, the second I found something good, I know that\nYou're gonna want that too\nMmm -mmm\nYou're gonna want that too\nMmm -mmm\nNo, no, no, no\nTake my innocence for weakness\nTake my money, I don't need it\n'Cause that's all you ever wanted\nDidn't you?\nTake my youth and fuck me over\nMade me realize now I'm older\nNever wanna be anything like you\nOh, I gave you everything that I couldn't afford to lose\nAnd I pull myself together, you come out of the blue\nTaking all the better parts of me is all you ever do\nNow, the second I found something good, I know that\nYou're gonna want that too\nOh -oh, you're gonna want that too"
+}

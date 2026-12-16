@@ -1,0 +1,1585 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 78.58,
+      "duration": 78.58,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 78.88,
+      "endTime": 82.3,
+      "duration": 3.42,
+      "text": "Warm rain and thunder",
+      "words": [
+        {
+          "text": "Warm",
+          "hasTrailingSpace": true,
+          "time": 78.88,
+          "endTime": 79.84,
+          "duration": 0.96
+        },
+        {
+          "text": "rain",
+          "hasTrailingSpace": true,
+          "time": 79.84,
+          "endTime": 80.59,
+          "duration": 0.75
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 80.59,
+          "endTime": 80.8,
+          "duration": 0.21
+        },
+        {
+          "text": "thunder",
+          "hasTrailingSpace": false,
+          "time": 80.8,
+          "endTime": 82.3,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 82.81,
+      "endTime": 86.23,
+      "duration": 3.42,
+      "text": "Days are getting darker",
+      "words": [
+        {
+          "text": "Days",
+          "hasTrailingSpace": true,
+          "time": 82.81,
+          "endTime": 83.71,
+          "duration": 0.9
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 83.71,
+          "endTime": 83.89,
+          "duration": 0.18
+        },
+        {
+          "text": "getting",
+          "hasTrailingSpace": true,
+          "time": 83.89,
+          "endTime": 84.85,
+          "duration": 0.96
+        },
+        {
+          "text": "darker",
+          "hasTrailingSpace": false,
+          "time": 84.85,
+          "endTime": 86.23,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 86.68,
+      "endTime": 90.82,
+      "duration": 4.14,
+      "text": "A week is such a long time",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 86.68,
+          "endTime": 86.8,
+          "duration": 0.12
+        },
+        {
+          "text": "week",
+          "hasTrailingSpace": true,
+          "time": 86.8,
+          "endTime": 87.7,
+          "duration": 0.9
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 87.7,
+          "endTime": 87.88,
+          "duration": 0.18
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 87.88,
+          "endTime": 88.72,
+          "duration": 0.84
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 88.72,
+          "endTime": 88.84,
+          "duration": 0.12
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 88.84,
+          "endTime": 89.38,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 89.38,
+          "endTime": 90.82,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 91.48,
+      "endTime": 94.66,
+      "duration": 3.18,
+      "text": "Eras rot like nature",
+      "words": [
+        {
+          "text": "Eras",
+          "hasTrailingSpace": true,
+          "time": 91.48,
+          "endTime": 91.93,
+          "duration": 0.45
+        },
+        {
+          "text": "rot",
+          "hasTrailingSpace": true,
+          "time": 91.93,
+          "endTime": 92.59,
+          "duration": 0.66
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 92.59,
+          "endTime": 92.89,
+          "duration": 0.3
+        },
+        {
+          "text": "nature",
+          "hasTrailingSpace": false,
+          "time": 92.89,
+          "endTime": 94.66,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 94.9,
+      "endTime": 96.55,
+      "duration": 1.65,
+      "text": "Age of paranoia",
+      "words": [
+        {
+          "text": "Age",
+          "hasTrailingSpace": true,
+          "time": 94.9,
+          "endTime": 95.71,
+          "duration": 0.81
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 95.71,
+          "endTime": 95.86,
+          "duration": 0.15
+        },
+        {
+          "text": "paranoia",
+          "hasTrailingSpace": false,
+          "time": 95.86,
+          "endTime": 96.55,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 98.83,
+      "endTime": 104.68,
+      "duration": 5.85,
+      "text": "Don't be such a modern stranger",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 98.83,
+          "endTime": 99.55,
+          "duration": 0.72
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 99.55,
+          "endTime": 99.76,
+          "duration": 0.21
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 99.76,
+          "endTime": 100.57,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 100.57,
+          "endTime": 100.9,
+          "duration": 0.33
+        },
+        {
+          "text": "modern",
+          "hasTrailingSpace": true,
+          "time": 100.9,
+          "endTime": 102.67,
+          "duration": 1.77
+        },
+        {
+          "text": "stranger",
+          "hasTrailingSpace": false,
+          "time": 102.67,
+          "endTime": 104.68,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 104.92,
+      "endTime": 106.87,
+      "duration": 1.95,
+      "text": "Oh angel",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 104.92,
+          "endTime": 105.97,
+          "duration": 1.05
+        },
+        {
+          "text": "angel",
+          "hasTrailingSpace": false,
+          "time": 105.97,
+          "endTime": 106.87,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 106.87,
+      "endTime": 110.59,
+      "duration": 3.72,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 106.87,
+          "endTime": 110.59,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 110.59,
+      "endTime": 112.57,
+      "duration": 1.98,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 110.59,
+          "endTime": 110.95,
+          "duration": 0.36
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 110.95,
+          "endTime": 111.28,
+          "duration": 0.33
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 111.28,
+          "endTime": 111.91,
+          "duration": 0.63
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 111.91,
+          "endTime": 112.57,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 112.66,
+      "endTime": 117.49,
+      "duration": 4.83,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 112.66,
+          "endTime": 112.84,
+          "duration": 0.18
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 112.84,
+          "endTime": 114.01,
+          "duration": 1.17
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 114.01,
+          "endTime": 116.71,
+          "duration": 2.7
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 116.71,
+          "endTime": 117.49,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 117.49,
+      "endTime": 118.57,
+      "duration": 1.08,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 117.49,
+          "endTime": 118.57,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 118.57,
+      "endTime": 120.58,
+      "duration": 2.01,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 118.57,
+          "endTime": 118.93,
+          "duration": 0.36
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 118.93,
+          "endTime": 119.26,
+          "duration": 0.33
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 119.26,
+          "endTime": 119.92,
+          "duration": 0.66
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 119.92,
+          "endTime": 120.58,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 120.67,
+      "endTime": 125.5,
+      "duration": 4.83,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 120.67,
+          "endTime": 120.82,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 120.82,
+          "endTime": 121.99,
+          "duration": 1.17
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 121.99,
+          "endTime": 124.75,
+          "duration": 2.76
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 124.75,
+          "endTime": 125.5,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 125.5,
+      "endTime": 126.61,
+      "duration": 1.11,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 125.5,
+          "endTime": 126.61,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 126.61,
+      "endTime": 128.5,
+      "duration": 1.89,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 126.61,
+          "endTime": 126.94,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 126.94,
+          "endTime": 127.21,
+          "duration": 0.27
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 127.21,
+          "endTime": 127.9,
+          "duration": 0.69
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 127.9,
+          "endTime": 128.5,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 128.68,
+      "endTime": 132.88,
+      "duration": 4.2,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 128.68,
+          "endTime": 128.83,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 128.83,
+          "endTime": 129.7,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 129.7,
+          "endTime": 131.8,
+          "duration": 2.1
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 131.8,
+          "endTime": 132.88,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 132.88,
+      "endTime": 134.56,
+      "duration": 1.68,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 132.88,
+          "endTime": 134.56,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 134.56,
+      "endTime": 136.48,
+      "duration": 1.92,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 134.56,
+          "endTime": 134.92,
+          "duration": 0.36
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 134.92,
+          "endTime": 135.22,
+          "duration": 0.3
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 135.22,
+          "endTime": 135.91,
+          "duration": 0.69
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 135.91,
+          "endTime": 136.48,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 136.66,
+      "endTime": 138.79,
+      "duration": 2.13,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 136.66,
+          "endTime": 136.81,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 136.81,
+          "endTime": 137.68,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 137.68,
+          "endTime": 137.77,
+          "duration": 0.09
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 137.77,
+          "endTime": 138.79,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 140.65,
+      "endTime": 143.89,
+      "duration": 3.24,
+      "text": "Of heaven, tongues are fencing",
+      "words": [
+        {
+          "text": "Of",
+          "hasTrailingSpace": true,
+          "time": 140.65,
+          "endTime": 140.83,
+          "duration": 0.18
+        },
+        {
+          "text": "heaven,",
+          "hasTrailingSpace": false,
+          "time": 140.83,
+          "endTime": 141.85,
+          "duration": 1.02
+        },
+        {
+          "text": "tongues",
+          "hasTrailingSpace": true,
+          "time": 141.85,
+          "endTime": 142.66,
+          "duration": 0.81
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 142.66,
+          "endTime": 142.78,
+          "duration": 0.12
+        },
+        {
+          "text": "fencing",
+          "hasTrailingSpace": false,
+          "time": 142.78,
+          "endTime": 143.89,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 144.58,
+      "endTime": 148.45,
+      "duration": 3.87,
+      "text": "Too many leaves in the city",
+      "words": [
+        {
+          "text": "Too",
+          "hasTrailingSpace": true,
+          "time": 144.58,
+          "endTime": 145.57,
+          "duration": 0.99
+        },
+        {
+          "text": "many",
+          "hasTrailingSpace": true,
+          "time": 145.57,
+          "endTime": 145.84,
+          "duration": 0.27
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 145.84,
+          "endTime": 146.5,
+          "duration": 0.66
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 146.5,
+          "endTime": 146.65,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 146.65,
+          "endTime": 146.71,
+          "duration": 0.06
+        },
+        {
+          "text": "city",
+          "hasTrailingSpace": false,
+          "time": 146.71,
+          "endTime": 148.45,
+          "duration": 1.74
+        }
+      ]
+    },
+    {
+      "time": 148.81,
+      "endTime": 152.74,
+      "duration": 3.93,
+      "text": "Careful like an orchid",
+      "words": [
+        {
+          "text": "Careful",
+          "hasTrailingSpace": true,
+          "time": 148.81,
+          "endTime": 149.86,
+          "duration": 1.05
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 149.86,
+          "endTime": 150.7,
+          "duration": 0.84
+        },
+        {
+          "text": "an",
+          "hasTrailingSpace": true,
+          "time": 150.7,
+          "endTime": 150.91,
+          "duration": 0.21
+        },
+        {
+          "text": "orchid",
+          "hasTrailingSpace": false,
+          "time": 150.91,
+          "endTime": 152.74,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 152.8,
+      "endTime": 156.82,
+      "duration": 4.02,
+      "text": "Love survives forever",
+      "words": [
+        {
+          "text": "Love",
+          "hasTrailingSpace": true,
+          "time": 152.8,
+          "endTime": 153.52,
+          "duration": 0.72
+        },
+        {
+          "text": "survives",
+          "hasTrailingSpace": true,
+          "time": 153.52,
+          "endTime": 154.63,
+          "duration": 1.11
+        },
+        {
+          "text": "forever",
+          "hasTrailingSpace": false,
+          "time": 154.63,
+          "endTime": 156.82,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 156.91,
+      "endTime": 159.34,
+      "duration": 2.43,
+      "text": "Age of paranoia",
+      "words": [
+        {
+          "text": "Age",
+          "hasTrailingSpace": true,
+          "time": 156.91,
+          "endTime": 157.69,
+          "duration": 0.78
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 157.69,
+          "endTime": 157.84,
+          "duration": 0.15
+        },
+        {
+          "text": "paranoia",
+          "hasTrailingSpace": false,
+          "time": 157.84,
+          "endTime": 159.34,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 160.84,
+      "endTime": 166.03,
+      "duration": 5.19,
+      "text": "Don't be such a modern stranger",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 160.84,
+          "endTime": 161.53,
+          "duration": 0.69
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 161.53,
+          "endTime": 161.77,
+          "duration": 0.24
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 161.77,
+          "endTime": 162.67,
+          "duration": 0.9
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 162.67,
+          "endTime": 162.82,
+          "duration": 0.15
+        },
+        {
+          "text": "modern",
+          "hasTrailingSpace": true,
+          "time": 162.82,
+          "endTime": 164.68,
+          "duration": 1.86
+        },
+        {
+          "text": "stranger",
+          "hasTrailingSpace": false,
+          "time": 164.68,
+          "endTime": 166.03,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 166.9,
+      "endTime": 168.88,
+      "duration": 1.98,
+      "text": "Oh angel",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 166.9,
+          "endTime": 167.95,
+          "duration": 1.05
+        },
+        {
+          "text": "angel",
+          "hasTrailingSpace": false,
+          "time": 167.95,
+          "endTime": 168.88,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 168.88,
+      "endTime": 172.63,
+      "duration": 3.75,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 168.88,
+          "endTime": 172.63,
+          "duration": 3.75
+        }
+      ]
+    },
+    {
+      "time": 172.63,
+      "endTime": 174.58,
+      "duration": 1.95,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 172.63,
+          "endTime": 172.93,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 172.93,
+          "endTime": 173.29,
+          "duration": 0.36
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 173.29,
+          "endTime": 173.89,
+          "duration": 0.6
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 173.89,
+          "endTime": 174.58,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 174.67,
+      "endTime": 179.23,
+      "duration": 4.56,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 174.67,
+          "endTime": 174.85,
+          "duration": 0.18
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 174.85,
+          "endTime": 176.02,
+          "duration": 1.17
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 176.02,
+          "endTime": 178.72,
+          "duration": 2.7
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 178.72,
+          "endTime": 179.23,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 179.23,
+      "endTime": 180.61,
+      "duration": 1.38,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 179.23,
+          "endTime": 180.61,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 180.61,
+      "endTime": 182.56,
+      "duration": 1.95,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 180.61,
+          "endTime": 180.94,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 180.94,
+          "endTime": 181.21,
+          "duration": 0.27
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 181.21,
+          "endTime": 181.93,
+          "duration": 0.72
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 181.93,
+          "endTime": 182.56,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 182.65,
+      "endTime": 186.97,
+      "duration": 4.32,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 182.65,
+          "endTime": 182.83,
+          "duration": 0.18
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 182.83,
+          "endTime": 183.7,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 183.7,
+          "endTime": 185.8,
+          "duration": 2.1
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 185.8,
+          "endTime": 186.97,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 186.97,
+      "endTime": 188.62,
+      "duration": 1.65,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 186.97,
+          "endTime": 188.62,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 188.62,
+      "endTime": 190.6,
+      "duration": 1.98,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 188.62,
+          "endTime": 188.95,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 188.95,
+          "endTime": 189.19,
+          "duration": 0.24
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 189.19,
+          "endTime": 189.91,
+          "duration": 0.72
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 189.91,
+          "endTime": 190.6,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 190.66,
+      "endTime": 196.36,
+      "duration": 5.7,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 190.66,
+          "endTime": 190.81,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 190.81,
+          "endTime": 192.01,
+          "duration": 1.2
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 192.01,
+          "endTime": 195.82,
+          "duration": 3.81
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 195.82,
+          "endTime": 196.36,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 196.36,
+      "endTime": 196.6,
+      "duration": 0.24,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 196.36,
+          "endTime": 196.6,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 196.6,
+      "endTime": 198.61,
+      "duration": 2.01,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 196.6,
+          "endTime": 196.93,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 196.93,
+          "endTime": 197.2,
+          "duration": 0.27
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 197.2,
+          "endTime": 197.89,
+          "duration": 0.69
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 197.89,
+          "endTime": 198.61,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 198.67,
+      "endTime": 233.29,
+      "duration": 34.62,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 198.67,
+          "endTime": 207.33,
+          "duration": 8.66
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 207.33,
+          "endTime": 215.98,
+          "duration": 8.66
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 215.98,
+          "endTime": 224.64,
+          "duration": 8.66
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 224.64,
+          "endTime": 233.29,
+          "duration": 8.66
+        }
+      ]
+    },
+    {
+      "time": 233.29,
+      "endTime": 234.58,
+      "duration": 1.29,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 233.29,
+          "endTime": 234.58,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 234.58,
+      "endTime": 236.47,
+      "duration": 1.89,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 234.58,
+          "endTime": 234.91,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 234.91,
+          "endTime": 235.27,
+          "duration": 0.36
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 235.27,
+          "endTime": 235.9,
+          "duration": 0.63
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 235.9,
+          "endTime": 236.47,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 236.68,
+      "endTime": 238.78,
+      "duration": 2.1,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 236.68,
+          "endTime": 236.83,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 236.83,
+          "endTime": 237.7,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 237.7,
+          "endTime": 237.79,
+          "duration": 0.09
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 237.79,
+          "endTime": 238.78,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 238.78,
+      "endTime": 242.56,
+      "duration": 3.78,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 238.78,
+          "endTime": 242.56,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 242.56,
+      "endTime": 244.48,
+      "duration": 1.92,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 242.56,
+          "endTime": 242.95,
+          "duration": 0.39
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 242.95,
+          "endTime": 243.28,
+          "duration": 0.33
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 243.28,
+          "endTime": 243.88,
+          "duration": 0.6
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 243.88,
+          "endTime": 244.48,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 244.66,
+      "endTime": 250.24,
+      "duration": 5.58,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 244.66,
+          "endTime": 244.84,
+          "duration": 0.18
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 244.84,
+          "endTime": 245.71,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 245.71,
+          "endTime": 249.82,
+          "duration": 4.11
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 249.82,
+          "endTime": 250.24,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 250.24,
+      "endTime": 250.6,
+      "duration": 0.36,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 250.24,
+          "endTime": 250.6,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 250.6,
+      "endTime": 252.58,
+      "duration": 1.98,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 250.6,
+          "endTime": 250.93,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 250.93,
+          "endTime": 251.2,
+          "duration": 0.27
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 251.2,
+          "endTime": 251.92,
+          "duration": 0.72
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 251.92,
+          "endTime": 252.58,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 252.67,
+      "endTime": 258.25,
+      "duration": 5.58,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 252.67,
+          "endTime": 252.82,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 252.82,
+          "endTime": 254.02,
+          "duration": 1.2
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 254.02,
+          "endTime": 257.86,
+          "duration": 3.84
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 257.86,
+          "endTime": 258.25,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 258.25,
+      "endTime": 258.64,
+      "duration": 0.39,
+      "text": "Hunnybee",
+      "words": [
+        {
+          "text": "Hunnybee",
+          "hasTrailingSpace": false,
+          "time": 258.25,
+          "endTime": 258.64,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 258.64,
+      "endTime": 260.44,
+      "duration": 1.8,
+      "text": "There's no such thing",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 258.64,
+          "endTime": 258.94,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 258.94,
+          "endTime": 259.3,
+          "duration": 0.36
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 259.3,
+          "endTime": 259.9,
+          "duration": 0.6
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": false,
+          "time": 259.9,
+          "endTime": 260.44,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 260.68,
+      "endTime": 262.78,
+      "duration": 2.1,
+      "text": "As sweeter a sting",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 260.68,
+          "endTime": 260.83,
+          "duration": 0.15
+        },
+        {
+          "text": "sweeter",
+          "hasTrailingSpace": true,
+          "time": 260.83,
+          "endTime": 261.7,
+          "duration": 0.87
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 261.7,
+          "endTime": 261.79,
+          "duration": 0.09
+        },
+        {
+          "text": "sting",
+          "hasTrailingSpace": false,
+          "time": 261.79,
+          "endTime": 262.78,
+          "duration": 0.99
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nWarm rain and thunder\nDays are getting darker\nA week is such a long time\nEras rot like nature\nAge of paranoia\nDon't be such a modern stranger\nOh angel\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nOf heaven, tongues are fencing\nToo many leaves in the city\nCareful like an orchid\nLove survives forever\nAge of paranoia\nDon't be such a modern stranger\nOh angel\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting\nHunnybee\nThere's no such thing\nAs sweeter a sting"
+}

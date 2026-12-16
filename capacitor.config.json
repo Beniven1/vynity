@@ -1,0 +1,13 @@
+{
+  "appId": "app.vynity.music",
+  "appName": "Vynity",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true,
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true
+  }
+}

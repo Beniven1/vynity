@@ -1,0 +1,804 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 2.34,
+      "endTime": 8.7,
+      "duration": 6.36,
+      "text": "blue",
+      "words": [
+        {
+          "text": "blue",
+          "hasTrailingSpace": false,
+          "time": 2.34,
+          "endTime": 8.7,
+          "duration": 6.36
+        }
+      ]
+    },
+    {
+      "time": 8.79,
+      "endTime": 12.81,
+      "duration": 4.02,
+      "text": "oh, so lonesome for you",
+      "words": [
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 8.79,
+          "endTime": 9.24,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 9.24,
+          "endTime": 10.23,
+          "duration": 0.99
+        },
+        {
+          "text": "lonesome",
+          "hasTrailingSpace": true,
+          "time": 10.23,
+          "endTime": 11.28,
+          "duration": 1.05
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 11.28,
+          "endTime": 12.03,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 12.03,
+          "endTime": 12.81,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 13.26,
+      "endTime": 23.37,
+      "duration": 10.11,
+      "text": "why can't you be blue over me?",
+      "words": [
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 13.26,
+          "endTime": 13.8,
+          "duration": 0.54
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 13.8,
+          "endTime": 14.1,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 14.1,
+          "endTime": 14.64,
+          "duration": 0.54
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 14.64,
+          "endTime": 15.27,
+          "duration": 0.63
+        },
+        {
+          "text": "blue",
+          "hasTrailingSpace": true,
+          "time": 15.27,
+          "endTime": 17.22,
+          "duration": 1.95
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 17.22,
+          "endTime": 18.3,
+          "duration": 1.08
+        },
+        {
+          "text": "me?",
+          "hasTrailingSpace": false,
+          "time": 18.3,
+          "endTime": 23.37,
+          "duration": 5.07
+        }
+      ]
+    },
+    {
+      "time": 23.37,
+      "endTime": 29.76,
+      "duration": 6.39,
+      "text": "blue",
+      "words": [
+        {
+          "text": "blue",
+          "hasTrailingSpace": false,
+          "time": 23.37,
+          "endTime": 29.76,
+          "duration": 6.39
+        }
+      ]
+    },
+    {
+      "time": 29.82,
+      "endTime": 33.9,
+      "duration": 4.08,
+      "text": "oh, so lonesome for you",
+      "words": [
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 29.82,
+          "endTime": 30.27,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 30.27,
+          "endTime": 31.17,
+          "duration": 0.9
+        },
+        {
+          "text": "lonesome",
+          "hasTrailingSpace": true,
+          "time": 31.17,
+          "endTime": 32.31,
+          "duration": 1.14
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 32.31,
+          "endTime": 33.03,
+          "duration": 0.72
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 33.03,
+          "endTime": 33.9,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 34.23,
+      "endTime": 41.85,
+      "duration": 7.62,
+      "text": "tears fill my eyes 'till i can't see",
+      "words": [
+        {
+          "text": "tears",
+          "hasTrailingSpace": true,
+          "time": 34.23,
+          "endTime": 35.22,
+          "duration": 0.99
+        },
+        {
+          "text": "fill",
+          "hasTrailingSpace": true,
+          "time": 35.22,
+          "endTime": 35.61,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 35.61,
+          "endTime": 36,
+          "duration": 0.39
+        },
+        {
+          "text": "eyes",
+          "hasTrailingSpace": true,
+          "time": 36,
+          "endTime": 37.98,
+          "duration": 1.98
+        },
+        {
+          "text": "'till",
+          "hasTrailingSpace": true,
+          "time": 37.98,
+          "endTime": 38.46,
+          "duration": 0.48
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": true,
+          "time": 38.46,
+          "endTime": 38.88,
+          "duration": 0.42
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 38.88,
+          "endTime": 39.48,
+          "duration": 0.6
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": false,
+          "time": 39.48,
+          "endTime": 41.85,
+          "duration": 2.37
+        }
+      ]
+    },
+    {
+      "time": 45.12,
+      "endTime": 55.44,
+      "duration": 10.32,
+      "text": "3 o'clock in the mornin, here am i",
+      "words": [
+        {
+          "text": "3",
+          "hasTrailingSpace": true,
+          "time": 45.12,
+          "endTime": 45.66,
+          "duration": 0.54
+        },
+        {
+          "text": "o'clock",
+          "hasTrailingSpace": true,
+          "time": 45.66,
+          "endTime": 46.29,
+          "duration": 0.63
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 46.29,
+          "endTime": 46.5,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 46.5,
+          "endTime": 46.8,
+          "duration": 0.3
+        },
+        {
+          "text": "mornin,",
+          "hasTrailingSpace": false,
+          "time": 46.8,
+          "endTime": 50.94,
+          "duration": 4.14
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 50.94,
+          "endTime": 51.66,
+          "duration": 0.72
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 51.66,
+          "endTime": 52.44,
+          "duration": 0.78
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": false,
+          "time": 52.44,
+          "endTime": 55.44,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "time": 55.47,
+      "endTime": 60.45,
+      "duration": 4.98,
+      "text": "sitting here so lonely,",
+      "words": [
+        {
+          "text": "sitting",
+          "hasTrailingSpace": true,
+          "time": 55.47,
+          "endTime": 56.31,
+          "duration": 0.84
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 56.31,
+          "endTime": 56.91,
+          "duration": 0.6
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 56.91,
+          "endTime": 57.51,
+          "duration": 0.6
+        },
+        {
+          "text": "lonely,",
+          "hasTrailingSpace": false,
+          "time": 57.51,
+          "endTime": 60.45,
+          "duration": 2.94
+        }
+      ]
+    },
+    {
+      "time": 60.45,
+      "endTime": 65.37,
+      "duration": 4.92,
+      "text": "so lonesome i could cry",
+      "words": [
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 60.45,
+          "endTime": 60.9,
+          "duration": 0.45
+        },
+        {
+          "text": "lonesome",
+          "hasTrailingSpace": true,
+          "time": 60.9,
+          "endTime": 61.65,
+          "duration": 0.75
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": true,
+          "time": 61.65,
+          "endTime": 61.92,
+          "duration": 0.27
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 61.92,
+          "endTime": 62.49,
+          "duration": 0.57
+        },
+        {
+          "text": "cry",
+          "hasTrailingSpace": false,
+          "time": 62.49,
+          "endTime": 65.37,
+          "duration": 2.88
+        }
+      ]
+    },
+    {
+      "time": 65.4,
+      "endTime": 71.82,
+      "duration": 6.42,
+      "text": "blue",
+      "words": [
+        {
+          "text": "blue",
+          "hasTrailingSpace": false,
+          "time": 65.4,
+          "endTime": 71.82,
+          "duration": 6.42
+        }
+      ]
+    },
+    {
+      "time": 71.88,
+      "endTime": 75.87,
+      "duration": 3.99,
+      "text": "oh, so lonesome for you",
+      "words": [
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 71.88,
+          "endTime": 72.36,
+          "duration": 0.48
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 72.36,
+          "endTime": 73.23,
+          "duration": 0.87
+        },
+        {
+          "text": "lonesome",
+          "hasTrailingSpace": true,
+          "time": 73.23,
+          "endTime": 74.37,
+          "duration": 1.14
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 74.37,
+          "endTime": 75.12,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 75.12,
+          "endTime": 75.87,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 76.35,
+      "endTime": 108.81,
+      "duration": 32.46,
+      "text": "why can't you be blue over me?",
+      "words": [
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 76.35,
+          "endTime": 76.92,
+          "duration": 0.57
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 76.92,
+          "endTime": 77.22,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 77.22,
+          "endTime": 77.73,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 77.73,
+          "endTime": 78.36,
+          "duration": 0.63
+        },
+        {
+          "text": "blue",
+          "hasTrailingSpace": true,
+          "time": 78.36,
+          "endTime": 80.34,
+          "duration": 1.98
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 80.34,
+          "endTime": 81.27,
+          "duration": 0.93
+        },
+        {
+          "text": "me?",
+          "hasTrailingSpace": false,
+          "time": 81.27,
+          "endTime": 108.81,
+          "duration": 27.54
+        }
+      ]
+    },
+    {
+      "time": 108.81,
+      "endTime": 118.59,
+      "duration": 9.78,
+      "text": "now that it's over, i realize",
+      "words": [
+        {
+          "text": "now",
+          "hasTrailingSpace": true,
+          "time": 108.81,
+          "endTime": 109.35,
+          "duration": 0.54
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 109.35,
+          "endTime": 109.68,
+          "duration": 0.33
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 109.68,
+          "endTime": 110.01,
+          "duration": 0.33
+        },
+        {
+          "text": "over,",
+          "hasTrailingSpace": false,
+          "time": 110.01,
+          "endTime": 114.15,
+          "duration": 4.14
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": true,
+          "time": 114.15,
+          "endTime": 114.66,
+          "duration": 0.51
+        },
+        {
+          "text": "realize",
+          "hasTrailingSpace": false,
+          "time": 114.66,
+          "endTime": 118.59,
+          "duration": 3.93
+        }
+      ]
+    },
+    {
+      "time": 118.89,
+      "endTime": 121.5,
+      "duration": 2.61,
+      "text": "those weak words you wispered,",
+      "words": [
+        {
+          "text": "those",
+          "hasTrailingSpace": true,
+          "time": 118.89,
+          "endTime": 119.46,
+          "duration": 0.57
+        },
+        {
+          "text": "weak",
+          "hasTrailingSpace": true,
+          "time": 119.46,
+          "endTime": 119.73,
+          "duration": 0.27
+        },
+        {
+          "text": "words",
+          "hasTrailingSpace": true,
+          "time": 119.73,
+          "endTime": 120.42,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 120.42,
+          "endTime": 120.66,
+          "duration": 0.24
+        },
+        {
+          "text": "wispered,",
+          "hasTrailingSpace": false,
+          "time": 120.66,
+          "endTime": 121.5,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 121.5,
+      "endTime": 128.13,
+      "duration": 6.63,
+      "text": "were nothing but lies",
+      "words": [
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 121.5,
+          "endTime": 124.59,
+          "duration": 3.09
+        },
+        {
+          "text": "nothing",
+          "hasTrailingSpace": true,
+          "time": 124.59,
+          "endTime": 125.52,
+          "duration": 0.93
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 125.52,
+          "endTime": 125.82,
+          "duration": 0.3
+        },
+        {
+          "text": "lies",
+          "hasTrailingSpace": false,
+          "time": 125.82,
+          "endTime": 128.13,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 128.46,
+      "endTime": 135,
+      "duration": 6.54,
+      "text": "blue",
+      "words": [
+        {
+          "text": "blue",
+          "hasTrailingSpace": false,
+          "time": 128.46,
+          "endTime": 135,
+          "duration": 6.54
+        }
+      ]
+    },
+    {
+      "time": 135,
+      "endTime": 139.05,
+      "duration": 4.05,
+      "text": "oh, so lonesome for you",
+      "words": [
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 135,
+          "endTime": 135.45,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 135.45,
+          "endTime": 136.35,
+          "duration": 0.9
+        },
+        {
+          "text": "lonesome",
+          "hasTrailingSpace": true,
+          "time": 136.35,
+          "endTime": 137.52,
+          "duration": 1.17
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 137.52,
+          "endTime": 138.21,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 138.21,
+          "endTime": 139.05,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 139.41,
+      "endTime": 147.12,
+      "duration": 7.71,
+      "text": "why can't you be blue over me?",
+      "words": [
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 139.41,
+          "endTime": 139.95,
+          "duration": 0.54
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 139.95,
+          "endTime": 140.28,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 140.28,
+          "endTime": 140.79,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 140.79,
+          "endTime": 141.45,
+          "duration": 0.66
+        },
+        {
+          "text": "blue",
+          "hasTrailingSpace": true,
+          "time": 141.45,
+          "endTime": 143.46,
+          "duration": 2.01
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 143.46,
+          "endTime": 144.42,
+          "duration": 0.96
+        },
+        {
+          "text": "me?",
+          "hasTrailingSpace": false,
+          "time": 144.42,
+          "endTime": 147.12,
+          "duration": 2.7
+        }
+      ]
+    },
+    {
+      "time": 147.12,
+      "endTime": 169.54,
+      "duration": 22.42,
+      "text": "why can't you be blue, over me?",
+      "words": [
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 147.12,
+          "endTime": 147.87,
+          "duration": 0.75
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 147.87,
+          "endTime": 148.2,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 148.2,
+          "endTime": 148.71,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 148.71,
+          "endTime": 149.37,
+          "duration": 0.66
+        },
+        {
+          "text": "blue,",
+          "hasTrailingSpace": false,
+          "time": 149.37,
+          "endTime": 152.97,
+          "duration": 3.6
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 152.97,
+          "endTime": 156.57,
+          "duration": 3.6
+        },
+        {
+          "text": "me?",
+          "hasTrailingSpace": false,
+          "time": 156.57,
+          "endTime": 169.54,
+          "duration": 12.97
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "blue\noh, so lonesome for you\nwhy can't you be blue over me?\nblue\noh, so lonesome for you\ntears fill my eyes 'till i can't see\n3 o'clock in the mornin, here am i\nsitting here so lonely,\nso lonesome i could cry\nblue\noh, so lonesome for you\nwhy can't you be blue over me?\nnow that it's over, i realize\nthose weak words you wispered,\nwere nothing but lies\nblue\noh, so lonesome for you\nwhy can't you be blue over me?\nwhy can't you be blue, over me?"
+}

@@ -1,0 +1,516 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 13.82,
+      "duration": 13.82,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 14.12,
+      "endTime": 17.03,
+      "duration": 2.91,
+      "text": "Lost in regret, I",
+      "words": [
+        {
+          "text": "Lost",
+          "hasTrailingSpace": true,
+          "time": 14.12,
+          "endTime": 15.26,
+          "duration": 1.14
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 15.26,
+          "endTime": 15.5,
+          "duration": 0.24
+        },
+        {
+          "text": "regret,",
+          "hasTrailingSpace": false,
+          "time": 15.5,
+          "endTime": 16.25,
+          "duration": 0.75
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 16.25,
+          "endTime": 17.03,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 17.48,
+      "endTime": 23.63,
+      "duration": 6.15,
+      "text": "Feel so deeply, I can't seem to, find a means of ground",
+      "words": [
+        {
+          "text": "Feel",
+          "hasTrailingSpace": true,
+          "time": 17.48,
+          "endTime": 18.08,
+          "duration": 0.6
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 18.08,
+          "endTime": 18.56,
+          "duration": 0.48
+        },
+        {
+          "text": "deeply,",
+          "hasTrailingSpace": false,
+          "time": 18.56,
+          "endTime": 19.34,
+          "duration": 0.78
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 19.34,
+          "endTime": 19.7,
+          "duration": 0.36
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 19.7,
+          "endTime": 20.09,
+          "duration": 0.39
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 20.09,
+          "endTime": 20.57,
+          "duration": 0.48
+        },
+        {
+          "text": "to,",
+          "hasTrailingSpace": false,
+          "time": 20.57,
+          "endTime": 21.02,
+          "duration": 0.45
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 21.02,
+          "endTime": 22.1,
+          "duration": 1.08
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 22.1,
+          "endTime": 22.19,
+          "duration": 0.09
+        },
+        {
+          "text": "means",
+          "hasTrailingSpace": true,
+          "time": 22.19,
+          "endTime": 22.58,
+          "duration": 0.39
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 22.58,
+          "endTime": 22.82,
+          "duration": 0.24
+        },
+        {
+          "text": "ground",
+          "hasTrailingSpace": false,
+          "time": 22.82,
+          "endTime": 23.63,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 28.46,
+      "endTime": 31.85,
+      "duration": 3.39,
+      "text": "Lost in regret, I",
+      "words": [
+        {
+          "text": "Lost",
+          "hasTrailingSpace": true,
+          "time": 28.46,
+          "endTime": 29.48,
+          "duration": 1.02
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 29.48,
+          "endTime": 29.75,
+          "duration": 0.27
+        },
+        {
+          "text": "regret,",
+          "hasTrailingSpace": false,
+          "time": 29.75,
+          "endTime": 30.47,
+          "duration": 0.72
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 30.47,
+          "endTime": 31.85,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 31.85,
+      "endTime": 37.85,
+      "duration": 6,
+      "text": "Feel so deeply, I can't seem to, find a means of ground",
+      "words": [
+        {
+          "text": "Feel",
+          "hasTrailingSpace": true,
+          "time": 31.85,
+          "endTime": 32.3,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 32.3,
+          "endTime": 32.78,
+          "duration": 0.48
+        },
+        {
+          "text": "deeply,",
+          "hasTrailingSpace": false,
+          "time": 32.78,
+          "endTime": 33.56,
+          "duration": 0.78
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 33.56,
+          "endTime": 33.92,
+          "duration": 0.36
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 33.92,
+          "endTime": 34.31,
+          "duration": 0.39
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 34.31,
+          "endTime": 34.79,
+          "duration": 0.48
+        },
+        {
+          "text": "to,",
+          "hasTrailingSpace": false,
+          "time": 34.79,
+          "endTime": 35.39,
+          "duration": 0.6
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 35.39,
+          "endTime": 36.32,
+          "duration": 0.93
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 36.32,
+          "endTime": 36.41,
+          "duration": 0.09
+        },
+        {
+          "text": "means",
+          "hasTrailingSpace": true,
+          "time": 36.41,
+          "endTime": 36.8,
+          "duration": 0.39
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 36.8,
+          "endTime": 37.04,
+          "duration": 0.24
+        },
+        {
+          "text": "ground",
+          "hasTrailingSpace": false,
+          "time": 37.04,
+          "endTime": 37.85,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 42.59,
+      "endTime": 49.49,
+      "duration": 6.9,
+      "text": "Hear, regret",
+      "words": [
+        {
+          "text": "Hear,",
+          "hasTrailingSpace": false,
+          "time": 42.59,
+          "endTime": 45.77,
+          "duration": 3.18
+        },
+        {
+          "text": "regret",
+          "hasTrailingSpace": false,
+          "time": 45.77,
+          "endTime": 49.49,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 49.52,
+      "endTime": 56.78,
+      "duration": 7.26,
+      "text": "Say the words",
+      "words": [
+        {
+          "text": "Say",
+          "hasTrailingSpace": true,
+          "time": 49.52,
+          "endTime": 52.88,
+          "duration": 3.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 52.88,
+          "endTime": 53.21,
+          "duration": 0.33
+        },
+        {
+          "text": "words",
+          "hasTrailingSpace": false,
+          "time": 53.21,
+          "endTime": 56.78,
+          "duration": 3.57
+        }
+      ]
+    },
+    {
+      "time": 56.81,
+      "endTime": 60.41,
+      "duration": 3.6,
+      "text": "Don't cry, don't cry, it won't end",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 56.81,
+          "endTime": 57.32,
+          "duration": 0.51
+        },
+        {
+          "text": "cry,",
+          "hasTrailingSpace": false,
+          "time": 57.32,
+          "endTime": 57.98,
+          "duration": 0.66
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 57.98,
+          "endTime": 58.43,
+          "duration": 0.45
+        },
+        {
+          "text": "cry,",
+          "hasTrailingSpace": false,
+          "time": 58.43,
+          "endTime": 59.18,
+          "duration": 0.75
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 59.18,
+          "endTime": 59.3,
+          "duration": 0.12
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 59.3,
+          "endTime": 60.29,
+          "duration": 0.99
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 60.29,
+          "endTime": 60.41,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 60.41,
+      "endTime": 62.84,
+      "duration": 2.43,
+      "text": "Pain will always be my friend",
+      "words": [
+        {
+          "text": "Pain",
+          "hasTrailingSpace": true,
+          "time": 60.41,
+          "endTime": 60.89,
+          "duration": 0.48
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 60.89,
+          "endTime": 61.52,
+          "duration": 0.63
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 61.52,
+          "endTime": 62.03,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 62.03,
+          "endTime": 62.15,
+          "duration": 0.12
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 62.15,
+          "endTime": 62.39,
+          "duration": 0.24
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": false,
+          "time": 62.39,
+          "endTime": 62.84,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 63.89,
+      "endTime": 66.62,
+      "duration": 2.73,
+      "text": "Don't cry, don't cry",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 63.89,
+          "endTime": 64.37,
+          "duration": 0.48
+        },
+        {
+          "text": "cry,",
+          "hasTrailingSpace": false,
+          "time": 64.37,
+          "endTime": 65.03,
+          "duration": 0.66
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 65.03,
+          "endTime": 65.51,
+          "duration": 0.48
+        },
+        {
+          "text": "cry",
+          "hasTrailingSpace": false,
+          "time": 65.51,
+          "endTime": 66.62,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 67.46,
+      "endTime": 69.95,
+      "duration": 2.49,
+      "text": "Pain will always be my friend",
+      "words": [
+        {
+          "text": "Pain",
+          "hasTrailingSpace": true,
+          "time": 67.46,
+          "endTime": 67.97,
+          "duration": 0.51
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 67.97,
+          "endTime": 68.63,
+          "duration": 0.66
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 68.63,
+          "endTime": 69.14,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 69.14,
+          "endTime": 69.23,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 69.23,
+          "endTime": 69.47,
+          "duration": 0.24
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": false,
+          "time": 69.47,
+          "endTime": 69.95,
+          "duration": 0.48
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nLost in regret, I\nFeel so deeply, I can't seem to, find a means of ground\nLost in regret, I\nFeel so deeply, I can't seem to, find a means of ground\nHear, regret\nSay the words\nDon't cry, don't cry, it won't end\nPain will always be my friend\nDon't cry, don't cry\nPain will always be my friend"
+}

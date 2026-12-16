@@ -1,0 +1,2224 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.48,
+      "endTime": 4.48,
+      "duration": 4,
+      "text": "On a train back to Boston and we're jumpin' the gun",
+      "words": [
+        {
+          "text": "On",
+          "time": 0.48,
+          "endTime": 0.78,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "time": 0.78,
+          "endTime": 0.97,
+          "duration": 0.19
+        },
+        {
+          "text": "train",
+          "time": 0.97,
+          "endTime": 1.69,
+          "duration": 0.72
+        },
+        {
+          "text": "back",
+          "time": 1.69,
+          "endTime": 1.94,
+          "duration": 0.25
+        },
+        {
+          "text": "to",
+          "time": 1.94,
+          "endTime": 2.17,
+          "duration": 0.23
+        },
+        {
+          "text": "Boston",
+          "time": 2.17,
+          "endTime": 2.66,
+          "duration": 0.49
+        },
+        {
+          "text": "and",
+          "time": 2.66,
+          "endTime": 2.88,
+          "duration": 0.22
+        },
+        {
+          "text": "we're",
+          "time": 2.88,
+          "endTime": 3.09,
+          "duration": 0.21
+        },
+        {
+          "text": "jumpin'",
+          "time": 3.09,
+          "endTime": 3.43,
+          "duration": 0.34
+        },
+        {
+          "text": "the",
+          "time": 3.43,
+          "endTime": 3.71,
+          "duration": 0.28
+        },
+        {
+          "text": "gun",
+          "time": 3.82,
+          "endTime": 4.48,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 4.48,
+      "endTime": 8.23,
+      "duration": 3.75,
+      "text": "And I'm tellin' you, baby, this the part where I'd run",
+      "words": [
+        {
+          "text": "And",
+          "time": 4.48,
+          "endTime": 4.64,
+          "duration": 0.16
+        },
+        {
+          "text": "I'm",
+          "time": 4.64,
+          "endTime": 4.85,
+          "duration": 0.21
+        },
+        {
+          "text": "tellin'",
+          "time": 4.85,
+          "endTime": 5.55,
+          "duration": 0.7
+        },
+        {
+          "text": "you,",
+          "time": 5.55,
+          "endTime": 6.02,
+          "duration": 0.47
+        },
+        {
+          "text": "baby,",
+          "time": 6.02,
+          "endTime": 6.51,
+          "duration": 0.49
+        },
+        {
+          "text": "this",
+          "time": 6.51,
+          "endTime": 6.73,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 6.73,
+          "endTime": 6.94,
+          "duration": 0.21
+        },
+        {
+          "text": "part",
+          "time": 6.94,
+          "endTime": 7.11,
+          "duration": 0.17
+        },
+        {
+          "text": "where",
+          "time": 7.11,
+          "endTime": 7.25,
+          "duration": 0.14
+        },
+        {
+          "text": "I'd",
+          "time": 7.25,
+          "endTime": 7.48,
+          "duration": 0.23
+        },
+        {
+          "text": "run",
+          "time": 7.64,
+          "endTime": 8.23,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 8.23,
+      "endTime": 13.39,
+      "duration": 5.16,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 8.23,
+          "endTime": 8.46,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 8.46,
+          "endTime": 8.67,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "time": 8.67,
+          "endTime": 9.13,
+          "duration": 0.46
+        },
+        {
+          "text": "it",
+          "time": 9.13,
+          "endTime": 9.36,
+          "duration": 0.23
+        },
+        {
+          "text": "when",
+          "time": 9.36,
+          "endTime": 9.6,
+          "duration": 0.24
+        },
+        {
+          "text": "you're",
+          "time": 9.6,
+          "endTime": 9.84,
+          "duration": 0.24
+        },
+        {
+          "text": "nice,",
+          "time": 9.84,
+          "endTime": 10.41,
+          "duration": 0.57
+        },
+        {
+          "text": "like",
+          "time": 10.56,
+          "endTime": 11.01,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "time": 11.01,
+          "endTime": 11.28,
+          "duration": 0.27
+        },
+        {
+          "text": "when",
+          "time": 11.28,
+          "endTime": 11.5,
+          "duration": 0.22
+        },
+        {
+          "text": "you're",
+          "time": 11.5,
+          "endTime": 11.76,
+          "duration": 0.26
+        },
+        {
+          "text": "nice",
+          "time": 11.76,
+          "endTime": 12.22,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 12.22,
+          "endTime": 12.48,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 12.48,
+          "endTime": 13.39,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 15.46,
+      "endTime": 17.3,
+      "duration": 1.84,
+      "text": "Well, there I was",
+      "words": [
+        {
+          "text": "Well,",
+          "time": 15.46,
+          "endTime": 15.8,
+          "duration": 0.34
+        },
+        {
+          "text": "there",
+          "time": 15.8,
+          "endTime": 16.1,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 16.1,
+          "endTime": 16.39,
+          "duration": 0.29
+        },
+        {
+          "text": "was",
+          "time": 16.39,
+          "endTime": 17.3,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 19.19,
+      "endTime": 22.89,
+      "duration": 3.7,
+      "text": "Swearin' I would never fall in love",
+      "words": [
+        {
+          "text": "Swearin'",
+          "time": 19.19,
+          "endTime": 19.8,
+          "duration": 0.61
+        },
+        {
+          "text": "I",
+          "time": 19.8,
+          "endTime": 20.03,
+          "duration": 0.23
+        },
+        {
+          "text": "would",
+          "time": 20.03,
+          "endTime": 20.31,
+          "duration": 0.28
+        },
+        {
+          "text": "never",
+          "time": 20.31,
+          "endTime": 21.02,
+          "duration": 0.71
+        },
+        {
+          "text": "fall",
+          "time": 21.02,
+          "endTime": 21.75,
+          "duration": 0.73
+        },
+        {
+          "text": "in",
+          "time": 21.75,
+          "endTime": 21.97,
+          "duration": 0.22
+        },
+        {
+          "text": "love",
+          "time": 21.97,
+          "endTime": 22.89,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 22.89,
+      "endTime": 24.75,
+      "duration": 1.86,
+      "text": "All my inhibitions",
+      "words": [
+        {
+          "text": "All",
+          "time": 22.89,
+          "endTime": 23.15,
+          "duration": 0.26
+        },
+        {
+          "text": "my",
+          "time": 23.15,
+          "endTime": 23.43,
+          "duration": 0.28
+        },
+        {
+          "text": "inhibitions",
+          "time": 23.43,
+          "endTime": 24.75,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 25.01,
+      "endTime": 28.64,
+      "duration": 3.63,
+      "text": "Walked out the second you said, \"What's up?\"",
+      "words": [
+        {
+          "text": "Walked",
+          "time": 25.01,
+          "endTime": 25.31,
+          "duration": 0.3
+        },
+        {
+          "text": "out",
+          "time": 25.31,
+          "endTime": 25.52,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "time": 25.52,
+          "endTime": 25.73,
+          "duration": 0.21
+        },
+        {
+          "text": "second",
+          "time": 25.73,
+          "endTime": 26.47,
+          "duration": 0.74
+        },
+        {
+          "text": "you",
+          "time": 26.47,
+          "endTime": 26.88,
+          "duration": 0.41
+        },
+        {
+          "text": "said,",
+          "time": 26.88,
+          "endTime": 27.37,
+          "duration": 0.49
+        },
+        {
+          "text": "\"What's",
+          "time": 27.37,
+          "endTime": 27.66,
+          "duration": 0.29
+        },
+        {
+          "text": "up?\"",
+          "time": 27.66,
+          "endTime": 28.64,
+          "duration": 0.98
+        }
+      ]
+    },
+    {
+      "time": 30.68,
+      "endTime": 32.39,
+      "duration": 1.71,
+      "text": "So here we go",
+      "words": [
+        {
+          "text": "So",
+          "time": 30.68,
+          "endTime": 31.02,
+          "duration": 0.34
+        },
+        {
+          "text": "here",
+          "time": 31.02,
+          "endTime": 31.27,
+          "duration": 0.25
+        },
+        {
+          "text": "we",
+          "time": 31.27,
+          "endTime": 31.49,
+          "duration": 0.22
+        },
+        {
+          "text": "go",
+          "time": 31.49,
+          "endTime": 32.39,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 34.32,
+      "endTime": 38.02,
+      "duration": 3.7,
+      "text": "I'm throwin' out the things I used to know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 34.32,
+          "endTime": 34.59,
+          "duration": 0.27
+        },
+        {
+          "text": "throwin'",
+          "time": 34.59,
+          "endTime": 35.07,
+          "duration": 0.48
+        },
+        {
+          "text": "out",
+          "time": 35.07,
+          "endTime": 35.26,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 35.26,
+          "endTime": 35.51,
+          "duration": 0.25
+        },
+        {
+          "text": "things",
+          "time": 35.51,
+          "endTime": 35.98,
+          "duration": 0.47
+        },
+        {
+          "text": "I",
+          "time": 35.98,
+          "endTime": 36.24,
+          "duration": 0.26
+        },
+        {
+          "text": "used",
+          "time": 36.24,
+          "endTime": 36.94,
+          "duration": 0.7
+        },
+        {
+          "text": "to",
+          "time": 36.94,
+          "endTime": 37.17,
+          "duration": 0.23
+        },
+        {
+          "text": "know",
+          "time": 37.17,
+          "endTime": 38.02,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 38.11,
+      "endTime": 39.71,
+      "duration": 1.6,
+      "text": "I hate to admit it",
+      "words": [
+        {
+          "text": "I",
+          "time": 38.11,
+          "endTime": 38.38,
+          "duration": 0.27
+        },
+        {
+          "text": "hate",
+          "time": 38.38,
+          "endTime": 38.6,
+          "duration": 0.22
+        },
+        {
+          "text": "to",
+          "time": 38.6,
+          "endTime": 38.86,
+          "duration": 0.26
+        },
+        {
+          "text": "admit",
+          "time": 38.86,
+          "endTime": 39.37,
+          "duration": 0.51
+        },
+        {
+          "text": "it",
+          "time": 39.37,
+          "endTime": 39.71,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 40.49,
+      "endTime": 43.85,
+      "duration": 3.36,
+      "text": "But I guess I'm not better alone",
+      "words": [
+        {
+          "text": "But",
+          "time": 40.49,
+          "endTime": 40.75,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 40.75,
+          "endTime": 40.99,
+          "duration": 0.24
+        },
+        {
+          "text": "guess",
+          "time": 40.99,
+          "endTime": 41.43,
+          "duration": 0.44
+        },
+        {
+          "text": "I'm",
+          "time": 41.43,
+          "endTime": 41.68,
+          "duration": 0.25
+        },
+        {
+          "text": "not",
+          "time": 41.68,
+          "endTime": 42.15,
+          "duration": 0.47
+        },
+        {
+          "text": "better",
+          "time": 42.15,
+          "endTime": 42.65,
+          "duration": 0.5
+        },
+        {
+          "text": "alone",
+          "time": 42.65,
+          "endTime": 43.85,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 46.23,
+      "endTime": 50.16,
+      "duration": 3.93,
+      "text": "On a train back to Boston and we're jumpin' the gun",
+      "words": [
+        {
+          "text": "On",
+          "time": 46.23,
+          "endTime": 46.47,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 46.47,
+          "endTime": 46.69,
+          "duration": 0.22
+        },
+        {
+          "text": "train",
+          "time": 46.69,
+          "endTime": 47.4,
+          "duration": 0.71
+        },
+        {
+          "text": "back",
+          "time": 47.4,
+          "endTime": 47.64,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "time": 47.64,
+          "endTime": 47.89,
+          "duration": 0.25
+        },
+        {
+          "text": "Boston",
+          "time": 47.89,
+          "endTime": 48.34,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 48.34,
+          "endTime": 48.55,
+          "duration": 0.21
+        },
+        {
+          "text": "we're",
+          "time": 48.55,
+          "endTime": 48.82,
+          "duration": 0.27
+        },
+        {
+          "text": "jumpin'",
+          "time": 48.82,
+          "endTime": 49.18,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 49.18,
+          "endTime": 49.46,
+          "duration": 0.28
+        },
+        {
+          "text": "gun",
+          "time": 49.6,
+          "endTime": 50.16,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 50.16,
+      "endTime": 53.94,
+      "duration": 3.78,
+      "text": "And I'm tellin' you, baby, this the part where I'd run",
+      "words": [
+        {
+          "text": "And",
+          "time": 50.16,
+          "endTime": 50.33,
+          "duration": 0.17
+        },
+        {
+          "text": "I'm",
+          "time": 50.33,
+          "endTime": 50.52,
+          "duration": 0.19
+        },
+        {
+          "text": "tellin'",
+          "time": 50.52,
+          "endTime": 51.27,
+          "duration": 0.75
+        },
+        {
+          "text": "you,",
+          "time": 51.27,
+          "endTime": 51.73,
+          "duration": 0.46
+        },
+        {
+          "text": "baby,",
+          "time": 51.73,
+          "endTime": 52.21,
+          "duration": 0.48
+        },
+        {
+          "text": "this",
+          "time": 52.21,
+          "endTime": 52.41,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 52.41,
+          "endTime": 52.62,
+          "duration": 0.21
+        },
+        {
+          "text": "part",
+          "time": 52.62,
+          "endTime": 52.8,
+          "duration": 0.18
+        },
+        {
+          "text": "where",
+          "time": 52.8,
+          "endTime": 52.95,
+          "duration": 0.15
+        },
+        {
+          "text": "I'd",
+          "time": 52.95,
+          "endTime": 53.2,
+          "duration": 0.25
+        },
+        {
+          "text": "run",
+          "time": 53.33,
+          "endTime": 53.94,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 53.94,
+      "endTime": 58.96,
+      "duration": 5.02,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 53.94,
+          "endTime": 54.13,
+          "duration": 0.19
+        },
+        {
+          "text": "I",
+          "time": 54.13,
+          "endTime": 54.38,
+          "duration": 0.25
+        },
+        {
+          "text": "like",
+          "time": 54.38,
+          "endTime": 54.8,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "time": 54.8,
+          "endTime": 55.06,
+          "duration": 0.26
+        },
+        {
+          "text": "when",
+          "time": 55.06,
+          "endTime": 55.29,
+          "duration": 0.23
+        },
+        {
+          "text": "you're",
+          "time": 55.29,
+          "endTime": 55.53,
+          "duration": 0.24
+        },
+        {
+          "text": "nice,",
+          "time": 55.53,
+          "endTime": 56.08,
+          "duration": 0.55
+        },
+        {
+          "text": "like",
+          "time": 56.22,
+          "endTime": 56.69,
+          "duration": 0.47
+        },
+        {
+          "text": "it",
+          "time": 56.69,
+          "endTime": 56.93,
+          "duration": 0.24
+        },
+        {
+          "text": "when",
+          "time": 56.93,
+          "endTime": 57.19,
+          "duration": 0.26
+        },
+        {
+          "text": "you're",
+          "time": 57.19,
+          "endTime": 57.43,
+          "duration": 0.24
+        },
+        {
+          "text": "nice",
+          "time": 57.43,
+          "endTime": 57.89,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 57.89,
+          "endTime": 58.13,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "time": 58.13,
+          "endTime": 58.96,
+          "duration": 0.83
+        }
+      ]
+    },
+    {
+      "time": 61.48,
+      "endTime": 65.37,
+      "duration": 3.89,
+      "text": "I don't know where it's goin', but don't wanna go back",
+      "words": [
+        {
+          "text": "I",
+          "time": 61.48,
+          "endTime": 61.69,
+          "duration": 0.21
+        },
+        {
+          "text": "don't",
+          "time": 61.69,
+          "endTime": 61.96,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "time": 61.96,
+          "endTime": 62.63,
+          "duration": 0.67
+        },
+        {
+          "text": "where",
+          "time": 62.63,
+          "endTime": 62.93,
+          "duration": 0.3
+        },
+        {
+          "text": "it's",
+          "time": 62.93,
+          "endTime": 63.12,
+          "duration": 0.19
+        },
+        {
+          "text": "goin',",
+          "time": 63.12,
+          "endTime": 63.6,
+          "duration": 0.48
+        },
+        {
+          "text": "but",
+          "time": 63.6,
+          "endTime": 63.83,
+          "duration": 0.23
+        },
+        {
+          "text": "don't",
+          "time": 63.83,
+          "endTime": 64.09,
+          "duration": 0.26
+        },
+        {
+          "text": "wanna",
+          "time": 64.09,
+          "endTime": 64.33,
+          "duration": 0.24
+        },
+        {
+          "text": "go",
+          "time": 64.33,
+          "endTime": 64.66,
+          "duration": 0.33
+        },
+        {
+          "text": "back",
+          "time": 64.77,
+          "endTime": 65.37,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 65.37,
+      "endTime": 69.12,
+      "duration": 3.75,
+      "text": "And usually I'd leave right at the thought of that",
+      "words": [
+        {
+          "text": "And",
+          "time": 65.37,
+          "endTime": 65.63,
+          "duration": 0.26
+        },
+        {
+          "text": "usually",
+          "time": 65.77,
+          "endTime": 66.71,
+          "duration": 0.94
+        },
+        {
+          "text": "I'd",
+          "time": 66.71,
+          "endTime": 66.95,
+          "duration": 0.24
+        },
+        {
+          "text": "leave",
+          "time": 66.95,
+          "endTime": 67.22,
+          "duration": 0.27
+        },
+        {
+          "text": "right",
+          "time": 67.22,
+          "endTime": 67.45,
+          "duration": 0.23
+        },
+        {
+          "text": "at",
+          "time": 67.45,
+          "endTime": 67.63,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "time": 67.63,
+          "endTime": 67.94,
+          "duration": 0.31
+        },
+        {
+          "text": "thought",
+          "time": 68.1,
+          "endTime": 68.35,
+          "duration": 0.25
+        },
+        {
+          "text": "of",
+          "time": 68.35,
+          "endTime": 68.58,
+          "duration": 0.23
+        },
+        {
+          "text": "that",
+          "time": 68.58,
+          "endTime": 69.12,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 69.12,
+      "endTime": 74.27,
+      "duration": 5.15,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 69.12,
+          "endTime": 69.38,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 69.38,
+          "endTime": 69.59,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "time": 69.59,
+          "endTime": 70.03,
+          "duration": 0.44
+        },
+        {
+          "text": "it",
+          "time": 70.03,
+          "endTime": 70.27,
+          "duration": 0.24
+        },
+        {
+          "text": "when",
+          "time": 70.27,
+          "endTime": 70.5,
+          "duration": 0.23
+        },
+        {
+          "text": "you're",
+          "time": 70.5,
+          "endTime": 70.76,
+          "duration": 0.26
+        },
+        {
+          "text": "nice,",
+          "time": 70.76,
+          "endTime": 71.31,
+          "duration": 0.55
+        },
+        {
+          "text": "like",
+          "time": 71.46,
+          "endTime": 71.92,
+          "duration": 0.46
+        },
+        {
+          "text": "it",
+          "time": 71.92,
+          "endTime": 72.18,
+          "duration": 0.26
+        },
+        {
+          "text": "when",
+          "time": 72.18,
+          "endTime": 72.4,
+          "duration": 0.22
+        },
+        {
+          "text": "you're",
+          "time": 72.4,
+          "endTime": 72.66,
+          "duration": 0.26
+        },
+        {
+          "text": "nice",
+          "time": 72.66,
+          "endTime": 73.12,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 73.12,
+          "endTime": 73.38,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 73.38,
+          "endTime": 74.27,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 76.2,
+      "endTime": 77.89,
+      "duration": 1.69,
+      "text": "Wakin' up by your side",
+      "words": [
+        {
+          "text": "Wakin'",
+          "time": 76.2,
+          "endTime": 76.49,
+          "duration": 0.29
+        },
+        {
+          "text": "up",
+          "time": 76.49,
+          "endTime": 76.71,
+          "duration": 0.22
+        },
+        {
+          "text": "by",
+          "time": 76.71,
+          "endTime": 76.95,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "time": 76.95,
+          "endTime": 77.18,
+          "duration": 0.23
+        },
+        {
+          "text": "side",
+          "time": 77.18,
+          "endTime": 77.89,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 80.03,
+      "endTime": 83.49,
+      "duration": 3.46,
+      "text": "I see it when the mornin' hits your eyes",
+      "words": [
+        {
+          "text": "I",
+          "time": 80.03,
+          "endTime": 80.24,
+          "duration": 0.21
+        },
+        {
+          "text": "see",
+          "time": 80.24,
+          "endTime": 80.53,
+          "duration": 0.29
+        },
+        {
+          "text": "it",
+          "time": 80.53,
+          "endTime": 80.74,
+          "duration": 0.21
+        },
+        {
+          "text": "when",
+          "time": 80.74,
+          "endTime": 81,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 81,
+          "endTime": 81.22,
+          "duration": 0.22
+        },
+        {
+          "text": "mornin'",
+          "time": 81.22,
+          "endTime": 81.93,
+          "duration": 0.71
+        },
+        {
+          "text": "hits",
+          "time": 81.93,
+          "endTime": 82.65,
+          "duration": 0.72
+        },
+        {
+          "text": "your",
+          "time": 82.65,
+          "endTime": 82.91,
+          "duration": 0.26
+        },
+        {
+          "text": "eyes",
+          "time": 82.91,
+          "endTime": 83.49,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 83.49,
+      "endTime": 85.53,
+      "duration": 2.04,
+      "text": "You don't want me to leave",
+      "words": [
+        {
+          "text": "You",
+          "time": 83.49,
+          "endTime": 83.63,
+          "duration": 0.14
+        },
+        {
+          "text": "don't",
+          "time": 83.63,
+          "endTime": 84.1,
+          "duration": 0.47
+        },
+        {
+          "text": "want",
+          "time": 84.1,
+          "endTime": 84.36,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 84.36,
+          "endTime": 84.59,
+          "duration": 0.23
+        },
+        {
+          "text": "to",
+          "time": 84.59,
+          "endTime": 84.84,
+          "duration": 0.25
+        },
+        {
+          "text": "leave",
+          "time": 84.84,
+          "endTime": 85.53,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 85.53,
+      "endTime": 89.41,
+      "duration": 3.88,
+      "text": "Never knew I would be this along for the ride",
+      "words": [
+        {
+          "text": "Never",
+          "time": 85.53,
+          "endTime": 85.99,
+          "duration": 0.46
+        },
+        {
+          "text": "knew",
+          "time": 85.99,
+          "endTime": 86.27,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 86.27,
+          "endTime": 86.5,
+          "duration": 0.23
+        },
+        {
+          "text": "would",
+          "time": 86.5,
+          "endTime": 86.75,
+          "duration": 0.25
+        },
+        {
+          "text": "be",
+          "time": 86.75,
+          "endTime": 87.27,
+          "duration": 0.52
+        },
+        {
+          "text": "this",
+          "time": 87.42,
+          "endTime": 87.66,
+          "duration": 0.24
+        },
+        {
+          "text": "along",
+          "time": 87.66,
+          "endTime": 88.42,
+          "duration": 0.76
+        },
+        {
+          "text": "for",
+          "time": 88.42,
+          "endTime": 88.59,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 88.59,
+          "endTime": 88.74,
+          "duration": 0.15
+        },
+        {
+          "text": "ride",
+          "time": 88.74,
+          "endTime": 89.41,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 91.92,
+      "endTime": 95.65,
+      "duration": 3.73,
+      "text": "Last month, you were just another someone",
+      "words": [
+        {
+          "text": "Last",
+          "time": 91.92,
+          "endTime": 92.45,
+          "duration": 0.53
+        },
+        {
+          "text": "month,",
+          "time": 92.45,
+          "endTime": 93.12,
+          "duration": 0.67
+        },
+        {
+          "text": "you",
+          "time": 93.12,
+          "endTime": 93.37,
+          "duration": 0.25
+        },
+        {
+          "text": "were",
+          "time": 93.37,
+          "endTime": 93.6,
+          "duration": 0.23
+        },
+        {
+          "text": "just",
+          "time": 93.6,
+          "endTime": 93.83,
+          "duration": 0.23
+        },
+        {
+          "text": "another",
+          "time": 93.83,
+          "endTime": 94.53,
+          "duration": 0.7
+        },
+        {
+          "text": "someone",
+          "time": 94.53,
+          "endTime": 95.65,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 95.77,
+      "endTime": 99.51,
+      "duration": 3.74,
+      "text": "But now we're headed back to where you come from",
+      "words": [
+        {
+          "text": "But",
+          "time": 95.77,
+          "endTime": 96.2,
+          "duration": 0.43
+        },
+        {
+          "text": "now",
+          "time": 96.2,
+          "endTime": 96.71,
+          "duration": 0.51
+        },
+        {
+          "text": "we're",
+          "time": 96.71,
+          "endTime": 96.93,
+          "duration": 0.22
+        },
+        {
+          "text": "headed",
+          "time": 96.93,
+          "endTime": 97.42,
+          "duration": 0.49
+        },
+        {
+          "text": "back",
+          "time": 97.42,
+          "endTime": 97.66,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "time": 97.66,
+          "endTime": 97.89,
+          "duration": 0.23
+        },
+        {
+          "text": "where",
+          "time": 97.89,
+          "endTime": 98.12,
+          "duration": 0.23
+        },
+        {
+          "text": "you",
+          "time": 98.12,
+          "endTime": 98.38,
+          "duration": 0.26
+        },
+        {
+          "text": "come",
+          "time": 98.38,
+          "endTime": 98.8,
+          "duration": 0.42
+        },
+        {
+          "text": "from",
+          "time": 98.8,
+          "endTime": 99.51,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 99.51,
+      "endTime": 103.47,
+      "duration": 3.96,
+      "text": "On a train back to Boston and we're jumpin' the gun",
+      "words": [
+        {
+          "text": "On",
+          "time": 99.51,
+          "endTime": 99.78,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "time": 99.78,
+          "endTime": 100.01,
+          "duration": 0.23
+        },
+        {
+          "text": "train",
+          "time": 100.01,
+          "endTime": 100.74,
+          "duration": 0.73
+        },
+        {
+          "text": "back",
+          "time": 100.74,
+          "endTime": 101,
+          "duration": 0.26
+        },
+        {
+          "text": "to",
+          "time": 101,
+          "endTime": 101.23,
+          "duration": 0.23
+        },
+        {
+          "text": "Boston",
+          "time": 101.23,
+          "endTime": 101.72,
+          "duration": 0.49
+        },
+        {
+          "text": "and",
+          "time": 101.72,
+          "endTime": 101.93,
+          "duration": 0.21
+        },
+        {
+          "text": "we're",
+          "time": 101.93,
+          "endTime": 102.17,
+          "duration": 0.24
+        },
+        {
+          "text": "jumpin'",
+          "time": 102.17,
+          "endTime": 102.52,
+          "duration": 0.35
+        },
+        {
+          "text": "the",
+          "time": 102.52,
+          "endTime": 102.77,
+          "duration": 0.25
+        },
+        {
+          "text": "gun",
+          "time": 102.88,
+          "endTime": 103.47,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 103.47,
+      "endTime": 107.23,
+      "duration": 3.76,
+      "text": "And I'm tellin' you, baby, this the part where I'd run",
+      "words": [
+        {
+          "text": "And",
+          "time": 103.47,
+          "endTime": 103.67,
+          "duration": 0.2
+        },
+        {
+          "text": "I'm",
+          "time": 103.67,
+          "endTime": 103.89,
+          "duration": 0.22
+        },
+        {
+          "text": "tellin'",
+          "time": 103.89,
+          "endTime": 104.56,
+          "duration": 0.67
+        },
+        {
+          "text": "you,",
+          "time": 104.56,
+          "endTime": 105.03,
+          "duration": 0.47
+        },
+        {
+          "text": "baby,",
+          "time": 105.03,
+          "endTime": 105.51,
+          "duration": 0.48
+        },
+        {
+          "text": "this",
+          "time": 105.51,
+          "endTime": 105.76,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 105.76,
+          "endTime": 105.96,
+          "duration": 0.2
+        },
+        {
+          "text": "part",
+          "time": 105.96,
+          "endTime": 106.16,
+          "duration": 0.2
+        },
+        {
+          "text": "where",
+          "time": 106.16,
+          "endTime": 106.31,
+          "duration": 0.15
+        },
+        {
+          "text": "I'd",
+          "time": 106.31,
+          "endTime": 106.55,
+          "duration": 0.24
+        },
+        {
+          "text": "run",
+          "time": 106.68,
+          "endTime": 107.23,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 107.23,
+      "endTime": 112.29,
+      "duration": 5.06,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 107.23,
+          "endTime": 107.47,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 107.47,
+          "endTime": 107.69,
+          "duration": 0.22
+        },
+        {
+          "text": "like",
+          "time": 107.69,
+          "endTime": 108.14,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "time": 108.14,
+          "endTime": 108.37,
+          "duration": 0.23
+        },
+        {
+          "text": "when",
+          "time": 108.37,
+          "endTime": 108.63,
+          "duration": 0.26
+        },
+        {
+          "text": "you're",
+          "time": 108.63,
+          "endTime": 108.85,
+          "duration": 0.22
+        },
+        {
+          "text": "nice,",
+          "time": 108.85,
+          "endTime": 109.39,
+          "duration": 0.54
+        },
+        {
+          "text": "like",
+          "time": 109.54,
+          "endTime": 110.02,
+          "duration": 0.48
+        },
+        {
+          "text": "it",
+          "time": 110.02,
+          "endTime": 110.27,
+          "duration": 0.25
+        },
+        {
+          "text": "when",
+          "time": 110.27,
+          "endTime": 110.54,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "time": 110.54,
+          "endTime": 110.76,
+          "duration": 0.22
+        },
+        {
+          "text": "nice",
+          "time": 110.76,
+          "endTime": 111.22,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 111.22,
+          "endTime": 111.46,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "time": 111.46,
+          "endTime": 112.29,
+          "duration": 0.83
+        }
+      ]
+    },
+    {
+      "time": 114.8,
+      "endTime": 118.68,
+      "duration": 3.88,
+      "text": "I don't know where it's goin', but don't wanna go back",
+      "words": [
+        {
+          "text": "I",
+          "time": 114.8,
+          "endTime": 115.03,
+          "duration": 0.23
+        },
+        {
+          "text": "don't",
+          "time": 115.03,
+          "endTime": 115.29,
+          "duration": 0.26
+        },
+        {
+          "text": "know",
+          "time": 115.29,
+          "endTime": 115.96,
+          "duration": 0.67
+        },
+        {
+          "text": "where",
+          "time": 115.96,
+          "endTime": 116.26,
+          "duration": 0.3
+        },
+        {
+          "text": "it's",
+          "time": 116.26,
+          "endTime": 116.47,
+          "duration": 0.21
+        },
+        {
+          "text": "goin',",
+          "time": 116.47,
+          "endTime": 116.92,
+          "duration": 0.45
+        },
+        {
+          "text": "but",
+          "time": 116.92,
+          "endTime": 117.16,
+          "duration": 0.24
+        },
+        {
+          "text": "don't",
+          "time": 117.16,
+          "endTime": 117.41,
+          "duration": 0.25
+        },
+        {
+          "text": "wanna",
+          "time": 117.41,
+          "endTime": 117.65,
+          "duration": 0.24
+        },
+        {
+          "text": "go",
+          "time": 117.65,
+          "endTime": 117.96,
+          "duration": 0.31
+        },
+        {
+          "text": "back",
+          "time": 118.12,
+          "endTime": 118.68,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 118.68,
+      "endTime": 122.45,
+      "duration": 3.77,
+      "text": "And usually I'd leave right at the thought of that",
+      "words": [
+        {
+          "text": "And",
+          "time": 118.68,
+          "endTime": 118.95,
+          "duration": 0.27
+        },
+        {
+          "text": "usually",
+          "time": 119.09,
+          "endTime": 120.04,
+          "duration": 0.95
+        },
+        {
+          "text": "I'd",
+          "time": 120.04,
+          "endTime": 120.28,
+          "duration": 0.24
+        },
+        {
+          "text": "leave",
+          "time": 120.28,
+          "endTime": 120.54,
+          "duration": 0.26
+        },
+        {
+          "text": "right",
+          "time": 120.54,
+          "endTime": 120.76,
+          "duration": 0.22
+        },
+        {
+          "text": "at",
+          "time": 120.76,
+          "endTime": 121.01,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 121.01,
+          "endTime": 121.29,
+          "duration": 0.28
+        },
+        {
+          "text": "thought",
+          "time": 121.46,
+          "endTime": 121.69,
+          "duration": 0.23
+        },
+        {
+          "text": "of",
+          "time": 121.69,
+          "endTime": 121.93,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "time": 121.93,
+          "endTime": 122.45,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 122.45,
+      "endTime": 127.61,
+      "duration": 5.16,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 122.45,
+          "endTime": 122.71,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 122.71,
+          "endTime": 122.96,
+          "duration": 0.25
+        },
+        {
+          "text": "like",
+          "time": 122.96,
+          "endTime": 123.37,
+          "duration": 0.41
+        },
+        {
+          "text": "it",
+          "time": 123.37,
+          "endTime": 123.62,
+          "duration": 0.25
+        },
+        {
+          "text": "when",
+          "time": 123.62,
+          "endTime": 123.87,
+          "duration": 0.25
+        },
+        {
+          "text": "you're",
+          "time": 123.87,
+          "endTime": 124.13,
+          "duration": 0.26
+        },
+        {
+          "text": "nice,",
+          "time": 124.13,
+          "endTime": 124.64,
+          "duration": 0.51
+        },
+        {
+          "text": "like",
+          "time": 124.8,
+          "endTime": 125.28,
+          "duration": 0.48
+        },
+        {
+          "text": "it",
+          "time": 125.28,
+          "endTime": 125.53,
+          "duration": 0.25
+        },
+        {
+          "text": "when",
+          "time": 125.53,
+          "endTime": 125.78,
+          "duration": 0.25
+        },
+        {
+          "text": "you're",
+          "time": 125.78,
+          "endTime": 126,
+          "duration": 0.22
+        },
+        {
+          "text": "nice",
+          "time": 126,
+          "endTime": 126.45,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "time": 126.45,
+          "endTime": 126.7,
+          "duration": 0.25
+        },
+        {
+          "text": "me",
+          "time": 126.7,
+          "endTime": 127.61,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 129.52,
+      "endTime": 135.26,
+      "duration": 5.74,
+      "text": "I like it when you're nice to me",
+      "words": [
+        {
+          "text": "I",
+          "time": 129.52,
+          "endTime": 129.81,
+          "duration": 0.29
+        },
+        {
+          "text": "like",
+          "time": 129.81,
+          "endTime": 130.03,
+          "duration": 0.22
+        },
+        {
+          "text": "it",
+          "time": 130.03,
+          "endTime": 130.24,
+          "duration": 0.21
+        },
+        {
+          "text": "when",
+          "time": 130.24,
+          "endTime": 130.48,
+          "duration": 0.24
+        },
+        {
+          "text": "you're",
+          "time": 130.48,
+          "endTime": 130.76,
+          "duration": 0.28
+        },
+        {
+          "text": "nice",
+          "time": 130.76,
+          "endTime": 134.11,
+          "duration": 3.35
+        },
+        {
+          "text": "to",
+          "time": 134.11,
+          "endTime": 134.34,
+          "duration": 0.23
+        },
+        {
+          "text": "me",
+          "time": 134.34,
+          "endTime": 135.26,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 137.14,
+      "endTime": 142.83,
+      "duration": 5.69,
+      "text": "I like it when you're nice to me",
+      "words": [
+        {
+          "text": "I",
+          "time": 137.14,
+          "endTime": 137.4,
+          "duration": 0.26
+        },
+        {
+          "text": "like",
+          "time": 137.4,
+          "endTime": 137.67,
+          "duration": 0.27
+        },
+        {
+          "text": "it",
+          "time": 137.67,
+          "endTime": 137.88,
+          "duration": 0.21
+        },
+        {
+          "text": "when",
+          "time": 137.88,
+          "endTime": 138.15,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "time": 138.15,
+          "endTime": 138.41,
+          "duration": 0.26
+        },
+        {
+          "text": "nice",
+          "time": 138.41,
+          "endTime": 141.72,
+          "duration": 3.31
+        },
+        {
+          "text": "to",
+          "time": 141.72,
+          "endTime": 141.95,
+          "duration": 0.23
+        },
+        {
+          "text": "me",
+          "time": 141.95,
+          "endTime": 142.83,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 145.26,
+      "endTime": 149.22,
+      "duration": 3.96,
+      "text": "On a train back to Boston and we're jumpin' the gun",
+      "words": [
+        {
+          "text": "On",
+          "time": 145.26,
+          "endTime": 145.52,
+          "duration": 0.26
+        },
+        {
+          "text": "a",
+          "time": 145.52,
+          "endTime": 145.74,
+          "duration": 0.22
+        },
+        {
+          "text": "train",
+          "time": 145.74,
+          "endTime": 146.43,
+          "duration": 0.69
+        },
+        {
+          "text": "back",
+          "time": 146.43,
+          "endTime": 146.7,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "time": 146.7,
+          "endTime": 146.93,
+          "duration": 0.23
+        },
+        {
+          "text": "Boston",
+          "time": 146.93,
+          "endTime": 147.47,
+          "duration": 0.54
+        },
+        {
+          "text": "and",
+          "time": 147.47,
+          "endTime": 147.67,
+          "duration": 0.2
+        },
+        {
+          "text": "we're",
+          "time": 147.67,
+          "endTime": 147.88,
+          "duration": 0.21
+        },
+        {
+          "text": "jumpin'",
+          "time": 147.88,
+          "endTime": 148.23,
+          "duration": 0.35
+        },
+        {
+          "text": "the",
+          "time": 148.23,
+          "endTime": 148.48,
+          "duration": 0.25
+        },
+        {
+          "text": "gun",
+          "time": 148.59,
+          "endTime": 149.22,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 149.22,
+      "endTime": 152.98,
+      "duration": 3.76,
+      "text": "And I'm tellin' you, baby, this the part where I'd run",
+      "words": [
+        {
+          "text": "And",
+          "time": 149.22,
+          "endTime": 149.42,
+          "duration": 0.2
+        },
+        {
+          "text": "I'm",
+          "time": 149.42,
+          "endTime": 149.63,
+          "duration": 0.21
+        },
+        {
+          "text": "tellin'",
+          "time": 149.63,
+          "endTime": 150.3,
+          "duration": 0.67
+        },
+        {
+          "text": "you,",
+          "time": 150.3,
+          "endTime": 150.77,
+          "duration": 0.47
+        },
+        {
+          "text": "baby,",
+          "time": 150.77,
+          "endTime": 151.28,
+          "duration": 0.51
+        },
+        {
+          "text": "this",
+          "time": 151.28,
+          "endTime": 151.5,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 151.5,
+          "endTime": 151.68,
+          "duration": 0.18
+        },
+        {
+          "text": "part",
+          "time": 151.68,
+          "endTime": 151.87,
+          "duration": 0.19
+        },
+        {
+          "text": "where",
+          "time": 151.87,
+          "endTime": 152.04,
+          "duration": 0.17
+        },
+        {
+          "text": "I'd",
+          "time": 152.04,
+          "endTime": 152.3,
+          "duration": 0.26
+        },
+        {
+          "text": "run",
+          "time": 152.43,
+          "endTime": 152.98,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 152.98,
+      "endTime": 158.02,
+      "duration": 5.04,
+      "text": "But I like it when you're nice, like it when you're nice to me",
+      "words": [
+        {
+          "text": "But",
+          "time": 152.98,
+          "endTime": 153.21,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 153.21,
+          "endTime": 153.42,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "time": 153.42,
+          "endTime": 153.84,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "time": 153.84,
+          "endTime": 154.11,
+          "duration": 0.27
+        },
+        {
+          "text": "when",
+          "time": 154.11,
+          "endTime": 154.37,
+          "duration": 0.26
+        },
+        {
+          "text": "you're",
+          "time": 154.37,
+          "endTime": 154.61,
+          "duration": 0.24
+        },
+        {
+          "text": "nice,",
+          "time": 154.61,
+          "endTime": 155.17,
+          "duration": 0.56
+        },
+        {
+          "text": "like",
+          "time": 155.33,
+          "endTime": 155.77,
+          "duration": 0.44
+        },
+        {
+          "text": "it",
+          "time": 155.77,
+          "endTime": 156.01,
+          "duration": 0.24
+        },
+        {
+          "text": "when",
+          "time": 156.01,
+          "endTime": 156.26,
+          "duration": 0.25
+        },
+        {
+          "text": "you're",
+          "time": 156.26,
+          "endTime": 156.5,
+          "duration": 0.24
+        },
+        {
+          "text": "nice",
+          "time": 156.5,
+          "endTime": 156.97,
+          "duration": 0.47
+        },
+        {
+          "text": "to",
+          "time": 156.97,
+          "endTime": 157.21,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "time": 157.21,
+          "endTime": 158.02,
+          "duration": 0.81
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "On a train back to Boston and we're jumpin' the gun\nAnd I'm tellin' you, baby, this the part where I'd run\nBut I like it when you're nice, like it when you're nice to me\nWell, there I was\nSwearin' I would never fall in love\nAll my inhibitions\nWalked out the second you said, \"What's up?\"\nSo here we go\nI'm throwin' out the things I used to know\nI hate to admit it\nBut I guess I'm not better alone\nOn a train back to Boston and we're jumpin' the gun\nAnd I'm tellin' you, baby, this the part where I'd run\nBut I like it when you're nice, like it when you're nice to me\nI don't know where it's goin', but don't wanna go back\nAnd usually I'd leave right at the thought of that\nBut I like it when you're nice, like it when you're nice to me\nWakin' up by your side\nI see it when the mornin' hits your eyes\nYou don't want me to leave\nNever knew I would be this along for the ride\nLast month, you were just another someone\nBut now we're headed back to where you come from\nOn a train back to Boston and we're jumpin' the gun\nAnd I'm tellin' you, baby, this the part where I'd run\nBut I like it when you're nice, like it when you're nice to me\nI don't know where it's goin', but don't wanna go back\nAnd usually I'd leave right at the thought of that\nBut I like it when you're nice, like it when you're nice to me\nI like it when you're nice to me\nI like it when you're nice to me\nOn a train back to Boston and we're jumpin' the gun\nAnd I'm tellin' you, baby, this the part where I'd run\nBut I like it when you're nice, like it when you're nice to me"
+}

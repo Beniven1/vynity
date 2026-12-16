@@ -1,0 +1,2281 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.8,
+      "duration": 14.8,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.1,
+      "endTime": 16.84,
+      "duration": 1.74,
+      "text": "The bass and the tweeters",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 15.1,
+          "endTime": 15.37,
+          "duration": 0.27
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 15.37,
+          "endTime": 16,
+          "duration": 0.63
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 16,
+          "endTime": 16.15,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 16.15,
+          "endTime": 16.3,
+          "duration": 0.15
+        },
+        {
+          "text": "tweeters",
+          "hasTrailingSpace": false,
+          "time": 16.3,
+          "endTime": 16.84,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 16.84,
+      "endTime": 19.18,
+      "duration": 2.34,
+      "text": "Make the speakers go to war!",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 16.84,
+          "endTime": 17.08,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 17.08,
+          "endTime": 17.2,
+          "duration": 0.12
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 17.2,
+          "endTime": 17.77,
+          "duration": 0.57
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 17.77,
+          "endTime": 18.04,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 18.04,
+          "endTime": 18.13,
+          "duration": 0.09
+        },
+        {
+          "text": "war!",
+          "hasTrailingSpace": false,
+          "time": 18.13,
+          "endTime": 19.18,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 19.18,
+      "endTime": 20.59,
+      "duration": 1.41,
+      "text": "Aa the Mighty trumpet",
+      "words": [
+        {
+          "text": "Aa",
+          "hasTrailingSpace": true,
+          "time": 19.18,
+          "endTime": 19.51,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 19.51,
+          "endTime": 19.66,
+          "duration": 0.15
+        },
+        {
+          "text": "Mighty",
+          "hasTrailingSpace": true,
+          "time": 19.66,
+          "endTime": 20.05,
+          "duration": 0.39
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 20.05,
+          "endTime": 20.59,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 20.59,
+      "endTime": 22.66,
+      "duration": 2.07,
+      "text": "Brings the freaks out to the floor!",
+      "words": [
+        {
+          "text": "Brings",
+          "hasTrailingSpace": true,
+          "time": 20.59,
+          "endTime": 20.86,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 20.86,
+          "endTime": 21.01,
+          "duration": 0.15
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 21.01,
+          "endTime": 21.37,
+          "duration": 0.36
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 21.37,
+          "endTime": 21.52,
+          "duration": 0.15
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 21.52,
+          "endTime": 21.82,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 21.82,
+          "endTime": 21.91,
+          "duration": 0.09
+        },
+        {
+          "text": "floor!",
+          "hasTrailingSpace": false,
+          "time": 21.91,
+          "endTime": 22.66,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 22.66,
+      "endTime": 24.34,
+      "duration": 1.68,
+      "text": "The bass and the tweeters",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 22.66,
+          "endTime": 22.87,
+          "duration": 0.21
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 22.87,
+          "endTime": 23.5,
+          "duration": 0.63
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 23.5,
+          "endTime": 23.68,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 23.68,
+          "endTime": 23.8,
+          "duration": 0.12
+        },
+        {
+          "text": "tweeters",
+          "hasTrailingSpace": false,
+          "time": 23.8,
+          "endTime": 24.34,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 24.34,
+      "endTime": 26.68,
+      "duration": 2.34,
+      "text": "Make the speakers go to war!",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 24.34,
+          "endTime": 24.58,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 24.58,
+          "endTime": 24.7,
+          "duration": 0.12
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 24.7,
+          "endTime": 25.27,
+          "duration": 0.57
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 25.27,
+          "endTime": 25.54,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 25.54,
+          "endTime": 25.63,
+          "duration": 0.09
+        },
+        {
+          "text": "war!",
+          "hasTrailingSpace": false,
+          "time": 25.63,
+          "endTime": 26.68,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 26.68,
+      "endTime": 28.09,
+      "duration": 1.41,
+      "text": "Aa the Maxi trumpet",
+      "words": [
+        {
+          "text": "Aa",
+          "hasTrailingSpace": true,
+          "time": 26.68,
+          "endTime": 27.01,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 27.01,
+          "endTime": 27.16,
+          "duration": 0.15
+        },
+        {
+          "text": "Maxi",
+          "hasTrailingSpace": true,
+          "time": 27.16,
+          "endTime": 27.55,
+          "duration": 0.39
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 27.55,
+          "endTime": 28.09,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 28.09,
+      "endTime": 30.43,
+      "duration": 2.34,
+      "text": "Brings the freaks out to the floor!",
+      "words": [
+        {
+          "text": "Brings",
+          "hasTrailingSpace": true,
+          "time": 28.09,
+          "endTime": 28.36,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 28.36,
+          "endTime": 28.48,
+          "duration": 0.12
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 28.48,
+          "endTime": 28.84,
+          "duration": 0.36
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 28.84,
+          "endTime": 29.02,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 29.02,
+          "endTime": 29.29,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 29.29,
+          "endTime": 29.41,
+          "duration": 0.12
+        },
+        {
+          "text": "floor!",
+          "hasTrailingSpace": false,
+          "time": 29.41,
+          "endTime": 30.43,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 30.43,
+      "endTime": 34.21,
+      "duration": 3.78,
+      "text": "Tell me, tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 30.43,
+          "endTime": 30.7,
+          "duration": 0.27
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 30.7,
+          "endTime": 31.36,
+          "duration": 0.66
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 31.36,
+          "endTime": 31.66,
+          "duration": 0.3
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 31.66,
+          "endTime": 32.8,
+          "duration": 1.14
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 32.8,
+          "endTime": 33.13,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 33.13,
+          "endTime": 33.19,
+          "duration": 0.06
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 33.19,
+          "endTime": 33.79,
+          "duration": 0.6
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 33.79,
+          "endTime": 34.21,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 34.21,
+      "endTime": 37.96,
+      "duration": 3.75,
+      "text": "Tell me, tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 34.21,
+          "endTime": 34.45,
+          "duration": 0.24
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 34.45,
+          "endTime": 36.55,
+          "duration": 2.1
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 36.55,
+          "endTime": 36.64,
+          "duration": 0.09
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 36.64,
+          "endTime": 36.79,
+          "duration": 0.15
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 36.79,
+          "endTime": 36.91,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 36.91,
+          "endTime": 36.97,
+          "duration": 0.06
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 36.97,
+          "endTime": 37.54,
+          "duration": 0.57
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 37.54,
+          "endTime": 37.96,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 37.96,
+      "endTime": 40.69,
+      "duration": 2.73,
+      "text": "Freaks at? Freaks at? Freaks at? Freaks at?",
+      "words": [
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 37.96,
+          "endTime": 38.5,
+          "duration": 0.54
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 38.5,
+          "endTime": 38.86,
+          "duration": 0.36
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 38.86,
+          "endTime": 39.1,
+          "duration": 0.24
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 39.1,
+          "endTime": 39.16,
+          "duration": 0.06
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 39.16,
+          "endTime": 39.43,
+          "duration": 0.27
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 39.43,
+          "endTime": 39.82,
+          "duration": 0.39
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 39.82,
+          "endTime": 40.36,
+          "duration": 0.54
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 40.36,
+          "endTime": 40.69,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 40.69,
+      "endTime": 43.51,
+      "duration": 2.82,
+      "text": "Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre",
+      "words": [
+        {
+          "text": "Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre",
+          "hasTrailingSpace": false,
+          "time": 40.69,
+          "endTime": 43.51,
+          "duration": 2.82
+        }
+      ]
+    },
+    {
+      "time": 43.51,
+      "endTime": 59.68,
+      "duration": 16.17,
+      "text": "Tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 43.51,
+          "endTime": 43.84,
+          "duration": 0.33
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 43.84,
+          "endTime": 44.02,
+          "duration": 0.18
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 44.02,
+          "endTime": 44.29,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 44.29,
+          "endTime": 44.47,
+          "duration": 0.18
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 44.47,
+          "endTime": 45.07,
+          "duration": 0.6
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 45.07,
+          "endTime": 59.68,
+          "duration": 14.61
+        }
+      ]
+    },
+    {
+      "time": 59.68,
+      "endTime": 62.41,
+      "duration": 2.73,
+      "text": "We get the bass thumpin', people jumpin'",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 59.68,
+          "endTime": 59.95,
+          "duration": 0.27
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 59.95,
+          "endTime": 60.22,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 60.22,
+          "endTime": 60.4,
+          "duration": 0.18
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 60.4,
+          "endTime": 60.91,
+          "duration": 0.51
+        },
+        {
+          "text": "thumpin',",
+          "hasTrailingSpace": false,
+          "time": 60.91,
+          "endTime": 61.36,
+          "duration": 0.45
+        },
+        {
+          "text": "people",
+          "hasTrailingSpace": true,
+          "time": 61.36,
+          "endTime": 61.81,
+          "duration": 0.45
+        },
+        {
+          "text": "jumpin'",
+          "hasTrailingSpace": false,
+          "time": 61.81,
+          "endTime": 62.41,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 62.41,
+      "endTime": 63.52,
+      "duration": 1.11,
+      "text": "All over the world",
+      "words": [
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 62.41,
+          "endTime": 62.71,
+          "duration": 0.3
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 62.71,
+          "endTime": 63.07,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 63.07,
+          "endTime": 63.19,
+          "duration": 0.12
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 63.19,
+          "endTime": 63.52,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 63.52,
+      "endTime": 66.07,
+      "duration": 2.55,
+      "text": "We got the speakers pumpin'Timmy Trumpet",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 63.52,
+          "endTime": 63.7,
+          "duration": 0.18
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 63.7,
+          "endTime": 63.97,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 63.97,
+          "endTime": 64.12,
+          "duration": 0.15
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 64.12,
+          "endTime": 64.63,
+          "duration": 0.51
+        },
+        {
+          "text": "pumpin'Timmy",
+          "hasTrailingSpace": true,
+          "time": 64.63,
+          "endTime": 65.53,
+          "duration": 0.9
+        },
+        {
+          "text": "Trumpet",
+          "hasTrailingSpace": false,
+          "time": 65.53,
+          "endTime": 66.07,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 66.07,
+      "endTime": 67.48,
+      "duration": 1.41,
+      "text": "For the woman with curves",
+      "words": [
+        {
+          "text": "For",
+          "hasTrailingSpace": true,
+          "time": 66.07,
+          "endTime": 66.31,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 66.31,
+          "endTime": 66.4,
+          "duration": 0.09
+        },
+        {
+          "text": "woman",
+          "hasTrailingSpace": true,
+          "time": 66.4,
+          "endTime": 66.76,
+          "duration": 0.36
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 66.76,
+          "endTime": 66.97,
+          "duration": 0.21
+        },
+        {
+          "text": "curves",
+          "hasTrailingSpace": false,
+          "time": 66.97,
+          "endTime": 67.48,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 67.48,
+      "endTime": 69.7,
+      "duration": 2.22,
+      "text": "Got that freak flow, freak show",
+      "words": [
+        {
+          "text": "Got",
+          "hasTrailingSpace": true,
+          "time": 67.48,
+          "endTime": 67.72,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 67.72,
+          "endTime": 67.93,
+          "duration": 0.21
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": true,
+          "time": 67.93,
+          "endTime": 68.26,
+          "duration": 0.33
+        },
+        {
+          "text": "flow,",
+          "hasTrailingSpace": false,
+          "time": 68.26,
+          "endTime": 68.86,
+          "duration": 0.6
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": true,
+          "time": 68.86,
+          "endTime": 69.25,
+          "duration": 0.39
+        },
+        {
+          "text": "show",
+          "hasTrailingSpace": false,
+          "time": 69.25,
+          "endTime": 69.7,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 69.79,
+      "endTime": 71.26,
+      "duration": 1.47,
+      "text": "Welcome to the circus",
+      "words": [
+        {
+          "text": "Welcome",
+          "hasTrailingSpace": true,
+          "time": 69.79,
+          "endTime": 70.27,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 70.27,
+          "endTime": 70.54,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 70.54,
+          "endTime": 70.63,
+          "duration": 0.09
+        },
+        {
+          "text": "circus",
+          "hasTrailingSpace": false,
+          "time": 70.63,
+          "endTime": 71.26,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 71.26,
+      "endTime": 73.51,
+      "duration": 2.25,
+      "text": "Let the Leaders lead, Preachers preach",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 71.26,
+          "endTime": 71.47,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 71.47,
+          "endTime": 71.62,
+          "duration": 0.15
+        },
+        {
+          "text": "Leaders",
+          "hasTrailingSpace": true,
+          "time": 71.62,
+          "endTime": 72.19,
+          "duration": 0.57
+        },
+        {
+          "text": "lead,",
+          "hasTrailingSpace": false,
+          "time": 72.19,
+          "endTime": 72.55,
+          "duration": 0.36
+        },
+        {
+          "text": "Preachers",
+          "hasTrailingSpace": true,
+          "time": 72.55,
+          "endTime": 73.12,
+          "duration": 0.57
+        },
+        {
+          "text": "preach",
+          "hasTrailingSpace": false,
+          "time": 73.12,
+          "endTime": 73.51,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 73.57,
+      "endTime": 74.95,
+      "duration": 1.38,
+      "text": "Welcome to the service",
+      "words": [
+        {
+          "text": "Welcome",
+          "hasTrailingSpace": true,
+          "time": 73.57,
+          "endTime": 74.02,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 74.02,
+          "endTime": 74.29,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 74.29,
+          "endTime": 74.38,
+          "duration": 0.09
+        },
+        {
+          "text": "service",
+          "hasTrailingSpace": false,
+          "time": 74.38,
+          "endTime": 74.95,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 74.95,
+      "endTime": 76.81,
+      "duration": 1.86,
+      "text": "Close the curtains on them if their",
+      "words": [
+        {
+          "text": "Close",
+          "hasTrailingSpace": true,
+          "time": 74.95,
+          "endTime": 75.28,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 75.28,
+          "endTime": 75.4,
+          "duration": 0.12
+        },
+        {
+          "text": "curtains",
+          "hasTrailingSpace": true,
+          "time": 75.4,
+          "endTime": 76,
+          "duration": 0.6
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 76,
+          "endTime": 76.24,
+          "duration": 0.24
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 76.24,
+          "endTime": 76.42,
+          "duration": 0.18
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 76.42,
+          "endTime": 76.63,
+          "duration": 0.21
+        },
+        {
+          "text": "their",
+          "hasTrailingSpace": false,
+          "time": 76.63,
+          "endTime": 76.81,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 76.81,
+      "endTime": 78.7,
+      "duration": 1.89,
+      "text": "Actin'like they never heard us",
+      "words": [
+        {
+          "text": "Actin'like",
+          "hasTrailingSpace": true,
+          "time": 76.81,
+          "endTime": 77.53,
+          "duration": 0.72
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 77.53,
+          "endTime": 77.74,
+          "duration": 0.21
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 77.74,
+          "endTime": 78.31,
+          "duration": 0.57
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 78.31,
+          "endTime": 78.58,
+          "duration": 0.27
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": false,
+          "time": 78.58,
+          "endTime": 78.7,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 78.7,
+      "endTime": 80.59,
+      "duration": 1.89,
+      "text": "See we do this for a purpose",
+      "words": [
+        {
+          "text": "See",
+          "hasTrailingSpace": true,
+          "time": 78.7,
+          "endTime": 78.94,
+          "duration": 0.24
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 78.94,
+          "endTime": 79.15,
+          "duration": 0.21
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 79.15,
+          "endTime": 79.45,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 79.45,
+          "endTime": 79.66,
+          "duration": 0.21
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 79.66,
+          "endTime": 80.02,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 80.02,
+          "endTime": 80.05,
+          "duration": 0.03
+        },
+        {
+          "text": "purpose",
+          "hasTrailingSpace": false,
+          "time": 80.05,
+          "endTime": 80.59,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 80.59,
+      "endTime": 82.54,
+      "duration": 1.95,
+      "text": "Just to keep their fire burnin'",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 80.59,
+          "endTime": 80.89,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 80.89,
+          "endTime": 81.01,
+          "duration": 0.12
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 81.01,
+          "endTime": 81.31,
+          "duration": 0.3
+        },
+        {
+          "text": "their",
+          "hasTrailingSpace": true,
+          "time": 81.31,
+          "endTime": 81.49,
+          "duration": 0.18
+        },
+        {
+          "text": "fire",
+          "hasTrailingSpace": true,
+          "time": 81.49,
+          "endTime": 81.97,
+          "duration": 0.48
+        },
+        {
+          "text": "burnin'",
+          "hasTrailingSpace": false,
+          "time": 81.97,
+          "endTime": 82.54,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 82.54,
+      "endTime": 84.82,
+      "duration": 2.28,
+      "text": "And we don't need to water let that",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 82.54,
+          "endTime": 82.93,
+          "duration": 0.39
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 82.93,
+          "endTime": 83.11,
+          "duration": 0.18
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 83.11,
+          "endTime": 83.44,
+          "duration": 0.33
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 83.44,
+          "endTime": 83.68,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 83.68,
+          "endTime": 83.83,
+          "duration": 0.15
+        },
+        {
+          "text": "water",
+          "hasTrailingSpace": true,
+          "time": 83.83,
+          "endTime": 84.31,
+          "duration": 0.48
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 84.31,
+          "endTime": 84.55,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": false,
+          "time": 84.55,
+          "endTime": 84.82,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 84.82,
+      "endTime": 86.35,
+      "duration": 1.53,
+      "text": "* * * * * * * * * * * * burn",
+      "words": [
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 84.82,
+          "endTime": 84.89,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 84.89,
+          "endTime": 84.96,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 84.96,
+          "endTime": 85.03,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.03,
+          "endTime": 85.1,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.1,
+          "endTime": 85.17,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.17,
+          "endTime": 85.24,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.24,
+          "endTime": 85.31,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.31,
+          "endTime": 85.38,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.38,
+          "endTime": 85.45,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.45,
+          "endTime": 85.52,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 85.52,
+          "endTime": 85.59,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 85.59,
+          "endTime": 85.72,
+          "duration": 0.13
+        },
+        {
+          "text": "burn",
+          "hasTrailingSpace": false,
+          "time": 85.72,
+          "endTime": 86.35,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 86.62,
+      "endTime": 88.09,
+      "duration": 1.47,
+      "text": "Timmy play your trumpet",
+      "words": [
+        {
+          "text": "Timmy",
+          "hasTrailingSpace": true,
+          "time": 86.62,
+          "endTime": 87.1,
+          "duration": 0.48
+        },
+        {
+          "text": "play",
+          "hasTrailingSpace": true,
+          "time": 87.1,
+          "endTime": 87.4,
+          "duration": 0.3
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 87.4,
+          "endTime": 87.58,
+          "duration": 0.18
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 87.58,
+          "endTime": 88.09,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 88.09,
+      "endTime": 89.95,
+      "duration": 1.86,
+      "text": "Let the people go berserk",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 88.09,
+          "endTime": 88.33,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 88.33,
+          "endTime": 88.54,
+          "duration": 0.21
+        },
+        {
+          "text": "people",
+          "hasTrailingSpace": true,
+          "time": 88.54,
+          "endTime": 88.99,
+          "duration": 0.45
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 88.99,
+          "endTime": 89.23,
+          "duration": 0.24
+        },
+        {
+          "text": "berserk",
+          "hasTrailingSpace": false,
+          "time": 89.23,
+          "endTime": 89.95,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 107.05,
+      "endTime": 108.73,
+      "duration": 1.68,
+      "text": "The bass and the tweeters",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 107.05,
+          "endTime": 107.26,
+          "duration": 0.21
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 107.26,
+          "endTime": 107.86,
+          "duration": 0.6
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 107.86,
+          "endTime": 108.04,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 108.04,
+          "endTime": 108.16,
+          "duration": 0.12
+        },
+        {
+          "text": "tweeters",
+          "hasTrailingSpace": false,
+          "time": 108.16,
+          "endTime": 108.73,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 108.73,
+      "endTime": 111.07,
+      "duration": 2.34,
+      "text": "Make the speakers go to war!",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 108.73,
+          "endTime": 108.97,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 108.97,
+          "endTime": 109.09,
+          "duration": 0.12
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 109.09,
+          "endTime": 109.63,
+          "duration": 0.54
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 109.63,
+          "endTime": 109.93,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 109.93,
+          "endTime": 110.02,
+          "duration": 0.09
+        },
+        {
+          "text": "war!",
+          "hasTrailingSpace": false,
+          "time": 110.02,
+          "endTime": 111.07,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 111.07,
+      "endTime": 112.45,
+      "duration": 1.38,
+      "text": "Aa the Maxi trumpet",
+      "words": [
+        {
+          "text": "Aa",
+          "hasTrailingSpace": true,
+          "time": 111.07,
+          "endTime": 111.43,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 111.43,
+          "endTime": 111.55,
+          "duration": 0.12
+        },
+        {
+          "text": "Maxi",
+          "hasTrailingSpace": true,
+          "time": 111.55,
+          "endTime": 111.94,
+          "duration": 0.39
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 111.94,
+          "endTime": 112.45,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 112.45,
+      "endTime": 114.58,
+      "duration": 2.13,
+      "text": "Brings the freaks out to the floor!",
+      "words": [
+        {
+          "text": "Brings",
+          "hasTrailingSpace": true,
+          "time": 112.45,
+          "endTime": 112.75,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 112.75,
+          "endTime": 112.87,
+          "duration": 0.12
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 112.87,
+          "endTime": 113.23,
+          "duration": 0.36
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 113.23,
+          "endTime": 113.41,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 113.41,
+          "endTime": 113.68,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 113.68,
+          "endTime": 113.8,
+          "duration": 0.12
+        },
+        {
+          "text": "floor!",
+          "hasTrailingSpace": false,
+          "time": 113.8,
+          "endTime": 114.58,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 114.58,
+      "endTime": 116.23,
+      "duration": 1.65,
+      "text": "The bass and the tweeters",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 114.58,
+          "endTime": 114.76,
+          "duration": 0.18
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 114.76,
+          "endTime": 115.36,
+          "duration": 0.6
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 115.36,
+          "endTime": 115.54,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 115.54,
+          "endTime": 115.66,
+          "duration": 0.12
+        },
+        {
+          "text": "tweeters",
+          "hasTrailingSpace": false,
+          "time": 115.66,
+          "endTime": 116.23,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 116.23,
+      "endTime": 118.57,
+      "duration": 2.34,
+      "text": "Make the speakers go to war!",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 116.23,
+          "endTime": 116.44,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 116.44,
+          "endTime": 116.59,
+          "duration": 0.15
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 116.59,
+          "endTime": 117.13,
+          "duration": 0.54
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 117.13,
+          "endTime": 117.43,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 117.43,
+          "endTime": 117.55,
+          "duration": 0.12
+        },
+        {
+          "text": "war!",
+          "hasTrailingSpace": false,
+          "time": 117.55,
+          "endTime": 118.57,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 118.57,
+      "endTime": 119.95,
+      "duration": 1.38,
+      "text": "Aa the Maxi trumpet",
+      "words": [
+        {
+          "text": "Aa",
+          "hasTrailingSpace": true,
+          "time": 118.57,
+          "endTime": 118.96,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 118.96,
+          "endTime": 119.05,
+          "duration": 0.09
+        },
+        {
+          "text": "Maxi",
+          "hasTrailingSpace": true,
+          "time": 119.05,
+          "endTime": 119.44,
+          "duration": 0.39
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 119.44,
+          "endTime": 119.95,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 119.95,
+      "endTime": 132.04,
+      "duration": 12.09,
+      "text": "Brings the freaks out to the floor!",
+      "words": [
+        {
+          "text": "Brings",
+          "hasTrailingSpace": true,
+          "time": 119.95,
+          "endTime": 120.25,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 120.25,
+          "endTime": 120.37,
+          "duration": 0.12
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 120.37,
+          "endTime": 120.73,
+          "duration": 0.36
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 120.73,
+          "endTime": 120.88,
+          "duration": 0.15
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 120.88,
+          "endTime": 121.15,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 121.15,
+          "endTime": 121.3,
+          "duration": 0.15
+        },
+        {
+          "text": "floor!",
+          "hasTrailingSpace": false,
+          "time": 121.3,
+          "endTime": 132.04,
+          "duration": 10.74
+        }
+      ]
+    },
+    {
+      "time": 132.04,
+      "endTime": 137.56,
+      "duration": 5.52,
+      "text": "Tell me, tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 132.04,
+          "endTime": 132.31,
+          "duration": 0.27
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 132.31,
+          "endTime": 135.4,
+          "duration": 3.09
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 135.4,
+          "endTime": 135.7,
+          "duration": 0.3
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 135.7,
+          "endTime": 135.88,
+          "duration": 0.18
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 135.88,
+          "endTime": 136.18,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 136.18,
+          "endTime": 136.33,
+          "duration": 0.15
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 136.33,
+          "endTime": 136.93,
+          "duration": 0.6
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 136.93,
+          "endTime": 137.56,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 137.56,
+      "endTime": 152.98,
+      "duration": 15.42,
+      "text": "Tell me, tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 137.56,
+          "endTime": 137.77,
+          "duration": 0.21
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 137.77,
+          "endTime": 151.45,
+          "duration": 13.68
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 151.45,
+          "endTime": 151.69,
+          "duration": 0.24
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 151.69,
+          "endTime": 151.81,
+          "duration": 0.12
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 151.81,
+          "endTime": 152.08,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 152.08,
+          "endTime": 152.23,
+          "duration": 0.15
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 152.23,
+          "endTime": 152.86,
+          "duration": 0.63
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 152.86,
+          "endTime": 152.98,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 152.98,
+      "endTime": 154.6,
+      "duration": 1.62,
+      "text": "Freaks at? Freaks at? Freaks at? Freaks at?",
+      "words": [
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 152.98,
+          "endTime": 153.13,
+          "duration": 0.15
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 153.13,
+          "endTime": 153.22,
+          "duration": 0.09
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 153.22,
+          "endTime": 153.58,
+          "duration": 0.36
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 153.58,
+          "endTime": 153.73,
+          "duration": 0.15
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 153.73,
+          "endTime": 154,
+          "duration": 0.27
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 154,
+          "endTime": 154.18,
+          "duration": 0.18
+        },
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": true,
+          "time": 154.18,
+          "endTime": 154.54,
+          "duration": 0.36
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 154.54,
+          "endTime": 154.6,
+          "duration": 0.06
+        }
+      ]
+    },
+    {
+      "time": 154.6,
+      "endTime": 157.3,
+      "duration": 2.7,
+      "text": "Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre",
+      "words": [
+        {
+          "text": "Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre",
+          "hasTrailingSpace": false,
+          "time": 154.6,
+          "endTime": 157.3,
+          "duration": 2.7
+        }
+      ]
+    },
+    {
+      "time": 157.3,
+      "endTime": 159.61,
+      "duration": 2.31,
+      "text": "Tell me, tell me, where the freaks at?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 157.3,
+          "endTime": 157.39,
+          "duration": 0.09
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 157.39,
+          "endTime": 157.45,
+          "duration": 0.06
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 157.45,
+          "endTime": 157.57,
+          "duration": 0.12
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 157.57,
+          "endTime": 157.66,
+          "duration": 0.09
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 157.66,
+          "endTime": 157.75,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 157.75,
+          "endTime": 157.87,
+          "duration": 0.12
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 157.87,
+          "endTime": 159.37,
+          "duration": 1.5
+        },
+        {
+          "text": "at?",
+          "hasTrailingSpace": false,
+          "time": 159.37,
+          "endTime": 159.61,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 159.61,
+      "endTime": 161.23,
+      "duration": 1.62,
+      "text": "The bass and the tweeters",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 159.61,
+          "endTime": 159.73,
+          "duration": 0.12
+        },
+        {
+          "text": "bass",
+          "hasTrailingSpace": true,
+          "time": 159.73,
+          "endTime": 160.36,
+          "duration": 0.63
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 160.36,
+          "endTime": 160.54,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 160.54,
+          "endTime": 160.66,
+          "duration": 0.12
+        },
+        {
+          "text": "tweeters",
+          "hasTrailingSpace": false,
+          "time": 160.66,
+          "endTime": 161.23,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 161.23,
+      "endTime": 163.6,
+      "duration": 2.37,
+      "text": "Make the speakers go to war!",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 161.23,
+          "endTime": 161.44,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 161.44,
+          "endTime": 161.56,
+          "duration": 0.12
+        },
+        {
+          "text": "speakers",
+          "hasTrailingSpace": true,
+          "time": 161.56,
+          "endTime": 162.16,
+          "duration": 0.6
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 162.16,
+          "endTime": 162.43,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 162.43,
+          "endTime": 162.52,
+          "duration": 0.09
+        },
+        {
+          "text": "war!",
+          "hasTrailingSpace": false,
+          "time": 162.52,
+          "endTime": 163.6,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 163.6,
+      "endTime": 164.95,
+      "duration": 1.35,
+      "text": "Aa the Maxi trumpet",
+      "words": [
+        {
+          "text": "Aa",
+          "hasTrailingSpace": true,
+          "time": 163.6,
+          "endTime": 163.9,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 163.9,
+          "endTime": 164.05,
+          "duration": 0.15
+        },
+        {
+          "text": "Maxi",
+          "hasTrailingSpace": true,
+          "time": 164.05,
+          "endTime": 164.44,
+          "duration": 0.39
+        },
+        {
+          "text": "trumpet",
+          "hasTrailingSpace": false,
+          "time": 164.44,
+          "endTime": 164.95,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 164.95,
+      "endTime": 168.53,
+      "duration": 3.58,
+      "text": "Brings the freaks out to the floor!",
+      "words": [
+        {
+          "text": "Brings",
+          "hasTrailingSpace": true,
+          "time": 164.95,
+          "endTime": 165.25,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 165.25,
+          "endTime": 165.37,
+          "duration": 0.12
+        },
+        {
+          "text": "freaks",
+          "hasTrailingSpace": true,
+          "time": 165.37,
+          "endTime": 165.73,
+          "duration": 0.36
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 165.73,
+          "endTime": 165.91,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 165.91,
+          "endTime": 166.21,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 166.21,
+          "endTime": 166.27,
+          "duration": 0.06
+        },
+        {
+          "text": "floor!",
+          "hasTrailingSpace": false,
+          "time": 166.27,
+          "endTime": 168.53,
+          "duration": 2.26
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nThe bass and the tweeters\nMake the speakers go to war!\nAa the Mighty trumpet\nBrings the freaks out to the floor!\nThe bass and the tweeters\nMake the speakers go to war!\nAa the Maxi trumpet\nBrings the freaks out to the floor!\nTell me, tell me, where the freaks at?\nTell me, tell me, where the freaks at?\nFreaks at? Freaks at? Freaks at? Freaks at?\nFre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre-Fre\nTell me, where the freaks at?\nWe get the bass thumpin', people jumpin'\nAll over the world\nWe got the speakers pumpin'Timmy Trumpet\nFor the woman with curves\nGot that freak flow, freak show\nWelcome to the circus\nLet the Leaders lead, Preachers preach\nWelcome to the service\nClose the curtains on them if their\nActin'like they never heard us\nSee we do this for a purpose\nJust to keep their fire burnin'\nAnd we don't need to water let that\n* * * * * * * * * * * * burn\nTimmy play your trumpet\nLet the people go berserk\nThe bass and the tweeters\nMake the speakers go to war!\nAa the Maxi trumpet\nBrings the freaks out to the floor!\nThe bass and the tweeters\nMake the speakers go to war!\nAa the Maxi trumpet\nBrings the freaks out to the floor!\nTell me, tell me, where the freaks at?\nTell me, tell me, where the freaks at?\nFreaks at? Freaks at? Freaks at? Freaks at?\nFre-Fre-Fre-Fre-Fre-Fre-Fre-Fre\nTell me, tell me, where the freaks at?\nThe bass and the tweeters\nMake the speakers go to war!\nAa the Maxi trumpet\nBrings the freaks out to the floor!"
+}

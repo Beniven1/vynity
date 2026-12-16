@@ -1,0 +1,4005 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 12.16,
+      "duration": 12.16,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 12.46,
+      "endTime": 24.43,
+      "duration": 11.97,
+      "text": "Yeah, members only Volume, Volume 3",
+      "words": [
+        {
+          "text": "Yeah,",
+          "hasTrailingSpace": false,
+          "time": 12.46,
+          "endTime": 16.09,
+          "duration": 3.63
+        },
+        {
+          "text": "members",
+          "hasTrailingSpace": true,
+          "time": 16.09,
+          "endTime": 16.39,
+          "duration": 0.3
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 16.39,
+          "endTime": 16.57,
+          "duration": 0.18
+        },
+        {
+          "text": "Volume,",
+          "hasTrailingSpace": false,
+          "time": 16.57,
+          "endTime": 23.26,
+          "duration": 6.69
+        },
+        {
+          "text": "Volume",
+          "hasTrailingSpace": true,
+          "time": 23.26,
+          "endTime": 24.34,
+          "duration": 1.08
+        },
+        {
+          "text": "3",
+          "hasTrailingSpace": false,
+          "time": 24.34,
+          "endTime": 24.43,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 24.43,
+      "endTime": 27.88,
+      "duration": 3.45,
+      "text": "Uh, won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Uh,",
+          "hasTrailingSpace": false,
+          "time": 24.43,
+          "endTime": 25.78,
+          "duration": 1.35
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 25.78,
+          "endTime": 26.17,
+          "duration": 0.39
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 26.17,
+          "endTime": 26.56,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 26.56,
+          "endTime": 26.71,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 26.71,
+          "endTime": 26.76,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 26.76,
+          "endTime": 26.81,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 26.81,
+          "endTime": 26.86,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 26.86,
+          "endTime": 26.91,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 26.91,
+          "endTime": 27.04,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 27.04,
+          "endTime": 27.16,
+          "duration": 0.12
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 27.16,
+          "endTime": 27.58,
+          "duration": 0.42
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 27.58,
+          "endTime": 27.88,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 28.66,
+      "endTime": 30.85,
+      "duration": 2.19,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 28.66,
+          "endTime": 29.02,
+          "duration": 0.36
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 29.02,
+          "endTime": 29.38,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 29.38,
+          "endTime": 29.5,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 29.5,
+          "endTime": 29.56,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 29.56,
+          "endTime": 29.62,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 29.62,
+          "endTime": 29.68,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 29.68,
+          "endTime": 29.74,
+          "duration": 0.06
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 29.74,
+          "endTime": 29.89,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 29.89,
+          "endTime": 29.98,
+          "duration": 0.09
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 29.98,
+          "endTime": 30.37,
+          "duration": 0.39
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 30.37,
+          "endTime": 30.85,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 31.42,
+      "endTime": 33.43,
+      "duration": 2.01,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 31.42,
+          "endTime": 31.81,
+          "duration": 0.39
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 31.81,
+          "endTime": 32.17,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 32.17,
+          "endTime": 32.32,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 32.32,
+          "endTime": 32.38,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 32.38,
+          "endTime": 32.44,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 32.44,
+          "endTime": 32.5,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 32.5,
+          "endTime": 32.56,
+          "duration": 0.06
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 32.56,
+          "endTime": 32.68,
+          "duration": 0.12
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 32.68,
+          "endTime": 32.77,
+          "duration": 0.09
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 32.77,
+          "endTime": 33.19,
+          "duration": 0.42
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 33.19,
+          "endTime": 33.43,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 33.43,
+      "endTime": 35.56,
+      "duration": 2.13,
+      "text": "I won't be dead, misled, ahead",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 33.43,
+          "endTime": 33.49,
+          "duration": 0.06
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 33.49,
+          "endTime": 33.76,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 33.76,
+          "endTime": 34.09,
+          "duration": 0.33
+        },
+        {
+          "text": "dead,",
+          "hasTrailingSpace": false,
+          "time": 34.09,
+          "endTime": 34.48,
+          "duration": 0.39
+        },
+        {
+          "text": "misled,",
+          "hasTrailingSpace": false,
+          "time": 34.48,
+          "endTime": 35.08,
+          "duration": 0.6
+        },
+        {
+          "text": "ahead",
+          "hasTrailingSpace": false,
+          "time": 35.08,
+          "endTime": 35.56,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 35.56,
+      "endTime": 36.73,
+      "duration": 1.17,
+      "text": "I never break, uh",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 35.56,
+          "endTime": 35.65,
+          "duration": 0.09
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 35.65,
+          "endTime": 36.01,
+          "duration": 0.36
+        },
+        {
+          "text": "break,",
+          "hasTrailingSpace": false,
+          "time": 36.01,
+          "endTime": 36.43,
+          "duration": 0.42
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 36.43,
+          "endTime": 36.73,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 37.03,
+      "endTime": 39.25,
+      "duration": 2.22,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 37.03,
+          "endTime": 37.45,
+          "duration": 0.42
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 37.45,
+          "endTime": 37.87,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 37.87,
+          "endTime": 37.99,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 37.99,
+          "endTime": 38.04,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.04,
+          "endTime": 38.09,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.09,
+          "endTime": 38.14,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.14,
+          "endTime": 38.19,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 38.19,
+          "endTime": 38.32,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 38.32,
+          "endTime": 38.41,
+          "duration": 0.09
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 38.41,
+          "endTime": 38.8,
+          "duration": 0.39
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 38.8,
+          "endTime": 39.25,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 39.91,
+      "endTime": 42.37,
+      "duration": 2.46,
+      "text": "Won't fall my * * * * *, I slip not, uh",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 39.91,
+          "endTime": 40.24,
+          "duration": 0.33
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 40.24,
+          "endTime": 40.66,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 40.66,
+          "endTime": 40.81,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 40.81,
+          "endTime": 40.86,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 40.86,
+          "endTime": 40.91,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 40.91,
+          "endTime": 40.96,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 40.96,
+          "endTime": 41.01,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 41.01,
+          "endTime": 41.14,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 41.14,
+          "endTime": 41.23,
+          "duration": 0.09
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 41.23,
+          "endTime": 41.68,
+          "duration": 0.45
+        },
+        {
+          "text": "not,",
+          "hasTrailingSpace": false,
+          "time": 41.68,
+          "endTime": 42.07,
+          "duration": 0.39
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 42.07,
+          "endTime": 42.37,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 42.7,
+      "endTime": 44.74,
+      "duration": 2.04,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 42.7,
+          "endTime": 43.09,
+          "duration": 0.39
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 43.09,
+          "endTime": 43.48,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 43.48,
+          "endTime": 43.63,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 43.63,
+          "endTime": 43.68,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 43.68,
+          "endTime": 43.73,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 43.73,
+          "endTime": 43.78,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 43.78,
+          "endTime": 43.83,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 43.83,
+          "endTime": 43.96,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 43.96,
+          "endTime": 44.08,
+          "duration": 0.12
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 44.08,
+          "endTime": 44.5,
+          "duration": 0.42
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 44.5,
+          "endTime": 44.74,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 44.74,
+      "endTime": 46.87,
+      "duration": 2.13,
+      "text": "I won't be dead, misled, ahead",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 44.74,
+          "endTime": 44.8,
+          "duration": 0.06
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 44.8,
+          "endTime": 45.07,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 45.07,
+          "endTime": 45.43,
+          "duration": 0.36
+        },
+        {
+          "text": "dead,",
+          "hasTrailingSpace": false,
+          "time": 45.43,
+          "endTime": 45.79,
+          "duration": 0.36
+        },
+        {
+          "text": "misled,",
+          "hasTrailingSpace": false,
+          "time": 45.79,
+          "endTime": 46.39,
+          "duration": 0.6
+        },
+        {
+          "text": "ahead",
+          "hasTrailingSpace": false,
+          "time": 46.39,
+          "endTime": 46.87,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 46.87,
+      "endTime": 48.04,
+      "duration": 1.17,
+      "text": "I never break, uh",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 46.87,
+          "endTime": 46.93,
+          "duration": 0.06
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 46.93,
+          "endTime": 47.29,
+          "duration": 0.36
+        },
+        {
+          "text": "break,",
+          "hasTrailingSpace": false,
+          "time": 47.29,
+          "endTime": 47.74,
+          "duration": 0.45
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 47.74,
+          "endTime": 48.04,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 48.25,
+      "endTime": 50.53,
+      "duration": 2.28,
+      "text": "Lost in the pessimistic state of perception",
+      "words": [
+        {
+          "text": "Lost",
+          "hasTrailingSpace": true,
+          "time": 48.25,
+          "endTime": 48.58,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 48.58,
+          "endTime": 48.67,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 48.67,
+          "endTime": 48.76,
+          "duration": 0.09
+        },
+        {
+          "text": "pessimistic",
+          "hasTrailingSpace": true,
+          "time": 48.76,
+          "endTime": 49.63,
+          "duration": 0.87
+        },
+        {
+          "text": "state",
+          "hasTrailingSpace": true,
+          "time": 49.63,
+          "endTime": 49.93,
+          "duration": 0.3
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 49.93,
+          "endTime": 49.99,
+          "duration": 0.06
+        },
+        {
+          "text": "perception",
+          "hasTrailingSpace": false,
+          "time": 49.99,
+          "endTime": 50.53,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 50.56,
+      "endTime": 53.59,
+      "duration": 3.03,
+      "text": "It's been hard to participate in natural instances",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 50.56,
+          "endTime": 50.74,
+          "duration": 0.18
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 50.74,
+          "endTime": 51.01,
+          "duration": 0.27
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 51.01,
+          "endTime": 51.34,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 51.34,
+          "endTime": 51.43,
+          "duration": 0.09
+        },
+        {
+          "text": "participate",
+          "hasTrailingSpace": true,
+          "time": 51.43,
+          "endTime": 52.18,
+          "duration": 0.75
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 52.18,
+          "endTime": 52.45,
+          "duration": 0.27
+        },
+        {
+          "text": "natural",
+          "hasTrailingSpace": true,
+          "time": 52.45,
+          "endTime": 52.99,
+          "duration": 0.54
+        },
+        {
+          "text": "instances",
+          "hasTrailingSpace": false,
+          "time": 52.99,
+          "endTime": 53.59,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 53.59,
+      "endTime": 54.97,
+      "duration": 1.38,
+      "text": "And due to my history",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 53.59,
+          "endTime": 53.89,
+          "duration": 0.3
+        },
+        {
+          "text": "due",
+          "hasTrailingSpace": true,
+          "time": 53.89,
+          "endTime": 54.1,
+          "duration": 0.21
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 54.1,
+          "endTime": 54.19,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 54.19,
+          "endTime": 54.37,
+          "duration": 0.18
+        },
+        {
+          "text": "history",
+          "hasTrailingSpace": false,
+          "time": 54.37,
+          "endTime": 54.97,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 54.97,
+      "endTime": 56.32,
+      "duration": 1.35,
+      "text": "I don't know what's next for me",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 54.97,
+          "endTime": 55.27,
+          "duration": 0.3
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 55.27,
+          "endTime": 55.51,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 55.51,
+          "endTime": 55.63,
+          "duration": 0.12
+        },
+        {
+          "text": "what's",
+          "hasTrailingSpace": true,
+          "time": 55.63,
+          "endTime": 55.81,
+          "duration": 0.18
+        },
+        {
+          "text": "next",
+          "hasTrailingSpace": true,
+          "time": 55.81,
+          "endTime": 56.02,
+          "duration": 0.21
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 56.02,
+          "endTime": 56.14,
+          "duration": 0.12
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 56.14,
+          "endTime": 56.32,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 56.32,
+      "endTime": 59.14,
+      "duration": 2.82,
+      "text": "But keep my composure, * * * * over anyone next to me",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 56.32,
+          "endTime": 56.68,
+          "duration": 0.36
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 56.68,
+          "endTime": 56.92,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 56.92,
+          "endTime": 57.04,
+          "duration": 0.12
+        },
+        {
+          "text": "composure,",
+          "hasTrailingSpace": false,
+          "time": 57.04,
+          "endTime": 57.76,
+          "duration": 0.72
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 57.76,
+          "endTime": 57.76,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 57.76,
+          "endTime": 57.76,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 57.76,
+          "endTime": 57.76,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 57.76,
+          "endTime": 57.76,
+          "duration": 0
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 57.76,
+          "endTime": 58.12,
+          "duration": 0.36
+        },
+        {
+          "text": "anyone",
+          "hasTrailingSpace": true,
+          "time": 58.12,
+          "endTime": 58.6,
+          "duration": 0.48
+        },
+        {
+          "text": "next",
+          "hasTrailingSpace": true,
+          "time": 58.6,
+          "endTime": 58.84,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 58.84,
+          "endTime": 58.93,
+          "duration": 0.09
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 58.93,
+          "endTime": 59.14,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 59.14,
+      "endTime": 62.05,
+      "duration": 2.91,
+      "text": "If dean detriment told me love was for negligent",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 59.14,
+          "endTime": 59.68,
+          "duration": 0.54
+        },
+        {
+          "text": "dean",
+          "hasTrailingSpace": true,
+          "time": 59.68,
+          "endTime": 60.07,
+          "duration": 0.39
+        },
+        {
+          "text": "detriment",
+          "hasTrailingSpace": true,
+          "time": 60.07,
+          "endTime": 60.64,
+          "duration": 0.57
+        },
+        {
+          "text": "told",
+          "hasTrailingSpace": true,
+          "time": 60.64,
+          "endTime": 60.85,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 60.85,
+          "endTime": 60.94,
+          "duration": 0.09
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 60.94,
+          "endTime": 61.18,
+          "duration": 0.24
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 61.18,
+          "endTime": 61.33,
+          "duration": 0.15
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 61.33,
+          "endTime": 61.48,
+          "duration": 0.15
+        },
+        {
+          "text": "negligent",
+          "hasTrailingSpace": false,
+          "time": 61.48,
+          "endTime": 62.05,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 62.05,
+      "endTime": 62.89,
+      "duration": 0.84,
+      "text": "* * * * * * * * * * * * * that",
+      "words": [
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.05,
+          "endTime": 62.1,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.1,
+          "endTime": 62.15,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.15,
+          "endTime": 62.2,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.2,
+          "endTime": 62.25,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.25,
+          "endTime": 62.3,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.3,
+          "endTime": 62.35,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.35,
+          "endTime": 62.4,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.4,
+          "endTime": 62.45,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.45,
+          "endTime": 62.5,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.5,
+          "endTime": 62.55,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.55,
+          "endTime": 62.6,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 62.6,
+          "endTime": 62.65,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 62.65,
+          "endTime": 62.74,
+          "duration": 0.09
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": false,
+          "time": 62.74,
+          "endTime": 62.89,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 62.89,
+      "endTime": 64.57,
+      "duration": 1.68,
+      "text": "Can't seem to keep wearin'their head",
+      "words": [
+        {
+          "text": "Can't",
+          "hasTrailingSpace": true,
+          "time": 62.89,
+          "endTime": 63.16,
+          "duration": 0.27
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 63.16,
+          "endTime": 63.34,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 63.34,
+          "endTime": 63.43,
+          "duration": 0.09
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 63.43,
+          "endTime": 63.7,
+          "duration": 0.27
+        },
+        {
+          "text": "wearin'their",
+          "hasTrailingSpace": true,
+          "time": 63.7,
+          "endTime": 64.33,
+          "duration": 0.63
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": false,
+          "time": 64.33,
+          "endTime": 64.57,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 64.57,
+      "endTime": 66.01,
+      "duration": 1.44,
+      "text": "I'm not self-aware, I'm misled",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 64.57,
+          "endTime": 64.66,
+          "duration": 0.09
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 64.66,
+          "endTime": 64.84,
+          "duration": 0.18
+        },
+        {
+          "text": "self-aware,",
+          "hasTrailingSpace": false,
+          "time": 64.84,
+          "endTime": 65.44,
+          "duration": 0.6
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 65.44,
+          "endTime": 65.56,
+          "duration": 0.12
+        },
+        {
+          "text": "misled",
+          "hasTrailingSpace": false,
+          "time": 65.56,
+          "endTime": 66.01,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 66.01,
+      "endTime": 67.36,
+      "duration": 1.35,
+      "text": "I'm a hypocrite like the rest",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 66.01,
+          "endTime": 66.16,
+          "duration": 0.15
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 66.16,
+          "endTime": 66.25,
+          "duration": 0.09
+        },
+        {
+          "text": "hypocrite",
+          "hasTrailingSpace": true,
+          "time": 66.25,
+          "endTime": 66.76,
+          "duration": 0.51
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 66.76,
+          "endTime": 67,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 67,
+          "endTime": 67.06,
+          "duration": 0.06
+        },
+        {
+          "text": "rest",
+          "hasTrailingSpace": false,
+          "time": 67.06,
+          "endTime": 67.36,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 67.36,
+      "endTime": 68.2,
+      "duration": 0.84,
+      "text": "I will kill myself",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 67.36,
+          "endTime": 67.57,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 67.57,
+          "endTime": 67.78,
+          "duration": 0.21
+        },
+        {
+          "text": "kill",
+          "hasTrailingSpace": true,
+          "time": 67.78,
+          "endTime": 67.99,
+          "duration": 0.21
+        },
+        {
+          "text": "myself",
+          "hasTrailingSpace": false,
+          "time": 67.99,
+          "endTime": 68.2,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 68.2,
+      "endTime": 70.21,
+      "duration": 2.01,
+      "text": "If it benefit all of my * * * * * * * friends",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 68.2,
+          "endTime": 68.38,
+          "duration": 0.18
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 68.38,
+          "endTime": 68.5,
+          "duration": 0.12
+        },
+        {
+          "text": "benefit",
+          "hasTrailingSpace": true,
+          "time": 68.5,
+          "endTime": 69.07,
+          "duration": 0.57
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 69.07,
+          "endTime": 69.31,
+          "duration": 0.24
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 69.31,
+          "endTime": 69.4,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 69.4,
+          "endTime": 69.52,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.52,
+          "endTime": 69.57,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.57,
+          "endTime": 69.62,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.62,
+          "endTime": 69.67,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.67,
+          "endTime": 69.72,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.72,
+          "endTime": 69.77,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 69.77,
+          "endTime": 69.82,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 69.82,
+          "endTime": 69.88,
+          "duration": 0.06
+        },
+        {
+          "text": "friends",
+          "hasTrailingSpace": false,
+          "time": 69.88,
+          "endTime": 70.21,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 70.23,
+      "endTime": 70.99,
+      "duration": 0.76,
+      "text": "I'm sorry mama",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 70.23,
+          "endTime": 70.32,
+          "duration": 0.09
+        },
+        {
+          "text": "sorry",
+          "hasTrailingSpace": true,
+          "time": 70.32,
+          "endTime": 70.63,
+          "duration": 0.31
+        },
+        {
+          "text": "mama",
+          "hasTrailingSpace": false,
+          "time": 70.63,
+          "endTime": 70.99,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 71.56,
+      "endTime": 73.21,
+      "duration": 1.65,
+      "text": "I didn't mean to * * * * * * * hurt you",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 71.56,
+          "endTime": 71.71,
+          "duration": 0.15
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 71.71,
+          "endTime": 71.98,
+          "duration": 0.27
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 71.98,
+          "endTime": 72.25,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 72.25,
+          "endTime": 72.31,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.31,
+          "endTime": 72.37,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.37,
+          "endTime": 72.43,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.43,
+          "endTime": 72.49,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.49,
+          "endTime": 72.55,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.55,
+          "endTime": 72.61,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 72.61,
+          "endTime": 72.67,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 72.67,
+          "endTime": 72.73,
+          "duration": 0.06
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": true,
+          "time": 72.73,
+          "endTime": 73.03,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 73.03,
+          "endTime": 73.21,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 73.36,
+      "endTime": 74.46,
+      "duration": 1.1,
+      "text": "If I could test my worth",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 73.36,
+          "endTime": 73.57,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 73.57,
+          "endTime": 73.69,
+          "duration": 0.12
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 73.69,
+          "endTime": 73.81,
+          "duration": 0.12
+        },
+        {
+          "text": "test",
+          "hasTrailingSpace": true,
+          "time": 73.81,
+          "endTime": 74.08,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 74.08,
+          "endTime": 74.17,
+          "duration": 0.09
+        },
+        {
+          "text": "worth",
+          "hasTrailingSpace": false,
+          "time": 74.17,
+          "endTime": 74.46,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 74.46,
+      "endTime": 75.76,
+      "duration": 1.3,
+      "text": "I'll show you heaven on this earth",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 74.46,
+          "endTime": 74.55,
+          "duration": 0.09
+        },
+        {
+          "text": "show",
+          "hasTrailingSpace": true,
+          "time": 74.55,
+          "endTime": 74.71,
+          "duration": 0.16
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 74.71,
+          "endTime": 74.89,
+          "duration": 0.18
+        },
+        {
+          "text": "heaven",
+          "hasTrailingSpace": true,
+          "time": 74.89,
+          "endTime": 75.25,
+          "duration": 0.36
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 75.25,
+          "endTime": 75.4,
+          "duration": 0.15
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 75.4,
+          "endTime": 75.61,
+          "duration": 0.21
+        },
+        {
+          "text": "earth",
+          "hasTrailingSpace": false,
+          "time": 75.61,
+          "endTime": 75.76,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 75.76,
+      "endTime": 77.23,
+      "duration": 1.47,
+      "text": "So if alive or in the dirt",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 75.76,
+          "endTime": 75.94,
+          "duration": 0.18
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 75.94,
+          "endTime": 76.15,
+          "duration": 0.21
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": true,
+          "time": 76.15,
+          "endTime": 76.6,
+          "duration": 0.45
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 76.6,
+          "endTime": 76.78,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 76.78,
+          "endTime": 76.9,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 76.9,
+          "endTime": 76.96,
+          "duration": 0.06
+        },
+        {
+          "text": "dirt",
+          "hasTrailingSpace": false,
+          "time": 76.96,
+          "endTime": 77.23,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 77.23,
+      "endTime": 79.3,
+      "duration": 2.07,
+      "text": "I swear to God, you'll be my first priority",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 77.23,
+          "endTime": 77.29,
+          "duration": 0.06
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 77.29,
+          "endTime": 77.55,
+          "duration": 0.26
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 77.55,
+          "endTime": 77.64,
+          "duration": 0.09
+        },
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 77.64,
+          "endTime": 77.92,
+          "duration": 0.28
+        },
+        {
+          "text": "you'll",
+          "hasTrailingSpace": true,
+          "time": 77.92,
+          "endTime": 78.04,
+          "duration": 0.12
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 78.04,
+          "endTime": 78.16,
+          "duration": 0.12
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 78.16,
+          "endTime": 78.34,
+          "duration": 0.18
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 78.34,
+          "endTime": 78.64,
+          "duration": 0.3
+        },
+        {
+          "text": "priority",
+          "hasTrailingSpace": false,
+          "time": 78.64,
+          "endTime": 79.3,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 79.3,
+      "endTime": 80.02,
+      "duration": 0.72,
+      "text": "Before the hurt",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 79.3,
+          "endTime": 79.72,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 79.72,
+          "endTime": 79.78,
+          "duration": 0.06
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": false,
+          "time": 79.78,
+          "endTime": 80.02,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 80.02,
+      "endTime": 81.4,
+      "duration": 1.38,
+      "text": "That mean for better or for worse",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 80.02,
+          "endTime": 80.17,
+          "duration": 0.15
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 80.17,
+          "endTime": 80.32,
+          "duration": 0.15
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 80.32,
+          "endTime": 80.47,
+          "duration": 0.15
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 80.47,
+          "endTime": 80.77,
+          "duration": 0.3
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 80.77,
+          "endTime": 81.01,
+          "duration": 0.24
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 81.01,
+          "endTime": 81.13,
+          "duration": 0.12
+        },
+        {
+          "text": "worse",
+          "hasTrailingSpace": false,
+          "time": 81.13,
+          "endTime": 81.4,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 81.4,
+      "endTime": 81.88,
+      "duration": 0.48,
+      "text": "I said",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 81.4,
+          "endTime": 81.49,
+          "duration": 0.09
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": false,
+          "time": 81.49,
+          "endTime": 81.88,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 82.75,
+      "endTime": 84.52,
+      "duration": 1.77,
+      "text": "I didn't mean to * * * * * * * hurt you",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 82.75,
+          "endTime": 82.93,
+          "duration": 0.18
+        },
+        {
+          "text": "didn't",
+          "hasTrailingSpace": true,
+          "time": 82.93,
+          "endTime": 83.26,
+          "duration": 0.33
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 83.26,
+          "endTime": 83.56,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 83.56,
+          "endTime": 83.65,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.65,
+          "endTime": 83.71,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.71,
+          "endTime": 83.77,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.77,
+          "endTime": 83.83,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.83,
+          "endTime": 83.89,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.89,
+          "endTime": 83.95,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 83.95,
+          "endTime": 84.01,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 84.01,
+          "endTime": 84.07,
+          "duration": 0.06
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": true,
+          "time": 84.07,
+          "endTime": 84.37,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 84.37,
+          "endTime": 84.52,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 84.67,
+      "endTime": 85.78,
+      "duration": 1.11,
+      "text": "If I had to test my worth",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 84.67,
+          "endTime": 84.83,
+          "duration": 0.16
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 84.83,
+          "endTime": 84.99,
+          "duration": 0.16
+        },
+        {
+          "text": "had",
+          "hasTrailingSpace": true,
+          "time": 84.99,
+          "endTime": 85.14,
+          "duration": 0.16
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 85.14,
+          "endTime": 85.3,
+          "duration": 0.16
+        },
+        {
+          "text": "test",
+          "hasTrailingSpace": true,
+          "time": 85.3,
+          "endTime": 85.46,
+          "duration": 0.16
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 85.46,
+          "endTime": 85.62,
+          "duration": 0.16
+        },
+        {
+          "text": "worth",
+          "hasTrailingSpace": false,
+          "time": 85.62,
+          "endTime": 85.78,
+          "duration": 0.16
+        }
+      ]
+    },
+    {
+      "time": 85.78,
+      "endTime": 87.1,
+      "duration": 1.32,
+      "text": "I'll show you heaven on this earth",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 85.78,
+          "endTime": 85.84,
+          "duration": 0.06
+        },
+        {
+          "text": "show",
+          "hasTrailingSpace": true,
+          "time": 85.84,
+          "endTime": 86.05,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 86.05,
+          "endTime": 86.2,
+          "duration": 0.15
+        },
+        {
+          "text": "heaven",
+          "hasTrailingSpace": true,
+          "time": 86.2,
+          "endTime": 86.56,
+          "duration": 0.36
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 86.56,
+          "endTime": 86.71,
+          "duration": 0.15
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 86.71,
+          "endTime": 86.92,
+          "duration": 0.21
+        },
+        {
+          "text": "earth",
+          "hasTrailingSpace": false,
+          "time": 86.92,
+          "endTime": 87.1,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 87.1,
+      "endTime": 88.51,
+      "duration": 1.41,
+      "text": "So if alive or in the dirt",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 87.1,
+          "endTime": 87.31,
+          "duration": 0.21
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 87.31,
+          "endTime": 87.52,
+          "duration": 0.21
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": true,
+          "time": 87.52,
+          "endTime": 87.91,
+          "duration": 0.39
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 87.91,
+          "endTime": 88.09,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 88.09,
+          "endTime": 88.21,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 88.21,
+          "endTime": 88.27,
+          "duration": 0.06
+        },
+        {
+          "text": "dirt",
+          "hasTrailingSpace": false,
+          "time": 88.27,
+          "endTime": 88.51,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 88.51,
+      "endTime": 90.61,
+      "duration": 2.1,
+      "text": "I swear to God, you'll be my first priority",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 88.51,
+          "endTime": 88.6,
+          "duration": 0.09
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 88.6,
+          "endTime": 88.84,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 88.84,
+          "endTime": 88.93,
+          "duration": 0.09
+        },
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 88.93,
+          "endTime": 89.23,
+          "duration": 0.3
+        },
+        {
+          "text": "you'll",
+          "hasTrailingSpace": true,
+          "time": 89.23,
+          "endTime": 89.32,
+          "duration": 0.09
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 89.32,
+          "endTime": 89.47,
+          "duration": 0.15
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 89.47,
+          "endTime": 89.62,
+          "duration": 0.15
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 89.62,
+          "endTime": 89.92,
+          "duration": 0.3
+        },
+        {
+          "text": "priority",
+          "hasTrailingSpace": false,
+          "time": 89.92,
+          "endTime": 90.61,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 90.61,
+      "endTime": 91.3,
+      "duration": 0.69,
+      "text": "Before the hurt",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 90.61,
+          "endTime": 90.97,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 90.97,
+          "endTime": 91.06,
+          "duration": 0.09
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": false,
+          "time": 91.06,
+          "endTime": 91.3,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 91.3,
+      "endTime": 92.68,
+      "duration": 1.38,
+      "text": "That mean for better or for worse",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 91.3,
+          "endTime": 91.45,
+          "duration": 0.15
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 91.45,
+          "endTime": 91.63,
+          "duration": 0.18
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 91.63,
+          "endTime": 91.78,
+          "duration": 0.15
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 91.78,
+          "endTime": 92.08,
+          "duration": 0.3
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 92.08,
+          "endTime": 92.26,
+          "duration": 0.18
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 92.26,
+          "endTime": 92.41,
+          "duration": 0.15
+        },
+        {
+          "text": "worse",
+          "hasTrailingSpace": false,
+          "time": 92.41,
+          "endTime": 92.68,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 92.68,
+      "endTime": 93.13,
+      "duration": 0.45,
+      "text": "I said",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 92.68,
+          "endTime": 92.74,
+          "duration": 0.06
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": false,
+          "time": 92.74,
+          "endTime": 93.13,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 93.64,
+      "endTime": 96.04,
+      "duration": 2.4,
+      "text": "Won't fall my * * * * *, I slip not, uh",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 93.64,
+          "endTime": 93.97,
+          "duration": 0.33
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 93.97,
+          "endTime": 94.33,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 94.33,
+          "endTime": 94.45,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 94.45,
+          "endTime": 94.5,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 94.5,
+          "endTime": 94.55,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 94.55,
+          "endTime": 94.6,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 94.6,
+          "endTime": 94.65,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 94.65,
+          "endTime": 94.78,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 94.78,
+          "endTime": 94.9,
+          "duration": 0.12
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 94.9,
+          "endTime": 95.35,
+          "duration": 0.45
+        },
+        {
+          "text": "not,",
+          "hasTrailingSpace": false,
+          "time": 95.35,
+          "endTime": 95.74,
+          "duration": 0.39
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 95.74,
+          "endTime": 96.04,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 96.4,
+      "endTime": 98.86,
+      "duration": 2.46,
+      "text": "Won't fall my * * * * *, I slip not, uh",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 96.4,
+          "endTime": 96.82,
+          "duration": 0.42
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 96.82,
+          "endTime": 97.15,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 97.15,
+          "endTime": 97.3,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 97.3,
+          "endTime": 97.35,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 97.35,
+          "endTime": 97.4,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 97.4,
+          "endTime": 97.45,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 97.45,
+          "endTime": 97.5,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 97.5,
+          "endTime": 97.6,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 97.6,
+          "endTime": 97.75,
+          "duration": 0.15
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 97.75,
+          "endTime": 98.17,
+          "duration": 0.42
+        },
+        {
+          "text": "not,",
+          "hasTrailingSpace": false,
+          "time": 98.17,
+          "endTime": 98.56,
+          "duration": 0.39
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 98.56,
+          "endTime": 98.86,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 99.25,
+      "endTime": 101.2,
+      "duration": 1.95,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 99.25,
+          "endTime": 99.61,
+          "duration": 0.36
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 99.61,
+          "endTime": 99.97,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 99.97,
+          "endTime": 100.12,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 100.12,
+          "endTime": 100.17,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 100.17,
+          "endTime": 100.22,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 100.22,
+          "endTime": 100.27,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 100.27,
+          "endTime": 100.32,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 100.32,
+          "endTime": 100.45,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 100.45,
+          "endTime": 100.57,
+          "duration": 0.12
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 100.57,
+          "endTime": 100.96,
+          "duration": 0.39
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 100.96,
+          "endTime": 101.2,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 101.2,
+      "endTime": 103.33,
+      "duration": 2.13,
+      "text": "I won't be dead, misled, ahead",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 101.2,
+          "endTime": 101.26,
+          "duration": 0.06
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 101.26,
+          "endTime": 101.56,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 101.56,
+          "endTime": 101.86,
+          "duration": 0.3
+        },
+        {
+          "text": "dead,",
+          "hasTrailingSpace": false,
+          "time": 101.86,
+          "endTime": 102.22,
+          "duration": 0.36
+        },
+        {
+          "text": "misled,",
+          "hasTrailingSpace": false,
+          "time": 102.22,
+          "endTime": 102.82,
+          "duration": 0.6
+        },
+        {
+          "text": "ahead",
+          "hasTrailingSpace": false,
+          "time": 102.82,
+          "endTime": 103.33,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 103.33,
+      "endTime": 104.5,
+      "duration": 1.17,
+      "text": "I never break, uh",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 103.33,
+          "endTime": 103.42,
+          "duration": 0.09
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 103.42,
+          "endTime": 103.81,
+          "duration": 0.39
+        },
+        {
+          "text": "break,",
+          "hasTrailingSpace": false,
+          "time": 103.81,
+          "endTime": 104.26,
+          "duration": 0.45
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 104.26,
+          "endTime": 104.5,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 104.86,
+      "endTime": 107.32,
+      "duration": 2.46,
+      "text": "Won't fall my * * * * *, I slip not, uh",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 104.86,
+          "endTime": 105.25,
+          "duration": 0.39
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 105.25,
+          "endTime": 105.61,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 105.61,
+          "endTime": 105.76,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 105.76,
+          "endTime": 105.81,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 105.81,
+          "endTime": 105.86,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 105.86,
+          "endTime": 105.91,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 105.91,
+          "endTime": 105.96,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 105.96,
+          "endTime": 106.09,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 106.09,
+          "endTime": 106.24,
+          "duration": 0.15
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 106.24,
+          "endTime": 106.66,
+          "duration": 0.42
+        },
+        {
+          "text": "not,",
+          "hasTrailingSpace": false,
+          "time": 106.66,
+          "endTime": 107.05,
+          "duration": 0.39
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 107.05,
+          "endTime": 107.32,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 107.68,
+      "endTime": 109.99,
+      "duration": 2.31,
+      "text": "Won't fall my * * * * *, I slip not, uh",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 107.68,
+          "endTime": 108.1,
+          "duration": 0.42
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 108.1,
+          "endTime": 108.46,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 108.46,
+          "endTime": 108.58,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 108.58,
+          "endTime": 108.63,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 108.63,
+          "endTime": 108.68,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 108.68,
+          "endTime": 108.73,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 108.73,
+          "endTime": 108.78,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 108.78,
+          "endTime": 108.91,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 108.91,
+          "endTime": 109.06,
+          "duration": 0.15
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 109.06,
+          "endTime": 109.48,
+          "duration": 0.42
+        },
+        {
+          "text": "not,",
+          "hasTrailingSpace": false,
+          "time": 109.48,
+          "endTime": 109.84,
+          "duration": 0.36
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 109.84,
+          "endTime": 109.99,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 110.5,
+      "endTime": 112.51,
+      "duration": 2.01,
+      "text": "Won't fall my * * * * *, I slip not",
+      "words": [
+        {
+          "text": "Won't",
+          "hasTrailingSpace": true,
+          "time": 110.5,
+          "endTime": 110.86,
+          "duration": 0.36
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": true,
+          "time": 110.86,
+          "endTime": 111.25,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 111.25,
+          "endTime": 111.43,
+          "duration": 0.18
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 111.43,
+          "endTime": 111.48,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 111.48,
+          "endTime": 111.53,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 111.53,
+          "endTime": 111.58,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 111.58,
+          "endTime": 111.63,
+          "duration": 0.05
+        },
+        {
+          "text": "*,",
+          "hasTrailingSpace": false,
+          "time": 111.63,
+          "endTime": 111.76,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 111.76,
+          "endTime": 111.91,
+          "duration": 0.15
+        },
+        {
+          "text": "slip",
+          "hasTrailingSpace": true,
+          "time": 111.91,
+          "endTime": 112.3,
+          "duration": 0.39
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": false,
+          "time": 112.3,
+          "endTime": 112.51,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 112.51,
+      "endTime": 114.19,
+      "duration": 1.68,
+      "text": "I won't be dead, misled",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 112.51,
+          "endTime": 112.6,
+          "duration": 0.09
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 112.6,
+          "endTime": 112.87,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 112.87,
+          "endTime": 113.2,
+          "duration": 0.33
+        },
+        {
+          "text": "dead,",
+          "hasTrailingSpace": false,
+          "time": 113.2,
+          "endTime": 113.53,
+          "duration": 0.33
+        },
+        {
+          "text": "misled",
+          "hasTrailingSpace": false,
+          "time": 113.53,
+          "endTime": 114.19,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 114.19,
+      "endTime": 115.5,
+      "duration": 1.31,
+      "text": "Ahead, I never break, uh",
+      "words": [
+        {
+          "text": "Ahead,",
+          "hasTrailingSpace": false,
+          "time": 114.19,
+          "endTime": 114.67,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 114.67,
+          "endTime": 114.76,
+          "duration": 0.09
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 114.76,
+          "endTime": 115.12,
+          "duration": 0.36
+        },
+        {
+          "text": "break,",
+          "hasTrailingSpace": false,
+          "time": 115.12,
+          "endTime": 115.47,
+          "duration": 0.35
+        },
+        {
+          "text": "uh",
+          "hasTrailingSpace": false,
+          "time": 115.47,
+          "endTime": 115.5,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 115.5,
+      "endTime": 116.53,
+      "duration": 1.03,
+      "text": "Through the soulless pit",
+      "words": [
+        {
+          "text": "Through",
+          "hasTrailingSpace": true,
+          "time": 115.5,
+          "endTime": 115.68,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 115.68,
+          "endTime": 115.75,
+          "duration": 0.07
+        },
+        {
+          "text": "soulless",
+          "hasTrailingSpace": true,
+          "time": 115.75,
+          "endTime": 116.2,
+          "duration": 0.45
+        },
+        {
+          "text": "pit",
+          "hasTrailingSpace": false,
+          "time": 116.2,
+          "endTime": 116.53,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 116.56,
+      "endTime": 118.42,
+      "duration": 1.86,
+      "text": "I never slip, I get a grip",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 116.56,
+          "endTime": 116.68,
+          "duration": 0.12
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 116.68,
+          "endTime": 117.01,
+          "duration": 0.33
+        },
+        {
+          "text": "slip,",
+          "hasTrailingSpace": false,
+          "time": 117.01,
+          "endTime": 117.46,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 117.46,
+          "endTime": 117.58,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 117.58,
+          "endTime": 117.82,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 117.82,
+          "endTime": 117.88,
+          "duration": 0.06
+        },
+        {
+          "text": "grip",
+          "hasTrailingSpace": false,
+          "time": 117.88,
+          "endTime": 118.42,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 118.45,
+      "endTime": 120.19,
+      "duration": 1.74,
+      "text": "My mind drift to a place",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 118.45,
+          "endTime": 118.6,
+          "duration": 0.15
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": true,
+          "time": 118.6,
+          "endTime": 118.99,
+          "duration": 0.39
+        },
+        {
+          "text": "drift",
+          "hasTrailingSpace": true,
+          "time": 118.99,
+          "endTime": 119.5,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 119.5,
+          "endTime": 119.74,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 119.74,
+          "endTime": 119.83,
+          "duration": 0.09
+        },
+        {
+          "text": "place",
+          "hasTrailingSpace": false,
+          "time": 119.83,
+          "endTime": 120.19,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 120.19,
+      "endTime": 121.21,
+      "duration": 1.02,
+      "text": "Where the devil lives",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 120.19,
+          "endTime": 120.31,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 120.31,
+          "endTime": 120.4,
+          "duration": 0.09
+        },
+        {
+          "text": "devil",
+          "hasTrailingSpace": true,
+          "time": 120.4,
+          "endTime": 120.76,
+          "duration": 0.36
+        },
+        {
+          "text": "lives",
+          "hasTrailingSpace": false,
+          "time": 120.76,
+          "endTime": 121.21,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 121.24,
+      "endTime": 123.97,
+      "duration": 2.73,
+      "text": "My soul rise to the sky, made of abyss",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 121.24,
+          "endTime": 121.45,
+          "duration": 0.21
+        },
+        {
+          "text": "soul",
+          "hasTrailingSpace": true,
+          "time": 121.45,
+          "endTime": 121.78,
+          "duration": 0.33
+        },
+        {
+          "text": "rise",
+          "hasTrailingSpace": true,
+          "time": 121.78,
+          "endTime": 122.32,
+          "duration": 0.54
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 122.32,
+          "endTime": 122.53,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 122.53,
+          "endTime": 122.62,
+          "duration": 0.09
+        },
+        {
+          "text": "sky,",
+          "hasTrailingSpace": false,
+          "time": 122.62,
+          "endTime": 123.04,
+          "duration": 0.42
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 123.04,
+          "endTime": 123.31,
+          "duration": 0.27
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 123.31,
+          "endTime": 123.46,
+          "duration": 0.15
+        },
+        {
+          "text": "abyss",
+          "hasTrailingSpace": false,
+          "time": 123.46,
+          "endTime": 123.97,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 123.97,
+      "endTime": 125.05,
+      "duration": 1.08,
+      "text": "With the evidence",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 123.97,
+          "endTime": 124.15,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 124.15,
+          "endTime": 124.3,
+          "duration": 0.15
+        },
+        {
+          "text": "evidence",
+          "hasTrailingSpace": false,
+          "time": 124.3,
+          "endTime": 125.05,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 125.14,
+      "endTime": 126.7,
+      "duration": 1.56,
+      "text": "That I made with the elements",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 125.14,
+          "endTime": 125.38,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 125.38,
+          "endTime": 125.47,
+          "duration": 0.09
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 125.47,
+          "endTime": 125.82,
+          "duration": 0.35
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 125.82,
+          "endTime": 125.97,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 125.97,
+          "endTime": 126.07,
+          "duration": 0.1
+        },
+        {
+          "text": "elements",
+          "hasTrailingSpace": false,
+          "time": 126.07,
+          "endTime": 126.7,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 126.7,
+      "endTime": 128.65,
+      "duration": 1.95,
+      "text": "* * * * your settlement, let's settle this now",
+      "words": [
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 126.7,
+          "endTime": 126.76,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 126.76,
+          "endTime": 126.82,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 126.82,
+          "endTime": 126.88,
+          "duration": 0.06
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 126.88,
+          "endTime": 126.94,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 126.94,
+          "endTime": 127.09,
+          "duration": 0.15
+        },
+        {
+          "text": "settlement,",
+          "hasTrailingSpace": false,
+          "time": 127.09,
+          "endTime": 127.66,
+          "duration": 0.57
+        },
+        {
+          "text": "let's",
+          "hasTrailingSpace": true,
+          "time": 127.66,
+          "endTime": 127.84,
+          "duration": 0.18
+        },
+        {
+          "text": "settle",
+          "hasTrailingSpace": true,
+          "time": 127.84,
+          "endTime": 128.14,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 128.14,
+          "endTime": 128.38,
+          "duration": 0.24
+        },
+        {
+          "text": "now",
+          "hasTrailingSpace": false,
+          "time": 128.38,
+          "endTime": 128.65,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 128.65,
+      "endTime": 129.79,
+      "duration": 1.14,
+      "text": "We tearing it down",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 128.65,
+          "endTime": 128.8,
+          "duration": 0.15
+        },
+        {
+          "text": "tearing",
+          "hasTrailingSpace": true,
+          "time": 128.8,
+          "endTime": 129.25,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 129.25,
+          "endTime": 129.43,
+          "duration": 0.18
+        },
+        {
+          "text": "down",
+          "hasTrailingSpace": false,
+          "time": 129.43,
+          "endTime": 129.79,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 129.79,
+      "endTime": 131.56,
+      "duration": 1.77,
+      "text": "We make these incredible sounds",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 129.79,
+          "endTime": 129.94,
+          "duration": 0.15
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 129.94,
+          "endTime": 130.27,
+          "duration": 0.33
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 130.27,
+          "endTime": 130.51,
+          "duration": 0.24
+        },
+        {
+          "text": "incredible",
+          "hasTrailingSpace": true,
+          "time": 130.51,
+          "endTime": 131.08,
+          "duration": 0.57
+        },
+        {
+          "text": "sounds",
+          "hasTrailingSpace": false,
+          "time": 131.08,
+          "endTime": 131.56,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 131.56,
+      "endTime": 132.61,
+      "duration": 1.05,
+      "text": "We cherish them now",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 131.56,
+          "endTime": 131.65,
+          "duration": 0.09
+        },
+        {
+          "text": "cherish",
+          "hasTrailingSpace": true,
+          "time": 131.65,
+          "endTime": 132.13,
+          "duration": 0.48
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 132.13,
+          "endTime": 132.25,
+          "duration": 0.12
+        },
+        {
+          "text": "now",
+          "hasTrailingSpace": false,
+          "time": 132.25,
+          "endTime": 132.61,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 132.61,
+      "endTime": 134.35,
+      "duration": 1.74,
+      "text": "The pain that was never announced",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 132.61,
+          "endTime": 132.76,
+          "duration": 0.15
+        },
+        {
+          "text": "pain",
+          "hasTrailingSpace": true,
+          "time": 132.76,
+          "endTime": 133.18,
+          "duration": 0.42
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 133.18,
+          "endTime": 133.33,
+          "duration": 0.15
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 133.33,
+          "endTime": 133.51,
+          "duration": 0.18
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 133.51,
+          "endTime": 133.87,
+          "duration": 0.36
+        },
+        {
+          "text": "announced",
+          "hasTrailingSpace": false,
+          "time": 133.87,
+          "endTime": 134.35,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 134.35,
+      "endTime": 135.43,
+      "duration": 1.08,
+      "text": "We singin'it out",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 134.35,
+          "endTime": 134.44,
+          "duration": 0.09
+        },
+        {
+          "text": "singin'it",
+          "hasTrailingSpace": true,
+          "time": 134.44,
+          "endTime": 135.13,
+          "duration": 0.69
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 135.13,
+          "endTime": 135.43,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 135.43,
+      "endTime": 136.57,
+      "duration": 1.14,
+      "text": "They look around confused",
+      "words": [
+        {
+          "text": "They",
+          "hasTrailingSpace": true,
+          "time": 135.43,
+          "endTime": 135.58,
+          "duration": 0.15
+        },
+        {
+          "text": "look",
+          "hasTrailingSpace": true,
+          "time": 135.58,
+          "endTime": 135.85,
+          "duration": 0.27
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": true,
+          "time": 135.85,
+          "endTime": 136.12,
+          "duration": 0.27
+        },
+        {
+          "text": "confused",
+          "hasTrailingSpace": false,
+          "time": 136.12,
+          "endTime": 136.57,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 136.59,
+      "endTime": 137.86,
+      "duration": 1.27,
+      "text": "Like they ain't figure it out",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 136.59,
+          "endTime": 136.77,
+          "duration": 0.18
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 136.77,
+          "endTime": 136.96,
+          "duration": 0.19
+        },
+        {
+          "text": "ain't",
+          "hasTrailingSpace": true,
+          "time": 136.96,
+          "endTime": 137.05,
+          "duration": 0.09
+        },
+        {
+          "text": "figure",
+          "hasTrailingSpace": true,
+          "time": 137.05,
+          "endTime": 137.41,
+          "duration": 0.36
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 137.41,
+          "endTime": 137.65,
+          "duration": 0.24
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 137.65,
+          "endTime": 137.86,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 137.86,
+      "endTime": 143.5,
+      "duration": 5.64,
+      "text": "Oh, you can't run away",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 137.86,
+          "endTime": 138.04,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 138.04,
+          "endTime": 138.43,
+          "duration": 0.39
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 138.43,
+          "endTime": 140.77,
+          "duration": 2.34
+        },
+        {
+          "text": "run",
+          "hasTrailingSpace": true,
+          "time": 140.77,
+          "endTime": 140.92,
+          "duration": 0.15
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 140.92,
+          "endTime": 143.5,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 143.5,
+      "endTime": 146.71,
+      "duration": 3.21,
+      "text": "From everything you made",
+      "words": [
+        {
+          "text": "From",
+          "hasTrailingSpace": true,
+          "time": 143.5,
+          "endTime": 144.04,
+          "duration": 0.54
+        },
+        {
+          "text": "everything",
+          "hasTrailingSpace": true,
+          "time": 144.04,
+          "endTime": 146.23,
+          "duration": 2.19
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 146.23,
+          "endTime": 146.53,
+          "duration": 0.3
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": false,
+          "time": 146.53,
+          "endTime": 146.71,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 149.2,
+      "endTime": 154.96,
+      "duration": 5.76,
+      "text": "You try to erase",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 149.2,
+          "endTime": 149.53,
+          "duration": 0.33
+        },
+        {
+          "text": "try",
+          "hasTrailingSpace": true,
+          "time": 149.53,
+          "endTime": 151.06,
+          "duration": 1.53
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 151.06,
+          "endTime": 151.93,
+          "duration": 0.87
+        },
+        {
+          "text": "erase",
+          "hasTrailingSpace": false,
+          "time": 151.93,
+          "endTime": 154.96,
+          "duration": 3.03
+        }
+      ]
+    },
+    {
+      "time": 155.14,
+      "endTime": 159.82,
+      "duration": 4.68,
+      "text": "Memories will fade",
+      "words": [
+        {
+          "text": "Memories",
+          "hasTrailingSpace": true,
+          "time": 155.14,
+          "endTime": 157.51,
+          "duration": 2.37
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 157.51,
+          "endTime": 157.81,
+          "duration": 0.3
+        },
+        {
+          "text": "fade",
+          "hasTrailingSpace": false,
+          "time": 157.81,
+          "endTime": 159.82,
+          "duration": 2.01
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nYeah, members only Volume, Volume 3\nUh, won't fall my * * * * *, I slip not\nWon't fall my * * * * *, I slip not\nWon't fall my * * * * *, I slip not\nI won't be dead, misled, ahead\nI never break, uh\nWon't fall my * * * * *, I slip not\nWon't fall my * * * * *, I slip not, uh\nWon't fall my * * * * *, I slip not\nI won't be dead, misled, ahead\nI never break, uh\nLost in the pessimistic state of perception\nIt's been hard to participate in natural instances\nAnd due to my history\nI don't know what's next for me\nBut keep my composure, * * * * over anyone next to me\nIf dean detriment told me love was for negligent\n* * * * * * * * * * * * * that\nCan't seem to keep wearin'their head\nI'm not self-aware, I'm misled\nI'm a hypocrite like the rest\nI will kill myself\nIf it benefit all of my * * * * * * * friends\nI'm sorry mama\nI didn't mean to * * * * * * * hurt you\nIf I could test my worth\nI'll show you heaven on this earth\nSo if alive or in the dirt\nI swear to God, you'll be my first priority\nBefore the hurt\nThat mean for better or for worse\nI said\nI didn't mean to * * * * * * * hurt you\nIf I had to test my worth\nI'll show you heaven on this earth\nSo if alive or in the dirt\nI swear to God, you'll be my first priority\nBefore the hurt\nThat mean for better or for worse\nI said\nWon't fall my * * * * *, I slip not, uh\nWon't fall my * * * * *, I slip not, uh\nWon't fall my * * * * *, I slip not\nI won't be dead, misled, ahead\nI never break, uh\nWon't fall my * * * * *, I slip not, uh\nWon't fall my * * * * *, I slip not, uh\nWon't fall my * * * * *, I slip not\nI won't be dead, misled\nAhead, I never break, uh\nThrough the soulless pit\nI never slip, I get a grip\nMy mind drift to a place\nWhere the devil lives\nMy soul rise to the sky, made of abyss\nWith the evidence\nThat I made with the elements\n* * * * your settlement, let's settle this now\nWe tearing it down\nWe make these incredible sounds\nWe cherish them now\nThe pain that was never announced\nWe singin'it out\nThey look around confused\nLike they ain't figure it out\nOh, you can't run away\nFrom everything you made\nYou try to erase\nMemories will fade"
+}

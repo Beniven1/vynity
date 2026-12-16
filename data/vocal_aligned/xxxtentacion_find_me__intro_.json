@@ -1,0 +1,1268 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 15.58,
+      "duration": 15.58,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.88,
+      "endTime": 19.72,
+      "duration": 3.84,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 15.88,
+          "endTime": 16.54,
+          "duration": 0.66
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 16.54,
+          "endTime": 16.66,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 16.66,
+          "endTime": 17.59,
+          "duration": 0.93
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 17.59,
+          "endTime": 18.91,
+          "duration": 1.32
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 18.91,
+          "endTime": 18.91,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 18.91,
+          "endTime": 19.72,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 19.72,
+      "endTime": 24.1,
+      "duration": 4.38,
+      "text": "Somewhere with a friend (friend)",
+      "words": [
+        {
+          "text": "Somewhere",
+          "hasTrailingSpace": true,
+          "time": 19.72,
+          "endTime": 20.77,
+          "duration": 1.05
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 20.77,
+          "endTime": 21.58,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 21.58,
+          "endTime": 21.64,
+          "duration": 0.06
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": true,
+          "time": 21.64,
+          "endTime": 23.26,
+          "duration": 1.62
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 23.26,
+          "endTime": 23.71,
+          "duration": 0.45
+        },
+        {
+          "text": "friend)",
+          "hasTrailingSpace": false,
+          "time": 23.71,
+          "endTime": 24.1,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 24.1,
+      "endTime": 31.57,
+      "duration": 7.47,
+      "text": "I was in my head, I'm lost again (again) yeah (yeah)",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 24.1,
+          "endTime": 24.52,
+          "duration": 0.42
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 24.52,
+          "endTime": 24.82,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 24.82,
+          "endTime": 25.48,
+          "duration": 0.66
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 25.48,
+          "endTime": 25.66,
+          "duration": 0.18
+        },
+        {
+          "text": "head,",
+          "hasTrailingSpace": false,
+          "time": 25.66,
+          "endTime": 26.5,
+          "duration": 0.84
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 26.5,
+          "endTime": 26.71,
+          "duration": 0.21
+        },
+        {
+          "text": "lost",
+          "hasTrailingSpace": true,
+          "time": 26.71,
+          "endTime": 27.55,
+          "duration": 0.84
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 27.55,
+          "endTime": 28.66,
+          "duration": 1.11
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 28.66,
+          "endTime": 28.66,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 28.66,
+          "endTime": 29.68,
+          "duration": 1.02
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 29.68,
+          "endTime": 31.21,
+          "duration": 1.53
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 31.21,
+          "endTime": 31.27,
+          "duration": 0.06
+        },
+        {
+          "text": "yeah)",
+          "hasTrailingSpace": false,
+          "time": 31.27,
+          "endTime": 31.57,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 31.57,
+      "endTime": 35.71,
+      "duration": 4.14,
+      "text": "She turned around and said (said)",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 31.57,
+          "endTime": 31.87,
+          "duration": 0.3
+        },
+        {
+          "text": "turned",
+          "hasTrailingSpace": true,
+          "time": 31.87,
+          "endTime": 32.5,
+          "duration": 0.63
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": true,
+          "time": 32.5,
+          "endTime": 33.55,
+          "duration": 1.05
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 33.55,
+          "endTime": 33.64,
+          "duration": 0.09
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 33.64,
+          "endTime": 35.23,
+          "duration": 1.59
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 35.23,
+          "endTime": 35.23,
+          "duration": 0
+        },
+        {
+          "text": "said)",
+          "hasTrailingSpace": false,
+          "time": 35.23,
+          "endTime": 35.71,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 35.71,
+      "endTime": 39.67,
+      "duration": 3.96,
+      "text": "That I was like the rest (the rest)",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 35.71,
+          "endTime": 36.01,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 36.01,
+          "endTime": 36.46,
+          "duration": 0.45
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 36.46,
+          "endTime": 36.7,
+          "duration": 0.24
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 36.7,
+          "endTime": 37.48,
+          "duration": 0.78
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 37.48,
+          "endTime": 37.69,
+          "duration": 0.21
+        },
+        {
+          "text": "rest",
+          "hasTrailingSpace": true,
+          "time": 37.69,
+          "endTime": 38.68,
+          "duration": 0.99
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 38.68,
+          "endTime": 38.68,
+          "duration": 0
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 38.68,
+          "endTime": 38.74,
+          "duration": 0.06
+        },
+        {
+          "text": "rest)",
+          "hasTrailingSpace": false,
+          "time": 38.74,
+          "endTime": 39.67,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 39.67,
+      "endTime": 63.97,
+      "duration": 24.3,
+      "text": "That I don't understand the way it is, to her (to her)",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 39.67,
+          "endTime": 40,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 40,
+          "endTime": 40.54,
+          "duration": 0.54
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 40.54,
+          "endTime": 40.69,
+          "duration": 0.15
+        },
+        {
+          "text": "understand",
+          "hasTrailingSpace": true,
+          "time": 40.69,
+          "endTime": 42.52,
+          "duration": 1.83
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 42.52,
+          "endTime": 42.61,
+          "duration": 0.09
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 42.61,
+          "endTime": 45.25,
+          "duration": 2.64
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 45.25,
+          "endTime": 45.37,
+          "duration": 0.12
+        },
+        {
+          "text": "is,",
+          "hasTrailingSpace": false,
+          "time": 45.37,
+          "endTime": 45.46,
+          "duration": 0.09
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 45.46,
+          "endTime": 45.7,
+          "duration": 0.24
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 45.7,
+          "endTime": 46.84,
+          "duration": 1.14
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 46.84,
+          "endTime": 46.84,
+          "duration": 0
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 46.84,
+          "endTime": 47.23,
+          "duration": 0.39
+        },
+        {
+          "text": "her)",
+          "hasTrailingSpace": false,
+          "time": 47.23,
+          "endTime": 63.97,
+          "duration": 16.74
+        }
+      ]
+    },
+    {
+      "time": 63.97,
+      "endTime": 67.96,
+      "duration": 3.99,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 63.97,
+          "endTime": 64.51,
+          "duration": 0.54
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 64.51,
+          "endTime": 64.66,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 64.66,
+          "endTime": 65.5,
+          "duration": 0.84
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 65.5,
+          "endTime": 66.73,
+          "duration": 1.23
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 66.73,
+          "endTime": 66.73,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 66.73,
+          "endTime": 67.96,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 67.96,
+      "endTime": 71.95,
+      "duration": 3.99,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 67.96,
+          "endTime": 68.53,
+          "duration": 0.57
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 68.53,
+          "endTime": 68.68,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 68.68,
+          "endTime": 68.86,
+          "duration": 0.18
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 68.86,
+          "endTime": 69.16,
+          "duration": 0.3
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 69.16,
+          "endTime": 69.55,
+          "duration": 0.39
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 69.55,
+          "endTime": 71.95,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 71.95,
+      "endTime": 75.94,
+      "duration": 3.99,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 71.95,
+          "endTime": 72.55,
+          "duration": 0.6
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 72.55,
+          "endTime": 72.67,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 72.67,
+          "endTime": 73.6,
+          "duration": 0.93
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 73.6,
+          "endTime": 74.86,
+          "duration": 1.26
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 74.86,
+          "endTime": 74.86,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 74.86,
+          "endTime": 75.94,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 75.94,
+      "endTime": 95.86,
+      "duration": 19.92,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 75.94,
+          "endTime": 76.51,
+          "duration": 0.57
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 76.51,
+          "endTime": 76.69,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 76.69,
+          "endTime": 77.29,
+          "duration": 0.6
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 77.29,
+          "endTime": 77.5,
+          "duration": 0.21
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 77.5,
+          "endTime": 77.59,
+          "duration": 0.09
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 77.59,
+          "endTime": 95.86,
+          "duration": 18.27
+        }
+      ]
+    },
+    {
+      "time": 95.86,
+      "endTime": 99.73,
+      "duration": 3.87,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 95.86,
+          "endTime": 96.52,
+          "duration": 0.66
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 96.52,
+          "endTime": 96.67,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 96.67,
+          "endTime": 97.6,
+          "duration": 0.93
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 97.6,
+          "endTime": 98.98,
+          "duration": 1.38
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 98.98,
+          "endTime": 98.98,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 98.98,
+          "endTime": 99.73,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 99.73,
+      "endTime": 104.08,
+      "duration": 4.35,
+      "text": "Somewhere with a friend (friend)",
+      "words": [
+        {
+          "text": "Somewhere",
+          "hasTrailingSpace": true,
+          "time": 99.73,
+          "endTime": 100.78,
+          "duration": 1.05
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 100.78,
+          "endTime": 101.59,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 101.59,
+          "endTime": 101.65,
+          "duration": 0.06
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": true,
+          "time": 101.65,
+          "endTime": 103.18,
+          "duration": 1.53
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 103.18,
+          "endTime": 103.18,
+          "duration": 0
+        },
+        {
+          "text": "friend)",
+          "hasTrailingSpace": false,
+          "time": 103.18,
+          "endTime": 104.08,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 104.08,
+      "endTime": 111.55,
+      "duration": 7.47,
+      "text": "I was in my head, I'm lost again (again) yeah (yeah)",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 104.08,
+          "endTime": 104.5,
+          "duration": 0.42
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 104.5,
+          "endTime": 104.83,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 104.83,
+          "endTime": 105.46,
+          "duration": 0.63
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 105.46,
+          "endTime": 105.67,
+          "duration": 0.21
+        },
+        {
+          "text": "head,",
+          "hasTrailingSpace": false,
+          "time": 105.67,
+          "endTime": 106.51,
+          "duration": 0.84
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 106.51,
+          "endTime": 106.69,
+          "duration": 0.18
+        },
+        {
+          "text": "lost",
+          "hasTrailingSpace": true,
+          "time": 106.69,
+          "endTime": 107.56,
+          "duration": 0.87
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 107.56,
+          "endTime": 108.67,
+          "duration": 1.11
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 108.67,
+          "endTime": 108.67,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 108.67,
+          "endTime": 109.66,
+          "duration": 0.99
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 109.66,
+          "endTime": 111.25,
+          "duration": 1.59
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 111.25,
+          "endTime": 111.28,
+          "duration": 0.03
+        },
+        {
+          "text": "yeah)",
+          "hasTrailingSpace": false,
+          "time": 111.28,
+          "endTime": 111.55,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 111.55,
+      "endTime": 115.72,
+      "duration": 4.17,
+      "text": "She turned around and said (said)",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 111.55,
+          "endTime": 111.88,
+          "duration": 0.33
+        },
+        {
+          "text": "turned",
+          "hasTrailingSpace": true,
+          "time": 111.88,
+          "endTime": 112.51,
+          "duration": 0.63
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": true,
+          "time": 112.51,
+          "endTime": 113.53,
+          "duration": 1.02
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 113.53,
+          "endTime": 113.65,
+          "duration": 0.12
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 113.65,
+          "endTime": 115.24,
+          "duration": 1.59
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 115.24,
+          "endTime": 115.24,
+          "duration": 0
+        },
+        {
+          "text": "said)",
+          "hasTrailingSpace": false,
+          "time": 115.24,
+          "endTime": 115.72,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 115.72,
+      "endTime": 119.68,
+      "duration": 3.96,
+      "text": "That I was like the rest (the rest)",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 115.72,
+          "endTime": 115.99,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 115.99,
+          "endTime": 116.47,
+          "duration": 0.48
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 116.47,
+          "endTime": 116.68,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 116.68,
+          "endTime": 117.49,
+          "duration": 0.81
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 117.49,
+          "endTime": 117.7,
+          "duration": 0.21
+        },
+        {
+          "text": "rest",
+          "hasTrailingSpace": true,
+          "time": 117.7,
+          "endTime": 118.72,
+          "duration": 1.02
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 118.72,
+          "endTime": 118.72,
+          "duration": 0
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 118.72,
+          "endTime": 118.81,
+          "duration": 0.09
+        },
+        {
+          "text": "rest)",
+          "hasTrailingSpace": false,
+          "time": 118.81,
+          "endTime": 119.68,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 119.68,
+      "endTime": 143.95,
+      "duration": 24.27,
+      "text": "That I don't understand the way it is, to her (to her)",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 119.68,
+          "endTime": 120.01,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 120.01,
+          "endTime": 120.55,
+          "duration": 0.54
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 120.55,
+          "endTime": 120.7,
+          "duration": 0.15
+        },
+        {
+          "text": "understand",
+          "hasTrailingSpace": true,
+          "time": 120.7,
+          "endTime": 122.53,
+          "duration": 1.83
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 122.53,
+          "endTime": 122.62,
+          "duration": 0.09
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 122.62,
+          "endTime": 123.4,
+          "duration": 0.78
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 123.4,
+          "endTime": 123.58,
+          "duration": 0.18
+        },
+        {
+          "text": "is,",
+          "hasTrailingSpace": false,
+          "time": 123.58,
+          "endTime": 125.44,
+          "duration": 1.86
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 125.44,
+          "endTime": 125.71,
+          "duration": 0.27
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 125.71,
+          "endTime": 126.85,
+          "duration": 1.14
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 126.85,
+          "endTime": 126.85,
+          "duration": 0
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 126.85,
+          "endTime": 127.33,
+          "duration": 0.48
+        },
+        {
+          "text": "her)",
+          "hasTrailingSpace": false,
+          "time": 127.33,
+          "endTime": 143.95,
+          "duration": 16.62
+        }
+      ]
+    },
+    {
+      "time": 143.95,
+      "endTime": 147.97,
+      "duration": 4.02,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 143.95,
+          "endTime": 144.52,
+          "duration": 0.57
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 144.52,
+          "endTime": 144.67,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 144.67,
+          "endTime": 145.48,
+          "duration": 0.81
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 145.48,
+          "endTime": 146.74,
+          "duration": 1.26
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 146.74,
+          "endTime": 146.74,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 146.74,
+          "endTime": 147.97,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 147.97,
+      "endTime": 151.96,
+      "duration": 3.99,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 147.97,
+          "endTime": 148.54,
+          "duration": 0.57
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 148.54,
+          "endTime": 148.69,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 148.69,
+          "endTime": 149.23,
+          "duration": 0.54
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 149.23,
+          "endTime": 149.62,
+          "duration": 0.39
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 149.62,
+          "endTime": 149.62,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 149.62,
+          "endTime": 151.96,
+          "duration": 2.34
+        }
+      ]
+    },
+    {
+      "time": 151.96,
+      "endTime": 155.95,
+      "duration": 3.99,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 151.96,
+          "endTime": 152.53,
+          "duration": 0.57
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 152.53,
+          "endTime": 152.68,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 152.68,
+          "endTime": 153.61,
+          "duration": 0.93
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 153.61,
+          "endTime": 154.75,
+          "duration": 1.14
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 154.75,
+          "endTime": 154.75,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 154.75,
+          "endTime": 155.95,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 155.95,
+      "endTime": 176.06,
+      "duration": 20.11,
+      "text": "Where were you again (again)",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 155.95,
+          "endTime": 156.55,
+          "duration": 0.6
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 156.55,
+          "endTime": 156.7,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 156.7,
+          "endTime": 157.12,
+          "duration": 0.42
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 157.12,
+          "endTime": 157.63,
+          "duration": 0.51
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 157.63,
+          "endTime": 157.63,
+          "duration": 0
+        },
+        {
+          "text": "again)",
+          "hasTrailingSpace": false,
+          "time": 157.63,
+          "endTime": 176.06,
+          "duration": 18.43
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nWhere were you again (again)\nSomewhere with a friend (friend)\nI was in my head, I'm lost again (again) yeah (yeah)\nShe turned around and said (said)\nThat I was like the rest (the rest)\nThat I don't understand the way it is, to her (to her)\nWhere were you again (again)\nWhere were you again (again)\nWhere were you again (again)\nWhere were you again (again)\nWhere were you again (again)\nSomewhere with a friend (friend)\nI was in my head, I'm lost again (again) yeah (yeah)\nShe turned around and said (said)\nThat I was like the rest (the rest)\nThat I don't understand the way it is, to her (to her)\nWhere were you again (again)\nWhere were you again (again)\nWhere were you again (again)\nWhere were you again (again)"
+}

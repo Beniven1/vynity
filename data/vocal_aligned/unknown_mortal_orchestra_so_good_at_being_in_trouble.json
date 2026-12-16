@@ -1,0 +1,1582 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 2.94,
+      "endTime": 5.31,
+      "duration": 2.37,
+      "text": "Now that you're gone",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 2.94,
+          "endTime": 3.54,
+          "duration": 0.6
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 3.54,
+          "endTime": 4.17,
+          "duration": 0.63
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 4.17,
+          "endTime": 4.38,
+          "duration": 0.21
+        },
+        {
+          "text": "gone",
+          "hasTrailingSpace": false,
+          "time": 4.38,
+          "endTime": 5.31,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 5.34,
+      "endTime": 10.17,
+      "duration": 4.83,
+      "text": "It's been a long lonely time",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 5.34,
+          "endTime": 5.88,
+          "duration": 0.54
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 5.88,
+          "endTime": 6.54,
+          "duration": 0.66
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 6.54,
+          "endTime": 6.6,
+          "duration": 0.06
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 6.6,
+          "endTime": 7.92,
+          "duration": 1.32
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 7.92,
+          "endTime": 9.03,
+          "duration": 1.11
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 9.03,
+          "endTime": 10.17,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 10.2,
+      "endTime": 17.82,
+      "duration": 7.62,
+      "text": "It's a long sad lonely time",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 10.2,
+          "endTime": 11.19,
+          "duration": 0.99
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 11.19,
+          "endTime": 11.34,
+          "duration": 0.15
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 11.34,
+          "endTime": 12.33,
+          "duration": 0.99
+        },
+        {
+          "text": "sad",
+          "hasTrailingSpace": true,
+          "time": 12.33,
+          "endTime": 13.74,
+          "duration": 1.41
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 13.74,
+          "endTime": 15.69,
+          "duration": 1.95
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 15.69,
+          "endTime": 17.82,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 21.45,
+      "endTime": 23.76,
+      "duration": 2.31,
+      "text": "Rolling along",
+      "words": [
+        {
+          "text": "Rolling",
+          "hasTrailingSpace": true,
+          "time": 21.45,
+          "endTime": 22.71,
+          "duration": 1.26
+        },
+        {
+          "text": "along",
+          "hasTrailingSpace": false,
+          "time": 22.71,
+          "endTime": 23.76,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 23.82,
+      "endTime": 28.65,
+      "duration": 4.83,
+      "text": "I'm in a strange state of mind",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 23.82,
+          "endTime": 24.42,
+          "duration": 0.6
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 24.42,
+          "endTime": 24.99,
+          "duration": 0.57
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 24.99,
+          "endTime": 25.11,
+          "duration": 0.12
+        },
+        {
+          "text": "strange",
+          "hasTrailingSpace": true,
+          "time": 25.11,
+          "endTime": 26.22,
+          "duration": 1.11
+        },
+        {
+          "text": "state",
+          "hasTrailingSpace": true,
+          "time": 26.22,
+          "endTime": 27.36,
+          "duration": 1.14
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 27.36,
+          "endTime": 27.54,
+          "duration": 0.18
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 27.54,
+          "endTime": 28.65,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 28.98,
+      "endTime": 35.58,
+      "duration": 6.6,
+      "text": "It's a strange, old state of mind",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 28.98,
+          "endTime": 29.64,
+          "duration": 0.66
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 29.64,
+          "endTime": 29.7,
+          "duration": 0.06
+        },
+        {
+          "text": "strange,",
+          "hasTrailingSpace": false,
+          "time": 29.7,
+          "endTime": 31.11,
+          "duration": 1.41
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 31.11,
+          "endTime": 32.07,
+          "duration": 0.96
+        },
+        {
+          "text": "state",
+          "hasTrailingSpace": true,
+          "time": 32.07,
+          "endTime": 33.45,
+          "duration": 1.38
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 33.45,
+          "endTime": 34.14,
+          "duration": 0.69
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 34.14,
+          "endTime": 35.58,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 39.84,
+      "endTime": 45.72,
+      "duration": 5.88,
+      "text": "Memories they mess with my mind",
+      "words": [
+        {
+          "text": "Memories",
+          "hasTrailingSpace": true,
+          "time": 39.84,
+          "endTime": 41.07,
+          "duration": 1.23
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 41.07,
+          "endTime": 41.28,
+          "duration": 0.21
+        },
+        {
+          "text": "mess",
+          "hasTrailingSpace": true,
+          "time": 41.28,
+          "endTime": 42.81,
+          "duration": 1.53
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 42.81,
+          "endTime": 43.38,
+          "duration": 0.57
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 43.38,
+          "endTime": 43.68,
+          "duration": 0.3
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 43.68,
+          "endTime": 45.72,
+          "duration": 2.04
+        }
+      ]
+    },
+    {
+      "time": 47.46,
+      "endTime": 55.8,
+      "duration": 8.34,
+      "text": "Who am I to deny",
+      "words": [
+        {
+          "text": "Who",
+          "hasTrailingSpace": true,
+          "time": 47.46,
+          "endTime": 48.12,
+          "duration": 0.66
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 48.12,
+          "endTime": 48.42,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 48.42,
+          "endTime": 52.05,
+          "duration": 3.63
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 52.05,
+          "endTime": 52.65,
+          "duration": 0.6
+        },
+        {
+          "text": "deny",
+          "hasTrailingSpace": false,
+          "time": 52.65,
+          "endTime": 55.8,
+          "duration": 3.15
+        }
+      ]
+    },
+    {
+      "time": 56.04,
+      "endTime": 58.26,
+      "duration": 2.22,
+      "text": "She was",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 56.04,
+          "endTime": 56.67,
+          "duration": 0.63
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": false,
+          "time": 56.67,
+          "endTime": 58.26,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 58.32,
+      "endTime": 62.61,
+      "duration": 4.29,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 58.32,
+          "endTime": 58.98,
+          "duration": 0.66
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 58.98,
+          "endTime": 59.43,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 59.43,
+          "endTime": 59.58,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 59.58,
+          "endTime": 60.57,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 60.57,
+          "endTime": 60.99,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 60.99,
+          "endTime": 62.61,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 62.97,
+      "endTime": 66.18,
+      "duration": 3.21,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 62.97,
+          "endTime": 63.6,
+          "duration": 0.63
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 63.6,
+          "endTime": 64.05,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 64.05,
+          "endTime": 64.2,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 64.2,
+          "endTime": 65.16,
+          "duration": 0.96
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 65.16,
+          "endTime": 65.58,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 65.58,
+          "endTime": 66.18,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 67.5,
+      "endTime": 71.94,
+      "duration": 4.44,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 67.5,
+          "endTime": 68.19,
+          "duration": 0.69
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 68.19,
+          "endTime": 68.64,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 68.64,
+          "endTime": 68.79,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 68.79,
+          "endTime": 69.78,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 69.78,
+          "endTime": 70.2,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 70.2,
+          "endTime": 71.94,
+          "duration": 1.74
+        }
+      ]
+    },
+    {
+      "time": 72.18,
+      "endTime": 76.71,
+      "duration": 4.53,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 72.18,
+          "endTime": 72.81,
+          "duration": 0.63
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 72.81,
+          "endTime": 73.26,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 73.26,
+          "endTime": 73.41,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 73.41,
+          "endTime": 74.37,
+          "duration": 0.96
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 74.37,
+          "endTime": 74.79,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 74.79,
+          "endTime": 76.71,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 76.77,
+      "endTime": 81.18,
+      "duration": 4.41,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 76.77,
+          "endTime": 77.43,
+          "duration": 0.66
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 77.43,
+          "endTime": 77.85,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 77.85,
+          "endTime": 78.03,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 78.03,
+          "endTime": 78.66,
+          "duration": 0.63
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 78.66,
+          "endTime": 79.41,
+          "duration": 0.75
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 79.41,
+          "endTime": 81.18,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 81.48,
+      "endTime": 85.74,
+      "duration": 4.26,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 81.48,
+          "endTime": 82.11,
+          "duration": 0.63
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 82.11,
+          "endTime": 82.53,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 82.53,
+          "endTime": 82.68,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 82.68,
+          "endTime": 83.64,
+          "duration": 0.96
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 83.64,
+          "endTime": 84.06,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 84.06,
+          "endTime": 85.74,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 86.01,
+      "endTime": 90.36,
+      "duration": 4.35,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 86.01,
+          "endTime": 86.7,
+          "duration": 0.69
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 86.7,
+          "endTime": 87.15,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 87.15,
+          "endTime": 87.33,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 87.33,
+          "endTime": 88.26,
+          "duration": 0.93
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 88.26,
+          "endTime": 88.71,
+          "duration": 0.45
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 88.71,
+          "endTime": 90.36,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 90.66,
+      "endTime": 95.16,
+      "duration": 4.5,
+      "text": "So bad at being in love",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 90.66,
+          "endTime": 91.35,
+          "duration": 0.69
+        },
+        {
+          "text": "bad",
+          "hasTrailingSpace": true,
+          "time": 91.35,
+          "endTime": 91.77,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 91.77,
+          "endTime": 91.95,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 91.95,
+          "endTime": 92.91,
+          "duration": 0.96
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 92.91,
+          "endTime": 93.36,
+          "duration": 0.45
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 93.36,
+          "endTime": 95.16,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 99.96,
+      "endTime": 102.36,
+      "duration": 2.4,
+      "text": "Now that you're gone",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 99.96,
+          "endTime": 100.56,
+          "duration": 0.6
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 100.56,
+          "endTime": 101.22,
+          "duration": 0.66
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 101.22,
+          "endTime": 101.43,
+          "duration": 0.21
+        },
+        {
+          "text": "gone",
+          "hasTrailingSpace": false,
+          "time": 101.43,
+          "endTime": 102.36,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 102.39,
+      "endTime": 106.92,
+      "duration": 4.53,
+      "text": "It's been a long, lonely time",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 102.39,
+          "endTime": 102.87,
+          "duration": 0.48
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 102.87,
+          "endTime": 103.56,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 103.56,
+          "endTime": 103.77,
+          "duration": 0.21
+        },
+        {
+          "text": "long,",
+          "hasTrailingSpace": false,
+          "time": 103.77,
+          "endTime": 104.91,
+          "duration": 1.14
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 104.91,
+          "endTime": 106.08,
+          "duration": 1.17
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 106.08,
+          "endTime": 106.92,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 107.25,
+      "endTime": 114.81,
+      "duration": 7.56,
+      "text": "It's a long, sad, lonely time",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 107.25,
+          "endTime": 108.21,
+          "duration": 0.96
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 108.21,
+          "endTime": 108.36,
+          "duration": 0.15
+        },
+        {
+          "text": "long,",
+          "hasTrailingSpace": false,
+          "time": 108.36,
+          "endTime": 109.38,
+          "duration": 1.02
+        },
+        {
+          "text": "sad,",
+          "hasTrailingSpace": false,
+          "time": 109.38,
+          "endTime": 110.73,
+          "duration": 1.35
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 110.73,
+          "endTime": 112.68,
+          "duration": 1.95
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 112.68,
+          "endTime": 114.81,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 118.53,
+      "endTime": 120.72,
+      "duration": 2.19,
+      "text": "Rolling along",
+      "words": [
+        {
+          "text": "Rolling",
+          "hasTrailingSpace": true,
+          "time": 118.53,
+          "endTime": 119.73,
+          "duration": 1.2
+        },
+        {
+          "text": "along",
+          "hasTrailingSpace": false,
+          "time": 119.73,
+          "endTime": 120.72,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 120.9,
+      "endTime": 126.03,
+      "duration": 5.13,
+      "text": "I'm in a strange state of mind",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 120.9,
+          "endTime": 121.5,
+          "duration": 0.6
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 121.5,
+          "endTime": 122.07,
+          "duration": 0.57
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 122.07,
+          "endTime": 122.16,
+          "duration": 0.09
+        },
+        {
+          "text": "strange",
+          "hasTrailingSpace": true,
+          "time": 122.16,
+          "endTime": 123.3,
+          "duration": 1.14
+        },
+        {
+          "text": "state",
+          "hasTrailingSpace": true,
+          "time": 123.3,
+          "endTime": 124.44,
+          "duration": 1.14
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 124.44,
+          "endTime": 124.62,
+          "duration": 0.18
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 124.62,
+          "endTime": 126.03,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 126.09,
+      "endTime": 133.32,
+      "duration": 7.23,
+      "text": "It's a strange, old state of mind",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 126.09,
+          "endTime": 126.69,
+          "duration": 0.6
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 126.69,
+          "endTime": 126.75,
+          "duration": 0.06
+        },
+        {
+          "text": "strange,",
+          "hasTrailingSpace": false,
+          "time": 126.75,
+          "endTime": 128.16,
+          "duration": 1.41
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 128.16,
+          "endTime": 129.03,
+          "duration": 0.87
+        },
+        {
+          "text": "state",
+          "hasTrailingSpace": true,
+          "time": 129.03,
+          "endTime": 130.5,
+          "duration": 1.47
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 130.5,
+          "endTime": 131.22,
+          "duration": 0.72
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 131.22,
+          "endTime": 133.32,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 136.71,
+      "endTime": 143.4,
+      "duration": 6.69,
+      "text": "Memories they mess with my mind",
+      "words": [
+        {
+          "text": "Memories",
+          "hasTrailingSpace": true,
+          "time": 136.71,
+          "endTime": 138.12,
+          "duration": 1.41
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 138.12,
+          "endTime": 138.3,
+          "duration": 0.18
+        },
+        {
+          "text": "mess",
+          "hasTrailingSpace": true,
+          "time": 138.3,
+          "endTime": 139.83,
+          "duration": 1.53
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 139.83,
+          "endTime": 140.43,
+          "duration": 0.6
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 140.43,
+          "endTime": 140.7,
+          "duration": 0.27
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 140.7,
+          "endTime": 143.4,
+          "duration": 2.7
+        }
+      ]
+    },
+    {
+      "time": 144.45,
+      "endTime": 152.34,
+      "duration": 7.89,
+      "text": "Who am I to deny",
+      "words": [
+        {
+          "text": "Who",
+          "hasTrailingSpace": true,
+          "time": 144.45,
+          "endTime": 145.11,
+          "duration": 0.66
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 145.11,
+          "endTime": 145.44,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 145.44,
+          "endTime": 148.98,
+          "duration": 3.54
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 148.98,
+          "endTime": 149.61,
+          "duration": 0.63
+        },
+        {
+          "text": "deny",
+          "hasTrailingSpace": false,
+          "time": 149.61,
+          "endTime": 152.34,
+          "duration": 2.73
+        }
+      ]
+    },
+    {
+      "time": 152.97,
+      "endTime": 154.08,
+      "duration": 1.11,
+      "text": "She was",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 152.97,
+          "endTime": 153.66,
+          "duration": 0.69
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": false,
+          "time": 153.66,
+          "endTime": 154.08,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 155.34,
+      "endTime": 159.69,
+      "duration": 4.35,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 155.34,
+          "endTime": 156,
+          "duration": 0.66
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 156,
+          "endTime": 156.45,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 156.45,
+          "endTime": 156.6,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 156.6,
+          "endTime": 157.62,
+          "duration": 1.02
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 157.62,
+          "endTime": 158.04,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 158.04,
+          "endTime": 159.69,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 159.96,
+      "endTime": 164.46,
+      "duration": 4.5,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 159.96,
+          "endTime": 160.65,
+          "duration": 0.69
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 160.65,
+          "endTime": 161.1,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 161.1,
+          "endTime": 161.25,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 161.25,
+          "endTime": 162.24,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 162.24,
+          "endTime": 162.66,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 162.66,
+          "endTime": 164.46,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 164.61,
+      "endTime": 168.99,
+      "duration": 4.38,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 164.61,
+          "endTime": 165.27,
+          "duration": 0.66
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 165.27,
+          "endTime": 165.69,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 165.69,
+          "endTime": 165.9,
+          "duration": 0.21
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 165.9,
+          "endTime": 166.5,
+          "duration": 0.6
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 166.5,
+          "endTime": 167.22,
+          "duration": 0.72
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 167.22,
+          "endTime": 168.99,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 169.23,
+      "endTime": 173.67,
+      "duration": 4.44,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 169.23,
+          "endTime": 169.86,
+          "duration": 0.63
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 169.86,
+          "endTime": 170.31,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 170.31,
+          "endTime": 170.46,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 170.46,
+          "endTime": 171.45,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 171.45,
+          "endTime": 171.84,
+          "duration": 0.39
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 171.84,
+          "endTime": 173.67,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 173.79,
+      "endTime": 178.08,
+      "duration": 4.29,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 173.79,
+          "endTime": 174.51,
+          "duration": 0.72
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 174.51,
+          "endTime": 174.9,
+          "duration": 0.39
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 174.9,
+          "endTime": 175.08,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 175.08,
+          "endTime": 176.07,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 176.07,
+          "endTime": 176.49,
+          "duration": 0.42
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 176.49,
+          "endTime": 178.08,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 178.47,
+      "endTime": 182.64,
+      "duration": 4.17,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 178.47,
+          "endTime": 179.07,
+          "duration": 0.6
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 179.07,
+          "endTime": 179.55,
+          "duration": 0.48
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 179.55,
+          "endTime": 179.7,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 179.7,
+          "endTime": 180.69,
+          "duration": 0.99
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 180.69,
+          "endTime": 181.08,
+          "duration": 0.39
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 181.08,
+          "endTime": 182.64,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 183.03,
+      "endTime": 187.59,
+      "duration": 4.56,
+      "text": "So good at being in trouble",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 183.03,
+          "endTime": 183.69,
+          "duration": 0.66
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 183.69,
+          "endTime": 184.14,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 184.14,
+          "endTime": 184.32,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 184.32,
+          "endTime": 185.25,
+          "duration": 0.93
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 185.25,
+          "endTime": 185.7,
+          "duration": 0.45
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 185.7,
+          "endTime": 187.59,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 187.62,
+      "endTime": 192.24,
+      "duration": 4.62,
+      "text": "So bad at being in love",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 187.62,
+          "endTime": 188.31,
+          "duration": 0.69
+        },
+        {
+          "text": "bad",
+          "hasTrailingSpace": true,
+          "time": 188.31,
+          "endTime": 188.76,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 188.76,
+          "endTime": 189.03,
+          "duration": 0.27
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 189.03,
+          "endTime": 189.93,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 189.93,
+          "endTime": 190.41,
+          "duration": 0.48
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 190.41,
+          "endTime": 192.24,
+          "duration": 1.83
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Now that you're gone\nIt's been a long lonely time\nIt's a long sad lonely time\nRolling along\nI'm in a strange state of mind\nIt's a strange, old state of mind\nMemories they mess with my mind\nWho am I to deny\nShe was\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo bad at being in love\nNow that you're gone\nIt's been a long, lonely time\nIt's a long, sad, lonely time\nRolling along\nI'm in a strange state of mind\nIt's a strange, old state of mind\nMemories they mess with my mind\nWho am I to deny\nShe was\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo good at being in trouble\nSo bad at being in love"
+}

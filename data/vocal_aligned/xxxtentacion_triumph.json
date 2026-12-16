@@ -1,0 +1,1234 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 23.84,
+      "duration": 23.84,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 24.14,
+      "endTime": 27.2,
+      "duration": 3.06,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 24.14,
+          "endTime": 24.5,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "time": 24.5,
+          "endTime": 24.88,
+          "duration": 0.38
+        },
+        {
+          "text": "was",
+          "time": 24.88,
+          "endTime": 25.22,
+          "duration": 0.34
+        },
+        {
+          "text": "just",
+          "time": 25.22,
+          "endTime": 25.44,
+          "duration": 0.22
+        },
+        {
+          "text": "sad",
+          "time": 25.44,
+          "endTime": 25.69,
+          "duration": 0.25
+        },
+        {
+          "text": "in",
+          "time": 25.69,
+          "endTime": 26,
+          "duration": 0.31
+        },
+        {
+          "text": "triumph",
+          "time": 26,
+          "endTime": 27.2,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 27.2,
+      "endTime": 29.72,
+      "duration": 2.52,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 27.2,
+          "endTime": 27.5,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 27.5,
+          "endTime": 27.86,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "time": 27.86,
+          "endTime": 27.939999999999998,
+          "duration": 0.08
+        },
+        {
+          "text": "just",
+          "time": 27.88,
+          "endTime": 28.25,
+          "duration": 0.37
+        },
+        {
+          "text": "sad",
+          "time": 28.25,
+          "endTime": 28.61,
+          "duration": 0.36
+        },
+        {
+          "text": "in",
+          "time": 28.61,
+          "endTime": 28.95,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 28.95,
+          "endTime": 29.72,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 29.72,
+      "endTime": 32.81,
+      "duration": 3.09,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 29.72,
+          "endTime": 30.34,
+          "duration": 0.62
+        },
+        {
+          "text": "you're",
+          "time": 30.34,
+          "endTime": 30.79,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "time": 30.79,
+          "endTime": 31.02,
+          "duration": 0.23
+        },
+        {
+          "text": "one",
+          "time": 31.02,
+          "endTime": 32.81,
+          "duration": 1.79
+        }
+      ]
+    },
+    {
+      "time": 32.81,
+      "endTime": 36.03,
+      "duration": 3.22,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 32.81,
+          "endTime": 33.42,
+          "duration": 0.61
+        },
+        {
+          "text": "you're",
+          "time": 33.42,
+          "endTime": 33.82,
+          "duration": 0.4
+        },
+        {
+          "text": "the",
+          "time": 33.82,
+          "endTime": 34.05,
+          "duration": 0.23
+        },
+        {
+          "text": "one",
+          "time": 34.05,
+          "endTime": 36.03,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 36.03,
+      "endTime": 39,
+      "duration": 2.97,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 36.03,
+          "endTime": 36.36,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "time": 36.36,
+          "endTime": 36.5,
+          "duration": 0.14
+        },
+        {
+          "text": "was",
+          "time": 36.5,
+          "endTime": 36.74,
+          "duration": 0.24
+        },
+        {
+          "text": "just",
+          "time": 36.74,
+          "endTime": 37.05,
+          "duration": 0.31
+        },
+        {
+          "text": "sad",
+          "time": 37.05,
+          "endTime": 37.45,
+          "duration": 0.4
+        },
+        {
+          "text": "in",
+          "time": 37.45,
+          "endTime": 37.89,
+          "duration": 0.44
+        },
+        {
+          "text": "triumph",
+          "time": 37.89,
+          "endTime": 39,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 39,
+      "endTime": 41.65,
+      "duration": 2.65,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 39,
+          "endTime": 39.35,
+          "duration": 0.35
+        },
+        {
+          "text": "I",
+          "time": 39.35,
+          "endTime": 39.72,
+          "duration": 0.37
+        },
+        {
+          "text": "was",
+          "time": 39.72,
+          "endTime": 39.8,
+          "duration": 0.08
+        },
+        {
+          "text": "just",
+          "time": 39.76,
+          "endTime": 40.06,
+          "duration": 0.3
+        },
+        {
+          "text": "sad",
+          "time": 40.06,
+          "endTime": 40.35,
+          "duration": 0.29
+        },
+        {
+          "text": "in",
+          "time": 40.35,
+          "endTime": 40.77,
+          "duration": 0.42
+        },
+        {
+          "text": "me",
+          "time": 40.77,
+          "endTime": 41.65,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 41.65,
+      "endTime": 43.97,
+      "duration": 2.32,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 41.65,
+          "endTime": 42.2,
+          "duration": 0.55
+        },
+        {
+          "text": "you're",
+          "time": 42.2,
+          "endTime": 42.65,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "time": 42.65,
+          "endTime": 42.93,
+          "duration": 0.28
+        },
+        {
+          "text": "one",
+          "time": 42.93,
+          "endTime": 43.97,
+          "duration": 1.04
+        }
+      ]
+    },
+    {
+      "time": 43.97,
+      "endTime": 48.8,
+      "duration": 4.83,
+      "text": "Baby you're the one for me",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 43.97,
+          "endTime": 45.25,
+          "duration": 1.28
+        },
+        {
+          "text": "you're",
+          "time": 45.25,
+          "endTime": 45.65,
+          "duration": 0.4
+        },
+        {
+          "text": "the",
+          "time": 45.65,
+          "endTime": 45.88,
+          "duration": 0.23
+        },
+        {
+          "text": "one",
+          "time": 45.88,
+          "endTime": 46.78,
+          "duration": 0.9
+        },
+        {
+          "text": "for",
+          "time": 46.78,
+          "endTime": 46.99,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "time": 46.99,
+          "endTime": 48.8,
+          "duration": 1.81
+        }
+      ]
+    },
+    {
+      "time": 48.8,
+      "endTime": 60.66,
+      "duration": 11.86,
+      "text": "And I can't seem to figure it out why I'm so in love",
+      "words": [
+        {
+          "text": "And",
+          "time": 48.8,
+          "endTime": 49.06,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 49.06,
+          "endTime": 49.57,
+          "duration": 0.51
+        },
+        {
+          "text": "can't",
+          "time": 49.57,
+          "endTime": 50.65,
+          "duration": 1.08
+        },
+        {
+          "text": "seem",
+          "time": 50.65,
+          "endTime": 51.01,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "time": 51.01,
+          "endTime": 51.3,
+          "duration": 0.29
+        },
+        {
+          "text": "figure",
+          "time": 51.3,
+          "endTime": 51.86,
+          "duration": 0.56
+        },
+        {
+          "text": "it",
+          "time": 51.86,
+          "endTime": 52.13,
+          "duration": 0.27
+        },
+        {
+          "text": "out",
+          "time": 52.13,
+          "endTime": 53.19,
+          "duration": 1.06
+        },
+        {
+          "text": "why",
+          "time": 53.19,
+          "endTime": 53.93,
+          "duration": 0.74
+        },
+        {
+          "text": "I'm",
+          "time": 53.93,
+          "endTime": 54.75,
+          "duration": 0.82
+        },
+        {
+          "text": "so",
+          "time": 54.75,
+          "endTime": 55.46,
+          "duration": 0.71
+        },
+        {
+          "text": "in",
+          "time": 55.46,
+          "endTime": 55.84,
+          "duration": 0.38
+        },
+        {
+          "text": "love",
+          "time": 55.84,
+          "endTime": 60.66,
+          "duration": 4.82
+        }
+      ]
+    },
+    {
+      "time": 60.66,
+      "endTime": 71.56,
+      "duration": 10.9,
+      "text": "And I can't seem to figure out why I'm so in love",
+      "words": [
+        {
+          "text": "And",
+          "time": 60.66,
+          "endTime": 60.93,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 60.93,
+          "endTime": 61.46,
+          "duration": 0.53
+        },
+        {
+          "text": "can't",
+          "time": 61.46,
+          "endTime": 62.31,
+          "duration": 0.85
+        },
+        {
+          "text": "seem",
+          "time": 62.31,
+          "endTime": 62.71,
+          "duration": 0.4
+        },
+        {
+          "text": "to",
+          "time": 62.71,
+          "endTime": 62.96,
+          "duration": 0.25
+        },
+        {
+          "text": "figure",
+          "time": 62.96,
+          "endTime": 63.49,
+          "duration": 0.53
+        },
+        {
+          "text": "out",
+          "time": 63.49,
+          "endTime": 64.46,
+          "duration": 0.97
+        },
+        {
+          "text": "why",
+          "time": 64.46,
+          "endTime": 64.95,
+          "duration": 0.49
+        },
+        {
+          "text": "I'm",
+          "time": 64.95,
+          "endTime": 65.74,
+          "duration": 0.79
+        },
+        {
+          "text": "so",
+          "time": 65.74,
+          "endTime": 66.51,
+          "duration": 0.77
+        },
+        {
+          "text": "in",
+          "time": 66.51,
+          "endTime": 66.85,
+          "duration": 0.34
+        },
+        {
+          "text": "love",
+          "time": 66.85,
+          "endTime": 71.56,
+          "duration": 4.71
+        }
+      ]
+    },
+    {
+      "time": 71.56,
+      "endTime": 74.6,
+      "duration": 3.04,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 71.56,
+          "endTime": 71.97,
+          "duration": 0.41
+        },
+        {
+          "text": "I",
+          "time": 71.97,
+          "endTime": 72.31,
+          "duration": 0.34
+        },
+        {
+          "text": "was",
+          "time": 72.31,
+          "endTime": 72.39,
+          "duration": 0.08
+        },
+        {
+          "text": "just",
+          "time": 72.39,
+          "endTime": 72.69,
+          "duration": 0.3
+        },
+        {
+          "text": "sad",
+          "time": 72.69,
+          "endTime": 73.07,
+          "duration": 0.38
+        },
+        {
+          "text": "in",
+          "time": 73.07,
+          "endTime": 73.45,
+          "duration": 0.38
+        },
+        {
+          "text": "triumph",
+          "time": 73.45,
+          "endTime": 74.6,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 74.6,
+      "endTime": 77.2,
+      "duration": 2.6,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 74.6,
+          "endTime": 74.93,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "time": 74.93,
+          "endTime": 75.15,
+          "duration": 0.22
+        },
+        {
+          "text": "was",
+          "time": 75.15,
+          "endTime": 75.34,
+          "duration": 0.19
+        },
+        {
+          "text": "just",
+          "time": 75.34,
+          "endTime": 75.67,
+          "duration": 0.33
+        },
+        {
+          "text": "sad",
+          "time": 75.67,
+          "endTime": 76.02,
+          "duration": 0.35
+        },
+        {
+          "text": "in",
+          "time": 76.02,
+          "endTime": 76.39,
+          "duration": 0.37
+        },
+        {
+          "text": "me",
+          "time": 76.39,
+          "endTime": 77.2,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 77.2,
+      "endTime": 80.15,
+      "duration": 2.95,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 77.2,
+          "endTime": 77.86,
+          "duration": 0.66
+        },
+        {
+          "text": "you're",
+          "time": 77.86,
+          "endTime": 78.23,
+          "duration": 0.37
+        },
+        {
+          "text": "the",
+          "time": 78.23,
+          "endTime": 78.47,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "time": 78.47,
+          "endTime": 80.15,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 80.15,
+      "endTime": 83.4,
+      "duration": 3.25,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 80.15,
+          "endTime": 80.82,
+          "duration": 0.67
+        },
+        {
+          "text": "you're",
+          "time": 80.82,
+          "endTime": 81.18,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 81.18,
+          "endTime": 81.39,
+          "duration": 0.21
+        },
+        {
+          "text": "one",
+          "time": 81.39,
+          "endTime": 83.4,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 83.4,
+      "endTime": 86.48,
+      "duration": 3.08,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 83.4,
+          "endTime": 83.76,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "time": 83.76,
+          "endTime": 84.12,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "time": 84.12,
+          "endTime": 84.2,
+          "duration": 0.08
+        },
+        {
+          "text": "just",
+          "time": 84.15,
+          "endTime": 84.35,
+          "duration": 0.2
+        },
+        {
+          "text": "sad",
+          "time": 84.35,
+          "endTime": 84.82,
+          "duration": 0.47
+        },
+        {
+          "text": "in",
+          "time": 84.82,
+          "endTime": 85.2,
+          "duration": 0.38
+        },
+        {
+          "text": "triumph",
+          "time": 85.2,
+          "endTime": 86.48,
+          "duration": 1.28
+        }
+      ]
+    },
+    {
+      "time": 86.48,
+      "endTime": 89.04,
+      "duration": 2.56,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 86.48,
+          "endTime": 86.76,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 86.76,
+          "endTime": 87.08,
+          "duration": 0.32
+        },
+        {
+          "text": "was",
+          "time": 87.08,
+          "endTime": 87.3,
+          "duration": 0.22
+        },
+        {
+          "text": "just",
+          "time": 87.3,
+          "endTime": 87.54,
+          "duration": 0.24
+        },
+        {
+          "text": "sad",
+          "time": 87.54,
+          "endTime": 87.88,
+          "duration": 0.34
+        },
+        {
+          "text": "in",
+          "time": 87.88,
+          "endTime": 88.18,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "time": 88.18,
+          "endTime": 89.04,
+          "duration": 0.86
+        }
+      ]
+    },
+    {
+      "time": 89.04,
+      "endTime": 91.94,
+      "duration": 2.9,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 89.04,
+          "endTime": 89.68,
+          "duration": 0.64
+        },
+        {
+          "text": "you're",
+          "time": 89.68,
+          "endTime": 90.06,
+          "duration": 0.38
+        },
+        {
+          "text": "the",
+          "time": 90.06,
+          "endTime": 90.29,
+          "duration": 0.23
+        },
+        {
+          "text": "one",
+          "time": 90.29,
+          "endTime": 91.94,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 91.94,
+      "endTime": 115.8,
+      "duration": 23.86,
+      "text": "Baby you're the one for me",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 91.94,
+          "endTime": 92.63,
+          "duration": 0.69
+        },
+        {
+          "text": "you're",
+          "time": 92.63,
+          "endTime": 93.02,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "time": 93.02,
+          "endTime": 93.23,
+          "duration": 0.21
+        },
+        {
+          "text": "one",
+          "time": 93.23,
+          "endTime": 94.21,
+          "duration": 0.98
+        },
+        {
+          "text": "for",
+          "time": 94.21,
+          "endTime": 94.43,
+          "duration": 0.22
+        },
+        {
+          "text": "me",
+          "time": 94.43,
+          "endTime": 115.8,
+          "duration": 21.37
+        }
+      ]
+    },
+    {
+      "time": 115.8,
+      "endTime": 119.02,
+      "duration": 3.22,
+      "text": "Ooh- oh- oh- oh",
+      "words": [
+        {
+          "text": "Ooh-",
+          "time": 115.8,
+          "endTime": 116.46,
+          "duration": 0.66
+        },
+        {
+          "text": "oh-",
+          "time": 116.46,
+          "endTime": 117.17,
+          "duration": 0.71
+        },
+        {
+          "text": "oh-",
+          "time": 117.17,
+          "endTime": 117.93,
+          "duration": 0.76
+        },
+        {
+          "text": "oh",
+          "time": 117.93,
+          "endTime": 119.02,
+          "duration": 1.09
+        }
+      ]
+    },
+    {
+      "time": 119.02,
+      "endTime": 121.96,
+      "duration": 2.94,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 119.02,
+          "endTime": 119.34,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 119.34,
+          "endTime": 119.63,
+          "duration": 0.29
+        },
+        {
+          "text": "was",
+          "time": 119.63,
+          "endTime": 119.84,
+          "duration": 0.21
+        },
+        {
+          "text": "just",
+          "time": 119.84,
+          "endTime": 120.07,
+          "duration": 0.23
+        },
+        {
+          "text": "sad",
+          "time": 120.07,
+          "endTime": 120.44,
+          "duration": 0.37
+        },
+        {
+          "text": "in",
+          "time": 120.44,
+          "endTime": 120.82,
+          "duration": 0.38
+        },
+        {
+          "text": "triumph",
+          "time": 120.82,
+          "endTime": 121.96,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 121.96,
+      "endTime": 124.53,
+      "duration": 2.57,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 121.96,
+          "endTime": 122.3,
+          "duration": 0.34
+        },
+        {
+          "text": "I",
+          "time": 122.3,
+          "endTime": 122.64,
+          "duration": 0.34
+        },
+        {
+          "text": "was",
+          "time": 122.64,
+          "endTime": 122.81,
+          "duration": 0.17
+        },
+        {
+          "text": "just",
+          "time": 122.81,
+          "endTime": 123.09,
+          "duration": 0.28
+        },
+        {
+          "text": "sad",
+          "time": 123.09,
+          "endTime": 123.39,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "time": 123.39,
+          "endTime": 123.78,
+          "duration": 0.39
+        },
+        {
+          "text": "me",
+          "time": 123.78,
+          "endTime": 124.53,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 124.53,
+      "endTime": 127.56,
+      "duration": 3.03,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 124.53,
+          "endTime": 125.22,
+          "duration": 0.69
+        },
+        {
+          "text": "you're",
+          "time": 125.22,
+          "endTime": 125.61,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "time": 125.61,
+          "endTime": 125.86,
+          "duration": 0.25
+        },
+        {
+          "text": "one",
+          "time": 125.86,
+          "endTime": 127.56,
+          "duration": 1.7
+        }
+      ]
+    },
+    {
+      "time": 127.56,
+      "endTime": 130.83,
+      "duration": 3.27,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 127.56,
+          "endTime": 128.21,
+          "duration": 0.65
+        },
+        {
+          "text": "you're",
+          "time": 128.21,
+          "endTime": 128.64,
+          "duration": 0.43
+        },
+        {
+          "text": "the",
+          "time": 128.64,
+          "endTime": 128.89,
+          "duration": 0.25
+        },
+        {
+          "text": "one",
+          "time": 128.89,
+          "endTime": 130.83,
+          "duration": 1.94
+        }
+      ]
+    },
+    {
+      "time": 130.83,
+      "endTime": 133.79,
+      "duration": 2.96,
+      "text": "Oh I was just sad in triumph",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 130.83,
+          "endTime": 131.16,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "time": 131.16,
+          "endTime": 131.41,
+          "duration": 0.25
+        },
+        {
+          "text": "was",
+          "time": 131.41,
+          "endTime": 131.64,
+          "duration": 0.23
+        },
+        {
+          "text": "just",
+          "time": 131.64,
+          "endTime": 131.94,
+          "duration": 0.3
+        },
+        {
+          "text": "sad",
+          "time": 131.94,
+          "endTime": 132.25,
+          "duration": 0.31
+        },
+        {
+          "text": "in",
+          "time": 132.25,
+          "endTime": 132.61,
+          "duration": 0.36
+        },
+        {
+          "text": "triumph",
+          "time": 132.61,
+          "endTime": 133.79,
+          "duration": 1.18
+        }
+      ]
+    },
+    {
+      "time": 133.79,
+      "endTime": 136.44,
+      "duration": 2.65,
+      "text": "Oh I was just sad in me",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 133.79,
+          "endTime": 134.11,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 134.11,
+          "endTime": 134.26,
+          "duration": 0.15
+        },
+        {
+          "text": "was",
+          "time": 134.26,
+          "endTime": 134.5,
+          "duration": 0.24
+        },
+        {
+          "text": "just",
+          "time": 134.5,
+          "endTime": 134.73,
+          "duration": 0.23
+        },
+        {
+          "text": "sad",
+          "time": 134.73,
+          "endTime": 135.19,
+          "duration": 0.46
+        },
+        {
+          "text": "in",
+          "time": 135.19,
+          "endTime": 135.6,
+          "duration": 0.41
+        },
+        {
+          "text": "me",
+          "time": 135.6,
+          "endTime": 136.44,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 136.44,
+      "endTime": 139.43,
+      "duration": 2.99,
+      "text": "Baby you're the one",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 136.44,
+          "endTime": 137.07,
+          "duration": 0.63
+        },
+        {
+          "text": "you're",
+          "time": 137.07,
+          "endTime": 137.45,
+          "duration": 0.38
+        },
+        {
+          "text": "the",
+          "time": 137.45,
+          "endTime": 137.73,
+          "duration": 0.28
+        },
+        {
+          "text": "one",
+          "time": 137.73,
+          "endTime": 139.43,
+          "duration": 1.7
+        }
+      ]
+    },
+    {
+      "time": 139.43,
+      "endTime": 145.16,
+      "duration": 5.73,
+      "text": "Baby you're the one for me",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 139.43,
+          "endTime": 140.1,
+          "duration": 0.67
+        },
+        {
+          "text": "you're",
+          "time": 140.1,
+          "endTime": 140.49,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "time": 140.49,
+          "endTime": 140.73,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "time": 140.73,
+          "endTime": 141.91,
+          "duration": 1.18
+        },
+        {
+          "text": "for",
+          "time": 141.91,
+          "endTime": 142.16,
+          "duration": 0.25
+        },
+        {
+          "text": "me",
+          "time": 142.16,
+          "endTime": 145.16,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one for me\nAnd I can't seem to figure it out why I'm so in love\nAnd I can't seem to figure out why I'm so in love\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one for me\nOoh- oh- oh- oh\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one\nOh I was just sad in triumph\nOh I was just sad in me\nBaby you're the one\nBaby you're the one for me"
+}

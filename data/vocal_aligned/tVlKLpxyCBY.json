@@ -1,0 +1,1178 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 1.83,
+      "endTime": 5.65,
+      "duration": 3.82,
+      "text": "Hey , it'sme , it'sVerity",
+      "words": [
+        {
+          "text": "Hey",
+          "time": 1.83,
+          "endTime": 2.41,
+          "duration": 0.58
+        },
+        {
+          "text": ",",
+          "time": 2.41,
+          "endTime": 2.57,
+          "duration": 0.16
+        },
+        {
+          "text": "it'sme",
+          "time": 2.57,
+          "endTime": 3.3,
+          "duration": 0.73
+        },
+        {
+          "text": ",",
+          "time": 3.3,
+          "endTime": 3.5,
+          "duration": 0.2
+        },
+        {
+          "text": "it'sVerity",
+          "time": 3.5,
+          "endTime": 5.65,
+          "duration": 2.15
+        }
+      ]
+    },
+    {
+      "time": 5.65,
+      "endTime": 9.18,
+      "duration": 3.53,
+      "text": "Askmeanything ( Igotaquestion )",
+      "words": [
+        {
+          "text": "Askmeanything",
+          "time": 5.65,
+          "endTime": 8.05,
+          "duration": 2.4
+        },
+        {
+          "text": "(",
+          "time": 8.05,
+          "endTime": 8.23,
+          "duration": 0.18
+        },
+        {
+          "text": "Igotaquestion",
+          "time": 8.23,
+          "endTime": 9.15,
+          "duration": 0.92
+        },
+        {
+          "text": ")",
+          "time": 9.15,
+          "endTime": 9.23,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 9.18,
+      "endTime": 13.26,
+      "duration": 4.08,
+      "text": "Iknowaboutamillionthings ( Well , that'sgreat )",
+      "words": [
+        {
+          "text": "Iknowaboutamillionthings",
+          "time": 9.18,
+          "endTime": 12.21,
+          "duration": 3.03
+        },
+        {
+          "text": "(",
+          "time": 12.21,
+          "endTime": 12.290000000000001,
+          "duration": 0.08
+        },
+        {
+          "text": "Well",
+          "time": 12.22,
+          "endTime": 12.34,
+          "duration": 0.12
+        },
+        {
+          "text": ",",
+          "time": 12.34,
+          "endTime": 12.42,
+          "duration": 0.08
+        },
+        {
+          "text": "that'sgreat",
+          "time": 12.34,
+          "endTime": 12.95,
+          "duration": 0.61
+        },
+        {
+          "text": ")",
+          "time": 12.95,
+          "endTime": 13.26,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 13.26,
+      "endTime": 17.44,
+      "duration": 4.18,
+      "text": "I'lldoanything ( Alright )",
+      "words": [
+        {
+          "text": "I'lldoanything",
+          "time": 13.26,
+          "endTime": 15.65,
+          "duration": 2.39
+        },
+        {
+          "text": "(",
+          "time": 15.65,
+          "endTime": 15.92,
+          "duration": 0.27
+        },
+        {
+          "text": "Alright",
+          "time": 15.92,
+          "endTime": 16.47,
+          "duration": 0.55
+        },
+        {
+          "text": ")",
+          "time": 16.47,
+          "endTime": 17.44,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 17.44,
+      "endTime": 20.16,
+      "duration": 2.72,
+      "text": "What'sthecapitalofFrance ?",
+      "words": [
+        {
+          "text": "What'sthecapitalofFrance",
+          "time": 17.44,
+          "endTime": 19.74,
+          "duration": 2.3
+        },
+        {
+          "text": "?",
+          "time": 19.74,
+          "endTime": 20.16,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 20.16,
+      "endTime": 24.99,
+      "duration": 4.83,
+      "text": "Oh , ouiouioui , itisParis ( Merci )",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 20.16,
+          "endTime": 20.38,
+          "duration": 0.22
+        },
+        {
+          "text": ",",
+          "time": 20.38,
+          "endTime": 20.459999999999997,
+          "duration": 0.08
+        },
+        {
+          "text": "ouiouioui",
+          "time": 20.38,
+          "endTime": 21.34,
+          "duration": 0.96
+        },
+        {
+          "text": ",",
+          "time": 21.34,
+          "endTime": 22.08,
+          "duration": 0.74
+        },
+        {
+          "text": "itisParis",
+          "time": 22.08,
+          "endTime": 23.24,
+          "duration": 1.16
+        },
+        {
+          "text": "(",
+          "time": 23.24,
+          "endTime": 24.18,
+          "duration": 0.94
+        },
+        {
+          "text": "Merci",
+          "time": 24.18,
+          "endTime": 24.72,
+          "duration": 0.54
+        },
+        {
+          "text": ")",
+          "time": 24.72,
+          "endTime": 24.99,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 24.99,
+      "endTime": 27.79,
+      "duration": 2.8,
+      "text": "Okay , whatdoesthecowsay ?",
+      "words": [
+        {
+          "text": "Okay",
+          "time": 24.99,
+          "endTime": 25.52,
+          "duration": 0.53
+        },
+        {
+          "text": ",",
+          "time": 25.52,
+          "endTime": 25.86,
+          "duration": 0.34
+        },
+        {
+          "text": "whatdoesthecowsay",
+          "time": 25.86,
+          "endTime": 27.62,
+          "duration": 1.76
+        },
+        {
+          "text": "?",
+          "time": 27.62,
+          "endTime": 27.79,
+          "duration": 0.17
+        }
+      ]
+    },
+    {
+      "time": 27.79,
+      "endTime": 31.83,
+      "duration": 4.04,
+      "text": "Oh , moomoomoo , Ispeakthattoo",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 27.79,
+          "endTime": 27.95,
+          "duration": 0.16
+        },
+        {
+          "text": ",",
+          "time": 27.95,
+          "endTime": 28.029999999999998,
+          "duration": 0.08
+        },
+        {
+          "text": "moomoomoo",
+          "time": 27.95,
+          "endTime": 28.93,
+          "duration": 0.98
+        },
+        {
+          "text": ",",
+          "time": 28.93,
+          "endTime": 29.68,
+          "duration": 0.75
+        },
+        {
+          "text": "Ispeakthattoo",
+          "time": 29.68,
+          "endTime": 31.83,
+          "duration": 2.15
+        }
+      ]
+    },
+    {
+      "time": 31.83,
+      "endTime": 34.23,
+      "duration": 2.4,
+      "text": "Allday ( Alright , thanks )",
+      "words": [
+        {
+          "text": "Allday",
+          "time": 31.83,
+          "endTime": 32.82,
+          "duration": 0.99
+        },
+        {
+          "text": "(",
+          "time": 32.82,
+          "endTime": 33.05,
+          "duration": 0.23
+        },
+        {
+          "text": "Alright",
+          "time": 33.05,
+          "endTime": 33.51,
+          "duration": 0.46
+        },
+        {
+          "text": ",",
+          "time": 33.51,
+          "endTime": 33.74,
+          "duration": 0.23
+        },
+        {
+          "text": "thanks",
+          "time": 33.74,
+          "endTime": 34.06,
+          "duration": 0.32
+        },
+        {
+          "text": ")",
+          "time": 34.06,
+          "endTime": 34.23,
+          "duration": 0.17
+        }
+      ]
+    },
+    {
+      "time": 34.23,
+      "endTime": 37.88,
+      "duration": 3.65,
+      "text": "Doyoulivealone ? Isanybodyhome ?",
+      "words": [
+        {
+          "text": "Doyoulivealone",
+          "time": 34.23,
+          "endTime": 35.7,
+          "duration": 1.47
+        },
+        {
+          "text": "?",
+          "time": 35.7,
+          "endTime": 35.91,
+          "duration": 0.21
+        },
+        {
+          "text": "Isanybodyhome",
+          "time": 35.91,
+          "endTime": 37.56,
+          "duration": 1.65
+        },
+        {
+          "text": "?",
+          "time": 37.56,
+          "endTime": 37.88,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 37.88,
+      "endTime": 41.85,
+      "duration": 3.97,
+      "text": "Onetwothreeandso , wheredideverybodygo ?",
+      "words": [
+        {
+          "text": "Onetwothreeandso",
+          "time": 37.88,
+          "endTime": 39.46,
+          "duration": 1.58
+        },
+        {
+          "text": ",",
+          "time": 39.46,
+          "endTime": 39.54,
+          "duration": 0.08
+        },
+        {
+          "text": "wheredideverybodygo",
+          "time": 39.46,
+          "endTime": 41.64,
+          "duration": 2.18
+        },
+        {
+          "text": "?",
+          "time": 41.64,
+          "endTime": 41.85,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 41.85,
+      "endTime": 45.65,
+      "duration": 3.8,
+      "text": "Hey , it'sme , it'sVerity ( Lalalala )",
+      "words": [
+        {
+          "text": "Hey",
+          "time": 41.85,
+          "endTime": 42.42,
+          "duration": 0.57
+        },
+        {
+          "text": ",",
+          "time": 42.42,
+          "endTime": 42.55,
+          "duration": 0.13
+        },
+        {
+          "text": "it'sme",
+          "time": 42.55,
+          "endTime": 43.32,
+          "duration": 0.77
+        },
+        {
+          "text": ",",
+          "time": 43.32,
+          "endTime": 43.48,
+          "duration": 0.16
+        },
+        {
+          "text": "it'sVerity",
+          "time": 43.48,
+          "endTime": 44.68,
+          "duration": 1.2
+        },
+        {
+          "text": "(",
+          "time": 44.68,
+          "endTime": 44.76,
+          "duration": 0.08
+        },
+        {
+          "text": "Lalalala",
+          "time": 44.69,
+          "endTime": 45.59,
+          "duration": 0.9
+        },
+        {
+          "text": ")",
+          "time": 45.59,
+          "endTime": 45.67,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 45.65,
+      "endTime": 49.2,
+      "duration": 3.55,
+      "text": "Askmeanything ( Justdoyouknow )",
+      "words": [
+        {
+          "text": "Askmeanything",
+          "time": 45.65,
+          "endTime": 47.95,
+          "duration": 2.3
+        },
+        {
+          "text": "(",
+          "time": 47.95,
+          "endTime": 48.3,
+          "duration": 0.35
+        },
+        {
+          "text": "Justdoyouknow",
+          "time": 48.3,
+          "endTime": 48.95,
+          "duration": 0.65
+        },
+        {
+          "text": ")",
+          "time": 48.95,
+          "endTime": 49.2,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "time": 49.2,
+      "endTime": 53.27,
+      "duration": 4.07,
+      "text": "Iknowaboutamillionthings ( Lalalala )",
+      "words": [
+        {
+          "text": "Iknowaboutamillionthings",
+          "time": 49.2,
+          "endTime": 52.29,
+          "duration": 3.09
+        },
+        {
+          "text": "(",
+          "time": 52.29,
+          "endTime": 52.37,
+          "duration": 0.08
+        },
+        {
+          "text": "Lalalala",
+          "time": 52.29,
+          "endTime": 52.43,
+          "duration": 0.14
+        },
+        {
+          "text": ")",
+          "time": 52.37,
+          "endTime": 53.27,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 53.27,
+      "endTime": 57.46,
+      "duration": 4.19,
+      "text": "I'lldoeverything ( Okay , but , butwhy ? )",
+      "words": [
+        {
+          "text": "I'lldoeverything",
+          "time": 53.27,
+          "endTime": 55.51,
+          "duration": 2.24
+        },
+        {
+          "text": "(",
+          "time": 55.51,
+          "endTime": 55.589999999999996,
+          "duration": 0.08
+        },
+        {
+          "text": "Okay",
+          "time": 55.51,
+          "endTime": 55.73,
+          "duration": 0.22
+        },
+        {
+          "text": ",",
+          "time": 55.73,
+          "endTime": 55.809999999999995,
+          "duration": 0.08
+        },
+        {
+          "text": "but",
+          "time": 55.73,
+          "endTime": 55.94,
+          "duration": 0.21
+        },
+        {
+          "text": ",",
+          "time": 55.94,
+          "endTime": 56.26,
+          "duration": 0.32
+        },
+        {
+          "text": "butwhy",
+          "time": 56.26,
+          "endTime": 56.88,
+          "duration": 0.62
+        },
+        {
+          "text": "?",
+          "time": 56.88,
+          "endTime": 56.96,
+          "duration": 0.08
+        },
+        {
+          "text": ")",
+          "time": 56.88,
+          "endTime": 57.46,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 57.46,
+      "endTime": 60.16,
+      "duration": 2.7,
+      "text": "Why'sthedoorlockedupsotight ?",
+      "words": [
+        {
+          "text": "Why'sthedoorlockedupsotight",
+          "time": 57.46,
+          "endTime": 59.38,
+          "duration": 1.92
+        },
+        {
+          "text": "?",
+          "time": 59.38,
+          "endTime": 60.16,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 60.16,
+      "endTime": 64.09,
+      "duration": 3.93,
+      "text": "Oh , teeheehee , noneedtoleave",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 60.16,
+          "endTime": 60.37,
+          "duration": 0.21
+        },
+        {
+          "text": ",",
+          "time": 60.37,
+          "endTime": 60.449999999999996,
+          "duration": 0.08
+        },
+        {
+          "text": "teeheehee",
+          "time": 60.37,
+          "endTime": 61.33,
+          "duration": 0.96
+        },
+        {
+          "text": ",",
+          "time": 61.33,
+          "endTime": 61.98,
+          "duration": 0.65
+        },
+        {
+          "text": "noneedtoleave",
+          "time": 61.98,
+          "endTime": 64.09,
+          "duration": 2.11
+        }
+      ]
+    },
+    {
+      "time": 64.09,
+      "endTime": 65.82,
+      "duration": 1.73,
+      "text": "Stayhere ( Butwhy ? )",
+      "words": [
+        {
+          "text": "Stayhere",
+          "time": 64.09,
+          "endTime": 65.13,
+          "duration": 1.04
+        },
+        {
+          "text": "(",
+          "time": 65.13,
+          "endTime": 65.21,
+          "duration": 0.08
+        },
+        {
+          "text": "Butwhy",
+          "time": 65.13,
+          "endTime": 65.49,
+          "duration": 0.36
+        },
+        {
+          "text": "?",
+          "time": 65.49,
+          "endTime": 65.57,
+          "duration": 0.08
+        },
+        {
+          "text": ")",
+          "time": 65.49,
+          "endTime": 65.82,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 65.82,
+      "endTime": 67.74,
+      "duration": 1.92,
+      "text": "WhydoyouknowwhereIsleep ?",
+      "words": [
+        {
+          "text": "WhydoyouknowwhereIsleep",
+          "time": 65.82,
+          "endTime": 67.43,
+          "duration": 1.61
+        },
+        {
+          "text": "?",
+          "time": 67.43,
+          "endTime": 67.74,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 67.74,
+      "endTime": 71.77,
+      "duration": 4.03,
+      "text": "Oh , Ijustknow , Ialwaysknow",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 67.74,
+          "endTime": 68.08,
+          "duration": 0.34
+        },
+        {
+          "text": ",",
+          "time": 68.08,
+          "endTime": 68.16,
+          "duration": 0.08
+        },
+        {
+          "text": "Ijustknow",
+          "time": 68.08,
+          "endTime": 69.03,
+          "duration": 0.95
+        },
+        {
+          "text": ",",
+          "time": 69.03,
+          "endTime": 69.67,
+          "duration": 0.64
+        },
+        {
+          "text": "Ialwaysknow",
+          "time": 69.67,
+          "endTime": 71.77,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 71.77,
+      "endTime": 74.24,
+      "duration": 2.47,
+      "text": "I'mclose",
+      "words": [
+        {
+          "text": "I'mclose",
+          "time": 71.77,
+          "endTime": 74.24,
+          "duration": 2.47
+        }
+      ]
+    },
+    {
+      "time": 74.24,
+      "endTime": 77.87,
+      "duration": 3.63,
+      "text": "Doyoulivealone ? Isanybodyhome ?",
+      "words": [
+        {
+          "text": "Doyoulivealone",
+          "time": 74.24,
+          "endTime": 75.7,
+          "duration": 1.46
+        },
+        {
+          "text": "?",
+          "time": 75.7,
+          "endTime": 75.88,
+          "duration": 0.18
+        },
+        {
+          "text": "Isanybodyhome",
+          "time": 75.88,
+          "endTime": 77.66,
+          "duration": 1.78
+        },
+        {
+          "text": "?",
+          "time": 77.66,
+          "endTime": 77.87,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 77.87,
+      "endTime": 81.95,
+      "duration": 4.08,
+      "text": "One , twothreeandso , wheredideverybodygo ?",
+      "words": [
+        {
+          "text": "One",
+          "time": 77.87,
+          "endTime": 78.28,
+          "duration": 0.41
+        },
+        {
+          "text": ",",
+          "time": 78.28,
+          "endTime": 78.36,
+          "duration": 0.08
+        },
+        {
+          "text": "twothreeandso",
+          "time": 78.28,
+          "endTime": 79.46,
+          "duration": 1.18
+        },
+        {
+          "text": ",",
+          "time": 79.46,
+          "endTime": 79.53999999999999,
+          "duration": 0.08
+        },
+        {
+          "text": "wheredideverybodygo",
+          "time": 79.46,
+          "endTime": 81.93,
+          "duration": 2.47
+        },
+        {
+          "text": "?",
+          "time": 81.93,
+          "endTime": 82.01,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 81.95,
+      "endTime": 85.62,
+      "duration": 3.67,
+      "text": "Hey , it'sme , it'sVerity ( Comecloser )",
+      "words": [
+        {
+          "text": "Hey",
+          "time": 81.95,
+          "endTime": 82.5,
+          "duration": 0.55
+        },
+        {
+          "text": ",",
+          "time": 82.5,
+          "endTime": 82.58,
+          "duration": 0.08
+        },
+        {
+          "text": "it'sme",
+          "time": 82.53,
+          "endTime": 83.31,
+          "duration": 0.78
+        },
+        {
+          "text": ",",
+          "time": 83.31,
+          "endTime": 83.49,
+          "duration": 0.18
+        },
+        {
+          "text": "it'sVerity",
+          "time": 83.49,
+          "endTime": 84.45,
+          "duration": 0.96
+        },
+        {
+          "text": "(",
+          "time": 84.45,
+          "endTime": 84.53,
+          "duration": 0.08
+        },
+        {
+          "text": "Comecloser",
+          "time": 84.46,
+          "endTime": 85.45,
+          "duration": 0.99
+        },
+        {
+          "text": ")",
+          "time": 85.45,
+          "endTime": 85.62,
+          "duration": 0.17
+        }
+      ]
+    },
+    {
+      "time": 85.62,
+      "endTime": 89.19,
+      "duration": 3.57,
+      "text": "Askmeanything ( Uh , I'd - I'drathernot )",
+      "words": [
+        {
+          "text": "Askmeanything",
+          "time": 85.62,
+          "endTime": 87.69,
+          "duration": 2.07
+        },
+        {
+          "text": "(",
+          "time": 87.69,
+          "endTime": 87.77,
+          "duration": 0.08
+        },
+        {
+          "text": "Uh",
+          "time": 87.7,
+          "endTime": 88.02,
+          "duration": 0.32
+        },
+        {
+          "text": ",",
+          "time": 88.02,
+          "endTime": 88.1,
+          "duration": 0.08
+        },
+        {
+          "text": "I'd",
+          "time": 88.03,
+          "endTime": 88.27,
+          "duration": 0.24
+        },
+        {
+          "text": "-",
+          "time": 88.27,
+          "endTime": 88.35,
+          "duration": 0.08
+        },
+        {
+          "text": "I'drathernot",
+          "time": 88.28,
+          "endTime": 89.17,
+          "duration": 0.89
+        },
+        {
+          "text": ")",
+          "time": 89.17,
+          "endTime": 89.25,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 89.19,
+      "endTime": 93.27,
+      "duration": 4.08,
+      "text": "Iknowaboutamillionthings",
+      "words": [
+        {
+          "text": "Iknowaboutamillionthings",
+          "time": 89.19,
+          "endTime": 93.27,
+          "duration": 4.08
+        }
+      ]
+    },
+    {
+      "time": 93.27,
+      "endTime": 97.05,
+      "duration": 3.78,
+      "text": "I'lldoeverything",
+      "words": [
+        {
+          "text": "I'lldoeverything",
+          "time": 93.27,
+          "endTime": 97.05,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 97.05,
+      "endTime": 100.15,
+      "duration": 3.1,
+      "text": "Come , comecloser",
+      "words": [
+        {
+          "text": "Come",
+          "time": 97.05,
+          "endTime": 97.65,
+          "duration": 0.6
+        },
+        {
+          "text": ",",
+          "time": 97.65,
+          "endTime": 98.44,
+          "duration": 0.79
+        },
+        {
+          "text": "comecloser",
+          "time": 98.44,
+          "endTime": 100.15,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 100.15,
+      "endTime": 104.72,
+      "duration": 4.57,
+      "text": "Comebemyfriend , don'tbesoscared ( Loveme )",
+      "words": [
+        {
+          "text": "Comebemyfriend",
+          "time": 100.15,
+          "endTime": 101.56,
+          "duration": 1.41
+        },
+        {
+          "text": ",",
+          "time": 101.56,
+          "endTime": 102.05,
+          "duration": 0.49
+        },
+        {
+          "text": "don'tbesoscared",
+          "time": 102.05,
+          "endTime": 103.53,
+          "duration": 1.48
+        },
+        {
+          "text": "(",
+          "time": 103.53,
+          "endTime": 103.63,
+          "duration": 0.1
+        },
+        {
+          "text": "Loveme",
+          "time": 103.63,
+          "endTime": 104.64,
+          "duration": 1.01
+        },
+        {
+          "text": ")",
+          "time": 104.64,
+          "endTime": 104.72,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 104.72,
+      "endTime": 108.67,
+      "duration": 3.95,
+      "text": "Hey , it'sme , it'sVerity ( Lalalala )",
+      "words": [
+        {
+          "text": "Hey",
+          "time": 104.72,
+          "endTime": 105.23,
+          "duration": 0.51
+        },
+        {
+          "text": ",",
+          "time": 105.23,
+          "endTime": 105.39,
+          "duration": 0.16
+        },
+        {
+          "text": "it'sme",
+          "time": 105.39,
+          "endTime": 106.16,
+          "duration": 0.77
+        },
+        {
+          "text": ",",
+          "time": 106.16,
+          "endTime": 106.35,
+          "duration": 0.19
+        },
+        {
+          "text": "it'sVerity",
+          "time": 106.35,
+          "endTime": 107.53,
+          "duration": 1.18
+        },
+        {
+          "text": "(",
+          "time": 107.53,
+          "endTime": 107.75,
+          "duration": 0.22
+        },
+        {
+          "text": "Lalalala",
+          "time": 107.75,
+          "endTime": 108.65,
+          "duration": 0.9
+        },
+        {
+          "text": ")",
+          "time": 108.65,
+          "endTime": 108.73,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 108.67,
+      "endTime": 112.02,
+      "duration": 3.35,
+      "text": "Askmeanything ( Lalalala )",
+      "words": [
+        {
+          "text": "Askmeanything",
+          "time": 108.67,
+          "endTime": 110.66,
+          "duration": 1.99
+        },
+        {
+          "text": "(",
+          "time": 110.66,
+          "endTime": 110.74,
+          "duration": 0.08
+        },
+        {
+          "text": "Lalalala",
+          "time": 110.66,
+          "endTime": 111.52,
+          "duration": 0.86
+        },
+        {
+          "text": ")",
+          "time": 111.52,
+          "endTime": 112.02,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 112.02,
+      "endTime": 116.17,
+      "duration": 4.15,
+      "text": "Iknowaboutamillionthings ( Lalalala )",
+      "words": [
+        {
+          "text": "Iknowaboutamillionthings",
+          "time": 112.02,
+          "endTime": 115.33,
+          "duration": 3.31
+        },
+        {
+          "text": "(",
+          "time": 115.33,
+          "endTime": 115.41,
+          "duration": 0.08
+        },
+        {
+          "text": "Lalalala",
+          "time": 115.36,
+          "endTime": 116.15,
+          "duration": 0.79
+        },
+        {
+          "text": ")",
+          "time": 116.15,
+          "endTime": 116.23,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 116.17,
+      "endTime": 120.07,
+      "duration": 3.9,
+      "text": "I'lldoeverything",
+      "words": [
+        {
+          "text": "I'lldoeverything",
+          "time": 116.17,
+          "endTime": 120.07,
+          "duration": 3.9
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Hey , it'sme , it'sVerity\nAskmeanything ( Igotaquestion )\nIknowaboutamillionthings ( Well , that'sgreat )\nI'lldoanything ( Alright )\nWhat'sthecapitalofFrance ?\nOh , ouiouioui , itisParis ( Merci )\nOkay , whatdoesthecowsay ?\nOh , moomoomoo , Ispeakthattoo\nAllday ( Alright , thanks )\nDoyoulivealone ? Isanybodyhome ?\nOnetwothreeandso , wheredideverybodygo ?\nHey , it'sme , it'sVerity ( Lalalala )\nAskmeanything ( Justdoyouknow )\nIknowaboutamillionthings ( Lalalala )\nI'lldoeverything ( Okay , but , butwhy ? )\nWhy'sthedoorlockedupsotight ?\nOh , teeheehee , noneedtoleave\nStayhere ( Butwhy ? )\nWhydoyouknowwhereIsleep ?\nOh , Ijustknow , Ialwaysknow\nI'mclose\nDoyoulivealone ? Isanybodyhome ?\nOne , twothreeandso , wheredideverybodygo ?\nHey , it'sme , it'sVerity ( Comecloser )\nAskmeanything ( Uh , I'd - I'drathernot )\nIknowaboutamillionthings\nI'lldoeverything\nCome , comecloser\nComebemyfriend , don'tbesoscared ( Loveme )\nHey , it'sme , it'sVerity ( Lalalala )\nAskmeanything ( Lalalala )\nIknowaboutamillionthings ( Lalalala )\nI'lldoeverything"
+}

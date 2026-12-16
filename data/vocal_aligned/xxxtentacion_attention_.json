@@ -1,0 +1,1699 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 16.56,
+      "duration": 16.56,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 16.86,
+      "endTime": 19.33,
+      "duration": 2.47,
+      "text": "'Tention (Hey), 'tention (Hey)",
+      "words": [
+        {
+          "text": "'Tention",
+          "hasTrailingSpace": true,
+          "time": 16.86,
+          "endTime": 17.08,
+          "duration": 0.22
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 17.08,
+          "endTime": 17.08,
+          "duration": 0
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 17.08,
+          "endTime": 17.47,
+          "duration": 0.39
+        },
+        {
+          "text": "'tention",
+          "hasTrailingSpace": true,
+          "time": 17.47,
+          "endTime": 18.85,
+          "duration": 1.38
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 18.85,
+          "endTime": 18.85,
+          "duration": 0
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 18.85,
+          "endTime": 19.33,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 19.33,
+      "endTime": 23.05,
+      "duration": 3.72,
+      "text": "When you see me, please stand at attention (Hey)",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 19.33,
+          "endTime": 19.6,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 19.6,
+          "endTime": 19.75,
+          "duration": 0.15
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 19.75,
+          "endTime": 20.08,
+          "duration": 0.33
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 20.08,
+          "endTime": 20.29,
+          "duration": 0.21
+        },
+        {
+          "text": "please",
+          "hasTrailingSpace": true,
+          "time": 20.29,
+          "endTime": 20.56,
+          "duration": 0.27
+        },
+        {
+          "text": "stand",
+          "hasTrailingSpace": true,
+          "time": 20.56,
+          "endTime": 20.86,
+          "duration": 0.3
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 20.86,
+          "endTime": 21.07,
+          "duration": 0.21
+        },
+        {
+          "text": "attention",
+          "hasTrailingSpace": true,
+          "time": 21.07,
+          "endTime": 22.84,
+          "duration": 1.77
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 22.84,
+          "endTime": 22.87,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 22.87,
+          "endTime": 23.05,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 23.05,
+      "endTime": 26.65,
+      "duration": 3.6,
+      "text": "Real lie (Hey), realize (Hey)",
+      "words": [
+        {
+          "text": "Real",
+          "hasTrailingSpace": true,
+          "time": 23.05,
+          "endTime": 23.53,
+          "duration": 0.48
+        },
+        {
+          "text": "lie",
+          "hasTrailingSpace": true,
+          "time": 23.53,
+          "endTime": 24.4,
+          "duration": 0.87
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 24.4,
+          "endTime": 24.43,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 24.43,
+          "endTime": 24.94,
+          "duration": 0.51
+        },
+        {
+          "text": "realize",
+          "hasTrailingSpace": true,
+          "time": 24.94,
+          "endTime": 26.29,
+          "duration": 1.35
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 26.29,
+          "endTime": 26.32,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 26.32,
+          "endTime": 26.65,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 26.65,
+      "endTime": 30.4,
+      "duration": 3.75,
+      "text": "Try me, I'ma send you back to real life (Uh)",
+      "words": [
+        {
+          "text": "Try",
+          "hasTrailingSpace": true,
+          "time": 26.65,
+          "endTime": 26.98,
+          "duration": 0.33
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 26.98,
+          "endTime": 27.31,
+          "duration": 0.33
+        },
+        {
+          "text": "I'ma",
+          "hasTrailingSpace": true,
+          "time": 27.31,
+          "endTime": 27.52,
+          "duration": 0.21
+        },
+        {
+          "text": "send",
+          "hasTrailingSpace": true,
+          "time": 27.52,
+          "endTime": 27.97,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 27.97,
+          "endTime": 28.12,
+          "duration": 0.15
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 28.12,
+          "endTime": 28.39,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 28.39,
+          "endTime": 28.57,
+          "duration": 0.18
+        },
+        {
+          "text": "real",
+          "hasTrailingSpace": true,
+          "time": 28.57,
+          "endTime": 29.02,
+          "duration": 0.45
+        },
+        {
+          "text": "life",
+          "hasTrailingSpace": true,
+          "time": 29.02,
+          "endTime": 30.37,
+          "duration": 1.35
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 30.37,
+          "endTime": 30.37,
+          "duration": 0
+        },
+        {
+          "text": "Uh)",
+          "hasTrailingSpace": false,
+          "time": 30.37,
+          "endTime": 30.4,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 30.4,
+      "endTime": 34.15,
+      "duration": 3.75,
+      "text": "'Tention (Hey), 'tention (Hey)",
+      "words": [
+        {
+          "text": "'Tention",
+          "hasTrailingSpace": true,
+          "time": 30.4,
+          "endTime": 31.81,
+          "duration": 1.41
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 31.81,
+          "endTime": 31.81,
+          "duration": 0
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 31.81,
+          "endTime": 32.17,
+          "duration": 0.36
+        },
+        {
+          "text": "'tention",
+          "hasTrailingSpace": true,
+          "time": 32.17,
+          "endTime": 33.61,
+          "duration": 1.44
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 33.61,
+          "endTime": 33.61,
+          "duration": 0
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 33.61,
+          "endTime": 34.15,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 34.15,
+      "endTime": 37.87,
+      "duration": 3.72,
+      "text": "When you see me, please stand at attention (Ayy)",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 34.15,
+          "endTime": 34.39,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 34.39,
+          "endTime": 34.48,
+          "duration": 0.09
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 34.48,
+          "endTime": 34.81,
+          "duration": 0.33
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 34.81,
+          "endTime": 35.02,
+          "duration": 0.21
+        },
+        {
+          "text": "please",
+          "hasTrailingSpace": true,
+          "time": 35.02,
+          "endTime": 35.32,
+          "duration": 0.3
+        },
+        {
+          "text": "stand",
+          "hasTrailingSpace": true,
+          "time": 35.32,
+          "endTime": 35.65,
+          "duration": 0.33
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 35.65,
+          "endTime": 35.86,
+          "duration": 0.21
+        },
+        {
+          "text": "attention",
+          "hasTrailingSpace": true,
+          "time": 35.86,
+          "endTime": 37.81,
+          "duration": 1.95
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 37.81,
+          "endTime": 37.81,
+          "duration": 0
+        },
+        {
+          "text": "Ayy)",
+          "hasTrailingSpace": false,
+          "time": 37.81,
+          "endTime": 37.87,
+          "duration": 0.06
+        }
+      ]
+    },
+    {
+      "time": 37.87,
+      "endTime": 41.47,
+      "duration": 3.6,
+      "text": "Real lie (Hey), realize (Yeah)",
+      "words": [
+        {
+          "text": "Real",
+          "hasTrailingSpace": true,
+          "time": 37.87,
+          "endTime": 38.32,
+          "duration": 0.45
+        },
+        {
+          "text": "lie",
+          "hasTrailingSpace": true,
+          "time": 38.32,
+          "endTime": 39.16,
+          "duration": 0.84
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 39.16,
+          "endTime": 39.19,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 39.19,
+          "endTime": 39.67,
+          "duration": 0.48
+        },
+        {
+          "text": "realize",
+          "hasTrailingSpace": true,
+          "time": 39.67,
+          "endTime": 40.96,
+          "duration": 1.29
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 40.96,
+          "endTime": 40.99,
+          "duration": 0.03
+        },
+        {
+          "text": "Yeah)",
+          "hasTrailingSpace": false,
+          "time": 40.99,
+          "endTime": 41.47,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 41.47,
+      "endTime": 44.71,
+      "duration": 3.24,
+      "text": "Try me, I'ma send you back to real life",
+      "words": [
+        {
+          "text": "Try",
+          "hasTrailingSpace": true,
+          "time": 41.47,
+          "endTime": 41.77,
+          "duration": 0.3
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 41.77,
+          "endTime": 42.1,
+          "duration": 0.33
+        },
+        {
+          "text": "I'ma",
+          "hasTrailingSpace": true,
+          "time": 42.1,
+          "endTime": 42.31,
+          "duration": 0.21
+        },
+        {
+          "text": "send",
+          "hasTrailingSpace": true,
+          "time": 42.31,
+          "endTime": 42.76,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 42.76,
+          "endTime": 42.88,
+          "duration": 0.12
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 42.88,
+          "endTime": 43.18,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 43.18,
+          "endTime": 43.39,
+          "duration": 0.21
+        },
+        {
+          "text": "real",
+          "hasTrailingSpace": true,
+          "time": 43.39,
+          "endTime": 43.84,
+          "duration": 0.45
+        },
+        {
+          "text": "life",
+          "hasTrailingSpace": false,
+          "time": 43.84,
+          "endTime": 44.71,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 44.71,
+      "endTime": 47.98,
+      "duration": 3.27,
+      "text": "Oh my God, I've been up, I've been dead (Yeah)",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 44.71,
+          "endTime": 44.77,
+          "duration": 0.06
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 44.77,
+          "endTime": 45.16,
+          "duration": 0.39
+        },
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 45.16,
+          "endTime": 45.82,
+          "duration": 0.66
+        },
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 45.82,
+          "endTime": 46,
+          "duration": 0.18
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 46,
+          "endTime": 46.3,
+          "duration": 0.3
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 46.3,
+          "endTime": 46.72,
+          "duration": 0.42
+        },
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 46.72,
+          "endTime": 46.9,
+          "duration": 0.18
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 46.9,
+          "endTime": 47.08,
+          "duration": 0.18
+        },
+        {
+          "text": "dead",
+          "hasTrailingSpace": true,
+          "time": 47.08,
+          "endTime": 47.53,
+          "duration": 0.45
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 47.53,
+          "endTime": 47.53,
+          "duration": 0
+        },
+        {
+          "text": "Yeah)",
+          "hasTrailingSpace": false,
+          "time": 47.53,
+          "endTime": 47.98,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 47.98,
+      "endTime": 51.67,
+      "duration": 3.69,
+      "text": "Put a show on, take it off, get it wet, yeah",
+      "words": [
+        {
+          "text": "Put",
+          "hasTrailingSpace": true,
+          "time": 47.98,
+          "endTime": 48.22,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 48.22,
+          "endTime": 48.28,
+          "duration": 0.06
+        },
+        {
+          "text": "show",
+          "hasTrailingSpace": true,
+          "time": 48.28,
+          "endTime": 48.88,
+          "duration": 0.6
+        },
+        {
+          "text": "on,",
+          "hasTrailingSpace": false,
+          "time": 48.88,
+          "endTime": 49.36,
+          "duration": 0.48
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 49.36,
+          "endTime": 49.69,
+          "duration": 0.33
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 49.69,
+          "endTime": 49.93,
+          "duration": 0.24
+        },
+        {
+          "text": "off,",
+          "hasTrailingSpace": false,
+          "time": 49.93,
+          "endTime": 50.32,
+          "duration": 0.39
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 50.32,
+          "endTime": 50.59,
+          "duration": 0.27
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 50.59,
+          "endTime": 50.77,
+          "duration": 0.18
+        },
+        {
+          "text": "wet,",
+          "hasTrailingSpace": false,
+          "time": 50.77,
+          "endTime": 51.25,
+          "duration": 0.48
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 51.25,
+          "endTime": 51.67,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 51.7,
+      "endTime": 55.12,
+      "duration": 3.42,
+      "text": "I might drop a bomb on your head, Funk Flex, yeah",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 51.7,
+          "endTime": 51.88,
+          "duration": 0.18
+        },
+        {
+          "text": "might",
+          "hasTrailingSpace": true,
+          "time": 51.88,
+          "endTime": 52.15,
+          "duration": 0.27
+        },
+        {
+          "text": "drop",
+          "hasTrailingSpace": true,
+          "time": 52.15,
+          "endTime": 52.45,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 52.45,
+          "endTime": 52.51,
+          "duration": 0.06
+        },
+        {
+          "text": "bomb",
+          "hasTrailingSpace": true,
+          "time": 52.51,
+          "endTime": 53.17,
+          "duration": 0.66
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 53.17,
+          "endTime": 53.32,
+          "duration": 0.15
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 53.32,
+          "endTime": 53.56,
+          "duration": 0.24
+        },
+        {
+          "text": "head,",
+          "hasTrailingSpace": false,
+          "time": 53.56,
+          "endTime": 53.98,
+          "duration": 0.42
+        },
+        {
+          "text": "Funk",
+          "hasTrailingSpace": true,
+          "time": 53.98,
+          "endTime": 54.37,
+          "duration": 0.39
+        },
+        {
+          "text": "Flex,",
+          "hasTrailingSpace": false,
+          "time": 54.37,
+          "endTime": 54.94,
+          "duration": 0.57
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 54.94,
+          "endTime": 55.12,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 55.33,
+      "endTime": 58.66,
+      "duration": 3.33,
+      "text": "Blew up, no Saddam, I put money on your head, yeah",
+      "words": [
+        {
+          "text": "Blew",
+          "hasTrailingSpace": true,
+          "time": 55.33,
+          "endTime": 55.72,
+          "duration": 0.39
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 55.72,
+          "endTime": 55.81,
+          "duration": 0.09
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 55.81,
+          "endTime": 55.99,
+          "duration": 0.18
+        },
+        {
+          "text": "Saddam,",
+          "hasTrailingSpace": false,
+          "time": 55.99,
+          "endTime": 56.83,
+          "duration": 0.84
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 56.83,
+          "endTime": 56.98,
+          "duration": 0.15
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 56.98,
+          "endTime": 57.16,
+          "duration": 0.18
+        },
+        {
+          "text": "money",
+          "hasTrailingSpace": true,
+          "time": 57.16,
+          "endTime": 57.79,
+          "duration": 0.63
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 57.79,
+          "endTime": 57.94,
+          "duration": 0.15
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 57.94,
+          "endTime": 58.09,
+          "duration": 0.15
+        },
+        {
+          "text": "head,",
+          "hasTrailingSpace": false,
+          "time": 58.09,
+          "endTime": 58.57,
+          "duration": 0.48
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 58.57,
+          "endTime": 58.66,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 58.66,
+      "endTime": 61.93,
+      "duration": 3.27,
+      "text": "Shawty, I'm an asshole, like Charlamagne",
+      "words": [
+        {
+          "text": "Shawty,",
+          "hasTrailingSpace": false,
+          "time": 58.66,
+          "endTime": 58.81,
+          "duration": 0.15
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 58.81,
+          "endTime": 58.96,
+          "duration": 0.15
+        },
+        {
+          "text": "an",
+          "hasTrailingSpace": true,
+          "time": 58.96,
+          "endTime": 59.17,
+          "duration": 0.21
+        },
+        {
+          "text": "asshole,",
+          "hasTrailingSpace": false,
+          "time": 59.17,
+          "endTime": 60.04,
+          "duration": 0.87
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 60.04,
+          "endTime": 60.31,
+          "duration": 0.27
+        },
+        {
+          "text": "Charlamagne",
+          "hasTrailingSpace": false,
+          "time": 60.31,
+          "endTime": 61.93,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 61.93,
+      "endTime": 65.2,
+      "duration": 3.27,
+      "text": "Please excuse this cash, I am fresh out the bank",
+      "words": [
+        {
+          "text": "Please",
+          "hasTrailingSpace": true,
+          "time": 61.93,
+          "endTime": 62.14,
+          "duration": 0.21
+        },
+        {
+          "text": "excuse",
+          "hasTrailingSpace": true,
+          "time": 62.14,
+          "endTime": 62.59,
+          "duration": 0.45
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 62.59,
+          "endTime": 62.77,
+          "duration": 0.18
+        },
+        {
+          "text": "cash,",
+          "hasTrailingSpace": false,
+          "time": 62.77,
+          "endTime": 63.34,
+          "duration": 0.57
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 63.34,
+          "endTime": 63.52,
+          "duration": 0.18
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 63.52,
+          "endTime": 63.64,
+          "duration": 0.12
+        },
+        {
+          "text": "fresh",
+          "hasTrailingSpace": true,
+          "time": 63.64,
+          "endTime": 64.27,
+          "duration": 0.63
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 64.27,
+          "endTime": 64.42,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 64.42,
+          "endTime": 64.51,
+          "duration": 0.09
+        },
+        {
+          "text": "bank",
+          "hasTrailingSpace": false,
+          "time": 64.51,
+          "endTime": 65.2,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 65.5,
+      "endTime": 68.86,
+      "duration": 3.36,
+      "text": "Put one in the head if you charmin'like a snake",
+      "words": [
+        {
+          "text": "Put",
+          "hasTrailingSpace": true,
+          "time": 65.5,
+          "endTime": 65.71,
+          "duration": 0.21
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 65.71,
+          "endTime": 66.07,
+          "duration": 0.36
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 66.07,
+          "endTime": 66.22,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 66.22,
+          "endTime": 66.43,
+          "duration": 0.21
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": true,
+          "time": 66.43,
+          "endTime": 67.06,
+          "duration": 0.63
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 67.06,
+          "endTime": 67.21,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 67.21,
+          "endTime": 67.3,
+          "duration": 0.09
+        },
+        {
+          "text": "charmin'like",
+          "hasTrailingSpace": true,
+          "time": 67.3,
+          "endTime": 68.11,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 68.11,
+          "endTime": 68.14,
+          "duration": 0.03
+        },
+        {
+          "text": "snake",
+          "hasTrailingSpace": false,
+          "time": 68.14,
+          "endTime": 68.86,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 69.28,
+      "endTime": 74.71,
+      "duration": 5.43,
+      "text": "Got one on the dash, like I'm ****ing gonna pay, ayy",
+      "words": [
+        {
+          "text": "Got",
+          "hasTrailingSpace": true,
+          "time": 69.28,
+          "endTime": 69.43,
+          "duration": 0.15
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 69.43,
+          "endTime": 69.82,
+          "duration": 0.39
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 69.82,
+          "endTime": 70,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 70,
+          "endTime": 70.09,
+          "duration": 0.09
+        },
+        {
+          "text": "dash,",
+          "hasTrailingSpace": false,
+          "time": 70.09,
+          "endTime": 70.66,
+          "duration": 0.57
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 70.66,
+          "endTime": 70.9,
+          "duration": 0.24
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 70.9,
+          "endTime": 71.02,
+          "duration": 0.12
+        },
+        {
+          "text": "****ing",
+          "hasTrailingSpace": true,
+          "time": 71.02,
+          "endTime": 71.56,
+          "duration": 0.54
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 71.56,
+          "endTime": 71.95,
+          "duration": 0.39
+        },
+        {
+          "text": "pay,",
+          "hasTrailingSpace": false,
+          "time": 71.95,
+          "endTime": 74.65,
+          "duration": 2.7
+        },
+        {
+          "text": "ayy",
+          "hasTrailingSpace": false,
+          "time": 74.65,
+          "endTime": 74.71,
+          "duration": 0.06
+        }
+      ]
+    },
+    {
+      "time": 74.71,
+      "endTime": 78.43,
+      "duration": 3.72,
+      "text": "'Tention (Hey), 'tention (Hey)",
+      "words": [
+        {
+          "text": "'Tention",
+          "hasTrailingSpace": true,
+          "time": 74.71,
+          "endTime": 76.12,
+          "duration": 1.41
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 76.12,
+          "endTime": 76.12,
+          "duration": 0
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 76.12,
+          "endTime": 76.48,
+          "duration": 0.36
+        },
+        {
+          "text": "'tention",
+          "hasTrailingSpace": true,
+          "time": 76.48,
+          "endTime": 77.95,
+          "duration": 1.47
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 77.95,
+          "endTime": 77.95,
+          "duration": 0
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 77.95,
+          "endTime": 78.43,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 78.43,
+      "endTime": 82.12,
+      "duration": 3.69,
+      "text": "When you see me, please stand at attention (Hey)",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 78.43,
+          "endTime": 78.73,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 78.73,
+          "endTime": 78.79,
+          "duration": 0.06
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 78.79,
+          "endTime": 79.12,
+          "duration": 0.33
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 79.12,
+          "endTime": 79.33,
+          "duration": 0.21
+        },
+        {
+          "text": "please",
+          "hasTrailingSpace": true,
+          "time": 79.33,
+          "endTime": 79.63,
+          "duration": 0.3
+        },
+        {
+          "text": "stand",
+          "hasTrailingSpace": true,
+          "time": 79.63,
+          "endTime": 79.96,
+          "duration": 0.33
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 79.96,
+          "endTime": 80.17,
+          "duration": 0.21
+        },
+        {
+          "text": "attention",
+          "hasTrailingSpace": true,
+          "time": 80.17,
+          "endTime": 81.67,
+          "duration": 1.5
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 81.67,
+          "endTime": 81.7,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 81.7,
+          "endTime": 82.12,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 82.12,
+      "endTime": 85.78,
+      "duration": 3.66,
+      "text": "Real lie (Hey), realize (Hey)",
+      "words": [
+        {
+          "text": "Real",
+          "hasTrailingSpace": true,
+          "time": 82.12,
+          "endTime": 82.63,
+          "duration": 0.51
+        },
+        {
+          "text": "lie",
+          "hasTrailingSpace": true,
+          "time": 82.63,
+          "endTime": 83.47,
+          "duration": 0.84
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 83.47,
+          "endTime": 83.5,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 83.5,
+          "endTime": 83.98,
+          "duration": 0.48
+        },
+        {
+          "text": "realize",
+          "hasTrailingSpace": true,
+          "time": 83.98,
+          "endTime": 85.3,
+          "duration": 1.32
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 85.3,
+          "endTime": 85.33,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 85.33,
+          "endTime": 85.78,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 85.78,
+      "endTime": 89.44,
+      "duration": 3.66,
+      "text": "Try me, I'ma send you back to real life (Uh)",
+      "words": [
+        {
+          "text": "Try",
+          "hasTrailingSpace": true,
+          "time": 85.78,
+          "endTime": 86.05,
+          "duration": 0.27
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 86.05,
+          "endTime": 86.38,
+          "duration": 0.33
+        },
+        {
+          "text": "I'ma",
+          "hasTrailingSpace": true,
+          "time": 86.38,
+          "endTime": 86.62,
+          "duration": 0.24
+        },
+        {
+          "text": "send",
+          "hasTrailingSpace": true,
+          "time": 86.62,
+          "endTime": 87.01,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 87.01,
+          "endTime": 87.19,
+          "duration": 0.18
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 87.19,
+          "endTime": 87.46,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 87.46,
+          "endTime": 87.7,
+          "duration": 0.24
+        },
+        {
+          "text": "real",
+          "hasTrailingSpace": true,
+          "time": 87.7,
+          "endTime": 88.15,
+          "duration": 0.45
+        },
+        {
+          "text": "life",
+          "hasTrailingSpace": true,
+          "time": 88.15,
+          "endTime": 89.41,
+          "duration": 1.26
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 89.41,
+          "endTime": 89.41,
+          "duration": 0
+        },
+        {
+          "text": "Uh)",
+          "hasTrailingSpace": false,
+          "time": 89.41,
+          "endTime": 89.44,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 89.44,
+      "endTime": 93.19,
+      "duration": 3.75,
+      "text": "'Tention (Hey), 'tention (Hey)",
+      "words": [
+        {
+          "text": "'Tention",
+          "hasTrailingSpace": true,
+          "time": 89.44,
+          "endTime": 90.85,
+          "duration": 1.41
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 90.85,
+          "endTime": 90.85,
+          "duration": 0
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 90.85,
+          "endTime": 91.3,
+          "duration": 0.45
+        },
+        {
+          "text": "'tention",
+          "hasTrailingSpace": true,
+          "time": 91.3,
+          "endTime": 92.74,
+          "duration": 1.44
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 92.74,
+          "endTime": 92.74,
+          "duration": 0
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 92.74,
+          "endTime": 93.19,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 93.19,
+      "endTime": 96.91,
+      "duration": 3.72,
+      "text": "When you see me, please stand at attention (Hey)",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 93.19,
+          "endTime": 93.49,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 93.49,
+          "endTime": 93.58,
+          "duration": 0.09
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 93.58,
+          "endTime": 93.88,
+          "duration": 0.3
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 93.88,
+          "endTime": 94.09,
+          "duration": 0.21
+        },
+        {
+          "text": "please",
+          "hasTrailingSpace": true,
+          "time": 94.09,
+          "endTime": 94.36,
+          "duration": 0.27
+        },
+        {
+          "text": "stand",
+          "hasTrailingSpace": true,
+          "time": 94.36,
+          "endTime": 94.72,
+          "duration": 0.36
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 94.72,
+          "endTime": 94.9,
+          "duration": 0.18
+        },
+        {
+          "text": "attention",
+          "hasTrailingSpace": true,
+          "time": 94.9,
+          "endTime": 96.4,
+          "duration": 1.5
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 96.4,
+          "endTime": 96.46,
+          "duration": 0.06
+        },
+        {
+          "text": "Hey)",
+          "hasTrailingSpace": false,
+          "time": 96.46,
+          "endTime": 96.91,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 96.91,
+      "endTime": 100.54,
+      "duration": 3.63,
+      "text": "Real lie (Hey), realize (Uh)",
+      "words": [
+        {
+          "text": "Real",
+          "hasTrailingSpace": true,
+          "time": 96.91,
+          "endTime": 97.39,
+          "duration": 0.48
+        },
+        {
+          "text": "lie",
+          "hasTrailingSpace": true,
+          "time": 97.39,
+          "endTime": 98.23,
+          "duration": 0.84
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 98.23,
+          "endTime": 98.26,
+          "duration": 0.03
+        },
+        {
+          "text": "Hey),",
+          "hasTrailingSpace": false,
+          "time": 98.26,
+          "endTime": 98.77,
+          "duration": 0.51
+        },
+        {
+          "text": "realize",
+          "hasTrailingSpace": true,
+          "time": 98.77,
+          "endTime": 99.94,
+          "duration": 1.17
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 99.94,
+          "endTime": 99.94,
+          "duration": 0
+        },
+        {
+          "text": "Uh)",
+          "hasTrailingSpace": false,
+          "time": 99.94,
+          "endTime": 100.54,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 100.54,
+      "endTime": 113.56,
+      "duration": 13.02,
+      "text": "Try me, I'ma send you back to real life",
+      "words": [
+        {
+          "text": "Try",
+          "hasTrailingSpace": true,
+          "time": 100.54,
+          "endTime": 100.81,
+          "duration": 0.27
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 100.81,
+          "endTime": 101.17,
+          "duration": 0.36
+        },
+        {
+          "text": "I'ma",
+          "hasTrailingSpace": true,
+          "time": 101.17,
+          "endTime": 101.38,
+          "duration": 0.21
+        },
+        {
+          "text": "send",
+          "hasTrailingSpace": true,
+          "time": 101.38,
+          "endTime": 101.8,
+          "duration": 0.42
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 101.8,
+          "endTime": 101.98,
+          "duration": 0.18
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 101.98,
+          "endTime": 102.25,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 102.25,
+          "endTime": 102.46,
+          "duration": 0.21
+        },
+        {
+          "text": "real",
+          "hasTrailingSpace": true,
+          "time": 102.46,
+          "endTime": 102.88,
+          "duration": 0.42
+        },
+        {
+          "text": "life",
+          "hasTrailingSpace": false,
+          "time": 102.88,
+          "endTime": 113.56,
+          "duration": 10.68
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\n'Tention (Hey), 'tention (Hey)\nWhen you see me, please stand at attention (Hey)\nReal lie (Hey), realize (Hey)\nTry me, I'ma send you back to real life (Uh)\n'Tention (Hey), 'tention (Hey)\nWhen you see me, please stand at attention (Ayy)\nReal lie (Hey), realize (Yeah)\nTry me, I'ma send you back to real life\nOh my God, I've been up, I've been dead (Yeah)\nPut a show on, take it off, get it wet, yeah\nI might drop a bomb on your head, Funk Flex, yeah\nBlew up, no Saddam, I put money on your head, yeah\nShawty, I'm an asshole, like Charlamagne\nPlease excuse this cash, I am fresh out the bank\nPut one in the head if you charmin'like a snake\nGot one on the dash, like I'm ****ing gonna pay, ayy\n'Tention (Hey), 'tention (Hey)\nWhen you see me, please stand at attention (Hey)\nReal lie (Hey), realize (Hey)\nTry me, I'ma send you back to real life (Uh)\n'Tention (Hey), 'tention (Hey)\nWhen you see me, please stand at attention (Hey)\nReal lie (Hey), realize (Uh)\nTry me, I'ma send you back to real life"
+}

@@ -1,0 +1,3204 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 9.95,
+      "duration": 9.95,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 10.25,
+      "endTime": 12.77,
+      "duration": 2.52,
+      "text": "Uh-oh, running out of breath, but I",
+      "words": [
+        {
+          "text": "Uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 10.25,
+          "endTime": 11.21,
+          "duration": 0.96
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 11.21,
+          "endTime": 11.6,
+          "duration": 0.39
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 11.6,
+          "endTime": 11.78,
+          "duration": 0.18
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 11.78,
+          "endTime": 11.84,
+          "duration": 0.06
+        },
+        {
+          "text": "breath,",
+          "hasTrailingSpace": false,
+          "time": 11.84,
+          "endTime": 12.17,
+          "duration": 0.33
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 12.17,
+          "endTime": 12.38,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 12.38,
+          "endTime": 12.77,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 12.8,
+      "endTime": 15.02,
+      "duration": 2.22,
+      "text": "Oh, I, I got stamina",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 12.8,
+          "endTime": 13.13,
+          "duration": 0.33
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 13.13,
+          "endTime": 13.67,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 13.67,
+          "endTime": 14,
+          "duration": 0.33
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 14,
+          "endTime": 14.3,
+          "duration": 0.3
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 14.3,
+          "endTime": 15.02,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 15.23,
+      "endTime": 17.69,
+      "duration": 2.46,
+      "text": "Uh-oh, running now, I close my eyes",
+      "words": [
+        {
+          "text": "Uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 15.23,
+          "endTime": 16.16,
+          "duration": 0.93
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 16.16,
+          "endTime": 16.55,
+          "duration": 0.39
+        },
+        {
+          "text": "now,",
+          "hasTrailingSpace": false,
+          "time": 16.55,
+          "endTime": 16.76,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 16.76,
+          "endTime": 16.85,
+          "duration": 0.09
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 16.85,
+          "endTime": 17.18,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 17.18,
+          "endTime": 17.36,
+          "duration": 0.18
+        },
+        {
+          "text": "eyes",
+          "hasTrailingSpace": false,
+          "time": 17.36,
+          "endTime": 17.69,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 17.69,
+      "endTime": 20,
+      "duration": 2.31,
+      "text": "Well, oh, I got stamina",
+      "words": [
+        {
+          "text": "Well,",
+          "hasTrailingSpace": false,
+          "time": 17.69,
+          "endTime": 18.08,
+          "duration": 0.39
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 18.08,
+          "endTime": 18.68,
+          "duration": 0.6
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 18.68,
+          "endTime": 18.98,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 18.98,
+          "endTime": 19.28,
+          "duration": 0.3
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 19.28,
+          "endTime": 20,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 20.15,
+      "endTime": 22.64,
+      "duration": 2.49,
+      "text": "And uh-oh, I see another mountain to climb",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 20.15,
+          "endTime": 20.3,
+          "duration": 0.15
+        },
+        {
+          "text": "uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 20.3,
+          "endTime": 21.05,
+          "duration": 0.75
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 21.05,
+          "endTime": 21.14,
+          "duration": 0.09
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 21.14,
+          "endTime": 21.44,
+          "duration": 0.3
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 21.44,
+          "endTime": 21.83,
+          "duration": 0.39
+        },
+        {
+          "text": "mountain",
+          "hasTrailingSpace": true,
+          "time": 21.83,
+          "endTime": 22.16,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 22.16,
+          "endTime": 22.25,
+          "duration": 0.09
+        },
+        {
+          "text": "climb",
+          "hasTrailingSpace": false,
+          "time": 22.25,
+          "endTime": 22.64,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 22.64,
+      "endTime": 24.95,
+      "duration": 2.31,
+      "text": "But I, I got stamina",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 22.64,
+          "endTime": 22.85,
+          "duration": 0.21
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 22.85,
+          "endTime": 23.12,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 23.12,
+          "endTime": 24.02,
+          "duration": 0.9
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 24.02,
+          "endTime": 24.29,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 24.29,
+          "endTime": 24.95,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 25.16,
+      "endTime": 27.68,
+      "duration": 2.52,
+      "text": "And uh-oh, I need another love to be mine",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 25.16,
+          "endTime": 25.52,
+          "duration": 0.36
+        },
+        {
+          "text": "uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 25.52,
+          "endTime": 26.09,
+          "duration": 0.57
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 26.09,
+          "endTime": 26.18,
+          "duration": 0.09
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 26.18,
+          "endTime": 26.45,
+          "duration": 0.27
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 26.45,
+          "endTime": 26.81,
+          "duration": 0.36
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 26.81,
+          "endTime": 27.05,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 27.05,
+          "endTime": 27.14,
+          "duration": 0.09
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 27.14,
+          "endTime": 27.26,
+          "duration": 0.12
+        },
+        {
+          "text": "mine",
+          "hasTrailingSpace": false,
+          "time": 27.26,
+          "endTime": 27.68,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 27.68,
+      "endTime": 29.75,
+      "duration": 2.07,
+      "text": "Cause I, I got stamina",
+      "words": [
+        {
+          "text": "Cause",
+          "hasTrailingSpace": true,
+          "time": 27.68,
+          "endTime": 27.86,
+          "duration": 0.18
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 27.86,
+          "endTime": 28.13,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 28.13,
+          "endTime": 29,
+          "duration": 0.87
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 29,
+          "endTime": 29.27,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 29.27,
+          "endTime": 29.75,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 29.75,
+      "endTime": 31.04,
+      "duration": 1.29,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 29.75,
+          "endTime": 29.91,
+          "duration": 0.16
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 29.91,
+          "endTime": 30.07,
+          "duration": 0.16
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": false,
+          "time": 30.07,
+          "endTime": 30.39,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 30.39,
+          "endTime": 30.56,
+          "duration": 0.16
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 30.56,
+          "endTime": 30.72,
+          "duration": 0.16
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 30.72,
+          "endTime": 30.88,
+          "duration": 0.16
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 30.88,
+          "endTime": 31.04,
+          "duration": 0.16
+        }
+      ]
+    },
+    {
+      "time": 32.45,
+      "endTime": 34.91,
+      "duration": 2.46,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 32.45,
+          "endTime": 32.93,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 32.93,
+          "endTime": 33.26,
+          "duration": 0.33
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 33.26,
+          "endTime": 33.65,
+          "duration": 0.39
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 33.65,
+          "endTime": 33.95,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 33.95,
+          "endTime": 34.25,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 34.25,
+          "endTime": 34.91,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 34.91,
+      "endTime": 37.46,
+      "duration": 2.55,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 34.91,
+          "endTime": 35.23,
+          "duration": 0.32
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 35.23,
+          "endTime": 35.55,
+          "duration": 0.32
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": false,
+          "time": 35.55,
+          "endTime": 36.18,
+          "duration": 0.63
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 36.18,
+          "endTime": 36.5,
+          "duration": 0.32
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 36.5,
+          "endTime": 36.82,
+          "duration": 0.32
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 36.82,
+          "endTime": 37.14,
+          "duration": 0.32
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 37.14,
+          "endTime": 37.46,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 37.46,
+      "endTime": 39.56,
+      "duration": 2.1,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 37.46,
+          "endTime": 37.94,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 37.94,
+          "endTime": 38.18,
+          "duration": 0.24
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 38.18,
+          "endTime": 38.66,
+          "duration": 0.48
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 38.66,
+          "endTime": 38.99,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 38.99,
+          "endTime": 39.29,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 39.29,
+          "endTime": 39.56,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 39.62,
+      "endTime": 44.21,
+      "duration": 4.59,
+      "text": "I'm free to be the greatest, I'm alive",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 39.62,
+          "endTime": 39.92,
+          "duration": 0.3
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 39.92,
+          "endTime": 40.28,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 40.28,
+          "endTime": 40.55,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 40.55,
+          "endTime": 40.91,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 40.91,
+          "endTime": 41.21,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 41.21,
+          "endTime": 41.96,
+          "duration": 0.75
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 41.96,
+          "endTime": 42.23,
+          "duration": 0.27
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 42.23,
+          "endTime": 44.21,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 44.45,
+      "endTime": 49.55,
+      "duration": 5.1,
+      "text": "I'm free to be the greatest here tonight, the greatest",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 44.45,
+          "endTime": 44.93,
+          "duration": 0.48
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 44.93,
+          "endTime": 45.26,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 45.26,
+          "endTime": 45.53,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 45.53,
+          "endTime": 45.89,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 45.89,
+          "endTime": 46.19,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 46.19,
+          "endTime": 46.91,
+          "duration": 0.72
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 46.91,
+          "endTime": 47.15,
+          "duration": 0.24
+        },
+        {
+          "text": "tonight,",
+          "hasTrailingSpace": false,
+          "time": 47.15,
+          "endTime": 48.32,
+          "duration": 1.17
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 48.32,
+          "endTime": 48.5,
+          "duration": 0.18
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": false,
+          "time": 48.5,
+          "endTime": 49.55,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 49.58,
+      "endTime": 52.07,
+      "duration": 2.49,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 49.58,
+          "endTime": 49.76,
+          "duration": 0.18
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 49.76,
+          "endTime": 50.84,
+          "duration": 1.08
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 50.84,
+          "endTime": 50.99,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 50.99,
+          "endTime": 51.77,
+          "duration": 0.78
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 51.77,
+          "endTime": 52.07,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 54.59,
+      "endTime": 60.11,
+      "duration": 5.52,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 54.59,
+          "endTime": 54.74,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 54.74,
+          "endTime": 55.85,
+          "duration": 1.11
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 55.85,
+          "endTime": 56,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 56,
+          "endTime": 57.2,
+          "duration": 1.2
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 57.2,
+          "endTime": 60.11,
+          "duration": 2.91
+        }
+      ]
+    },
+    {
+      "time": 60.14,
+      "endTime": 62.81,
+      "duration": 2.67,
+      "text": "Well, uh-oh, running out of breath, but I",
+      "words": [
+        {
+          "text": "Well,",
+          "hasTrailingSpace": false,
+          "time": 60.14,
+          "endTime": 60.32,
+          "duration": 0.18
+        },
+        {
+          "text": "uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 60.32,
+          "endTime": 61.19,
+          "duration": 0.87
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 61.19,
+          "endTime": 61.58,
+          "duration": 0.39
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 61.58,
+          "endTime": 61.76,
+          "duration": 0.18
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 61.76,
+          "endTime": 61.85,
+          "duration": 0.09
+        },
+        {
+          "text": "breath,",
+          "hasTrailingSpace": false,
+          "time": 61.85,
+          "endTime": 62.15,
+          "duration": 0.3
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 62.15,
+          "endTime": 62.39,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 62.39,
+          "endTime": 62.81,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 62.84,
+      "endTime": 65,
+      "duration": 2.16,
+      "text": "Oh, I, I got stamina",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 62.84,
+          "endTime": 63.11,
+          "duration": 0.27
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 63.11,
+          "endTime": 63.71,
+          "duration": 0.6
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 63.71,
+          "endTime": 64.01,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 64.01,
+          "endTime": 64.28,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 64.28,
+          "endTime": 65,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 65.18,
+      "endTime": 67.67,
+      "duration": 2.49,
+      "text": "Uh-oh, running now, I close my eyes",
+      "words": [
+        {
+          "text": "Uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 65.18,
+          "endTime": 66.17,
+          "duration": 0.99
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 66.17,
+          "endTime": 66.53,
+          "duration": 0.36
+        },
+        {
+          "text": "now,",
+          "hasTrailingSpace": false,
+          "time": 66.53,
+          "endTime": 66.71,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 66.71,
+          "endTime": 66.83,
+          "duration": 0.12
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 66.83,
+          "endTime": 67.19,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 67.19,
+          "endTime": 67.37,
+          "duration": 0.18
+        },
+        {
+          "text": "eyes",
+          "hasTrailingSpace": false,
+          "time": 67.37,
+          "endTime": 67.67,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 67.7,
+      "endTime": 70.04,
+      "duration": 2.34,
+      "text": "But, oh, I got stamina",
+      "words": [
+        {
+          "text": "But,",
+          "hasTrailingSpace": false,
+          "time": 67.7,
+          "endTime": 67.85,
+          "duration": 0.15
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 67.85,
+          "endTime": 68.72,
+          "duration": 0.87
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 68.72,
+          "endTime": 69.02,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 69.02,
+          "endTime": 69.29,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 69.29,
+          "endTime": 70.04,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 70.1,
+      "endTime": 73.01,
+      "duration": 2.91,
+      "text": "And oh yeah, running to the waves below",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 70.1,
+          "endTime": 70.31,
+          "duration": 0.21
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": true,
+          "time": 70.31,
+          "endTime": 70.61,
+          "duration": 0.3
+        },
+        {
+          "text": "yeah,",
+          "hasTrailingSpace": false,
+          "time": 70.61,
+          "endTime": 71.18,
+          "duration": 0.57
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 71.18,
+          "endTime": 71.54,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 71.54,
+          "endTime": 71.72,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 71.72,
+          "endTime": 71.84,
+          "duration": 0.12
+        },
+        {
+          "text": "waves",
+          "hasTrailingSpace": true,
+          "time": 71.84,
+          "endTime": 72.23,
+          "duration": 0.39
+        },
+        {
+          "text": "below",
+          "hasTrailingSpace": false,
+          "time": 72.23,
+          "endTime": 73.01,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 73.1,
+      "endTime": 75.02,
+      "duration": 1.92,
+      "text": "But I, I got stamina",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 73.1,
+          "endTime": 73.76,
+          "duration": 0.66
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 73.76,
+          "endTime": 74.03,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 74.03,
+          "endTime": 74.06,
+          "duration": 0.03
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 74.06,
+          "endTime": 74.3,
+          "duration": 0.24
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 74.3,
+          "endTime": 75.02,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 75.14,
+      "endTime": 77.69,
+      "duration": 2.55,
+      "text": "And oh yeah, I'm running and I'm just enough",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 75.14,
+          "endTime": 75.35,
+          "duration": 0.21
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": true,
+          "time": 75.35,
+          "endTime": 75.59,
+          "duration": 0.24
+        },
+        {
+          "text": "yeah,",
+          "hasTrailingSpace": false,
+          "time": 75.59,
+          "endTime": 76.07,
+          "duration": 0.48
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 76.07,
+          "endTime": 76.22,
+          "duration": 0.15
+        },
+        {
+          "text": "running",
+          "hasTrailingSpace": true,
+          "time": 76.22,
+          "endTime": 76.61,
+          "duration": 0.39
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 76.61,
+          "endTime": 76.76,
+          "duration": 0.15
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 76.76,
+          "endTime": 76.85,
+          "duration": 0.09
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 76.85,
+          "endTime": 77.24,
+          "duration": 0.39
+        },
+        {
+          "text": "enough",
+          "hasTrailingSpace": false,
+          "time": 77.24,
+          "endTime": 77.69,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 77.69,
+      "endTime": 79.94,
+      "duration": 2.25,
+      "text": "And uh-oh, I got stamina",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 77.69,
+          "endTime": 77.87,
+          "duration": 0.18
+        },
+        {
+          "text": "uh-oh,",
+          "hasTrailingSpace": false,
+          "time": 77.87,
+          "endTime": 78.71,
+          "duration": 0.84
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 78.71,
+          "endTime": 79.04,
+          "duration": 0.33
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 79.04,
+          "endTime": 79.31,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 79.31,
+          "endTime": 79.94,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 79.97,
+      "endTime": 82.43,
+      "duration": 2.46,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 79.97,
+          "endTime": 80.42,
+          "duration": 0.45
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 80.42,
+          "endTime": 80.72,
+          "duration": 0.3
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": false,
+          "time": 80.72,
+          "endTime": 81.11,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 81.11,
+          "endTime": 81.2,
+          "duration": 0.09
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 81.2,
+          "endTime": 81.65,
+          "duration": 0.45
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 81.65,
+          "endTime": 81.95,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 81.95,
+          "endTime": 82.43,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 82.46,
+      "endTime": 84.92,
+      "duration": 2.46,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 82.46,
+          "endTime": 82.94,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 82.94,
+          "endTime": 83.27,
+          "duration": 0.33
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 83.27,
+          "endTime": 83.66,
+          "duration": 0.39
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 83.66,
+          "endTime": 83.93,
+          "duration": 0.27
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 83.93,
+          "endTime": 84.26,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 84.26,
+          "endTime": 84.92,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 84.92,
+      "endTime": 87.44,
+      "duration": 2.52,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 84.92,
+          "endTime": 85.24,
+          "duration": 0.32
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 85.24,
+          "endTime": 85.55,
+          "duration": 0.32
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": false,
+          "time": 85.55,
+          "endTime": 86.18,
+          "duration": 0.63
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 86.18,
+          "endTime": 86.5,
+          "duration": 0.32
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 86.5,
+          "endTime": 86.81,
+          "duration": 0.32
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 86.81,
+          "endTime": 87.13,
+          "duration": 0.32
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 87.13,
+          "endTime": 87.44,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 87.44,
+      "endTime": 89.66,
+      "duration": 2.22,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 87.44,
+          "endTime": 87.92,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 87.92,
+          "endTime": 88.19,
+          "duration": 0.27
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 88.19,
+          "endTime": 88.67,
+          "duration": 0.48
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 88.67,
+          "endTime": 89,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 89,
+          "endTime": 89.27,
+          "duration": 0.27
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 89.27,
+          "endTime": 89.66,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 89.66,
+      "endTime": 94.43,
+      "duration": 4.77,
+      "text": "I'm free to be the greatest, I'm alive",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 89.66,
+          "endTime": 89.93,
+          "duration": 0.27
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 89.93,
+          "endTime": 90.29,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 90.29,
+          "endTime": 90.59,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 90.59,
+          "endTime": 90.92,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 90.92,
+          "endTime": 91.22,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 91.22,
+          "endTime": 91.97,
+          "duration": 0.75
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 91.97,
+          "endTime": 92.21,
+          "duration": 0.24
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 92.21,
+          "endTime": 94.43,
+          "duration": 2.22
+        }
+      ]
+    },
+    {
+      "time": 94.46,
+      "endTime": 99.56,
+      "duration": 5.1,
+      "text": "I'm free to be the greatest here tonight, the greatest",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 94.46,
+          "endTime": 94.91,
+          "duration": 0.45
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 94.91,
+          "endTime": 95.27,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 95.27,
+          "endTime": 95.54,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 95.54,
+          "endTime": 95.9,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 95.9,
+          "endTime": 96.2,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 96.2,
+          "endTime": 96.92,
+          "duration": 0.72
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 96.92,
+          "endTime": 97.16,
+          "duration": 0.24
+        },
+        {
+          "text": "tonight,",
+          "hasTrailingSpace": false,
+          "time": 97.16,
+          "endTime": 98.42,
+          "duration": 1.26
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 98.42,
+          "endTime": 98.48,
+          "duration": 0.06
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": false,
+          "time": 98.48,
+          "endTime": 99.56,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 99.59,
+      "endTime": 104.57,
+      "duration": 4.98,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 99.59,
+          "endTime": 99.74,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 99.74,
+          "endTime": 100.82,
+          "duration": 1.08
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 100.82,
+          "endTime": 101,
+          "duration": 0.18
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 101,
+          "endTime": 102.11,
+          "duration": 1.11
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 102.11,
+          "endTime": 104.57,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 104.6,
+      "endTime": 108.62,
+      "duration": 4.02,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 104.6,
+          "endTime": 104.75,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 104.75,
+          "endTime": 105.83,
+          "duration": 1.08
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 105.83,
+          "endTime": 106.01,
+          "duration": 0.18
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 106.01,
+          "endTime": 107.12,
+          "duration": 1.11
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 107.12,
+          "endTime": 108.62,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 108.65,
+      "endTime": 112.49,
+      "duration": 3.84,
+      "text": "Oh-oh, I got stamina",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 108.65,
+          "endTime": 111.14,
+          "duration": 2.49
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 111.14,
+          "endTime": 111.47,
+          "duration": 0.33
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 111.47,
+          "endTime": 111.74,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 111.74,
+          "endTime": 112.49,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 112.67,
+      "endTime": 115.22,
+      "duration": 2.55,
+      "text": "Oh-oh, I got stamina",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 112.67,
+          "endTime": 113.57,
+          "duration": 0.9
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 113.57,
+          "endTime": 114.02,
+          "duration": 0.45
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 114.02,
+          "endTime": 114.29,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 114.29,
+          "endTime": 115.22,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 115.25,
+      "endTime": 117.5,
+      "duration": 2.25,
+      "text": "Oh-oh, I got stamina",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 115.25,
+          "endTime": 116.12,
+          "duration": 0.87
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 116.12,
+          "endTime": 116.51,
+          "duration": 0.39
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 116.51,
+          "endTime": 116.78,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 116.78,
+          "endTime": 117.5,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 117.5,
+      "endTime": 120.38,
+      "duration": 2.88,
+      "text": "Oh-oh, I got stamina",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 117.5,
+          "endTime": 118.7,
+          "duration": 1.2
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 118.7,
+          "endTime": 119,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 119,
+          "endTime": 119.27,
+          "duration": 0.27
+        },
+        {
+          "text": "stamina",
+          "hasTrailingSpace": false,
+          "time": 119.27,
+          "endTime": 120.38,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 120.41,
+      "endTime": 121.61,
+      "duration": 1.2,
+      "text": "Hey, I am the truth",
+      "words": [
+        {
+          "text": "Hey,",
+          "hasTrailingSpace": false,
+          "time": 120.41,
+          "endTime": 120.77,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 120.77,
+          "endTime": 120.98,
+          "duration": 0.21
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 120.98,
+          "endTime": 121.1,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 121.1,
+          "endTime": 121.22,
+          "duration": 0.12
+        },
+        {
+          "text": "truth",
+          "hasTrailingSpace": false,
+          "time": 121.22,
+          "endTime": 121.61,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 121.64,
+      "endTime": 124.13,
+      "duration": 2.49,
+      "text": "Hey, I am the wisdom of the fallen; I'm the youth",
+      "words": [
+        {
+          "text": "Hey,",
+          "hasTrailingSpace": false,
+          "time": 121.64,
+          "endTime": 122.03,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 122.03,
+          "endTime": 122.21,
+          "duration": 0.18
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 122.21,
+          "endTime": 122.33,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 122.33,
+          "endTime": 122.45,
+          "duration": 0.12
+        },
+        {
+          "text": "wisdom",
+          "hasTrailingSpace": true,
+          "time": 122.45,
+          "endTime": 122.87,
+          "duration": 0.42
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 122.87,
+          "endTime": 122.99,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 122.99,
+          "endTime": 123.08,
+          "duration": 0.09
+        },
+        {
+          "text": "fallen;",
+          "hasTrailingSpace": false,
+          "time": 123.08,
+          "endTime": 123.47,
+          "duration": 0.39
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 123.47,
+          "endTime": 123.62,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 123.62,
+          "endTime": 123.71,
+          "duration": 0.09
+        },
+        {
+          "text": "youth",
+          "hasTrailingSpace": false,
+          "time": 123.71,
+          "endTime": 124.13,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 124.16,
+      "endTime": 126.62,
+      "duration": 2.46,
+      "text": "Hey, I am the greatest; hey, this is the proof",
+      "words": [
+        {
+          "text": "Hey,",
+          "hasTrailingSpace": false,
+          "time": 124.16,
+          "endTime": 124.52,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 124.52,
+          "endTime": 124.7,
+          "duration": 0.18
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 124.7,
+          "endTime": 124.85,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 124.85,
+          "endTime": 124.97,
+          "duration": 0.12
+        },
+        {
+          "text": "greatest;",
+          "hasTrailingSpace": false,
+          "time": 124.97,
+          "endTime": 125.42,
+          "duration": 0.45
+        },
+        {
+          "text": "hey,",
+          "hasTrailingSpace": false,
+          "time": 125.42,
+          "endTime": 125.75,
+          "duration": 0.33
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 125.75,
+          "endTime": 126.02,
+          "duration": 0.27
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 126.02,
+          "endTime": 126.11,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 126.11,
+          "endTime": 126.23,
+          "duration": 0.12
+        },
+        {
+          "text": "proof",
+          "hasTrailingSpace": false,
+          "time": 126.23,
+          "endTime": 126.62,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 126.65,
+      "endTime": 129.44,
+      "duration": 2.79,
+      "text": "Hey, I work hard, pray hard, pay dues, hey",
+      "words": [
+        {
+          "text": "Hey,",
+          "hasTrailingSpace": false,
+          "time": 126.65,
+          "endTime": 127.04,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 127.04,
+          "endTime": 127.16,
+          "duration": 0.12
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 127.16,
+          "endTime": 127.52,
+          "duration": 0.36
+        },
+        {
+          "text": "hard,",
+          "hasTrailingSpace": false,
+          "time": 127.52,
+          "endTime": 127.79,
+          "duration": 0.27
+        },
+        {
+          "text": "pray",
+          "hasTrailingSpace": true,
+          "time": 127.79,
+          "endTime": 128.09,
+          "duration": 0.3
+        },
+        {
+          "text": "hard,",
+          "hasTrailingSpace": false,
+          "time": 128.09,
+          "endTime": 128.42,
+          "duration": 0.33
+        },
+        {
+          "text": "pay",
+          "hasTrailingSpace": true,
+          "time": 128.42,
+          "endTime": 128.69,
+          "duration": 0.27
+        },
+        {
+          "text": "dues,",
+          "hasTrailingSpace": false,
+          "time": 128.69,
+          "endTime": 129.17,
+          "duration": 0.48
+        },
+        {
+          "text": "hey",
+          "hasTrailingSpace": false,
+          "time": 129.17,
+          "endTime": 129.44,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 129.53,
+      "endTime": 132.05,
+      "duration": 2.52,
+      "text": "I transform with pressure; I'm hands-onwith effort",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 129.53,
+          "endTime": 129.62,
+          "duration": 0.09
+        },
+        {
+          "text": "transform",
+          "hasTrailingSpace": true,
+          "time": 129.62,
+          "endTime": 130.28,
+          "duration": 0.66
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 130.28,
+          "endTime": 130.43,
+          "duration": 0.15
+        },
+        {
+          "text": "pressure;",
+          "hasTrailingSpace": false,
+          "time": 130.43,
+          "endTime": 130.79,
+          "duration": 0.36
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 130.79,
+          "endTime": 130.97,
+          "duration": 0.18
+        },
+        {
+          "text": "hands-onwith",
+          "hasTrailingSpace": true,
+          "time": 130.97,
+          "endTime": 131.72,
+          "duration": 0.75
+        },
+        {
+          "text": "effort",
+          "hasTrailingSpace": false,
+          "time": 131.72,
+          "endTime": 132.05,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 132.05,
+      "endTime": 134.57,
+      "duration": 2.52,
+      "text": "I fell twice before; my bounce back was special",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 132.05,
+          "endTime": 132.14,
+          "duration": 0.09
+        },
+        {
+          "text": "fell",
+          "hasTrailingSpace": true,
+          "time": 132.14,
+          "endTime": 132.41,
+          "duration": 0.27
+        },
+        {
+          "text": "twice",
+          "hasTrailingSpace": true,
+          "time": 132.41,
+          "endTime": 132.77,
+          "duration": 0.36
+        },
+        {
+          "text": "before;",
+          "hasTrailingSpace": false,
+          "time": 132.77,
+          "endTime": 133.25,
+          "duration": 0.48
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 133.25,
+          "endTime": 133.4,
+          "duration": 0.15
+        },
+        {
+          "text": "bounce",
+          "hasTrailingSpace": true,
+          "time": 133.4,
+          "endTime": 133.7,
+          "duration": 0.3
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 133.7,
+          "endTime": 134.03,
+          "duration": 0.33
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 134.03,
+          "endTime": 134.15,
+          "duration": 0.12
+        },
+        {
+          "text": "special",
+          "hasTrailingSpace": false,
+          "time": 134.15,
+          "endTime": 134.57,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 134.66,
+      "endTime": 137.09,
+      "duration": 2.43,
+      "text": "Letdowns will get you, and the critics will test you",
+      "words": [
+        {
+          "text": "Letdowns",
+          "hasTrailingSpace": true,
+          "time": 134.66,
+          "endTime": 135.35,
+          "duration": 0.69
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 135.35,
+          "endTime": 135.44,
+          "duration": 0.09
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 135.44,
+          "endTime": 135.65,
+          "duration": 0.21
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 135.65,
+          "endTime": 135.95,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 135.95,
+          "endTime": 136.1,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 136.1,
+          "endTime": 136.19,
+          "duration": 0.09
+        },
+        {
+          "text": "critics",
+          "hasTrailingSpace": true,
+          "time": 136.19,
+          "endTime": 136.61,
+          "duration": 0.42
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 136.61,
+          "endTime": 136.7,
+          "duration": 0.09
+        },
+        {
+          "text": "test",
+          "hasTrailingSpace": true,
+          "time": 136.7,
+          "endTime": 136.91,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 136.91,
+          "endTime": 137.09,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 137.16,
+      "endTime": 139.91,
+      "duration": 2.75,
+      "text": "But the strong will survive; another scar may bless you, ah",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 137.16,
+          "endTime": 137.37,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 137.37,
+          "endTime": 137.46,
+          "duration": 0.09
+        },
+        {
+          "text": "strong",
+          "hasTrailingSpace": true,
+          "time": 137.46,
+          "endTime": 137.69,
+          "duration": 0.23
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 137.69,
+          "endTime": 137.78,
+          "duration": 0.09
+        },
+        {
+          "text": "survive;",
+          "hasTrailingSpace": false,
+          "time": 137.78,
+          "endTime": 138.32,
+          "duration": 0.54
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 138.32,
+          "endTime": 138.68,
+          "duration": 0.36
+        },
+        {
+          "text": "scar",
+          "hasTrailingSpace": true,
+          "time": 138.68,
+          "endTime": 139.01,
+          "duration": 0.33
+        },
+        {
+          "text": "may",
+          "hasTrailingSpace": true,
+          "time": 139.01,
+          "endTime": 139.19,
+          "duration": 0.18
+        },
+        {
+          "text": "bless",
+          "hasTrailingSpace": true,
+          "time": 139.19,
+          "endTime": 139.43,
+          "duration": 0.24
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 139.43,
+          "endTime": 139.73,
+          "duration": 0.3
+        },
+        {
+          "text": "ah",
+          "hasTrailingSpace": false,
+          "time": 139.73,
+          "endTime": 139.91,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 139.91,
+      "endTime": 140.81,
+      "duration": 0.9,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 139.91,
+          "endTime": 140.02,
+          "duration": 0.11
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 140.02,
+          "endTime": 140.13,
+          "duration": 0.11
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": true,
+          "time": 140.13,
+          "endTime": 140.36,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 140.36,
+          "endTime": 140.47,
+          "duration": 0.11
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 140.47,
+          "endTime": 140.58,
+          "duration": 0.11
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 140.58,
+          "endTime": 140.69,
+          "duration": 0.11
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 140.69,
+          "endTime": 140.81,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 142.46,
+      "endTime": 144.65,
+      "duration": 2.19,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 142.46,
+          "endTime": 142.94,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 142.94,
+          "endTime": 143.27,
+          "duration": 0.33
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 143.27,
+          "endTime": 143.66,
+          "duration": 0.39
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 143.66,
+          "endTime": 143.93,
+          "duration": 0.27
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 143.93,
+          "endTime": 144.26,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 144.26,
+          "endTime": 144.65,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 144.95,
+      "endTime": 147.44,
+      "duration": 2.49,
+      "text": "Don't give up; I won't give up",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 144.95,
+          "endTime": 145.26,
+          "duration": 0.31
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 145.26,
+          "endTime": 145.57,
+          "duration": 0.31
+        },
+        {
+          "text": "up;",
+          "hasTrailingSpace": false,
+          "time": 145.57,
+          "endTime": 146.19,
+          "duration": 0.62
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 146.19,
+          "endTime": 146.51,
+          "duration": 0.31
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 146.51,
+          "endTime": 146.82,
+          "duration": 0.31
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 146.82,
+          "endTime": 147.13,
+          "duration": 0.31
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 147.13,
+          "endTime": 147.44,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 147.44,
+      "endTime": 149.54,
+      "duration": 2.1,
+      "text": "Don't give up, no no no",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 147.44,
+          "endTime": 147.92,
+          "duration": 0.48
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 147.92,
+          "endTime": 148.19,
+          "duration": 0.27
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 148.19,
+          "endTime": 148.64,
+          "duration": 0.45
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 148.64,
+          "endTime": 149,
+          "duration": 0.36
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 149,
+          "endTime": 149.3,
+          "duration": 0.3
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": false,
+          "time": 149.3,
+          "endTime": 149.54,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 149.63,
+      "endTime": 154.52,
+      "duration": 4.89,
+      "text": "I'm free to be the greatest, I'm alive",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 149.63,
+          "endTime": 149.9,
+          "duration": 0.27
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 149.9,
+          "endTime": 150.26,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 150.26,
+          "endTime": 150.56,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 150.56,
+          "endTime": 150.92,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 150.92,
+          "endTime": 151.22,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 151.22,
+          "endTime": 151.97,
+          "duration": 0.75
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 151.97,
+          "endTime": 152.24,
+          "duration": 0.27
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 152.24,
+          "endTime": 154.52,
+          "duration": 2.28
+        }
+      ]
+    },
+    {
+      "time": 154.52,
+      "endTime": 159.56,
+      "duration": 5.04,
+      "text": "I'm free to be the greatest here tonight, the greatest",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 154.52,
+          "endTime": 154.91,
+          "duration": 0.39
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": true,
+          "time": 154.91,
+          "endTime": 155.27,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 155.27,
+          "endTime": 155.57,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 155.57,
+          "endTime": 155.9,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 155.9,
+          "endTime": 156.2,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 156.2,
+          "endTime": 156.92,
+          "duration": 0.72
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 156.92,
+          "endTime": 157.16,
+          "duration": 0.24
+        },
+        {
+          "text": "tonight,",
+          "hasTrailingSpace": false,
+          "time": 157.16,
+          "endTime": 158.42,
+          "duration": 1.26
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 158.42,
+          "endTime": 158.48,
+          "duration": 0.06
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": false,
+          "time": 158.48,
+          "endTime": 159.56,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 159.59,
+      "endTime": 163.43,
+      "duration": 3.84,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 159.59,
+          "endTime": 159.74,
+          "duration": 0.15
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 159.74,
+          "endTime": 160.67,
+          "duration": 0.93
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 160.67,
+          "endTime": 161,
+          "duration": 0.33
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 161,
+          "endTime": 161.78,
+          "duration": 0.78
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 161.78,
+          "endTime": 163.43,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 163.43,
+      "endTime": 165.68,
+      "duration": 2.25,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 163.43,
+          "endTime": 163.52,
+          "duration": 0.09
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 163.52,
+          "endTime": 164.45,
+          "duration": 0.93
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 164.45,
+          "endTime": 164.75,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 164.75,
+          "endTime": 165.53,
+          "duration": 0.78
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 165.53,
+          "endTime": 165.68,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 165.68,
+      "endTime": 169.67,
+      "duration": 3.99,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 165.68,
+          "endTime": 166.01,
+          "duration": 0.33
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 166.01,
+          "endTime": 166.73,
+          "duration": 0.72
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 166.73,
+          "endTime": 167.24,
+          "duration": 0.51
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 167.24,
+          "endTime": 167.51,
+          "duration": 0.27
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 167.51,
+          "endTime": 169.67,
+          "duration": 2.16
+        }
+      ]
+    },
+    {
+      "time": 169.67,
+      "endTime": 173.63,
+      "duration": 3.96,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 169.67,
+          "endTime": 169.76,
+          "duration": 0.09
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 169.76,
+          "endTime": 170.48,
+          "duration": 0.72
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 170.48,
+          "endTime": 170.99,
+          "duration": 0.51
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 170.99,
+          "endTime": 171.8,
+          "duration": 0.81
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 171.8,
+          "endTime": 173.63,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 173.63,
+      "endTime": 175.67,
+      "duration": 2.04,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 173.63,
+          "endTime": 173.81,
+          "duration": 0.18
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 173.81,
+          "endTime": 174.68,
+          "duration": 0.87
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 174.68,
+          "endTime": 174.74,
+          "duration": 0.06
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 174.74,
+          "endTime": 175.52,
+          "duration": 0.78
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 175.52,
+          "endTime": 175.67,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 175.67,
+      "endTime": 178.52,
+      "duration": 2.85,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 175.67,
+          "endTime": 176,
+          "duration": 0.33
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 176,
+          "endTime": 176.9,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 176.9,
+          "endTime": 177.62,
+          "duration": 0.72
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 177.62,
+          "endTime": 178.04,
+          "duration": 0.42
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 178.04,
+          "endTime": 178.52,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 179.45,
+      "endTime": 183.56,
+      "duration": 4.11,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 179.45,
+          "endTime": 179.72,
+          "duration": 0.27
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 179.72,
+          "endTime": 180.65,
+          "duration": 0.93
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 180.65,
+          "endTime": 180.98,
+          "duration": 0.33
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 180.98,
+          "endTime": 181.79,
+          "duration": 0.81
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 181.79,
+          "endTime": 183.56,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 183.56,
+      "endTime": 185.69,
+      "duration": 2.13,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 183.56,
+          "endTime": 184.01,
+          "duration": 0.45
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 184.01,
+          "endTime": 184.43,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 184.43,
+          "endTime": 184.82,
+          "duration": 0.39
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 184.82,
+          "endTime": 185.51,
+          "duration": 0.69
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 185.51,
+          "endTime": 185.69,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 185.69,
+      "endTime": 192.2,
+      "duration": 6.51,
+      "text": "The greatest, the greatest alive",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 185.69,
+          "endTime": 185.99,
+          "duration": 0.3
+        },
+        {
+          "text": "greatest,",
+          "hasTrailingSpace": false,
+          "time": 185.99,
+          "endTime": 190.64,
+          "duration": 4.65
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 190.64,
+          "endTime": 191,
+          "duration": 0.36
+        },
+        {
+          "text": "greatest",
+          "hasTrailingSpace": true,
+          "time": 191,
+          "endTime": 191.78,
+          "duration": 0.78
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": false,
+          "time": 191.78,
+          "endTime": 192.2,
+          "duration": 0.42
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nUh-oh, running out of breath, but I\nOh, I, I got stamina\nUh-oh, running now, I close my eyes\nWell, oh, I got stamina\nAnd uh-oh, I see another mountain to climb\nBut I, I got stamina\nAnd uh-oh, I need another love to be mine\nCause I, I got stamina\nDon't give up; I won't give up\nDon't give up, no no no\nDon't give up; I won't give up\nDon't give up, no no no\nI'm free to be the greatest, I'm alive\nI'm free to be the greatest here tonight, the greatest\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nWell, uh-oh, running out of breath, but I\nOh, I, I got stamina\nUh-oh, running now, I close my eyes\nBut, oh, I got stamina\nAnd oh yeah, running to the waves below\nBut I, I got stamina\nAnd oh yeah, I'm running and I'm just enough\nAnd uh-oh, I got stamina\nDon't give up; I won't give up\nDon't give up, no no no\nDon't give up; I won't give up\nDon't give up, no no no\nI'm free to be the greatest, I'm alive\nI'm free to be the greatest here tonight, the greatest\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nOh-oh, I got stamina\nOh-oh, I got stamina\nOh-oh, I got stamina\nOh-oh, I got stamina\nHey, I am the truth\nHey, I am the wisdom of the fallen; I'm the youth\nHey, I am the greatest; hey, this is the proof\nHey, I work hard, pray hard, pay dues, hey\nI transform with pressure; I'm hands-onwith effort\nI fell twice before; my bounce back was special\nLetdowns will get you, and the critics will test you\nBut the strong will survive; another scar may bless you, ah\nDon't give up; I won't give up\nDon't give up, no no no\nDon't give up; I won't give up\nDon't give up, no no no\nI'm free to be the greatest, I'm alive\nI'm free to be the greatest here tonight, the greatest\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive\nThe greatest, the greatest alive"
+}

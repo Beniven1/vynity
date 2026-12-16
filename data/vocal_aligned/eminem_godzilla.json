@@ -1,0 +1,6390 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 2.07,
+      "duration": 2.07,
+      "text": "Ugh, you're a monster!",
+      "words": [
+        {
+          "text": "Ugh,",
+          "time": 0,
+          "endTime": 0.35,
+          "duration": 0.35
+        },
+        {
+          "text": "you're",
+          "time": 0.72,
+          "endTime": 1.05,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "time": 1.05,
+          "endTime": 1.3,
+          "duration": 0.25
+        },
+        {
+          "text": "monster!",
+          "time": 1.3,
+          "endTime": 2.07,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 2.3,
+      "endTime": 3.4,
+      "duration": 1.1,
+      "text": "I can swallow a",
+      "words": [
+        {
+          "text": "I",
+          "time": 2.3,
+          "endTime": 2.63,
+          "duration": 0.33
+        },
+        {
+          "text": "can",
+          "time": 2.63,
+          "endTime": 2.89,
+          "duration": 0.26
+        },
+        {
+          "text": "swallow",
+          "time": 2.89,
+          "endTime": 3.11,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 3.11,
+          "endTime": 3.4,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 3.48,
+      "endTime": 6.24,
+      "duration": 2.76,
+      "text": "Bottle of alcohol and I'll feel like Godzilla",
+      "words": [
+        {
+          "text": "Bottle",
+          "time": 3.48,
+          "endTime": 3.93,
+          "duration": 0.45
+        },
+        {
+          "text": "of",
+          "time": 3.93,
+          "endTime": 4.08,
+          "duration": 0.15
+        },
+        {
+          "text": "alcohol",
+          "time": 4.3,
+          "endTime": 4.85,
+          "duration": 0.55
+        },
+        {
+          "text": "and",
+          "time": 4.85,
+          "endTime": 4.97,
+          "duration": 0.12
+        },
+        {
+          "text": "I'll",
+          "time": 4.97,
+          "endTime": 5.18,
+          "duration": 0.21
+        },
+        {
+          "text": "feel",
+          "time": 5.36,
+          "endTime": 5.55,
+          "duration": 0.19
+        },
+        {
+          "text": "like",
+          "time": 5.55,
+          "endTime": 5.69,
+          "duration": 0.14
+        },
+        {
+          "text": "Godzilla",
+          "time": 5.69,
+          "endTime": 6.24,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 6.36,
+      "endTime": 8.17,
+      "duration": 1.81,
+      "text": "Better hit the deck like the card dealer",
+      "words": [
+        {
+          "text": "Better",
+          "time": 6.36,
+          "endTime": 6.56,
+          "duration": 0.2
+        },
+        {
+          "text": "hit",
+          "time": 6.56,
+          "endTime": 6.79,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 6.79,
+          "endTime": 6.92,
+          "duration": 0.13
+        },
+        {
+          "text": "deck",
+          "time": 6.92,
+          "endTime": 7.17,
+          "duration": 0.25
+        },
+        {
+          "text": "like",
+          "time": 7.17,
+          "endTime": 7.31,
+          "duration": 0.14
+        },
+        {
+          "text": "the",
+          "time": 7.31,
+          "endTime": 7.51,
+          "duration": 0.2
+        },
+        {
+          "text": "card",
+          "time": 7.51,
+          "endTime": 7.75,
+          "duration": 0.24
+        },
+        {
+          "text": "dealer",
+          "time": 7.75,
+          "endTime": 8.17,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 8.5,
+      "endTime": 10.81,
+      "duration": 2.31,
+      "text": "My whole squad's in here walking around the party",
+      "words": [
+        {
+          "text": "My",
+          "time": 8.5,
+          "endTime": 8.75,
+          "duration": 0.25
+        },
+        {
+          "text": "whole",
+          "time": 8.75,
+          "endTime": 8.94,
+          "duration": 0.19
+        },
+        {
+          "text": "squad's",
+          "time": 8.94,
+          "endTime": 9.19,
+          "duration": 0.25
+        },
+        {
+          "text": "in",
+          "time": 9.19,
+          "endTime": 9.35,
+          "duration": 0.16
+        },
+        {
+          "text": "here",
+          "time": 9.35,
+          "endTime": 9.56,
+          "duration": 0.21
+        },
+        {
+          "text": "walking",
+          "time": 9.56,
+          "endTime": 9.95,
+          "duration": 0.39
+        },
+        {
+          "text": "around",
+          "time": 9.95,
+          "endTime": 10.31,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 10.31,
+          "endTime": 10.47,
+          "duration": 0.16
+        },
+        {
+          "text": "party",
+          "time": 10.47,
+          "endTime": 10.81,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 10.82,
+      "endTime": 14.69,
+      "duration": 3.87,
+      "text": "A cross between a zombie apocalypse and big Bobby \"The Brain\" Heenan",
+      "words": [
+        {
+          "text": "A",
+          "time": 10.82,
+          "endTime": 11,
+          "duration": 0.18
+        },
+        {
+          "text": "cross",
+          "time": 11,
+          "endTime": 11.31,
+          "duration": 0.31
+        },
+        {
+          "text": "between",
+          "time": 11.31,
+          "endTime": 11.66,
+          "duration": 0.35
+        },
+        {
+          "text": "a",
+          "time": 11.66,
+          "endTime": 11.83,
+          "duration": 0.17
+        },
+        {
+          "text": "zombie",
+          "time": 11.83,
+          "endTime": 12.26,
+          "duration": 0.43
+        },
+        {
+          "text": "apocalypse",
+          "time": 12.26,
+          "endTime": 12.99,
+          "duration": 0.73
+        },
+        {
+          "text": "and",
+          "time": 12.99,
+          "endTime": 13.17,
+          "duration": 0.18
+        },
+        {
+          "text": "big",
+          "time": 13.17,
+          "endTime": 13.33,
+          "duration": 0.16
+        },
+        {
+          "text": "Bobby",
+          "time": 13.33,
+          "endTime": 13.66,
+          "duration": 0.33
+        },
+        {
+          "text": "\"The",
+          "time": 13.66,
+          "endTime": 14.01,
+          "duration": 0.35
+        },
+        {
+          "text": "Brain\"",
+          "time": 14.23,
+          "endTime": 14.39,
+          "duration": 0.16
+        },
+        {
+          "text": "Heenan",
+          "time": 14.39,
+          "endTime": 14.69,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 14.7,
+      "endTime": 17.05,
+      "duration": 2.35,
+      "text": "Which is probably the same reason I wrestle with mania",
+      "words": [
+        {
+          "text": "Which",
+          "time": 14.7,
+          "endTime": 14.94,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "time": 14.94,
+          "endTime": 15.1,
+          "duration": 0.16
+        },
+        {
+          "text": "probably",
+          "time": 15.1,
+          "endTime": 15.5,
+          "duration": 0.4
+        },
+        {
+          "text": "the",
+          "time": 15.5,
+          "endTime": 15.67,
+          "duration": 0.17
+        },
+        {
+          "text": "same",
+          "time": 15.67,
+          "endTime": 15.86,
+          "duration": 0.19
+        },
+        {
+          "text": "reason",
+          "time": 15.86,
+          "endTime": 16.22,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "time": 16.22,
+          "endTime": 16.38,
+          "duration": 0.16
+        },
+        {
+          "text": "wrestle",
+          "time": 16.38,
+          "endTime": 16.55,
+          "duration": 0.17
+        },
+        {
+          "text": "with",
+          "time": 16.55,
+          "endTime": 16.69,
+          "duration": 0.14
+        },
+        {
+          "text": "mania",
+          "time": 16.69,
+          "endTime": 17.05,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 17.06,
+      "endTime": 18.47,
+      "duration": 1.41,
+      "text": "Shady's in this ****, I'm posse'd up",
+      "words": [
+        {
+          "text": "Shady's",
+          "time": 17.06,
+          "endTime": 17.43,
+          "duration": 0.37
+        },
+        {
+          "text": "in",
+          "time": 17.43,
+          "endTime": 17.56,
+          "duration": 0.13
+        },
+        {
+          "text": "this",
+          "time": 17.56,
+          "endTime": 17.68,
+          "duration": 0.12
+        },
+        {
+          "text": "****,",
+          "time": 17.68,
+          "endTime": 17.83,
+          "duration": 0.15
+        },
+        {
+          "text": "I'm",
+          "time": 17.83,
+          "endTime": 18.01,
+          "duration": 0.18
+        },
+        {
+          "text": "posse'd",
+          "time": 18.01,
+          "endTime": 18.37,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "time": 18.37,
+          "endTime": 18.47,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 18.47,
+      "endTime": 20.48,
+      "duration": 2.01,
+      "text": "Consider it to cross me a costly mistake",
+      "words": [
+        {
+          "text": "Consider",
+          "time": 18.47,
+          "endTime": 18.88,
+          "duration": 0.41
+        },
+        {
+          "text": "it",
+          "time": 18.88,
+          "endTime": 19.08,
+          "duration": 0.2
+        },
+        {
+          "text": "to",
+          "time": 19.08,
+          "endTime": 19.25,
+          "duration": 0.17
+        },
+        {
+          "text": "cross",
+          "time": 19.25,
+          "endTime": 19.43,
+          "duration": 0.18
+        },
+        {
+          "text": "me",
+          "time": 19.43,
+          "endTime": 19.63,
+          "duration": 0.2
+        },
+        {
+          "text": "a",
+          "time": 19.63,
+          "endTime": 19.82,
+          "duration": 0.19
+        },
+        {
+          "text": "costly",
+          "time": 19.82,
+          "endTime": 20.19,
+          "duration": 0.37
+        },
+        {
+          "text": "mistake",
+          "time": 20.19,
+          "endTime": 20.48,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 20.49,
+      "endTime": 23.18,
+      "duration": 2.69,
+      "text": "If they sleepin' on me, the **** better get insomnia",
+      "words": [
+        {
+          "text": "If",
+          "time": 20.49,
+          "endTime": 20.73,
+          "duration": 0.24
+        },
+        {
+          "text": "they",
+          "time": 20.73,
+          "endTime": 20.9,
+          "duration": 0.17
+        },
+        {
+          "text": "sleepin'",
+          "time": 20.9,
+          "endTime": 21.26,
+          "duration": 0.36
+        },
+        {
+          "text": "on",
+          "time": 21.26,
+          "endTime": 21.5,
+          "duration": 0.24
+        },
+        {
+          "text": "me,",
+          "time": 21.5,
+          "endTime": 21.61,
+          "duration": 0.11
+        },
+        {
+          "text": "the",
+          "time": 21.61,
+          "endTime": 21.81,
+          "duration": 0.2
+        },
+        {
+          "text": "****",
+          "time": 21.98,
+          "endTime": 22.15,
+          "duration": 0.17
+        },
+        {
+          "text": "better",
+          "time": 22.15,
+          "endTime": 22.34,
+          "duration": 0.19
+        },
+        {
+          "text": "get",
+          "time": 22.34,
+          "endTime": 22.54,
+          "duration": 0.2
+        },
+        {
+          "text": "insomnia",
+          "time": 22.54,
+          "endTime": 23.18,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 23.19,
+      "endTime": 25.9,
+      "duration": 2.71,
+      "text": "ADHD, Hydroxycut, pass the Courvoisi'",
+      "words": [
+        {
+          "text": "ADHD,",
+          "time": 23.19,
+          "endTime": 23.92,
+          "duration": 0.73
+        },
+        {
+          "text": "Hydroxycut,",
+          "time": 23.92,
+          "endTime": 24.66,
+          "duration": 0.74
+        },
+        {
+          "text": "pass",
+          "time": 25.04,
+          "endTime": 25.21,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 25.21,
+          "endTime": 25.4,
+          "duration": 0.19
+        },
+        {
+          "text": "Courvoisi'",
+          "time": 25.4,
+          "endTime": 25.9,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 26.99,
+      "endTime": 29.47,
+      "duration": 2.48,
+      "text": "In AA with an ****, melee, finna set it like a playdate",
+      "words": [
+        {
+          "text": "In",
+          "time": 26.99,
+          "endTime": 27.23,
+          "duration": 0.24
+        },
+        {
+          "text": "AA",
+          "time": 27.23,
+          "endTime": 27.58,
+          "duration": 0.35
+        },
+        {
+          "text": "with",
+          "time": 27.58,
+          "endTime": 27.68,
+          "duration": 0.1
+        },
+        {
+          "text": "an",
+          "time": 27.68,
+          "endTime": 27.78,
+          "duration": 0.1
+        },
+        {
+          "text": "****,",
+          "time": 27.78,
+          "endTime": 28.14,
+          "duration": 0.36
+        },
+        {
+          "text": "melee,",
+          "time": 28.14,
+          "endTime": 28.49,
+          "duration": 0.35
+        },
+        {
+          "text": "finna",
+          "time": 28.49,
+          "endTime": 28.66,
+          "duration": 0.17
+        },
+        {
+          "text": "set",
+          "time": 28.66,
+          "endTime": 28.81,
+          "duration": 0.15
+        },
+        {
+          "text": "it",
+          "time": 28.81,
+          "endTime": 29.01,
+          "duration": 0.2
+        },
+        {
+          "text": "like",
+          "time": 29.01,
+          "endTime": 29.11,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 29.11,
+          "endTime": 29.21,
+          "duration": 0.1
+        },
+        {
+          "text": "playdate",
+          "time": 29.21,
+          "endTime": 29.47,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 29.48,
+      "endTime": 31.38,
+      "duration": 1.9,
+      "text": "Better vacate, retreat like a vacay, mayday",
+      "words": [
+        {
+          "text": "Better",
+          "time": 29.48,
+          "endTime": 29.78,
+          "duration": 0.3
+        },
+        {
+          "text": "vacate,",
+          "time": 29.78,
+          "endTime": 30.12,
+          "duration": 0.34
+        },
+        {
+          "text": "retreat",
+          "time": 30.12,
+          "endTime": 30.46,
+          "duration": 0.34
+        },
+        {
+          "text": "like",
+          "time": 30.46,
+          "endTime": 30.56,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 30.56,
+          "endTime": 30.66,
+          "duration": 0.1
+        },
+        {
+          "text": "vacay,",
+          "time": 30.66,
+          "endTime": 31.01,
+          "duration": 0.35
+        },
+        {
+          "text": "mayday",
+          "time": 31.01,
+          "endTime": 31.38,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 31.87,
+      "endTime": 34.31,
+      "duration": 2.44,
+      "text": "This beat is cray- cray, Ray J, H- A- H- A- H- A",
+      "words": [
+        {
+          "text": "This",
+          "time": 31.87,
+          "endTime": 32.12,
+          "duration": 0.25
+        },
+        {
+          "text": "beat",
+          "time": 32.12,
+          "endTime": 32.28,
+          "duration": 0.16
+        },
+        {
+          "text": "is",
+          "time": 32.28,
+          "endTime": 32.45,
+          "duration": 0.17
+        },
+        {
+          "text": "cray-",
+          "time": 32.45,
+          "endTime": 32.62,
+          "duration": 0.17
+        },
+        {
+          "text": "cray,",
+          "time": 32.62,
+          "endTime": 32.8,
+          "duration": 0.18
+        },
+        {
+          "text": "Ray",
+          "time": 32.8,
+          "endTime": 32.97,
+          "duration": 0.17
+        },
+        {
+          "text": "J,",
+          "time": 32.97,
+          "endTime": 33.16,
+          "duration": 0.19
+        },
+        {
+          "text": "H-",
+          "time": 33.16,
+          "endTime": 33.34,
+          "duration": 0.18
+        },
+        {
+          "text": "A-",
+          "time": 33.34,
+          "endTime": 33.54,
+          "duration": 0.2
+        },
+        {
+          "text": "H-",
+          "time": 33.54,
+          "endTime": 33.73,
+          "duration": 0.19
+        },
+        {
+          "text": "A-",
+          "time": 33.73,
+          "endTime": 33.91,
+          "duration": 0.18
+        },
+        {
+          "text": "H-",
+          "time": 33.91,
+          "endTime": 34.07,
+          "duration": 0.16
+        },
+        {
+          "text": "A",
+          "time": 34.07,
+          "endTime": 34.31,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 34.37,
+      "endTime": 36.09,
+      "duration": 1.72,
+      "text": "Laughing all the way to the bank, I spray flames",
+      "words": [
+        {
+          "text": "Laughing",
+          "time": 34.37,
+          "endTime": 34.8,
+          "duration": 0.43
+        },
+        {
+          "text": "all",
+          "time": 34.8,
+          "endTime": 34.91,
+          "duration": 0.11
+        },
+        {
+          "text": "the",
+          "time": 34.91,
+          "endTime": 35.01,
+          "duration": 0.1
+        },
+        {
+          "text": "way",
+          "time": 35.01,
+          "endTime": 35.17,
+          "duration": 0.16
+        },
+        {
+          "text": "to",
+          "time": 35.17,
+          "endTime": 35.27,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 35.27,
+          "endTime": 35.37,
+          "duration": 0.1
+        },
+        {
+          "text": "bank,",
+          "time": 35.37,
+          "endTime": 35.57,
+          "duration": 0.2
+        },
+        {
+          "text": "I",
+          "time": 35.57,
+          "endTime": 35.7,
+          "duration": 0.13
+        },
+        {
+          "text": "spray",
+          "time": 35.7,
+          "endTime": 35.86,
+          "duration": 0.16
+        },
+        {
+          "text": "flames",
+          "time": 35.86,
+          "endTime": 36.09,
+          "duration": 0.23
+        }
+      ]
+    },
+    {
+      "time": 36.09,
+      "endTime": 37.08,
+      "duration": 0.99,
+      "text": "They cannot tame or placate the",
+      "words": [
+        {
+          "text": "They",
+          "time": 36.09,
+          "endTime": 36.25,
+          "duration": 0.16
+        },
+        {
+          "text": "cannot",
+          "time": 36.25,
+          "endTime": 36.41,
+          "duration": 0.16
+        },
+        {
+          "text": "tame",
+          "time": 36.41,
+          "endTime": 36.61,
+          "duration": 0.2
+        },
+        {
+          "text": "or",
+          "time": 36.61,
+          "endTime": 36.8,
+          "duration": 0.19
+        },
+        {
+          "text": "placate",
+          "time": 36.8,
+          "endTime": 36.94,
+          "duration": 0.14
+        },
+        {
+          "text": "the",
+          "time": 36.94,
+          "endTime": 37.08,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 37.08,
+      "endTime": 37.74,
+      "duration": 0.66,
+      "text": "Monster",
+      "words": [
+        {
+          "text": "Monster",
+          "time": 37.08,
+          "endTime": 37.74,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 37.79,
+      "endTime": 40.51,
+      "duration": 2.72,
+      "text": "You get in my way, I'ma feed you to the monster",
+      "words": [
+        {
+          "text": "You",
+          "time": 37.79,
+          "endTime": 38.07,
+          "duration": 0.28
+        },
+        {
+          "text": "get",
+          "time": 38.07,
+          "endTime": 38.23,
+          "duration": 0.16
+        },
+        {
+          "text": "in",
+          "time": 38.23,
+          "endTime": 38.4,
+          "duration": 0.17
+        },
+        {
+          "text": "my",
+          "time": 38.4,
+          "endTime": 38.59,
+          "duration": 0.19
+        },
+        {
+          "text": "way,",
+          "time": 38.59,
+          "endTime": 38.87,
+          "duration": 0.28
+        },
+        {
+          "text": "I'ma",
+          "time": 39,
+          "endTime": 39.32,
+          "duration": 0.32
+        },
+        {
+          "text": "feed",
+          "time": 39.32,
+          "endTime": 39.48,
+          "duration": 0.16
+        },
+        {
+          "text": "you",
+          "time": 39.48,
+          "endTime": 39.66,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 39.66,
+          "endTime": 39.86,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 39.86,
+          "endTime": 40.04,
+          "duration": 0.18
+        },
+        {
+          "text": "monster",
+          "time": 40.04,
+          "endTime": 40.51,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 40.52,
+      "endTime": 43.55,
+      "duration": 3.03,
+      "text": "I'm normal during the day, but at night, turn to a monster",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 40.52,
+          "endTime": 40.79,
+          "duration": 0.27
+        },
+        {
+          "text": "normal",
+          "time": 40.79,
+          "endTime": 41.15,
+          "duration": 0.36
+        },
+        {
+          "text": "during",
+          "time": 41.15,
+          "endTime": 41.3,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "time": 41.3,
+          "endTime": 41.48,
+          "duration": 0.18
+        },
+        {
+          "text": "day,",
+          "time": 41.48,
+          "endTime": 41.86,
+          "duration": 0.38
+        },
+        {
+          "text": "but",
+          "time": 41.86,
+          "endTime": 42.03,
+          "duration": 0.17
+        },
+        {
+          "text": "at",
+          "time": 42.03,
+          "endTime": 42.19,
+          "duration": 0.16
+        },
+        {
+          "text": "night,",
+          "time": 42.19,
+          "endTime": 42.39,
+          "duration": 0.2
+        },
+        {
+          "text": "turn",
+          "time": 42.39,
+          "endTime": 42.57,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 42.57,
+          "endTime": 42.74,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 42.74,
+          "endTime": 42.93,
+          "duration": 0.19
+        },
+        {
+          "text": "monster",
+          "time": 42.93,
+          "endTime": 43.55,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 43.6,
+      "endTime": 46.58,
+      "duration": 2.98,
+      "text": "When the moon shines like Ice Road Truckers",
+      "words": [
+        {
+          "text": "When",
+          "time": 43.6,
+          "endTime": 43.83,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 43.83,
+          "endTime": 44.01,
+          "duration": 0.18
+        },
+        {
+          "text": "moon",
+          "time": 44.01,
+          "endTime": 44.37,
+          "duration": 0.36
+        },
+        {
+          "text": "shines",
+          "time": 44.37,
+          "endTime": 44.73,
+          "duration": 0.36
+        },
+        {
+          "text": "like",
+          "time": 44.73,
+          "endTime": 45.09,
+          "duration": 0.36
+        },
+        {
+          "text": "Ice",
+          "time": 45.09,
+          "endTime": 45.43,
+          "duration": 0.34
+        },
+        {
+          "text": "Road",
+          "time": 45.43,
+          "endTime": 45.82,
+          "duration": 0.39
+        },
+        {
+          "text": "Truckers",
+          "time": 45.82,
+          "endTime": 46.58,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 46.49,
+      "endTime": 49.47,
+      "duration": 2.98,
+      "text": "I look like a villain outta those blockbusters",
+      "words": [
+        {
+          "text": "I",
+          "time": 46.49,
+          "endTime": 46.74,
+          "duration": 0.25
+        },
+        {
+          "text": "look",
+          "time": 46.74,
+          "endTime": 46.93,
+          "duration": 0.19
+        },
+        {
+          "text": "like",
+          "time": 46.93,
+          "endTime": 47.1,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 47.1,
+          "endTime": 47.29,
+          "duration": 0.19
+        },
+        {
+          "text": "villain",
+          "time": 47.29,
+          "endTime": 47.64,
+          "duration": 0.35
+        },
+        {
+          "text": "outta",
+          "time": 47.64,
+          "endTime": 48.01,
+          "duration": 0.37
+        },
+        {
+          "text": "those",
+          "time": 48.01,
+          "endTime": 48.36,
+          "duration": 0.35
+        },
+        {
+          "text": "blockbusters",
+          "time": 48.36,
+          "endTime": 49.47,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 49.38,
+      "endTime": 51.5,
+      "duration": 2.12,
+      "text": "Godzilla, fire spitter, monster",
+      "words": [
+        {
+          "text": "Godzilla,",
+          "time": 49.38,
+          "endTime": 50.13,
+          "duration": 0.75
+        },
+        {
+          "text": "fire",
+          "time": 50.13,
+          "endTime": 50.52,
+          "duration": 0.39
+        },
+        {
+          "text": "spitter,",
+          "time": 50.52,
+          "endTime": 50.9,
+          "duration": 0.38
+        },
+        {
+          "text": "monster",
+          "time": 50.9,
+          "endTime": 51.5,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 51.51,
+      "endTime": 52.8,
+      "duration": 1.29,
+      "text": "Blood on the dance floor",
+      "words": [
+        {
+          "text": "Blood",
+          "time": 51.51,
+          "endTime": 51.99,
+          "duration": 0.48
+        },
+        {
+          "text": "on",
+          "time": 51.99,
+          "endTime": 52.16,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 52.16,
+          "endTime": 52.32,
+          "duration": 0.16
+        },
+        {
+          "text": "dance",
+          "time": 52.32,
+          "endTime": 52.64,
+          "duration": 0.32
+        },
+        {
+          "text": "floor",
+          "time": 52.64,
+          "endTime": 52.8,
+          "duration": 0.16
+        }
+      ]
+    },
+    {
+      "time": 54.46,
+      "endTime": 57.36,
+      "duration": 2.9,
+      "text": "Fire, Godzilla, fire, monster",
+      "words": [
+        {
+          "text": "Fire,",
+          "time": 54.46,
+          "endTime": 54.97,
+          "duration": 0.51
+        },
+        {
+          "text": "Godzilla,",
+          "time": 55.23,
+          "endTime": 55.97,
+          "duration": 0.74
+        },
+        {
+          "text": "fire,",
+          "time": 55.97,
+          "endTime": 56.59,
+          "duration": 0.62
+        },
+        {
+          "text": "monster",
+          "time": 56.68,
+          "endTime": 57.36,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 57.36,
+      "endTime": 59.22,
+      "duration": 1.86,
+      "text": "Blood on the dance floor",
+      "words": [
+        {
+          "text": "Blood",
+          "time": 57.36,
+          "endTime": 57.76,
+          "duration": 0.4
+        },
+        {
+          "text": "on",
+          "time": 57.76,
+          "endTime": 57.92,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 57.92,
+          "endTime": 58.11,
+          "duration": 0.19
+        },
+        {
+          "text": "dance",
+          "time": 58.11,
+          "endTime": 58.45,
+          "duration": 0.34
+        },
+        {
+          "text": "floor",
+          "time": 58.45,
+          "endTime": 59.22,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 59.37,
+      "endTime": 61.26,
+      "duration": 1.89,
+      "text": "I'm just a product of Slick Rick and Onyx",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 59.37,
+          "endTime": 59.57,
+          "duration": 0.2
+        },
+        {
+          "text": "just",
+          "time": 59.57,
+          "endTime": 59.75,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "time": 59.75,
+          "endTime": 59.92,
+          "duration": 0.17
+        },
+        {
+          "text": "product",
+          "time": 59.92,
+          "endTime": 60.29,
+          "duration": 0.37
+        },
+        {
+          "text": "of",
+          "time": 60.29,
+          "endTime": 60.47,
+          "duration": 0.18
+        },
+        {
+          "text": "Slick",
+          "time": 60.47,
+          "endTime": 60.64,
+          "duration": 0.17
+        },
+        {
+          "text": "Rick",
+          "time": 60.64,
+          "endTime": 60.85,
+          "duration": 0.21
+        },
+        {
+          "text": "and",
+          "time": 60.85,
+          "endTime": 61.02,
+          "duration": 0.17
+        },
+        {
+          "text": "Onyx",
+          "time": 61.02,
+          "endTime": 61.26,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 61.28,
+      "endTime": 62.13,
+      "duration": 0.85,
+      "text": "Told 'em lick the ****",
+      "words": [
+        {
+          "text": "Told",
+          "time": 61.28,
+          "endTime": 61.52,
+          "duration": 0.24
+        },
+        {
+          "text": "'em",
+          "time": 61.52,
+          "endTime": 61.64,
+          "duration": 0.12
+        },
+        {
+          "text": "lick",
+          "time": 61.64,
+          "endTime": 61.75,
+          "duration": 0.11
+        },
+        {
+          "text": "the",
+          "time": 61.75,
+          "endTime": 61.92,
+          "duration": 0.17
+        },
+        {
+          "text": "****",
+          "time": 61.92,
+          "endTime": 62.13,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 62.14,
+      "endTime": 64.42,
+      "duration": 2.28,
+      "text": "Had 'em just appalled at so many things that pissed 'em off",
+      "words": [
+        {
+          "text": "Had",
+          "time": 62.14,
+          "endTime": 62.27,
+          "duration": 0.13
+        },
+        {
+          "text": "'em",
+          "time": 62.27,
+          "endTime": 62.44,
+          "duration": 0.17
+        },
+        {
+          "text": "just",
+          "time": 62.44,
+          "endTime": 62.69,
+          "duration": 0.25
+        },
+        {
+          "text": "appalled",
+          "time": 62.69,
+          "endTime": 62.99,
+          "duration": 0.3
+        },
+        {
+          "text": "at",
+          "time": 62.99,
+          "endTime": 63.16,
+          "duration": 0.17
+        },
+        {
+          "text": "so",
+          "time": 63.16,
+          "endTime": 63.35,
+          "duration": 0.19
+        },
+        {
+          "text": "many",
+          "time": 63.35,
+          "endTime": 63.55,
+          "duration": 0.2
+        },
+        {
+          "text": "things",
+          "time": 63.55,
+          "endTime": 63.72,
+          "duration": 0.17
+        },
+        {
+          "text": "that",
+          "time": 63.72,
+          "endTime": 63.91,
+          "duration": 0.19
+        },
+        {
+          "text": "pissed",
+          "time": 63.91,
+          "endTime": 64.09,
+          "duration": 0.18
+        },
+        {
+          "text": "'em",
+          "time": 64.09,
+          "endTime": 64.28,
+          "duration": 0.19
+        },
+        {
+          "text": "off",
+          "time": 64.28,
+          "endTime": 64.42,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 64.42,
+      "endTime": 65.89,
+      "duration": 1.47,
+      "text": "It's impossible to list 'em all",
+      "words": [
+        {
+          "text": "It's",
+          "time": 64.42,
+          "endTime": 64.64,
+          "duration": 0.22
+        },
+        {
+          "text": "impossible",
+          "time": 64.64,
+          "endTime": 65.16,
+          "duration": 0.52
+        },
+        {
+          "text": "to",
+          "time": 65.16,
+          "endTime": 65.28,
+          "duration": 0.12
+        },
+        {
+          "text": "list",
+          "time": 65.28,
+          "endTime": 65.39,
+          "duration": 0.11
+        },
+        {
+          "text": "'em",
+          "time": 65.39,
+          "endTime": 65.55,
+          "duration": 0.16
+        },
+        {
+          "text": "all",
+          "time": 65.55,
+          "endTime": 65.89,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 65.95,
+      "endTime": 67.02,
+      "duration": 1.07,
+      "text": "And in the midst of all this",
+      "words": [
+        {
+          "text": "And",
+          "time": 65.95,
+          "endTime": 66.07,
+          "duration": 0.12
+        },
+        {
+          "text": "in",
+          "time": 66.07,
+          "endTime": 66.24,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 66.24,
+          "endTime": 66.35,
+          "duration": 0.11
+        },
+        {
+          "text": "midst",
+          "time": 66.35,
+          "endTime": 66.5,
+          "duration": 0.15
+        },
+        {
+          "text": "of",
+          "time": 66.5,
+          "endTime": 66.61,
+          "duration": 0.11
+        },
+        {
+          "text": "all",
+          "time": 66.61,
+          "endTime": 66.76,
+          "duration": 0.15
+        },
+        {
+          "text": "this",
+          "time": 66.76,
+          "endTime": 67.02,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 67.02,
+      "endTime": 68.72,
+      "duration": 1.7,
+      "text": "I'm in a mental hospital with a crystal ball",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 67.02,
+          "endTime": 67.12,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 67.12,
+          "endTime": 67.23,
+          "duration": 0.11
+        },
+        {
+          "text": "a",
+          "time": 67.23,
+          "endTime": 67.36,
+          "duration": 0.13
+        },
+        {
+          "text": "mental",
+          "time": 67.36,
+          "endTime": 67.68,
+          "duration": 0.32
+        },
+        {
+          "text": "hospital",
+          "time": 67.68,
+          "endTime": 68,
+          "duration": 0.32
+        },
+        {
+          "text": "with",
+          "time": 68,
+          "endTime": 68.13,
+          "duration": 0.13
+        },
+        {
+          "text": "a",
+          "time": 68.13,
+          "endTime": 68.24,
+          "duration": 0.11
+        },
+        {
+          "text": "crystal",
+          "time": 68.24,
+          "endTime": 68.35,
+          "duration": 0.11
+        },
+        {
+          "text": "ball",
+          "time": 68.35,
+          "endTime": 68.72,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 68.74,
+      "endTime": 70.18,
+      "duration": 1.44,
+      "text": "Tryna see, will I still be like this tomorrow?",
+      "words": [
+        {
+          "text": "Tryna",
+          "time": 68.74,
+          "endTime": 68.96,
+          "duration": 0.22
+        },
+        {
+          "text": "see,",
+          "time": 68.96,
+          "endTime": 69.15,
+          "duration": 0.19
+        },
+        {
+          "text": "will",
+          "time": 69.15,
+          "endTime": 69.26,
+          "duration": 0.11
+        },
+        {
+          "text": "I",
+          "time": 69.26,
+          "endTime": 69.37,
+          "duration": 0.11
+        },
+        {
+          "text": "still",
+          "time": 69.37,
+          "endTime": 69.54,
+          "duration": 0.17
+        },
+        {
+          "text": "be",
+          "time": 69.54,
+          "endTime": 69.66,
+          "duration": 0.12
+        },
+        {
+          "text": "like",
+          "time": 69.66,
+          "endTime": 69.78,
+          "duration": 0.12
+        },
+        {
+          "text": "this",
+          "time": 69.78,
+          "endTime": 69.93,
+          "duration": 0.15
+        },
+        {
+          "text": "tomorrow?",
+          "time": 69.93,
+          "endTime": 70.18,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "time": 70.19,
+      "endTime": 71.45,
+      "duration": 1.26,
+      "text": "Risperdal voices whisper",
+      "words": [
+        {
+          "text": "Risperdal",
+          "time": 70.19,
+          "endTime": 70.79,
+          "duration": 0.6
+        },
+        {
+          "text": "voices",
+          "time": 70.79,
+          "endTime": 71.13,
+          "duration": 0.34
+        },
+        {
+          "text": "whisper",
+          "time": 71.13,
+          "endTime": 71.45,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 71.45,
+      "endTime": 73.58,
+      "duration": 2.13,
+      "text": "My fist is balled, back up against the wall, pencil drawn",
+      "words": [
+        {
+          "text": "My",
+          "time": 71.45,
+          "endTime": 71.69,
+          "duration": 0.24
+        },
+        {
+          "text": "fist",
+          "time": 71.69,
+          "endTime": 71.85,
+          "duration": 0.16
+        },
+        {
+          "text": "is",
+          "time": 71.85,
+          "endTime": 72.02,
+          "duration": 0.17
+        },
+        {
+          "text": "balled,",
+          "time": 72.02,
+          "endTime": 72.25,
+          "duration": 0.23
+        },
+        {
+          "text": "back",
+          "time": 72.25,
+          "endTime": 72.41,
+          "duration": 0.16
+        },
+        {
+          "text": "up",
+          "time": 72.41,
+          "endTime": 72.55,
+          "duration": 0.14
+        },
+        {
+          "text": "against",
+          "time": 72.55,
+          "endTime": 72.75,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 72.75,
+          "endTime": 72.93,
+          "duration": 0.18
+        },
+        {
+          "text": "wall,",
+          "time": 72.93,
+          "endTime": 73.09,
+          "duration": 0.16
+        },
+        {
+          "text": "pencil",
+          "time": 73.09,
+          "endTime": 73.25,
+          "duration": 0.16
+        },
+        {
+          "text": "drawn",
+          "time": 73.25,
+          "endTime": 73.58,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 73.69,
+      "endTime": 75.42,
+      "duration": 1.73,
+      "text": "This is just the song to go ballistic on",
+      "words": [
+        {
+          "text": "This",
+          "time": 73.69,
+          "endTime": 73.89,
+          "duration": 0.2
+        },
+        {
+          "text": "is",
+          "time": 73.89,
+          "endTime": 74,
+          "duration": 0.11
+        },
+        {
+          "text": "just",
+          "time": 74,
+          "endTime": 74.18,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "time": 74.18,
+          "endTime": 74.37,
+          "duration": 0.19
+        },
+        {
+          "text": "song",
+          "time": 74.37,
+          "endTime": 74.54,
+          "duration": 0.17
+        },
+        {
+          "text": "to",
+          "time": 74.54,
+          "endTime": 74.69,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "time": 74.69,
+          "endTime": 74.89,
+          "duration": 0.2
+        },
+        {
+          "text": "ballistic",
+          "time": 74.89,
+          "endTime": 75.29,
+          "duration": 0.4
+        },
+        {
+          "text": "on",
+          "time": 75.29,
+          "endTime": 75.42,
+          "duration": 0.13
+        }
+      ]
+    },
+    {
+      "time": 75.43,
+      "endTime": 77.63,
+      "duration": 2.2,
+      "text": "You just pulled a **** on the guy with the missile launcher",
+      "words": [
+        {
+          "text": "You",
+          "time": 75.43,
+          "endTime": 75.62,
+          "duration": 0.19
+        },
+        {
+          "text": "just",
+          "time": 75.62,
+          "endTime": 75.8,
+          "duration": 0.18
+        },
+        {
+          "text": "pulled",
+          "time": 75.8,
+          "endTime": 75.93,
+          "duration": 0.13
+        },
+        {
+          "text": "a",
+          "time": 75.93,
+          "endTime": 76.05,
+          "duration": 0.12
+        },
+        {
+          "text": "****",
+          "time": 76.05,
+          "endTime": 76.36,
+          "duration": 0.31
+        },
+        {
+          "text": "on",
+          "time": 76.36,
+          "endTime": 76.5,
+          "duration": 0.14
+        },
+        {
+          "text": "the",
+          "time": 76.5,
+          "endTime": 76.61,
+          "duration": 0.11
+        },
+        {
+          "text": "guy",
+          "time": 76.61,
+          "endTime": 76.78,
+          "duration": 0.17
+        },
+        {
+          "text": "with",
+          "time": 76.78,
+          "endTime": 76.91,
+          "duration": 0.13
+        },
+        {
+          "text": "the",
+          "time": 76.91,
+          "endTime": 77.01,
+          "duration": 0.1
+        },
+        {
+          "text": "missile",
+          "time": 77.01,
+          "endTime": 77.17,
+          "duration": 0.16
+        },
+        {
+          "text": "launcher",
+          "time": 77.17,
+          "endTime": 77.63,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 77.8,
+      "endTime": 79.69,
+      "duration": 1.89,
+      "text": "I'm just a Loch Ness, the mythological",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 77.8,
+          "endTime": 78.01,
+          "duration": 0.21
+        },
+        {
+          "text": "just",
+          "time": 78.01,
+          "endTime": 78.2,
+          "duration": 0.19
+        },
+        {
+          "text": "a",
+          "time": 78.2,
+          "endTime": 78.37,
+          "duration": 0.17
+        },
+        {
+          "text": "Loch",
+          "time": 78.37,
+          "endTime": 78.56,
+          "duration": 0.19
+        },
+        {
+          "text": "Ness,",
+          "time": 78.56,
+          "endTime": 78.73,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 78.73,
+          "endTime": 78.96,
+          "duration": 0.23
+        },
+        {
+          "text": "mythological",
+          "time": 78.96,
+          "endTime": 79.69,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 79.78,
+      "endTime": 81.83,
+      "duration": 2.05,
+      "text": "Quick to tell a ****, \"Screw off\" like a fifth of vodka",
+      "words": [
+        {
+          "text": "Quick",
+          "time": 79.78,
+          "endTime": 79.97,
+          "duration": 0.19
+        },
+        {
+          "text": "to",
+          "time": 79.97,
+          "endTime": 80.15,
+          "duration": 0.18
+        },
+        {
+          "text": "tell",
+          "time": 80.15,
+          "endTime": 80.25,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 80.25,
+          "endTime": 80.35,
+          "duration": 0.1
+        },
+        {
+          "text": "****,",
+          "time": 80.35,
+          "endTime": 80.47,
+          "duration": 0.12
+        },
+        {
+          "text": "\"Screw",
+          "time": 80.47,
+          "endTime": 80.72,
+          "duration": 0.25
+        },
+        {
+          "text": "off\"",
+          "time": 80.72,
+          "endTime": 80.88,
+          "duration": 0.16
+        },
+        {
+          "text": "like",
+          "time": 80.88,
+          "endTime": 81.05,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 81.05,
+          "endTime": 81.24,
+          "duration": 0.19
+        },
+        {
+          "text": "fifth",
+          "time": 81.24,
+          "endTime": 81.44,
+          "duration": 0.2
+        },
+        {
+          "text": "of",
+          "time": 81.44,
+          "endTime": 81.61,
+          "duration": 0.17
+        },
+        {
+          "text": "vodka",
+          "time": 81.61,
+          "endTime": 81.83,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 81.92,
+      "endTime": 83.35,
+      "duration": 1.43,
+      "text": "When you twist the top of the bottle, I'm a",
+      "words": [
+        {
+          "text": "When",
+          "time": 81.92,
+          "endTime": 82.06,
+          "duration": 0.14
+        },
+        {
+          "text": "you",
+          "time": 82.06,
+          "endTime": 82.16,
+          "duration": 0.1
+        },
+        {
+          "text": "twist",
+          "time": 82.16,
+          "endTime": 82.35,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 82.35,
+          "endTime": 82.52,
+          "duration": 0.17
+        },
+        {
+          "text": "top",
+          "time": 82.52,
+          "endTime": 82.71,
+          "duration": 0.19
+        },
+        {
+          "text": "of",
+          "time": 82.71,
+          "endTime": 82.81,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 82.81,
+          "endTime": 82.91,
+          "duration": 0.1
+        },
+        {
+          "text": "bottle,",
+          "time": 82.91,
+          "endTime": 83.15,
+          "duration": 0.24
+        },
+        {
+          "text": "I'm",
+          "time": 83.15,
+          "endTime": 83.25,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 83.25,
+          "endTime": 83.35,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 83.35,
+      "endTime": 84.08,
+      "duration": 0.73,
+      "text": "Monster",
+      "words": [
+        {
+          "text": "Monster",
+          "time": 83.35,
+          "endTime": 84.08,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 84.09,
+      "endTime": 86.81,
+      "duration": 2.72,
+      "text": "You get in my way, I'ma feed you to the monster",
+      "words": [
+        {
+          "text": "You",
+          "time": 84.09,
+          "endTime": 84.33,
+          "duration": 0.24
+        },
+        {
+          "text": "get",
+          "time": 84.33,
+          "endTime": 84.5,
+          "duration": 0.17
+        },
+        {
+          "text": "in",
+          "time": 84.5,
+          "endTime": 84.68,
+          "duration": 0.18
+        },
+        {
+          "text": "my",
+          "time": 84.68,
+          "endTime": 84.87,
+          "duration": 0.19
+        },
+        {
+          "text": "way,",
+          "time": 84.87,
+          "endTime": 85.16,
+          "duration": 0.29
+        },
+        {
+          "text": "I'ma",
+          "time": 85.23,
+          "endTime": 85.56,
+          "duration": 0.33
+        },
+        {
+          "text": "feed",
+          "time": 85.56,
+          "endTime": 85.74,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "time": 85.74,
+          "endTime": 85.93,
+          "duration": 0.19
+        },
+        {
+          "text": "to",
+          "time": 85.93,
+          "endTime": 86.12,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 86.12,
+          "endTime": 86.33,
+          "duration": 0.21
+        },
+        {
+          "text": "monster",
+          "time": 86.33,
+          "endTime": 86.81,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 86.82,
+      "endTime": 89.69,
+      "duration": 2.87,
+      "text": "I'm normal during the day, but at night, turn to a monster",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 86.82,
+          "endTime": 87.07,
+          "duration": 0.25
+        },
+        {
+          "text": "normal",
+          "time": 87.07,
+          "endTime": 87.43,
+          "duration": 0.36
+        },
+        {
+          "text": "during",
+          "time": 87.43,
+          "endTime": 87.59,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 87.59,
+          "endTime": 87.77,
+          "duration": 0.18
+        },
+        {
+          "text": "day,",
+          "time": 87.77,
+          "endTime": 88.15,
+          "duration": 0.38
+        },
+        {
+          "text": "but",
+          "time": 88.15,
+          "endTime": 88.31,
+          "duration": 0.16
+        },
+        {
+          "text": "at",
+          "time": 88.31,
+          "endTime": 88.47,
+          "duration": 0.16
+        },
+        {
+          "text": "night,",
+          "time": 88.47,
+          "endTime": 88.63,
+          "duration": 0.16
+        },
+        {
+          "text": "turn",
+          "time": 88.63,
+          "endTime": 88.83,
+          "duration": 0.2
+        },
+        {
+          "text": "to",
+          "time": 88.83,
+          "endTime": 89,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 89,
+          "endTime": 89.19,
+          "duration": 0.19
+        },
+        {
+          "text": "monster",
+          "time": 89.19,
+          "endTime": 89.69,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 89.9,
+      "endTime": 92.87,
+      "duration": 2.97,
+      "text": "When the moon shines like Ice Road Truckers",
+      "words": [
+        {
+          "text": "When",
+          "time": 89.9,
+          "endTime": 90.14,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 90.14,
+          "endTime": 90.3,
+          "duration": 0.16
+        },
+        {
+          "text": "moon",
+          "time": 90.3,
+          "endTime": 90.63,
+          "duration": 0.33
+        },
+        {
+          "text": "shines",
+          "time": 90.63,
+          "endTime": 91.02,
+          "duration": 0.39
+        },
+        {
+          "text": "like",
+          "time": 91.02,
+          "endTime": 91.35,
+          "duration": 0.33
+        },
+        {
+          "text": "Ice",
+          "time": 91.35,
+          "endTime": 91.73,
+          "duration": 0.38
+        },
+        {
+          "text": "Road",
+          "time": 91.73,
+          "endTime": 92.1,
+          "duration": 0.37
+        },
+        {
+          "text": "Truckers",
+          "time": 92.1,
+          "endTime": 92.87,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 92.78,
+      "endTime": 95.63,
+      "duration": 2.85,
+      "text": "I look like a villain outta those blockbusters",
+      "words": [
+        {
+          "text": "I",
+          "time": 92.78,
+          "endTime": 93.02,
+          "duration": 0.24
+        },
+        {
+          "text": "look",
+          "time": 93.02,
+          "endTime": 93.19,
+          "duration": 0.17
+        },
+        {
+          "text": "like",
+          "time": 93.19,
+          "endTime": 93.37,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "time": 93.37,
+          "endTime": 93.55,
+          "duration": 0.18
+        },
+        {
+          "text": "villain",
+          "time": 93.55,
+          "endTime": 93.89,
+          "duration": 0.34
+        },
+        {
+          "text": "outta",
+          "time": 93.89,
+          "endTime": 94.27,
+          "duration": 0.38
+        },
+        {
+          "text": "those",
+          "time": 94.27,
+          "endTime": 94.62,
+          "duration": 0.35
+        },
+        {
+          "text": "blockbusters",
+          "time": 94.62,
+          "endTime": 95.63,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 95.64,
+      "endTime": 97.84,
+      "duration": 2.2,
+      "text": "Godzilla, fire spitter, monster",
+      "words": [
+        {
+          "text": "Godzilla,",
+          "time": 95.64,
+          "endTime": 96.39,
+          "duration": 0.75
+        },
+        {
+          "text": "fire",
+          "time": 96.44,
+          "endTime": 96.75,
+          "duration": 0.31
+        },
+        {
+          "text": "spitter,",
+          "time": 96.75,
+          "endTime": 97.13,
+          "duration": 0.38
+        },
+        {
+          "text": "monster",
+          "time": 97.13,
+          "endTime": 97.84,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 97.85,
+      "endTime": 99.51,
+      "duration": 1.66,
+      "text": "Blood on the dance floor",
+      "words": [
+        {
+          "text": "Blood",
+          "time": 97.85,
+          "endTime": 98.24,
+          "duration": 0.39
+        },
+        {
+          "text": "on",
+          "time": 98.24,
+          "endTime": 98.4,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 98.4,
+          "endTime": 98.57,
+          "duration": 0.17
+        },
+        {
+          "text": "dance",
+          "time": 98.57,
+          "endTime": 98.9,
+          "duration": 0.33
+        },
+        {
+          "text": "floor",
+          "time": 98.9,
+          "endTime": 99.51,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 100.74,
+      "endTime": 103.57,
+      "duration": 2.83,
+      "text": "Fire, Godzilla, fire, monster",
+      "words": [
+        {
+          "text": "Fire,",
+          "time": 100.74,
+          "endTime": 101.29,
+          "duration": 0.55
+        },
+        {
+          "text": "Godzilla,",
+          "time": 101.5,
+          "endTime": 102.21,
+          "duration": 0.71
+        },
+        {
+          "text": "fire,",
+          "time": 102.21,
+          "endTime": 102.89,
+          "duration": 0.68
+        },
+        {
+          "text": "monster",
+          "time": 102.89,
+          "endTime": 103.57,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 103.57,
+      "endTime": 105.39,
+      "duration": 1.82,
+      "text": "Blood on the dance floor",
+      "words": [
+        {
+          "text": "Blood",
+          "time": 103.57,
+          "endTime": 104.03,
+          "duration": 0.46
+        },
+        {
+          "text": "on",
+          "time": 104.03,
+          "endTime": 104.21,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "time": 104.21,
+          "endTime": 104.37,
+          "duration": 0.16
+        },
+        {
+          "text": "dance",
+          "time": 104.37,
+          "endTime": 104.73,
+          "duration": 0.36
+        },
+        {
+          "text": "floor",
+          "time": 104.73,
+          "endTime": 105.39,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 105.44,
+      "endTime": 108.38,
+      "duration": 2.94,
+      "text": "If you never gave a damn, raise your hand",
+      "words": [
+        {
+          "text": "If",
+          "time": 105.44,
+          "endTime": 105.62,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "time": 105.62,
+          "endTime": 105.81,
+          "duration": 0.19
+        },
+        {
+          "text": "never",
+          "time": 105.81,
+          "endTime": 106.18,
+          "duration": 0.37
+        },
+        {
+          "text": "gave",
+          "time": 106.18,
+          "endTime": 106.36,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "time": 106.36,
+          "endTime": 106.55,
+          "duration": 0.19
+        },
+        {
+          "text": "damn,",
+          "time": 106.55,
+          "endTime": 106.88,
+          "duration": 0.33
+        },
+        {
+          "text": "raise",
+          "time": 107.66,
+          "endTime": 107.82,
+          "duration": 0.16
+        },
+        {
+          "text": "your",
+          "time": 107.82,
+          "endTime": 107.99,
+          "duration": 0.17
+        },
+        {
+          "text": "hand",
+          "time": 107.99,
+          "endTime": 108.38,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 108.49,
+      "endTime": 111.28,
+      "duration": 2.79,
+      "text": "'Cause I'm about to set trip, vacation plans",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 108.49,
+          "endTime": 108.74,
+          "duration": 0.25
+        },
+        {
+          "text": "I'm",
+          "time": 108.74,
+          "endTime": 108.92,
+          "duration": 0.18
+        },
+        {
+          "text": "about",
+          "time": 108.92,
+          "endTime": 109.26,
+          "duration": 0.34
+        },
+        {
+          "text": "to",
+          "time": 109.26,
+          "endTime": 109.43,
+          "duration": 0.17
+        },
+        {
+          "text": "set",
+          "time": 109.43,
+          "endTime": 109.82,
+          "duration": 0.39
+        },
+        {
+          "text": "trip,",
+          "time": 109.82,
+          "endTime": 110.22,
+          "duration": 0.4
+        },
+        {
+          "text": "vacation",
+          "time": 110.37,
+          "endTime": 110.87,
+          "duration": 0.5
+        },
+        {
+          "text": "plans",
+          "time": 110.87,
+          "endTime": 111.28,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 111.29,
+      "endTime": 114.46,
+      "duration": 3.17,
+      "text": "I'm on point like my index is, so all you will ever get is",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 111.29,
+          "endTime": 111.51,
+          "duration": 0.22
+        },
+        {
+          "text": "on",
+          "time": 111.51,
+          "endTime": 111.65,
+          "duration": 0.14
+        },
+        {
+          "text": "point",
+          "time": 111.65,
+          "endTime": 111.81,
+          "duration": 0.16
+        },
+        {
+          "text": "like",
+          "time": 111.81,
+          "endTime": 111.97,
+          "duration": 0.16
+        },
+        {
+          "text": "my",
+          "time": 111.97,
+          "endTime": 112.17,
+          "duration": 0.2
+        },
+        {
+          "text": "index",
+          "time": 112.17,
+          "endTime": 112.68,
+          "duration": 0.51
+        },
+        {
+          "text": "is,",
+          "time": 112.68,
+          "endTime": 113.08,
+          "duration": 0.4
+        },
+        {
+          "text": "so",
+          "time": 113.08,
+          "endTime": 113.24,
+          "duration": 0.16
+        },
+        {
+          "text": "all",
+          "time": 113.24,
+          "endTime": 113.4,
+          "duration": 0.16
+        },
+        {
+          "text": "you",
+          "time": 113.4,
+          "endTime": 113.5,
+          "duration": 0.1
+        },
+        {
+          "text": "will",
+          "time": 113.5,
+          "endTime": 113.61,
+          "duration": 0.11
+        },
+        {
+          "text": "ever",
+          "time": 113.61,
+          "endTime": 113.72,
+          "duration": 0.11
+        },
+        {
+          "text": "get",
+          "time": 113.72,
+          "endTime": 114.13,
+          "duration": 0.41
+        },
+        {
+          "text": "is",
+          "time": 114.13,
+          "endTime": 114.46,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 114.5,
+      "endTime": 117.03,
+      "duration": 2.53,
+      "text": "The **** finger prostate exam",
+      "words": [
+        {
+          "text": "The",
+          "time": 114.5,
+          "endTime": 114.64,
+          "duration": 0.14
+        },
+        {
+          "text": "****",
+          "time": 114.64,
+          "endTime": 115.23,
+          "duration": 0.59
+        },
+        {
+          "text": "finger",
+          "time": 115.23,
+          "endTime": 116.28,
+          "duration": 1.05
+        },
+        {
+          "text": "prostate",
+          "time": 116.28,
+          "endTime": 116.68,
+          "duration": 0.4
+        },
+        {
+          "text": "exam",
+          "time": 116.68,
+          "endTime": 117.03,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 117.22,
+      "endTime": 119,
+      "duration": 1.78,
+      "text": "How can I have all these fans that perspire?",
+      "words": [
+        {
+          "text": "How",
+          "time": 117.22,
+          "endTime": 117.37,
+          "duration": 0.15
+        },
+        {
+          "text": "can",
+          "time": 117.37,
+          "endTime": 117.47,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "time": 117.47,
+          "endTime": 117.57,
+          "duration": 0.1
+        },
+        {
+          "text": "have",
+          "time": 117.57,
+          "endTime": 117.78,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "time": 117.78,
+          "endTime": 117.95,
+          "duration": 0.17
+        },
+        {
+          "text": "these",
+          "time": 117.95,
+          "endTime": 118.12,
+          "duration": 0.17
+        },
+        {
+          "text": "fans",
+          "time": 118.12,
+          "endTime": 118.32,
+          "duration": 0.2
+        },
+        {
+          "text": "that",
+          "time": 118.32,
+          "endTime": 118.52,
+          "duration": 0.2
+        },
+        {
+          "text": "perspire?",
+          "time": 118.52,
+          "endTime": 119,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 119.01,
+      "endTime": 120.38,
+      "duration": 1.37,
+      "text": "Like a liar's pants, I'm on fire",
+      "words": [
+        {
+          "text": "Like",
+          "time": 119.01,
+          "endTime": 119.12,
+          "duration": 0.11
+        },
+        {
+          "text": "a",
+          "time": 119.12,
+          "endTime": 119.22,
+          "duration": 0.1
+        },
+        {
+          "text": "liar's",
+          "time": 119.22,
+          "endTime": 119.56,
+          "duration": 0.34
+        },
+        {
+          "text": "pants,",
+          "time": 119.56,
+          "endTime": 119.74,
+          "duration": 0.18
+        },
+        {
+          "text": "I'm",
+          "time": 119.74,
+          "endTime": 119.91,
+          "duration": 0.17
+        },
+        {
+          "text": "on",
+          "time": 119.91,
+          "endTime": 120.07,
+          "duration": 0.16
+        },
+        {
+          "text": "fire",
+          "time": 120.07,
+          "endTime": 120.38,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 120.45,
+      "endTime": 121.75,
+      "duration": 1.3,
+      "text": "And I got no plans to retire",
+      "words": [
+        {
+          "text": "And",
+          "time": 120.45,
+          "endTime": 120.57,
+          "duration": 0.12
+        },
+        {
+          "text": "I",
+          "time": 120.57,
+          "endTime": 120.67,
+          "duration": 0.1
+        },
+        {
+          "text": "got",
+          "time": 120.67,
+          "endTime": 120.86,
+          "duration": 0.19
+        },
+        {
+          "text": "no",
+          "time": 120.86,
+          "endTime": 121.03,
+          "duration": 0.17
+        },
+        {
+          "text": "plans",
+          "time": 121.03,
+          "endTime": 121.29,
+          "duration": 0.26
+        },
+        {
+          "text": "to",
+          "time": 121.29,
+          "endTime": 121.39,
+          "duration": 0.1
+        },
+        {
+          "text": "retire",
+          "time": 121.39,
+          "endTime": 121.75,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 121.84,
+      "endTime": 123.18,
+      "duration": 1.34,
+      "text": "And I'm still the man you admire",
+      "words": [
+        {
+          "text": "And",
+          "time": 121.84,
+          "endTime": 121.99,
+          "duration": 0.15
+        },
+        {
+          "text": "I'm",
+          "time": 121.99,
+          "endTime": 122.1,
+          "duration": 0.11
+        },
+        {
+          "text": "still",
+          "time": 122.1,
+          "endTime": 122.29,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 122.29,
+          "endTime": 122.46,
+          "duration": 0.17
+        },
+        {
+          "text": "man",
+          "time": 122.46,
+          "endTime": 122.71,
+          "duration": 0.25
+        },
+        {
+          "text": "you",
+          "time": 122.71,
+          "endTime": 122.81,
+          "duration": 0.1
+        },
+        {
+          "text": "admire",
+          "time": 122.81,
+          "endTime": 123.18,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 123.28,
+      "endTime": 124.38,
+      "duration": 1.1,
+      "text": "These chicks are spazzin' out",
+      "words": [
+        {
+          "text": "These",
+          "time": 123.28,
+          "endTime": 123.54,
+          "duration": 0.26
+        },
+        {
+          "text": "chicks",
+          "time": 123.54,
+          "endTime": 123.73,
+          "duration": 0.19
+        },
+        {
+          "text": "are",
+          "time": 123.73,
+          "endTime": 123.9,
+          "duration": 0.17
+        },
+        {
+          "text": "spazzin'",
+          "time": 123.9,
+          "endTime": 124.19,
+          "duration": 0.29
+        },
+        {
+          "text": "out",
+          "time": 124.19,
+          "endTime": 124.38,
+          "duration": 0.19
+        }
+      ]
+    },
+    {
+      "time": 124.47,
+      "endTime": 126.18,
+      "duration": 1.71,
+      "text": "I only get more handsome and flier",
+      "words": [
+        {
+          "text": "I",
+          "time": 124.47,
+          "endTime": 124.62,
+          "duration": 0.15
+        },
+        {
+          "text": "only",
+          "time": 124.62,
+          "endTime": 125,
+          "duration": 0.38
+        },
+        {
+          "text": "get",
+          "time": 125,
+          "endTime": 125.17,
+          "duration": 0.17
+        },
+        {
+          "text": "more",
+          "time": 125.17,
+          "endTime": 125.34,
+          "duration": 0.17
+        },
+        {
+          "text": "handsome",
+          "time": 125.34,
+          "endTime": 125.73,
+          "duration": 0.39
+        },
+        {
+          "text": "and",
+          "time": 125.73,
+          "endTime": 125.88,
+          "duration": 0.15
+        },
+        {
+          "text": "flier",
+          "time": 125.88,
+          "endTime": 126.18,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 126.23,
+      "endTime": 129.1,
+      "duration": 2.87,
+      "text": "I got 'em passin' out like what you do when you hand someone flyers",
+      "words": [
+        {
+          "text": "I",
+          "time": 126.23,
+          "endTime": 126.44,
+          "duration": 0.21
+        },
+        {
+          "text": "got",
+          "time": 126.44,
+          "endTime": 126.61,
+          "duration": 0.17
+        },
+        {
+          "text": "'em",
+          "time": 126.61,
+          "endTime": 126.8,
+          "duration": 0.19
+        },
+        {
+          "text": "passin'",
+          "time": 126.8,
+          "endTime": 127.17,
+          "duration": 0.37
+        },
+        {
+          "text": "out",
+          "time": 127.17,
+          "endTime": 127.34,
+          "duration": 0.17
+        },
+        {
+          "text": "like",
+          "time": 127.34,
+          "endTime": 127.52,
+          "duration": 0.18
+        },
+        {
+          "text": "what",
+          "time": 127.52,
+          "endTime": 127.69,
+          "duration": 0.17
+        },
+        {
+          "text": "you",
+          "time": 127.69,
+          "endTime": 127.87,
+          "duration": 0.18
+        },
+        {
+          "text": "do",
+          "time": 127.87,
+          "endTime": 128.04,
+          "duration": 0.17
+        },
+        {
+          "text": "when",
+          "time": 128.04,
+          "endTime": 128.14,
+          "duration": 0.1
+        },
+        {
+          "text": "you",
+          "time": 128.14,
+          "endTime": 128.24,
+          "duration": 0.1
+        },
+        {
+          "text": "hand",
+          "time": 128.24,
+          "endTime": 128.43,
+          "duration": 0.19
+        },
+        {
+          "text": "someone",
+          "time": 128.43,
+          "endTime": 128.61,
+          "duration": 0.18
+        },
+        {
+          "text": "flyers",
+          "time": 128.61,
+          "endTime": 129.1,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 129.1,
+      "endTime": 131.9,
+      "duration": 2.8,
+      "text": "And what goes around comes around just like the blades on a chainsaw",
+      "words": [
+        {
+          "text": "And",
+          "time": 129.1,
+          "endTime": 129.26,
+          "duration": 0.16
+        },
+        {
+          "text": "what",
+          "time": 129.26,
+          "endTime": 129.36,
+          "duration": 0.1
+        },
+        {
+          "text": "goes",
+          "time": 129.36,
+          "endTime": 129.69,
+          "duration": 0.33
+        },
+        {
+          "text": "around",
+          "time": 129.69,
+          "endTime": 129.88,
+          "duration": 0.19
+        },
+        {
+          "text": "comes",
+          "time": 129.88,
+          "endTime": 130.12,
+          "duration": 0.24
+        },
+        {
+          "text": "around",
+          "time": 130.12,
+          "endTime": 130.47,
+          "duration": 0.35
+        },
+        {
+          "text": "just",
+          "time": 130.47,
+          "endTime": 130.62,
+          "duration": 0.15
+        },
+        {
+          "text": "like",
+          "time": 130.62,
+          "endTime": 130.78,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 130.78,
+          "endTime": 130.96,
+          "duration": 0.18
+        },
+        {
+          "text": "blades",
+          "time": 130.96,
+          "endTime": 131.14,
+          "duration": 0.18
+        },
+        {
+          "text": "on",
+          "time": 131.14,
+          "endTime": 131.32,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "time": 131.32,
+          "endTime": 131.49,
+          "duration": 0.17
+        },
+        {
+          "text": "chainsaw",
+          "time": 131.49,
+          "endTime": 131.9,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 131.94,
+      "endTime": 134.76,
+      "duration": 2.82,
+      "text": "'Cause I caught the flack, but my dollars' stacked right off the bat like a baseball",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 131.94,
+          "endTime": 132.1,
+          "duration": 0.16
+        },
+        {
+          "text": "I",
+          "time": 132.1,
+          "endTime": 132.27,
+          "duration": 0.17
+        },
+        {
+          "text": "caught",
+          "time": 132.27,
+          "endTime": 132.41,
+          "duration": 0.14
+        },
+        {
+          "text": "the",
+          "time": 132.41,
+          "endTime": 132.52,
+          "duration": 0.11
+        },
+        {
+          "text": "flack,",
+          "time": 132.52,
+          "endTime": 132.71,
+          "duration": 0.19
+        },
+        {
+          "text": "but",
+          "time": 132.71,
+          "endTime": 132.82,
+          "duration": 0.11
+        },
+        {
+          "text": "my",
+          "time": 132.82,
+          "endTime": 132.95,
+          "duration": 0.13
+        },
+        {
+          "text": "dollars'",
+          "time": 132.95,
+          "endTime": 133.31,
+          "duration": 0.36
+        },
+        {
+          "text": "stacked",
+          "time": 133.31,
+          "endTime": 133.49,
+          "duration": 0.18
+        },
+        {
+          "text": "right",
+          "time": 133.49,
+          "endTime": 133.66,
+          "duration": 0.17
+        },
+        {
+          "text": "off",
+          "time": 133.66,
+          "endTime": 133.81,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "time": 133.81,
+          "endTime": 134,
+          "duration": 0.19
+        },
+        {
+          "text": "bat",
+          "time": 134,
+          "endTime": 134.18,
+          "duration": 0.18
+        },
+        {
+          "text": "like",
+          "time": 134.18,
+          "endTime": 134.29,
+          "duration": 0.11
+        },
+        {
+          "text": "a",
+          "time": 134.29,
+          "endTime": 134.39,
+          "duration": 0.1
+        },
+        {
+          "text": "baseball",
+          "time": 134.39,
+          "endTime": 134.76,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 134.81,
+      "endTime": 138.1,
+      "duration": 3.29,
+      "text": "Like Kid Ink, ****, I got them racks with so much ease that they call me Diddy",
+      "words": [
+        {
+          "text": "Like",
+          "time": 134.81,
+          "endTime": 135.11,
+          "duration": 0.3
+        },
+        {
+          "text": "Kid",
+          "time": 135.11,
+          "endTime": 135.28,
+          "duration": 0.17
+        },
+        {
+          "text": "Ink,",
+          "time": 135.28,
+          "endTime": 135.46,
+          "duration": 0.18
+        },
+        {
+          "text": "****,",
+          "time": 135.46,
+          "endTime": 135.64,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "time": 135.64,
+          "endTime": 135.82,
+          "duration": 0.18
+        },
+        {
+          "text": "got",
+          "time": 135.82,
+          "endTime": 136,
+          "duration": 0.18
+        },
+        {
+          "text": "them",
+          "time": 136,
+          "endTime": 136.2,
+          "duration": 0.2
+        },
+        {
+          "text": "racks",
+          "time": 136.2,
+          "endTime": 136.38,
+          "duration": 0.18
+        },
+        {
+          "text": "with",
+          "time": 136.38,
+          "endTime": 136.55,
+          "duration": 0.17
+        },
+        {
+          "text": "so",
+          "time": 136.55,
+          "endTime": 136.74,
+          "duration": 0.19
+        },
+        {
+          "text": "much",
+          "time": 136.74,
+          "endTime": 136.93,
+          "duration": 0.19
+        },
+        {
+          "text": "ease",
+          "time": 136.93,
+          "endTime": 137.1,
+          "duration": 0.17
+        },
+        {
+          "text": "that",
+          "time": 137.1,
+          "endTime": 137.27,
+          "duration": 0.17
+        },
+        {
+          "text": "they",
+          "time": 137.27,
+          "endTime": 137.46,
+          "duration": 0.19
+        },
+        {
+          "text": "call",
+          "time": 137.46,
+          "endTime": 137.63,
+          "duration": 0.17
+        },
+        {
+          "text": "me",
+          "time": 137.63,
+          "endTime": 137.83,
+          "duration": 0.2
+        },
+        {
+          "text": "Diddy",
+          "time": 137.83,
+          "endTime": 138.1,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 138.11,
+      "endTime": 140.51,
+      "duration": 2.4,
+      "text": "'Cause I make bands and I call getting cheese a cakewalk",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 138.11,
+          "endTime": 138.35,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 138.35,
+          "endTime": 138.54,
+          "duration": 0.19
+        },
+        {
+          "text": "make",
+          "time": 138.54,
+          "endTime": 138.74,
+          "duration": 0.2
+        },
+        {
+          "text": "bands",
+          "time": 138.74,
+          "endTime": 138.91,
+          "duration": 0.17
+        },
+        {
+          "text": "and",
+          "time": 138.91,
+          "endTime": 139.1,
+          "duration": 0.19
+        },
+        {
+          "text": "I",
+          "time": 139.1,
+          "endTime": 139.28,
+          "duration": 0.18
+        },
+        {
+          "text": "call",
+          "time": 139.28,
+          "endTime": 139.46,
+          "duration": 0.18
+        },
+        {
+          "text": "getting",
+          "time": 139.46,
+          "endTime": 139.8,
+          "duration": 0.34
+        },
+        {
+          "text": "cheese",
+          "time": 139.8,
+          "endTime": 139.99,
+          "duration": 0.19
+        },
+        {
+          "text": "a",
+          "time": 139.99,
+          "endTime": 140.16,
+          "duration": 0.17
+        },
+        {
+          "text": "cakewalk",
+          "time": 140.16,
+          "endTime": 140.51,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 141.53,
+      "endTime": 143.63,
+      "duration": 2.1,
+      "text": "****, I'm a player, I'm too **** stingy for Cher",
+      "words": [
+        {
+          "text": "****,",
+          "time": 141.53,
+          "endTime": 141.75,
+          "duration": 0.22
+        },
+        {
+          "text": "I'm",
+          "time": 141.75,
+          "endTime": 141.85,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 141.85,
+          "endTime": 142,
+          "duration": 0.15
+        },
+        {
+          "text": "player,",
+          "time": 142,
+          "endTime": 142.18,
+          "duration": 0.18
+        },
+        {
+          "text": "I'm",
+          "time": 142.38,
+          "endTime": 142.5,
+          "duration": 0.12
+        },
+        {
+          "text": "too",
+          "time": 142.5,
+          "endTime": 142.63,
+          "duration": 0.13
+        },
+        {
+          "text": "****",
+          "time": 142.63,
+          "endTime": 143.02,
+          "duration": 0.39
+        },
+        {
+          "text": "stingy",
+          "time": 143.02,
+          "endTime": 143.28,
+          "duration": 0.26
+        },
+        {
+          "text": "for",
+          "time": 143.28,
+          "endTime": 143.39,
+          "duration": 0.11
+        },
+        {
+          "text": "Cher",
+          "time": 143.39,
+          "endTime": 143.63,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 143.64,
+      "endTime": 145.78,
+      "duration": 2.14,
+      "text": "Won't even lend you an ear, ain't even pretending to care",
+      "words": [
+        {
+          "text": "Won't",
+          "time": 143.64,
+          "endTime": 143.88,
+          "duration": 0.24
+        },
+        {
+          "text": "even",
+          "time": 143.88,
+          "endTime": 144.01,
+          "duration": 0.13
+        },
+        {
+          "text": "lend",
+          "time": 144.01,
+          "endTime": 144.13,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "time": 144.13,
+          "endTime": 144.29,
+          "duration": 0.16
+        },
+        {
+          "text": "an",
+          "time": 144.29,
+          "endTime": 144.4,
+          "duration": 0.11
+        },
+        {
+          "text": "ear,",
+          "time": 144.4,
+          "endTime": 144.72,
+          "duration": 0.32
+        },
+        {
+          "text": "ain't",
+          "time": 144.85,
+          "endTime": 144.98,
+          "duration": 0.13
+        },
+        {
+          "text": "even",
+          "time": 144.98,
+          "endTime": 145.12,
+          "duration": 0.14
+        },
+        {
+          "text": "pretending",
+          "time": 145.12,
+          "endTime": 145.29,
+          "duration": 0.17
+        },
+        {
+          "text": "to",
+          "time": 145.29,
+          "endTime": 145.42,
+          "duration": 0.13
+        },
+        {
+          "text": "care",
+          "time": 145.42,
+          "endTime": 145.78,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 145.79,
+      "endTime": 147.51,
+      "duration": 1.72,
+      "text": "But I tell a **** I'll marry her if she'll bury her",
+      "words": [
+        {
+          "text": "But",
+          "time": 145.79,
+          "endTime": 145.96,
+          "duration": 0.17
+        },
+        {
+          "text": "I",
+          "time": 145.96,
+          "endTime": 146.08,
+          "duration": 0.12
+        },
+        {
+          "text": "tell",
+          "time": 146.08,
+          "endTime": 146.2,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "time": 146.2,
+          "endTime": 146.33,
+          "duration": 0.13
+        },
+        {
+          "text": "****",
+          "time": 146.33,
+          "endTime": 146.51,
+          "duration": 0.18
+        },
+        {
+          "text": "I'll",
+          "time": 146.51,
+          "endTime": 146.62,
+          "duration": 0.11
+        },
+        {
+          "text": "marry",
+          "time": 146.62,
+          "endTime": 146.73,
+          "duration": 0.11
+        },
+        {
+          "text": "her",
+          "time": 146.73,
+          "endTime": 146.89,
+          "duration": 0.16
+        },
+        {
+          "text": "if",
+          "time": 146.89,
+          "endTime": 147.03,
+          "duration": 0.14
+        },
+        {
+          "text": "she'll",
+          "time": 147.03,
+          "endTime": 147.14,
+          "duration": 0.11
+        },
+        {
+          "text": "bury",
+          "time": 147.14,
+          "endTime": 147.26,
+          "duration": 0.12
+        },
+        {
+          "text": "her",
+          "time": 147.26,
+          "endTime": 147.51,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "time": 147.52,
+      "endTime": 149.8,
+      "duration": 2.28,
+      "text": "Face in my **** area, the original Richard Ramirez",
+      "words": [
+        {
+          "text": "Face",
+          "time": 147.52,
+          "endTime": 147.8,
+          "duration": 0.28
+        },
+        {
+          "text": "in",
+          "time": 147.8,
+          "endTime": 147.91,
+          "duration": 0.11
+        },
+        {
+          "text": "my",
+          "time": 147.91,
+          "endTime": 148.03,
+          "duration": 0.12
+        },
+        {
+          "text": "****",
+          "time": 148.03,
+          "endTime": 148.32,
+          "duration": 0.29
+        },
+        {
+          "text": "area,",
+          "time": 148.32,
+          "endTime": 148.67,
+          "duration": 0.35
+        },
+        {
+          "text": "the",
+          "time": 148.67,
+          "endTime": 148.81,
+          "duration": 0.14
+        },
+        {
+          "text": "original",
+          "time": 148.81,
+          "endTime": 149.24,
+          "duration": 0.43
+        },
+        {
+          "text": "Richard",
+          "time": 149.24,
+          "endTime": 149.53,
+          "duration": 0.29
+        },
+        {
+          "text": "Ramirez",
+          "time": 149.53,
+          "endTime": 149.8,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 149.81,
+      "endTime": 151.55,
+      "duration": 1.74,
+      "text": "Christian Rivera 'cause my lyrics never sit well",
+      "words": [
+        {
+          "text": "Christian",
+          "time": 149.81,
+          "endTime": 150.14,
+          "duration": 0.33
+        },
+        {
+          "text": "Rivera",
+          "time": 150.14,
+          "endTime": 150.46,
+          "duration": 0.32
+        },
+        {
+          "text": "'cause",
+          "time": 150.46,
+          "endTime": 150.6,
+          "duration": 0.14
+        },
+        {
+          "text": "my",
+          "time": 150.6,
+          "endTime": 150.77,
+          "duration": 0.17
+        },
+        {
+          "text": "lyrics",
+          "time": 150.77,
+          "endTime": 150.96,
+          "duration": 0.19
+        },
+        {
+          "text": "never",
+          "time": 150.96,
+          "endTime": 151.18,
+          "duration": 0.22
+        },
+        {
+          "text": "sit",
+          "time": 151.18,
+          "endTime": 151.45,
+          "duration": 0.27
+        },
+        {
+          "text": "well",
+          "time": 151.45,
+          "endTime": 151.55,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 151.55,
+      "endTime": 152.69,
+      "duration": 1.14,
+      "text": "So they wanna give me the chair",
+      "words": [
+        {
+          "text": "So",
+          "time": 151.55,
+          "endTime": 151.75,
+          "duration": 0.2
+        },
+        {
+          "text": "they",
+          "time": 151.75,
+          "endTime": 151.9,
+          "duration": 0.15
+        },
+        {
+          "text": "wanna",
+          "time": 151.9,
+          "endTime": 152.11,
+          "duration": 0.21
+        },
+        {
+          "text": "give",
+          "time": 152.11,
+          "endTime": 152.27,
+          "duration": 0.16
+        },
+        {
+          "text": "me",
+          "time": 152.27,
+          "endTime": 152.39,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "time": 152.39,
+          "endTime": 152.5,
+          "duration": 0.11
+        },
+        {
+          "text": "chair",
+          "time": 152.5,
+          "endTime": 152.69,
+          "duration": 0.19
+        }
+      ]
+    },
+    {
+      "time": 152.7,
+      "endTime": 154.92,
+      "duration": 2.22,
+      "text": "Like a paraplegic and it's scary, call it Hari Kari",
+      "words": [
+        {
+          "text": "Like",
+          "time": 152.7,
+          "endTime": 152.86,
+          "duration": 0.16
+        },
+        {
+          "text": "a",
+          "time": 152.86,
+          "endTime": 153.02,
+          "duration": 0.16
+        },
+        {
+          "text": "paraplegic",
+          "time": 153.02,
+          "endTime": 153.58,
+          "duration": 0.56
+        },
+        {
+          "text": "and",
+          "time": 153.58,
+          "endTime": 153.72,
+          "duration": 0.14
+        },
+        {
+          "text": "it's",
+          "time": 153.72,
+          "endTime": 153.87,
+          "duration": 0.15
+        },
+        {
+          "text": "scary,",
+          "time": 153.87,
+          "endTime": 154.19,
+          "duration": 0.32
+        },
+        {
+          "text": "call",
+          "time": 154.19,
+          "endTime": 154.31,
+          "duration": 0.12
+        },
+        {
+          "text": "it",
+          "time": 154.31,
+          "endTime": 154.47,
+          "duration": 0.16
+        },
+        {
+          "text": "Hari",
+          "time": 154.47,
+          "endTime": 154.7,
+          "duration": 0.23
+        },
+        {
+          "text": "Kari",
+          "time": 154.7,
+          "endTime": 154.92,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 154.93,
+      "endTime": 157.81,
+      "duration": 2.88,
+      "text": "'Cause every Tom and Dick and Harry carry a Merriam **** dictionary",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 154.93,
+          "endTime": 155.11,
+          "duration": 0.18
+        },
+        {
+          "text": "every",
+          "time": 155.11,
+          "endTime": 155.37,
+          "duration": 0.26
+        },
+        {
+          "text": "Tom",
+          "time": 155.37,
+          "endTime": 155.54,
+          "duration": 0.17
+        },
+        {
+          "text": "and",
+          "time": 155.54,
+          "endTime": 155.66,
+          "duration": 0.12
+        },
+        {
+          "text": "Dick",
+          "time": 155.66,
+          "endTime": 155.85,
+          "duration": 0.19
+        },
+        {
+          "text": "and",
+          "time": 155.85,
+          "endTime": 155.97,
+          "duration": 0.12
+        },
+        {
+          "text": "Harry",
+          "time": 155.97,
+          "endTime": 156.17,
+          "duration": 0.2
+        },
+        {
+          "text": "carry",
+          "time": 156.17,
+          "endTime": 156.45,
+          "duration": 0.28
+        },
+        {
+          "text": "a",
+          "time": 156.45,
+          "endTime": 156.62,
+          "duration": 0.17
+        },
+        {
+          "text": "Merriam",
+          "time": 156.62,
+          "endTime": 156.93,
+          "duration": 0.31
+        },
+        {
+          "text": "****",
+          "time": 156.93,
+          "endTime": 157.25,
+          "duration": 0.32
+        },
+        {
+          "text": "dictionary",
+          "time": 157.25,
+          "endTime": 157.81,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 157.82,
+      "endTime": 159.92,
+      "duration": 2.1,
+      "text": "On 'em swearing up and down, they can spit, this **** hilarious",
+      "words": [
+        {
+          "text": "On",
+          "time": 157.82,
+          "endTime": 158,
+          "duration": 0.18
+        },
+        {
+          "text": "'em",
+          "time": 158,
+          "endTime": 158.13,
+          "duration": 0.13
+        },
+        {
+          "text": "swearing",
+          "time": 158.13,
+          "endTime": 158.41,
+          "duration": 0.28
+        },
+        {
+          "text": "up",
+          "time": 158.41,
+          "endTime": 158.53,
+          "duration": 0.12
+        },
+        {
+          "text": "and",
+          "time": 158.53,
+          "endTime": 158.66,
+          "duration": 0.13
+        },
+        {
+          "text": "down,",
+          "time": 158.66,
+          "endTime": 158.84,
+          "duration": 0.18
+        },
+        {
+          "text": "they",
+          "time": 158.84,
+          "endTime": 158.97,
+          "duration": 0.13
+        },
+        {
+          "text": "can",
+          "time": 158.97,
+          "endTime": 159.13,
+          "duration": 0.16
+        },
+        {
+          "text": "spit,",
+          "time": 159.13,
+          "endTime": 159.29,
+          "duration": 0.16
+        },
+        {
+          "text": "this",
+          "time": 159.29,
+          "endTime": 159.44,
+          "duration": 0.15
+        },
+        {
+          "text": "****",
+          "time": 159.44,
+          "endTime": 159.59,
+          "duration": 0.15
+        },
+        {
+          "text": "hilarious",
+          "time": 159.59,
+          "endTime": 159.92,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 159.93,
+      "endTime": 161.79,
+      "duration": 1.86,
+      "text": "It's time to put these **** in the obituary column",
+      "words": [
+        {
+          "text": "It's",
+          "time": 159.93,
+          "endTime": 160.07,
+          "duration": 0.14
+        },
+        {
+          "text": "time",
+          "time": 160.07,
+          "endTime": 160.23,
+          "duration": 0.16
+        },
+        {
+          "text": "to",
+          "time": 160.23,
+          "endTime": 160.34,
+          "duration": 0.11
+        },
+        {
+          "text": "put",
+          "time": 160.34,
+          "endTime": 160.48,
+          "duration": 0.14
+        },
+        {
+          "text": "these",
+          "time": 160.48,
+          "endTime": 160.6,
+          "duration": 0.12
+        },
+        {
+          "text": "****",
+          "time": 160.6,
+          "endTime": 160.82,
+          "duration": 0.22
+        },
+        {
+          "text": "in",
+          "time": 160.82,
+          "endTime": 160.98,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 160.98,
+          "endTime": 161.09,
+          "duration": 0.11
+        },
+        {
+          "text": "obituary",
+          "time": 161.09,
+          "endTime": 161.59,
+          "duration": 0.5
+        },
+        {
+          "text": "column",
+          "time": 161.59,
+          "endTime": 161.79,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 161.8,
+      "endTime": 163.43,
+      "duration": 1.63,
+      "text": "We wouldn't see eye to eye with a staring problem",
+      "words": [
+        {
+          "text": "We",
+          "time": 161.8,
+          "endTime": 161.96,
+          "duration": 0.16
+        },
+        {
+          "text": "wouldn't",
+          "time": 161.96,
+          "endTime": 162.15,
+          "duration": 0.19
+        },
+        {
+          "text": "see",
+          "time": 162.15,
+          "endTime": 162.3,
+          "duration": 0.15
+        },
+        {
+          "text": "eye",
+          "time": 162.3,
+          "endTime": 162.44,
+          "duration": 0.14
+        },
+        {
+          "text": "to",
+          "time": 162.44,
+          "endTime": 162.58,
+          "duration": 0.14
+        },
+        {
+          "text": "eye",
+          "time": 162.58,
+          "endTime": 162.72,
+          "duration": 0.14
+        },
+        {
+          "text": "with",
+          "time": 162.72,
+          "endTime": 162.87,
+          "duration": 0.15
+        },
+        {
+          "text": "a",
+          "time": 162.87,
+          "endTime": 163,
+          "duration": 0.13
+        },
+        {
+          "text": "staring",
+          "time": 163,
+          "endTime": 163.22,
+          "duration": 0.22
+        },
+        {
+          "text": "problem",
+          "time": 163.22,
+          "endTime": 163.43,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 163.44,
+      "endTime": 164.69,
+      "duration": 1.25,
+      "text": "Get the shaft like a steering column",
+      "words": [
+        {
+          "text": "Get",
+          "time": 163.44,
+          "endTime": 163.56,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "time": 163.56,
+          "endTime": 163.7,
+          "duration": 0.14
+        },
+        {
+          "text": "shaft",
+          "time": 163.7,
+          "endTime": 163.86,
+          "duration": 0.16
+        },
+        {
+          "text": "like",
+          "time": 163.86,
+          "endTime": 163.98,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "time": 163.98,
+          "endTime": 164.11,
+          "duration": 0.13
+        },
+        {
+          "text": "steering",
+          "time": 164.11,
+          "endTime": 164.38,
+          "duration": 0.27
+        },
+        {
+          "text": "column",
+          "time": 164.38,
+          "endTime": 164.69,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 165.39,
+      "endTime": 166.93,
+      "duration": 1.54,
+      "text": "Trigger happy, pack heat, but it's black ink",
+      "words": [
+        {
+          "text": "Trigger",
+          "time": 165.39,
+          "endTime": 165.66,
+          "duration": 0.27
+        },
+        {
+          "text": "happy,",
+          "time": 165.66,
+          "endTime": 165.98,
+          "duration": 0.32
+        },
+        {
+          "text": "pack",
+          "time": 165.98,
+          "endTime": 166.17,
+          "duration": 0.19
+        },
+        {
+          "text": "heat,",
+          "time": 166.17,
+          "endTime": 166.37,
+          "duration": 0.2
+        },
+        {
+          "text": "but",
+          "time": 166.37,
+          "endTime": 166.49,
+          "duration": 0.12
+        },
+        {
+          "text": "it's",
+          "time": 166.49,
+          "endTime": 166.59,
+          "duration": 0.1
+        },
+        {
+          "text": "black",
+          "time": 166.59,
+          "endTime": 166.77,
+          "duration": 0.18
+        },
+        {
+          "text": "ink",
+          "time": 166.77,
+          "endTime": 166.93,
+          "duration": 0.16
+        }
+      ]
+    },
+    {
+      "time": 166.93,
+      "endTime": 168.87,
+      "duration": 1.94,
+      "text": "Evil, half of the Bad Meets Evil, that means take a back seat",
+      "words": [
+        {
+          "text": "Evil,",
+          "time": 166.93,
+          "endTime": 167.1,
+          "duration": 0.17
+        },
+        {
+          "text": "half",
+          "time": 167.1,
+          "endTime": 167.26,
+          "duration": 0.16
+        },
+        {
+          "text": "of",
+          "time": 167.26,
+          "endTime": 167.4,
+          "duration": 0.14
+        },
+        {
+          "text": "the",
+          "time": 167.4,
+          "endTime": 167.5,
+          "duration": 0.1
+        },
+        {
+          "text": "Bad",
+          "time": 167.5,
+          "endTime": 167.63,
+          "duration": 0.13
+        },
+        {
+          "text": "Meets",
+          "time": 167.63,
+          "endTime": 167.74,
+          "duration": 0.11
+        },
+        {
+          "text": "Evil,",
+          "time": 167.74,
+          "endTime": 168.01,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "time": 168.01,
+          "endTime": 168.14,
+          "duration": 0.13
+        },
+        {
+          "text": "means",
+          "time": 168.14,
+          "endTime": 168.35,
+          "duration": 0.21
+        },
+        {
+          "text": "take",
+          "time": 168.35,
+          "endTime": 168.47,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "time": 168.47,
+          "endTime": 168.58,
+          "duration": 0.11
+        },
+        {
+          "text": "back",
+          "time": 168.58,
+          "endTime": 168.74,
+          "duration": 0.16
+        },
+        {
+          "text": "seat",
+          "time": 168.74,
+          "endTime": 168.87,
+          "duration": 0.13
+        }
+      ]
+    },
+    {
+      "time": 168.87,
+      "endTime": 170.53,
+      "duration": 1.66,
+      "text": "Take it back to Fat Beats with a maxi single",
+      "words": [
+        {
+          "text": "Take",
+          "time": 168.87,
+          "endTime": 169.01,
+          "duration": 0.14
+        },
+        {
+          "text": "it",
+          "time": 169.01,
+          "endTime": 169.11,
+          "duration": 0.1
+        },
+        {
+          "text": "back",
+          "time": 169.11,
+          "endTime": 169.29,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 169.29,
+          "endTime": 169.45,
+          "duration": 0.16
+        },
+        {
+          "text": "Fat",
+          "time": 169.45,
+          "endTime": 169.61,
+          "duration": 0.16
+        },
+        {
+          "text": "Beats",
+          "time": 169.61,
+          "endTime": 169.81,
+          "duration": 0.2
+        },
+        {
+          "text": "with",
+          "time": 169.81,
+          "endTime": 169.94,
+          "duration": 0.13
+        },
+        {
+          "text": "a",
+          "time": 169.94,
+          "endTime": 170.05,
+          "duration": 0.11
+        },
+        {
+          "text": "maxi",
+          "time": 170.05,
+          "endTime": 170.32,
+          "duration": 0.27
+        },
+        {
+          "text": "single",
+          "time": 170.32,
+          "endTime": 170.53,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 170.54,
+      "endTime": 172.83,
+      "duration": 2.29,
+      "text": "Look at my rap sheet, what attracts these people is my gangster, ****",
+      "words": [
+        {
+          "text": "Look",
+          "time": 170.54,
+          "endTime": 170.69,
+          "duration": 0.15
+        },
+        {
+          "text": "at",
+          "time": 170.69,
+          "endTime": 170.8,
+          "duration": 0.11
+        },
+        {
+          "text": "my",
+          "time": 170.8,
+          "endTime": 170.92,
+          "duration": 0.12
+        },
+        {
+          "text": "rap",
+          "time": 170.92,
+          "endTime": 171.09,
+          "duration": 0.17
+        },
+        {
+          "text": "sheet,",
+          "time": 171.09,
+          "endTime": 171.29,
+          "duration": 0.2
+        },
+        {
+          "text": "what",
+          "time": 171.29,
+          "endTime": 171.44,
+          "duration": 0.15
+        },
+        {
+          "text": "attracts",
+          "time": 171.44,
+          "endTime": 171.59,
+          "duration": 0.15
+        },
+        {
+          "text": "these",
+          "time": 171.59,
+          "endTime": 171.87,
+          "duration": 0.28
+        },
+        {
+          "text": "people",
+          "time": 171.87,
+          "endTime": 172.02,
+          "duration": 0.15
+        },
+        {
+          "text": "is",
+          "time": 172.02,
+          "endTime": 172.18,
+          "duration": 0.16
+        },
+        {
+          "text": "my",
+          "time": 172.18,
+          "endTime": 172.36,
+          "duration": 0.18
+        },
+        {
+          "text": "gangster,",
+          "time": 172.36,
+          "endTime": 172.72,
+          "duration": 0.36
+        },
+        {
+          "text": "****",
+          "time": 172.72,
+          "endTime": 172.83,
+          "duration": 0.11
+        }
+      ]
+    },
+    {
+      "time": 172.84,
+      "endTime": 174.12,
+      "duration": 1.28,
+      "text": "Like Apache with a catchy jingle",
+      "words": [
+        {
+          "text": "Like",
+          "time": 172.84,
+          "endTime": 173.02,
+          "duration": 0.18
+        },
+        {
+          "text": "Apache",
+          "time": 173.02,
+          "endTime": 173.43,
+          "duration": 0.41
+        },
+        {
+          "text": "with",
+          "time": 173.43,
+          "endTime": 173.53,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 173.53,
+          "endTime": 173.63,
+          "duration": 0.1
+        },
+        {
+          "text": "catchy",
+          "time": 173.63,
+          "endTime": 173.83,
+          "duration": 0.2
+        },
+        {
+          "text": "jingle",
+          "time": 173.83,
+          "endTime": 174.12,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 174.13,
+      "endTime": 175.84,
+      "duration": 1.71,
+      "text": "I stack chips, you barely got a half- eaten Cheeto",
+      "words": [
+        {
+          "text": "I",
+          "time": 174.13,
+          "endTime": 174.32,
+          "duration": 0.19
+        },
+        {
+          "text": "stack",
+          "time": 174.32,
+          "endTime": 174.5,
+          "duration": 0.18
+        },
+        {
+          "text": "chips,",
+          "time": 174.5,
+          "endTime": 174.7,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 174.7,
+          "endTime": 174.85,
+          "duration": 0.15
+        },
+        {
+          "text": "barely",
+          "time": 174.85,
+          "endTime": 175.05,
+          "duration": 0.2
+        },
+        {
+          "text": "got",
+          "time": 175.05,
+          "endTime": 175.17,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "time": 175.17,
+          "endTime": 175.27,
+          "duration": 0.1
+        },
+        {
+          "text": "half-",
+          "time": 175.27,
+          "endTime": 175.42,
+          "duration": 0.15
+        },
+        {
+          "text": "eaten",
+          "time": 175.42,
+          "endTime": 175.52,
+          "duration": 0.1
+        },
+        {
+          "text": "Cheeto",
+          "time": 175.52,
+          "endTime": 175.84,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 177.39,
+      "endTime": 179.08,
+      "duration": 1.69,
+      "text": "Fill 'em with the venom and eliminate 'em, other words, I Minute Maid 'em",
+      "words": [
+        {
+          "text": "Fill",
+          "time": 177.39,
+          "endTime": 177.49,
+          "duration": 0.1
+        },
+        {
+          "text": "'em",
+          "time": 177.49,
+          "endTime": 177.59,
+          "duration": 0.1
+        },
+        {
+          "text": "with",
+          "time": 177.59,
+          "endTime": 177.69,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 177.69,
+          "endTime": 177.79,
+          "duration": 0.1
+        },
+        {
+          "text": "venom",
+          "time": 177.79,
+          "endTime": 177.97,
+          "duration": 0.18
+        },
+        {
+          "text": "and",
+          "time": 177.97,
+          "endTime": 178.14,
+          "duration": 0.17
+        },
+        {
+          "text": "eliminate",
+          "time": 178.14,
+          "endTime": 178.27,
+          "duration": 0.13
+        },
+        {
+          "text": "'em,",
+          "time": 178.27,
+          "endTime": 178.48,
+          "duration": 0.21
+        },
+        {
+          "text": "other",
+          "time": 178.48,
+          "endTime": 178.58,
+          "duration": 0.1
+        },
+        {
+          "text": "words,",
+          "time": 178.58,
+          "endTime": 178.68,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "time": 178.68,
+          "endTime": 178.78,
+          "duration": 0.1
+        },
+        {
+          "text": "Minute",
+          "time": 178.78,
+          "endTime": 178.88,
+          "duration": 0.1
+        },
+        {
+          "text": "Maid",
+          "time": 178.88,
+          "endTime": 178.98,
+          "duration": 0.1
+        },
+        {
+          "text": "'em",
+          "time": 178.98,
+          "endTime": 179.08,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 179.08,
+      "endTime": 180.58,
+      "duration": 1.5,
+      "text": "I don't want to hurt 'em, but I did 'em in a fit of rage",
+      "words": [
+        {
+          "text": "I",
+          "time": 179.08,
+          "endTime": 179.18,
+          "duration": 0.1
+        },
+        {
+          "text": "don't",
+          "time": 179.18,
+          "endTime": 179.28,
+          "duration": 0.1
+        },
+        {
+          "text": "want",
+          "time": 179.28,
+          "endTime": 179.38,
+          "duration": 0.1
+        },
+        {
+          "text": "to",
+          "time": 179.38,
+          "endTime": 179.48,
+          "duration": 0.1
+        },
+        {
+          "text": "hurt",
+          "time": 179.48,
+          "endTime": 179.58,
+          "duration": 0.1
+        },
+        {
+          "text": "'em,",
+          "time": 179.58,
+          "endTime": 179.68,
+          "duration": 0.1
+        },
+        {
+          "text": "but",
+          "time": 179.68,
+          "endTime": 179.78,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "time": 179.78,
+          "endTime": 179.88,
+          "duration": 0.1
+        },
+        {
+          "text": "did",
+          "time": 179.88,
+          "endTime": 179.98,
+          "duration": 0.1
+        },
+        {
+          "text": "'em",
+          "time": 179.98,
+          "endTime": 180.08,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 180.08,
+          "endTime": 180.18,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 180.18,
+          "endTime": 180.28,
+          "duration": 0.1
+        },
+        {
+          "text": "fit",
+          "time": 180.28,
+          "endTime": 180.38,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 180.38,
+          "endTime": 180.48,
+          "duration": 0.1
+        },
+        {
+          "text": "rage",
+          "time": 180.48,
+          "endTime": 180.58,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 180.58,
+      "endTime": 181.6,
+      "duration": 1.02,
+      "text": "I'm **** again, nobody will evade",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 180.58,
+          "endTime": 180.76,
+          "duration": 0.18
+        },
+        {
+          "text": "****",
+          "time": 180.76,
+          "endTime": 180.95,
+          "duration": 0.19
+        },
+        {
+          "text": "again,",
+          "time": 180.95,
+          "endTime": 181.13,
+          "duration": 0.18
+        },
+        {
+          "text": "nobody",
+          "time": 181.13,
+          "endTime": 181.33,
+          "duration": 0.2
+        },
+        {
+          "text": "will",
+          "time": 181.33,
+          "endTime": 181.45,
+          "duration": 0.12
+        },
+        {
+          "text": "evade",
+          "time": 181.45,
+          "endTime": 181.6,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 181.66,
+      "endTime": 183.07,
+      "duration": 1.41,
+      "text": "I'm finna **** 'em and dump all the **** bodies in the lake",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 181.66,
+          "endTime": 181.79,
+          "duration": 0.13
+        },
+        {
+          "text": "finna",
+          "time": 181.79,
+          "endTime": 181.89,
+          "duration": 0.1
+        },
+        {
+          "text": "****",
+          "time": 181.89,
+          "endTime": 181.99,
+          "duration": 0.1
+        },
+        {
+          "text": "'em",
+          "time": 181.99,
+          "endTime": 182.09,
+          "duration": 0.1
+        },
+        {
+          "text": "and",
+          "time": 182.09,
+          "endTime": 182.19,
+          "duration": 0.1
+        },
+        {
+          "text": "dump",
+          "time": 182.19,
+          "endTime": 182.29,
+          "duration": 0.1
+        },
+        {
+          "text": "all",
+          "time": 182.29,
+          "endTime": 182.39,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 182.39,
+          "endTime": 182.49,
+          "duration": 0.1
+        },
+        {
+          "text": "****",
+          "time": 182.49,
+          "endTime": 182.59,
+          "duration": 0.1
+        },
+        {
+          "text": "bodies",
+          "time": 182.59,
+          "endTime": 182.69,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 182.69,
+          "endTime": 182.79,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 182.79,
+          "endTime": 182.89,
+          "duration": 0.1
+        },
+        {
+          "text": "lake",
+          "time": 182.89,
+          "endTime": 183.07,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 183.08,
+      "endTime": 184.62,
+      "duration": 1.54,
+      "text": "Obliterating everything, incinerate and renegade 'em",
+      "words": [
+        {
+          "text": "Obliterating",
+          "time": 183.08,
+          "endTime": 183.56,
+          "duration": 0.48
+        },
+        {
+          "text": "everything,",
+          "time": 183.56,
+          "endTime": 183.92,
+          "duration": 0.36
+        },
+        {
+          "text": "incinerate",
+          "time": 183.92,
+          "endTime": 184.19,
+          "duration": 0.27
+        },
+        {
+          "text": "and",
+          "time": 184.19,
+          "endTime": 184.29,
+          "duration": 0.1
+        },
+        {
+          "text": "renegade",
+          "time": 184.29,
+          "endTime": 184.5,
+          "duration": 0.21
+        },
+        {
+          "text": "'em",
+          "time": 184.5,
+          "endTime": 184.62,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 184.65,
+      "endTime": 185.99,
+      "duration": 1.34,
+      "text": "And I make anybody who want it with the pen afraid",
+      "words": [
+        {
+          "text": "And",
+          "time": 184.65,
+          "endTime": 184.75,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "time": 184.75,
+          "endTime": 184.85,
+          "duration": 0.1
+        },
+        {
+          "text": "make",
+          "time": 184.85,
+          "endTime": 184.95,
+          "duration": 0.1
+        },
+        {
+          "text": "anybody",
+          "time": 184.95,
+          "endTime": 185.17,
+          "duration": 0.22
+        },
+        {
+          "text": "who",
+          "time": 185.17,
+          "endTime": 185.27,
+          "duration": 0.1
+        },
+        {
+          "text": "want",
+          "time": 185.27,
+          "endTime": 185.37,
+          "duration": 0.1
+        },
+        {
+          "text": "it",
+          "time": 185.37,
+          "endTime": 185.47,
+          "duration": 0.1
+        },
+        {
+          "text": "with",
+          "time": 185.47,
+          "endTime": 185.57,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 185.57,
+          "endTime": 185.67,
+          "duration": 0.1
+        },
+        {
+          "text": "pen",
+          "time": 185.67,
+          "endTime": 185.77,
+          "duration": 0.1
+        },
+        {
+          "text": "afraid",
+          "time": 185.77,
+          "endTime": 185.99,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 186,
+      "endTime": 187.42,
+      "duration": 1.42,
+      "text": "And don't nobody want it, but they're gonna get it anyway!",
+      "words": [
+        {
+          "text": "And",
+          "time": 186,
+          "endTime": 186.11,
+          "duration": 0.11
+        },
+        {
+          "text": "don't",
+          "time": 186.11,
+          "endTime": 186.21,
+          "duration": 0.1
+        },
+        {
+          "text": "nobody",
+          "time": 186.21,
+          "endTime": 186.43,
+          "duration": 0.22
+        },
+        {
+          "text": "want",
+          "time": 186.43,
+          "endTime": 186.53,
+          "duration": 0.1
+        },
+        {
+          "text": "it,",
+          "time": 186.53,
+          "endTime": 186.64,
+          "duration": 0.11
+        },
+        {
+          "text": "but",
+          "time": 186.64,
+          "endTime": 186.74,
+          "duration": 0.1
+        },
+        {
+          "text": "they're",
+          "time": 186.74,
+          "endTime": 186.84,
+          "duration": 0.1
+        },
+        {
+          "text": "gonna",
+          "time": 186.84,
+          "endTime": 186.96,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "time": 186.96,
+          "endTime": 187.07,
+          "duration": 0.11
+        },
+        {
+          "text": "it",
+          "time": 187.07,
+          "endTime": 187.17,
+          "duration": 0.1
+        },
+        {
+          "text": "anyway!",
+          "time": 187.17,
+          "endTime": 187.42,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "time": 187.42,
+      "endTime": 188.6,
+      "duration": 1.18,
+      "text": "'Cause I'm beginnin' to feel like I'm mentally ill",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 187.42,
+          "endTime": 187.52,
+          "duration": 0.1
+        },
+        {
+          "text": "I'm",
+          "time": 187.52,
+          "endTime": 187.62,
+          "duration": 0.1
+        },
+        {
+          "text": "beginnin'",
+          "time": 187.62,
+          "endTime": 187.73,
+          "duration": 0.11
+        },
+        {
+          "text": "to",
+          "time": 187.73,
+          "endTime": 187.83,
+          "duration": 0.1
+        },
+        {
+          "text": "feel",
+          "time": 187.83,
+          "endTime": 187.93,
+          "duration": 0.1
+        },
+        {
+          "text": "like",
+          "time": 187.93,
+          "endTime": 188.15,
+          "duration": 0.22
+        },
+        {
+          "text": "I'm",
+          "time": 188.15,
+          "endTime": 188.25,
+          "duration": 0.1
+        },
+        {
+          "text": "mentally",
+          "time": 188.25,
+          "endTime": 188.45,
+          "duration": 0.2
+        },
+        {
+          "text": "ill",
+          "time": 188.45,
+          "endTime": 188.6,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 188.62,
+      "endTime": 190.39,
+      "duration": 1.77,
+      "text": "I'm Attila, **** or be killed, I'm a killer bee, the vanilla gorilla",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 188.62,
+          "endTime": 188.72,
+          "duration": 0.1
+        },
+        {
+          "text": "Attila,",
+          "time": 188.72,
+          "endTime": 188.94,
+          "duration": 0.22
+        },
+        {
+          "text": "****",
+          "time": 188.94,
+          "endTime": 189.04,
+          "duration": 0.1
+        },
+        {
+          "text": "or",
+          "time": 189.04,
+          "endTime": 189.14,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 189.14,
+          "endTime": 189.24,
+          "duration": 0.1
+        },
+        {
+          "text": "killed,",
+          "time": 189.24,
+          "endTime": 189.36,
+          "duration": 0.12
+        },
+        {
+          "text": "I'm",
+          "time": 189.36,
+          "endTime": 189.46,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 189.46,
+          "endTime": 189.56,
+          "duration": 0.1
+        },
+        {
+          "text": "killer",
+          "time": 189.56,
+          "endTime": 189.66,
+          "duration": 0.1
+        },
+        {
+          "text": "bee,",
+          "time": 189.66,
+          "endTime": 189.93,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 189.93,
+          "endTime": 190.06,
+          "duration": 0.13
+        },
+        {
+          "text": "vanilla",
+          "time": 190.06,
+          "endTime": 190.17,
+          "duration": 0.11
+        },
+        {
+          "text": "gorilla",
+          "time": 190.17,
+          "endTime": 190.39,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 190.41,
+      "endTime": 191.46,
+      "duration": 1.05,
+      "text": "You're bringin' the killer within me outta me",
+      "words": [
+        {
+          "text": "You're",
+          "time": 190.41,
+          "endTime": 190.56,
+          "duration": 0.15
+        },
+        {
+          "text": "bringin'",
+          "time": 190.56,
+          "endTime": 190.66,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 190.66,
+          "endTime": 190.76,
+          "duration": 0.1
+        },
+        {
+          "text": "killer",
+          "time": 190.76,
+          "endTime": 190.95,
+          "duration": 0.19
+        },
+        {
+          "text": "within",
+          "time": 190.95,
+          "endTime": 191.05,
+          "duration": 0.1
+        },
+        {
+          "text": "me",
+          "time": 191.05,
+          "endTime": 191.22,
+          "duration": 0.17
+        },
+        {
+          "text": "outta",
+          "time": 191.22,
+          "endTime": 191.33,
+          "duration": 0.11
+        },
+        {
+          "text": "me",
+          "time": 191.33,
+          "endTime": 191.46,
+          "duration": 0.13
+        }
+      ]
+    },
+    {
+      "time": 191.46,
+      "endTime": 193.05,
+      "duration": 1.59,
+      "text": "You don't want to be the enemy of the demon who enter me",
+      "words": [
+        {
+          "text": "You",
+          "time": 191.46,
+          "endTime": 191.56,
+          "duration": 0.1
+        },
+        {
+          "text": "don't",
+          "time": 191.56,
+          "endTime": 191.66,
+          "duration": 0.1
+        },
+        {
+          "text": "want",
+          "time": 191.66,
+          "endTime": 191.76,
+          "duration": 0.1
+        },
+        {
+          "text": "to",
+          "time": 191.76,
+          "endTime": 191.86,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 191.86,
+          "endTime": 191.96,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 191.96,
+          "endTime": 192.06,
+          "duration": 0.1
+        },
+        {
+          "text": "enemy",
+          "time": 192.06,
+          "endTime": 192.32,
+          "duration": 0.26
+        },
+        {
+          "text": "of",
+          "time": 192.32,
+          "endTime": 192.42,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 192.42,
+          "endTime": 192.52,
+          "duration": 0.1
+        },
+        {
+          "text": "demon",
+          "time": 192.52,
+          "endTime": 192.62,
+          "duration": 0.1
+        },
+        {
+          "text": "who",
+          "time": 192.62,
+          "endTime": 192.72,
+          "duration": 0.1
+        },
+        {
+          "text": "enter",
+          "time": 192.72,
+          "endTime": 192.83,
+          "duration": 0.11
+        },
+        {
+          "text": "me",
+          "time": 192.83,
+          "endTime": 193.05,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 193.05,
+      "endTime": 194.7,
+      "duration": 1.65,
+      "text": "And be in the receivin' end of me, what stupidity it'd be",
+      "words": [
+        {
+          "text": "And",
+          "time": 193.05,
+          "endTime": 193.15,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 193.15,
+          "endTime": 193.25,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 193.25,
+          "endTime": 193.35,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 193.35,
+          "endTime": 193.45,
+          "duration": 0.1
+        },
+        {
+          "text": "receivin'",
+          "time": 193.45,
+          "endTime": 193.65,
+          "duration": 0.2
+        },
+        {
+          "text": "end",
+          "time": 193.65,
+          "endTime": 193.75,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 193.75,
+          "endTime": 193.85,
+          "duration": 0.1
+        },
+        {
+          "text": "me,",
+          "time": 193.85,
+          "endTime": 193.95,
+          "duration": 0.1
+        },
+        {
+          "text": "what",
+          "time": 193.95,
+          "endTime": 194.06,
+          "duration": 0.11
+        },
+        {
+          "text": "stupidity",
+          "time": 194.06,
+          "endTime": 194.4,
+          "duration": 0.34
+        },
+        {
+          "text": "it'd",
+          "time": 194.4,
+          "endTime": 194.5,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 194.5,
+          "endTime": 194.7,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 194.73,
+      "endTime": 195.92,
+      "duration": 1.19,
+      "text": "Every bit of me's the epitome of a spitter",
+      "words": [
+        {
+          "text": "Every",
+          "time": 194.73,
+          "endTime": 194.83,
+          "duration": 0.1
+        },
+        {
+          "text": "bit",
+          "time": 194.83,
+          "endTime": 194.93,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 194.93,
+          "endTime": 195.03,
+          "duration": 0.1
+        },
+        {
+          "text": "me's",
+          "time": 195.03,
+          "endTime": 195.19,
+          "duration": 0.16
+        },
+        {
+          "text": "the",
+          "time": 195.19,
+          "endTime": 195.3,
+          "duration": 0.11
+        },
+        {
+          "text": "epitome",
+          "time": 195.3,
+          "endTime": 195.4,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 195.4,
+          "endTime": 195.53,
+          "duration": 0.13
+        },
+        {
+          "text": "a",
+          "time": 195.53,
+          "endTime": 195.66,
+          "duration": 0.13
+        },
+        {
+          "text": "spitter",
+          "time": 195.66,
+          "endTime": 195.92,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 195.95,
+      "endTime": 197.38,
+      "duration": 1.43,
+      "text": "When I'm in the vicinity, ****, you better duck",
+      "words": [
+        {
+          "text": "When",
+          "time": 195.95,
+          "endTime": 196.05,
+          "duration": 0.1
+        },
+        {
+          "text": "I'm",
+          "time": 196.05,
+          "endTime": 196.15,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 196.15,
+          "endTime": 196.25,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 196.25,
+          "endTime": 196.35,
+          "duration": 0.1
+        },
+        {
+          "text": "vicinity,",
+          "time": 196.35,
+          "endTime": 196.66,
+          "duration": 0.31
+        },
+        {
+          "text": "****,",
+          "time": 196.66,
+          "endTime": 197,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 197,
+          "endTime": 197.1,
+          "duration": 0.1
+        },
+        {
+          "text": "better",
+          "time": 197.1,
+          "endTime": 197.2,
+          "duration": 0.1
+        },
+        {
+          "text": "duck",
+          "time": 197.2,
+          "endTime": 197.38,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 197.38,
+      "endTime": 198.66,
+      "duration": 1.28,
+      "text": "Or you finna be dead the minute you run into me",
+      "words": [
+        {
+          "text": "Or",
+          "time": 197.38,
+          "endTime": 197.52,
+          "duration": 0.14
+        },
+        {
+          "text": "you",
+          "time": 197.52,
+          "endTime": 197.62,
+          "duration": 0.1
+        },
+        {
+          "text": "finna",
+          "time": 197.62,
+          "endTime": 197.72,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 197.72,
+          "endTime": 197.83,
+          "duration": 0.11
+        },
+        {
+          "text": "dead",
+          "time": 197.83,
+          "endTime": 197.93,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 197.93,
+          "endTime": 198.03,
+          "duration": 0.1
+        },
+        {
+          "text": "minute",
+          "time": 198.03,
+          "endTime": 198.14,
+          "duration": 0.11
+        },
+        {
+          "text": "you",
+          "time": 198.14,
+          "endTime": 198.24,
+          "duration": 0.1
+        },
+        {
+          "text": "run",
+          "time": 198.24,
+          "endTime": 198.34,
+          "duration": 0.1
+        },
+        {
+          "text": "into",
+          "time": 198.34,
+          "endTime": 198.44,
+          "duration": 0.1
+        },
+        {
+          "text": "me",
+          "time": 198.44,
+          "endTime": 198.66,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 198.67,
+      "endTime": 200.05,
+      "duration": 1.38,
+      "text": "A hundred percent of you is a fifth of a percent of me",
+      "words": [
+        {
+          "text": "A",
+          "time": 198.67,
+          "endTime": 198.77,
+          "duration": 0.1
+        },
+        {
+          "text": "hundred",
+          "time": 198.77,
+          "endTime": 198.87,
+          "duration": 0.1
+        },
+        {
+          "text": "percent",
+          "time": 198.87,
+          "endTime": 199.04,
+          "duration": 0.17
+        },
+        {
+          "text": "of",
+          "time": 199.04,
+          "endTime": 199.14,
+          "duration": 0.1
+        },
+        {
+          "text": "you",
+          "time": 199.14,
+          "endTime": 199.24,
+          "duration": 0.1
+        },
+        {
+          "text": "is",
+          "time": 199.24,
+          "endTime": 199.34,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 199.34,
+          "endTime": 199.44,
+          "duration": 0.1
+        },
+        {
+          "text": "fifth",
+          "time": 199.44,
+          "endTime": 199.54,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 199.54,
+          "endTime": 199.64,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 199.64,
+          "endTime": 199.74,
+          "duration": 0.1
+        },
+        {
+          "text": "percent",
+          "time": 199.74,
+          "endTime": 199.84,
+          "duration": 0.1
+        },
+        {
+          "text": "of",
+          "time": 199.84,
+          "endTime": 199.94,
+          "duration": 0.1
+        },
+        {
+          "text": "me",
+          "time": 199.94,
+          "endTime": 200.05,
+          "duration": 0.11
+        }
+      ]
+    },
+    {
+      "time": 200.05,
+      "endTime": 201.37,
+      "duration": 1.32,
+      "text": "I'm 'bout to **** finish you ****, I'm unfadable",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 200.05,
+          "endTime": 200.15,
+          "duration": 0.1
+        },
+        {
+          "text": "'bout",
+          "time": 200.15,
+          "endTime": 200.25,
+          "duration": 0.1
+        },
+        {
+          "text": "to",
+          "time": 200.25,
+          "endTime": 200.35,
+          "duration": 0.1
+        },
+        {
+          "text": "****",
+          "time": 200.35,
+          "endTime": 200.45,
+          "duration": 0.1
+        },
+        {
+          "text": "finish",
+          "time": 200.45,
+          "endTime": 200.68,
+          "duration": 0.23
+        },
+        {
+          "text": "you",
+          "time": 200.68,
+          "endTime": 200.8,
+          "duration": 0.12
+        },
+        {
+          "text": "****,",
+          "time": 200.8,
+          "endTime": 200.9,
+          "duration": 0.1
+        },
+        {
+          "text": "I'm",
+          "time": 200.9,
+          "endTime": 201.02,
+          "duration": 0.12
+        },
+        {
+          "text": "unfadable",
+          "time": 201.02,
+          "endTime": 201.37,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 201.37,
+      "endTime": 203.13,
+      "duration": 1.76,
+      "text": "You wanna battle, I'm available, I'm blowin' up like an inflatable",
+      "words": [
+        {
+          "text": "You",
+          "time": 201.37,
+          "endTime": 201.47,
+          "duration": 0.1
+        },
+        {
+          "text": "wanna",
+          "time": 201.47,
+          "endTime": 201.58,
+          "duration": 0.11
+        },
+        {
+          "text": "battle,",
+          "time": 201.58,
+          "endTime": 201.8,
+          "duration": 0.22
+        },
+        {
+          "text": "I'm",
+          "time": 201.8,
+          "endTime": 201.9,
+          "duration": 0.1
+        },
+        {
+          "text": "available,",
+          "time": 201.9,
+          "endTime": 202.29,
+          "duration": 0.39
+        },
+        {
+          "text": "I'm",
+          "time": 202.29,
+          "endTime": 202.39,
+          "duration": 0.1
+        },
+        {
+          "text": "blowin'",
+          "time": 202.39,
+          "endTime": 202.56,
+          "duration": 0.17
+        },
+        {
+          "text": "up",
+          "time": 202.56,
+          "endTime": 202.7,
+          "duration": 0.14
+        },
+        {
+          "text": "like",
+          "time": 202.7,
+          "endTime": 202.8,
+          "duration": 0.1
+        },
+        {
+          "text": "an",
+          "time": 202.8,
+          "endTime": 202.9,
+          "duration": 0.1
+        },
+        {
+          "text": "inflatable",
+          "time": 202.9,
+          "endTime": 203.13,
+          "duration": 0.23
+        }
+      ]
+    },
+    {
+      "time": 203.14,
+      "endTime": 204.77,
+      "duration": 1.63,
+      "text": "I'm undebatable, I'm unavoidable, I'm unevadable",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 203.14,
+          "endTime": 203.27,
+          "duration": 0.13
+        },
+        {
+          "text": "undebatable,",
+          "time": 203.27,
+          "endTime": 203.66,
+          "duration": 0.39
+        },
+        {
+          "text": "I'm",
+          "time": 203.66,
+          "endTime": 203.76,
+          "duration": 0.1
+        },
+        {
+          "text": "unavoidable,",
+          "time": 203.76,
+          "endTime": 204.21,
+          "duration": 0.45
+        },
+        {
+          "text": "I'm",
+          "time": 204.21,
+          "endTime": 204.31,
+          "duration": 0.1
+        },
+        {
+          "text": "unevadable",
+          "time": 204.31,
+          "endTime": 204.77,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 204.78,
+      "endTime": 206.62,
+      "duration": 1.84,
+      "text": "I'm on the toilet bowl, I got a trailer full of money and I'm paid in full",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 204.78,
+          "endTime": 204.89,
+          "duration": 0.11
+        },
+        {
+          "text": "on",
+          "time": 204.89,
+          "endTime": 205,
+          "duration": 0.11
+        },
+        {
+          "text": "the",
+          "time": 205,
+          "endTime": 205.1,
+          "duration": 0.1
+        },
+        {
+          "text": "toilet",
+          "time": 205.1,
+          "endTime": 205.29,
+          "duration": 0.19
+        },
+        {
+          "text": "bowl,",
+          "time": 205.29,
+          "endTime": 205.39,
+          "duration": 0.1
+        },
+        {
+          "text": "I",
+          "time": 205.39,
+          "endTime": 205.49,
+          "duration": 0.1
+        },
+        {
+          "text": "got",
+          "time": 205.49,
+          "endTime": 205.59,
+          "duration": 0.1
+        },
+        {
+          "text": "a",
+          "time": 205.59,
+          "endTime": 205.69,
+          "duration": 0.1
+        },
+        {
+          "text": "trailer",
+          "time": 205.69,
+          "endTime": 205.79,
+          "duration": 0.1
+        },
+        {
+          "text": "full",
+          "time": 205.79,
+          "endTime": 205.91,
+          "duration": 0.12
+        },
+        {
+          "text": "of",
+          "time": 205.91,
+          "endTime": 206.01,
+          "duration": 0.1
+        },
+        {
+          "text": "money",
+          "time": 206.01,
+          "endTime": 206.12,
+          "duration": 0.11
+        },
+        {
+          "text": "and",
+          "time": 206.12,
+          "endTime": 206.22,
+          "duration": 0.1
+        },
+        {
+          "text": "I'm",
+          "time": 206.22,
+          "endTime": 206.32,
+          "duration": 0.1
+        },
+        {
+          "text": "paid",
+          "time": 206.32,
+          "endTime": 206.42,
+          "duration": 0.1
+        },
+        {
+          "text": "in",
+          "time": 206.42,
+          "endTime": 206.52,
+          "duration": 0.1
+        },
+        {
+          "text": "full",
+          "time": 206.52,
+          "endTime": 206.62,
+          "duration": 0.1
+        }
+      ]
+    },
+    {
+      "time": 206.67,
+      "endTime": 207.33,
+      "duration": 0.66,
+      "text": "I'm not afraid to pull the–",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 206.67,
+          "endTime": 206.78,
+          "duration": 0.11
+        },
+        {
+          "text": "not",
+          "time": 206.78,
+          "endTime": 206.88,
+          "duration": 0.1
+        },
+        {
+          "text": "afraid",
+          "time": 206.88,
+          "endTime": 206.98,
+          "duration": 0.1
+        },
+        {
+          "text": "to",
+          "time": 206.98,
+          "endTime": 207.08,
+          "duration": 0.1
+        },
+        {
+          "text": "pull",
+          "time": 207.08,
+          "endTime": 207.18,
+          "duration": 0.1
+        },
+        {
+          "text": "the–",
+          "time": 207.18,
+          "endTime": 207.33,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 207.49,
+      "endTime": 208.18,
+      "duration": 0.69,
+      "text": "Man, stop",
+      "words": [
+        {
+          "text": "Man,",
+          "time": 207.49,
+          "endTime": 207.8,
+          "duration": 0.31
+        },
+        {
+          "text": "stop",
+          "time": 207.8,
+          "endTime": 208.18,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 208.89,
+      "endTime": 209.78,
+      "duration": 0.89,
+      "text": "Look what I'm plannin'",
+      "words": [
+        {
+          "text": "Look",
+          "time": 208.89,
+          "endTime": 209.17,
+          "duration": 0.28
+        },
+        {
+          "text": "what",
+          "time": 209.17,
+          "endTime": 209.27,
+          "duration": 0.1
+        },
+        {
+          "text": "I'm",
+          "time": 209.27,
+          "endTime": 209.37,
+          "duration": 0.1
+        },
+        {
+          "text": "plannin'",
+          "time": 209.37,
+          "endTime": 209.78,
+          "duration": 0.41
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Ugh, you're a monster!\nI can swallow a\nBottle of alcohol and I'll feel like Godzilla\nBetter hit the deck like the card dealer\nMy whole squad's in here walking around the party\nA cross between a zombie apocalypse and big Bobby \"The Brain\" Heenan\nWhich is probably the same reason I wrestle with mania\nShady's in this ****, I'm posse'd up\nConsider it to cross me a costly mistake\nIf they sleepin' on me, the **** better get insomnia\nADHD, Hydroxycut, pass the Courvoisi'\nIn AA with an ****, melee, finna set it like a playdate\nBetter vacate, retreat like a vacay, mayday\nThis beat is cray- cray, Ray J, H- A- H- A- H- A\nLaughing all the way to the bank, I spray flames\nThey cannot tame or placate the\nMonster\nYou get in my way, I'ma feed you to the monster\nI'm normal during the day, but at night, turn to a monster\nWhen the moon shines like Ice Road Truckers\nI look like a villain outta those blockbusters\nGodzilla, fire spitter, monster\nBlood on the dance floor\nFire, Godzilla, fire, monster\nBlood on the dance floor\nI'm just a product of Slick Rick and Onyx\nTold 'em lick the ****\nHad 'em just appalled at so many things that pissed 'em off\nIt's impossible to list 'em all\nAnd in the midst of all this\nI'm in a mental hospital with a crystal ball\nTryna see, will I still be like this tomorrow?\nRisperdal voices whisper\nMy fist is balled, back up against the wall, pencil drawn\nThis is just the song to go ballistic on\nYou just pulled a **** on the guy with the missile launcher\nI'm just a Loch Ness, the mythological\nQuick to tell a ****, \"Screw off\" like a fifth of vodka\nWhen you twist the top of the bottle, I'm a\nMonster\nYou get in my way, I'ma feed you to the monster\nI'm normal during the day, but at night, turn to a monster\nWhen the moon shines like Ice Road Truckers\nI look like a villain outta those blockbusters\nGodzilla, fire spitter, monster\nBlood on the dance floor\nFire, Godzilla, fire, monster\nBlood on the dance floor\nIf you never gave a damn, raise your hand\n'Cause I'm about to set trip, vacation plans\nI'm on point like my index is, so all you will ever get is\nThe **** finger prostate exam\nHow can I have all these fans that perspire?\nLike a liar's pants, I'm on fire\nAnd I got no plans to retire\nAnd I'm still the man you admire\nThese chicks are spazzin' out\nI only get more handsome and flier\nI got 'em passin' out like what you do when you hand someone flyers\nAnd what goes around comes around just like the blades on a chainsaw\n'Cause I caught the flack, but my dollars' stacked right off the bat like a baseball\nLike Kid Ink, ****, I got them racks with so much ease that they call me Diddy\n'Cause I make bands and I call getting cheese a cakewalk\n****, I'm a player, I'm too **** stingy for Cher\nWon't even lend you an ear, ain't even pretending to care\nBut I tell a **** I'll marry her if she'll bury her\nFace in my **** area, the original Richard Ramirez\nChristian Rivera 'cause my lyrics never sit well\nSo they wanna give me the chair\nLike a paraplegic and it's scary, call it Hari Kari\n'Cause every Tom and Dick and Harry carry a Merriam **** dictionary\nOn 'em swearing up and down, they can spit, this **** hilarious\nIt's time to put these **** in the obituary column\nWe wouldn't see eye to eye with a staring problem\nGet the shaft like a steering column\nTrigger happy, pack heat, but it's black ink\nEvil, half of the Bad Meets Evil, that means take a back seat\nTake it back to Fat Beats with a maxi single\nLook at my rap sheet, what attracts these people is my gangster, ****\nLike Apache with a catchy jingle\nI stack chips, you barely got a half- eaten Cheeto\nFill 'em with the venom and eliminate 'em, other words, I Minute Maid 'em\nI don't want to hurt 'em, but I did 'em in a fit of rage\nI'm **** again, nobody will evade\nI'm finna **** 'em and dump all the **** bodies in the lake\nObliterating everything, incinerate and renegade 'em\nAnd I make anybody who want it with the pen afraid\nAnd don't nobody want it, but they're gonna get it anyway!\n'Cause I'm beginnin' to feel like I'm mentally ill\nI'm Attila, **** or be killed, I'm a killer bee, the vanilla gorilla\nYou're bringin' the killer within me outta me\nYou don't want to be the enemy of the demon who enter me\nAnd be in the receivin' end of me, what stupidity it'd be\nEvery bit of me's the epitome of a spitter\nWhen I'm in the vicinity, ****, you better duck\nOr you finna be dead the minute you run into me\nA hundred percent of you is a fifth of a percent of me\nI'm 'bout to **** finish you ****, I'm unfadable\nYou wanna battle, I'm available, I'm blowin' up like an inflatable\nI'm undebatable, I'm unavoidable, I'm unevadable\nI'm on the toilet bowl, I got a trailer full of money and I'm paid in full\nI'm not afraid to pull the–\nMan, stop\nLook what I'm plannin'"
+}

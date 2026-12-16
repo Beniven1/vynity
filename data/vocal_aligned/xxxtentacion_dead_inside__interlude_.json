@@ -1,0 +1,871 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 2.31,
+      "endTime": 4.05,
+      "duration": 1.74,
+      "text": "Dead inside",
+      "words": [
+        {
+          "text": "Dead",
+          "hasTrailingSpace": true,
+          "time": 2.31,
+          "endTime": 3.39,
+          "duration": 1.08
+        },
+        {
+          "text": "inside",
+          "hasTrailingSpace": false,
+          "time": 3.39,
+          "endTime": 4.05,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 4.62,
+      "endTime": 8.91,
+      "duration": 4.29,
+      "text": "Spend a lot of time stuck in this head of mine",
+      "words": [
+        {
+          "text": "Spend",
+          "hasTrailingSpace": true,
+          "time": 4.62,
+          "endTime": 5.34,
+          "duration": 0.72
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 5.34,
+          "endTime": 5.46,
+          "duration": 0.12
+        },
+        {
+          "text": "lot",
+          "hasTrailingSpace": true,
+          "time": 5.46,
+          "endTime": 5.94,
+          "duration": 0.48
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 5.94,
+          "endTime": 6,
+          "duration": 0.06
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 6,
+          "endTime": 6.45,
+          "duration": 0.45
+        },
+        {
+          "text": "stuck",
+          "hasTrailingSpace": true,
+          "time": 6.45,
+          "endTime": 6.75,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 6.75,
+          "endTime": 7.02,
+          "duration": 0.27
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 7.02,
+          "endTime": 7.26,
+          "duration": 0.24
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": true,
+          "time": 7.26,
+          "endTime": 8.22,
+          "duration": 0.96
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 8.22,
+          "endTime": 8.37,
+          "duration": 0.15
+        },
+        {
+          "text": "mine",
+          "hasTrailingSpace": false,
+          "time": 8.37,
+          "endTime": 8.91,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 9.63,
+      "endTime": 13.5,
+      "duration": 3.87,
+      "text": "Under the assumption love is dead, already",
+      "words": [
+        {
+          "text": "Under",
+          "hasTrailingSpace": true,
+          "time": 9.63,
+          "endTime": 10.2,
+          "duration": 0.57
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 10.2,
+          "endTime": 10.53,
+          "duration": 0.33
+        },
+        {
+          "text": "assumption",
+          "hasTrailingSpace": true,
+          "time": 10.53,
+          "endTime": 11.28,
+          "duration": 0.75
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 11.28,
+          "endTime": 11.67,
+          "duration": 0.39
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 11.67,
+          "endTime": 11.85,
+          "duration": 0.18
+        },
+        {
+          "text": "dead,",
+          "hasTrailingSpace": false,
+          "time": 11.85,
+          "endTime": 12.81,
+          "duration": 0.96
+        },
+        {
+          "text": "already",
+          "hasTrailingSpace": false,
+          "time": 12.81,
+          "endTime": 13.5,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 15.03,
+      "endTime": 17.49,
+      "duration": 2.46,
+      "text": "Just let me be here",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 15.03,
+          "endTime": 15.36,
+          "duration": 0.33
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 15.36,
+          "endTime": 15.81,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 15.81,
+          "endTime": 15.93,
+          "duration": 0.12
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 15.93,
+          "endTime": 16.47,
+          "duration": 0.54
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": false,
+          "time": 16.47,
+          "endTime": 17.49,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 21.21,
+      "endTime": 22.74,
+      "duration": 1.53,
+      "text": "Where was I?",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 21.21,
+          "endTime": 22.23,
+          "duration": 1.02
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 22.23,
+          "endTime": 22.56,
+          "duration": 0.33
+        },
+        {
+          "text": "I?",
+          "hasTrailingSpace": false,
+          "time": 22.56,
+          "endTime": 22.74,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 22.74,
+      "endTime": 28.02,
+      "duration": 5.28,
+      "text": "When he was feeling on you with his hands, at night?",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 22.74,
+          "endTime": 23.61,
+          "duration": 0.87
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 23.61,
+          "endTime": 23.97,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 23.97,
+          "endTime": 24.15,
+          "duration": 0.18
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": true,
+          "time": 24.15,
+          "endTime": 24.75,
+          "duration": 0.6
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 24.75,
+          "endTime": 25.11,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 25.11,
+          "endTime": 25.26,
+          "duration": 0.15
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 25.26,
+          "endTime": 25.65,
+          "duration": 0.39
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 25.65,
+          "endTime": 25.89,
+          "duration": 0.24
+        },
+        {
+          "text": "hands,",
+          "hasTrailingSpace": false,
+          "time": 25.89,
+          "endTime": 26.88,
+          "duration": 0.99
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 26.88,
+          "endTime": 27.06,
+          "duration": 0.18
+        },
+        {
+          "text": "night?",
+          "hasTrailingSpace": false,
+          "time": 27.06,
+          "endTime": 28.02,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 28.02,
+      "endTime": 31.98,
+      "duration": 3.96,
+      "text": "Seen the vivid pictures in my head, at night",
+      "words": [
+        {
+          "text": "Seen",
+          "hasTrailingSpace": true,
+          "time": 28.02,
+          "endTime": 28.68,
+          "duration": 0.66
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 28.68,
+          "endTime": 28.8,
+          "duration": 0.12
+        },
+        {
+          "text": "vivid",
+          "hasTrailingSpace": true,
+          "time": 28.8,
+          "endTime": 29.31,
+          "duration": 0.51
+        },
+        {
+          "text": "pictures",
+          "hasTrailingSpace": true,
+          "time": 29.31,
+          "endTime": 30.03,
+          "duration": 0.72
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 30.03,
+          "endTime": 30.24,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 30.24,
+          "endTime": 30.42,
+          "duration": 0.18
+        },
+        {
+          "text": "head,",
+          "hasTrailingSpace": false,
+          "time": 30.42,
+          "endTime": 31.5,
+          "duration": 1.08
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 31.5,
+          "endTime": 31.62,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 31.62,
+          "endTime": 31.98,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 31.98,
+      "endTime": 36.27,
+      "duration": 4.29,
+      "text": "It left me in tears",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 31.98,
+          "endTime": 34.05,
+          "duration": 2.07
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 34.05,
+          "endTime": 34.56,
+          "duration": 0.51
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 34.56,
+          "endTime": 34.74,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 34.74,
+          "endTime": 35.1,
+          "duration": 0.36
+        },
+        {
+          "text": "tears",
+          "hasTrailingSpace": false,
+          "time": 35.1,
+          "endTime": 36.27,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 39.66,
+      "endTime": 41.49,
+      "duration": 1.83,
+      "text": "Where was I?",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 39.66,
+          "endTime": 40.71,
+          "duration": 1.05
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 40.71,
+          "endTime": 41.04,
+          "duration": 0.33
+        },
+        {
+          "text": "I?",
+          "hasTrailingSpace": false,
+          "time": 41.04,
+          "endTime": 41.49,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 41.49,
+      "endTime": 46.29,
+      "duration": 4.8,
+      "text": "When he was feeling on you with his hands?",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 41.49,
+          "endTime": 42.09,
+          "duration": 0.6
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 42.09,
+          "endTime": 42.42,
+          "duration": 0.33
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 42.42,
+          "endTime": 42.57,
+          "duration": 0.15
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": true,
+          "time": 42.57,
+          "endTime": 43.23,
+          "duration": 0.66
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 43.23,
+          "endTime": 43.56,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 43.56,
+          "endTime": 43.71,
+          "duration": 0.15
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 43.71,
+          "endTime": 44.13,
+          "duration": 0.42
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 44.13,
+          "endTime": 44.4,
+          "duration": 0.27
+        },
+        {
+          "text": "hands?",
+          "hasTrailingSpace": false,
+          "time": 44.4,
+          "endTime": 46.29,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 46.29,
+      "endTime": 49.86,
+      "duration": 3.57,
+      "text": "Seen the vivid pictures in my head",
+      "words": [
+        {
+          "text": "Seen",
+          "hasTrailingSpace": true,
+          "time": 46.29,
+          "endTime": 46.92,
+          "duration": 0.63
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 46.92,
+          "endTime": 47.01,
+          "duration": 0.09
+        },
+        {
+          "text": "vivid",
+          "hasTrailingSpace": true,
+          "time": 47.01,
+          "endTime": 47.58,
+          "duration": 0.57
+        },
+        {
+          "text": "pictures",
+          "hasTrailingSpace": true,
+          "time": 47.58,
+          "endTime": 48.24,
+          "duration": 0.66
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 48.24,
+          "endTime": 48.45,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 48.45,
+          "endTime": 48.72,
+          "duration": 0.27
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": false,
+          "time": 48.72,
+          "endTime": 49.86,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 50.7,
+      "endTime": 53.94,
+      "duration": 3.24,
+      "text": "I'm under the assumption love is dead",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 50.7,
+          "endTime": 50.91,
+          "duration": 0.21
+        },
+        {
+          "text": "under",
+          "hasTrailingSpace": true,
+          "time": 50.91,
+          "endTime": 51.42,
+          "duration": 0.51
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 51.42,
+          "endTime": 51.78,
+          "duration": 0.36
+        },
+        {
+          "text": "assumption",
+          "hasTrailingSpace": true,
+          "time": 51.78,
+          "endTime": 52.47,
+          "duration": 0.69
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 52.47,
+          "endTime": 52.86,
+          "duration": 0.39
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 52.86,
+          "endTime": 53.01,
+          "duration": 0.15
+        },
+        {
+          "text": "dead",
+          "hasTrailingSpace": false,
+          "time": 53.01,
+          "endTime": 53.94,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 57.21,
+      "endTime": 58.89,
+      "duration": 1.68,
+      "text": "Where was I?",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 57.21,
+          "endTime": 58.23,
+          "duration": 1.02
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 58.23,
+          "endTime": 58.53,
+          "duration": 0.3
+        },
+        {
+          "text": "I?",
+          "hasTrailingSpace": false,
+          "time": 58.53,
+          "endTime": 58.89,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 58.89,
+      "endTime": 63.93,
+      "duration": 5.04,
+      "text": "When he was feeling on you with his hands?",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 58.89,
+          "endTime": 59.52,
+          "duration": 0.63
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 59.52,
+          "endTime": 59.88,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 59.88,
+          "endTime": 60.03,
+          "duration": 0.15
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": true,
+          "time": 60.03,
+          "endTime": 60.72,
+          "duration": 0.69
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 60.72,
+          "endTime": 61.02,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 61.02,
+          "endTime": 61.17,
+          "duration": 0.15
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 61.17,
+          "endTime": 61.62,
+          "duration": 0.45
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 61.62,
+          "endTime": 61.83,
+          "duration": 0.21
+        },
+        {
+          "text": "hands?",
+          "hasTrailingSpace": false,
+          "time": 61.83,
+          "endTime": 63.93,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 63.93,
+      "endTime": 67.08,
+      "duration": 3.15,
+      "text": "I'm under the assumption love is dead",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 63.93,
+          "endTime": 64.14,
+          "duration": 0.21
+        },
+        {
+          "text": "under",
+          "hasTrailingSpace": true,
+          "time": 64.14,
+          "endTime": 64.53,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 64.53,
+          "endTime": 64.95,
+          "duration": 0.42
+        },
+        {
+          "text": "assumption",
+          "hasTrailingSpace": true,
+          "time": 64.95,
+          "endTime": 65.58,
+          "duration": 0.63
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 65.58,
+          "endTime": 65.97,
+          "duration": 0.39
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 65.97,
+          "endTime": 66.12,
+          "duration": 0.15
+        },
+        {
+          "text": "dead",
+          "hasTrailingSpace": false,
+          "time": 66.12,
+          "endTime": 67.08,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 68.01,
+      "endTime": 71.28,
+      "duration": 3.27,
+      "text": "Seen the vivid pictures in my head",
+      "words": [
+        {
+          "text": "Seen",
+          "hasTrailingSpace": true,
+          "time": 68.01,
+          "endTime": 68.58,
+          "duration": 0.57
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 68.58,
+          "endTime": 68.73,
+          "duration": 0.15
+        },
+        {
+          "text": "vivid",
+          "hasTrailingSpace": true,
+          "time": 68.73,
+          "endTime": 69.24,
+          "duration": 0.51
+        },
+        {
+          "text": "pictures",
+          "hasTrailingSpace": true,
+          "time": 69.24,
+          "endTime": 69.87,
+          "duration": 0.63
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 69.87,
+          "endTime": 70.11,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 70.11,
+          "endTime": 70.32,
+          "duration": 0.21
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": false,
+          "time": 70.32,
+          "endTime": 71.28,
+          "duration": 0.96
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Dead inside\nSpend a lot of time stuck in this head of mine\nUnder the assumption love is dead, already\nJust let me be here\nWhere was I?\nWhen he was feeling on you with his hands, at night?\nSeen the vivid pictures in my head, at night\nIt left me in tears\nWhere was I?\nWhen he was feeling on you with his hands?\nSeen the vivid pictures in my head\nI'm under the assumption love is dead\nWhere was I?\nWhen he was feeling on you with his hands?\nI'm under the assumption love is dead\nSeen the vivid pictures in my head"
+}

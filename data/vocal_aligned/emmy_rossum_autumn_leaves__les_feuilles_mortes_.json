@@ -1,0 +1,1190 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 6.88,
+      "duration": 6.88,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 7.18,
+      "endTime": 18.13,
+      "duration": 10.95,
+      "text": "The falling leaves drift by the window",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 7.18,
+          "endTime": 7.57,
+          "duration": 0.39
+        },
+        {
+          "text": "falling",
+          "hasTrailingSpace": true,
+          "time": 7.57,
+          "endTime": 8.41,
+          "duration": 0.84
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 8.41,
+          "endTime": 12.43,
+          "duration": 4.02
+        },
+        {
+          "text": "drift",
+          "hasTrailingSpace": true,
+          "time": 12.43,
+          "endTime": 12.97,
+          "duration": 0.54
+        },
+        {
+          "text": "by",
+          "hasTrailingSpace": true,
+          "time": 12.97,
+          "endTime": 13.84,
+          "duration": 0.87
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 13.84,
+          "endTime": 14.05,
+          "duration": 0.21
+        },
+        {
+          "text": "window",
+          "hasTrailingSpace": false,
+          "time": 14.05,
+          "endTime": 16.66,
+          "duration": 2.61
+        }
+      ]
+    },
+    {
+      "time": 18.13,
+      "endTime": 29.14,
+      "duration": 11.01,
+      "text": "the autumn leaves of red and gold",
+      "words": [
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 18.13,
+          "endTime": 18.67,
+          "duration": 0.54
+        },
+        {
+          "text": "autumn",
+          "hasTrailingSpace": true,
+          "time": 18.67,
+          "endTime": 19.42,
+          "duration": 0.75
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 19.42,
+          "endTime": 22.72,
+          "duration": 3.3
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 22.72,
+          "endTime": 23.26,
+          "duration": 0.54
+        },
+        {
+          "text": "red",
+          "hasTrailingSpace": true,
+          "time": 23.26,
+          "endTime": 25.54,
+          "duration": 2.28
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 25.54,
+          "endTime": 25.96,
+          "duration": 0.42
+        },
+        {
+          "text": "gold",
+          "hasTrailingSpace": false,
+          "time": 25.96,
+          "endTime": 28.06,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 29.14,
+      "endTime": 39.67,
+      "duration": 10.53,
+      "text": "I see your lips, the summer kisses",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 29.14,
+          "endTime": 29.5,
+          "duration": 0.36
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 29.5,
+          "endTime": 30.16,
+          "duration": 0.66
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 30.16,
+          "endTime": 30.61,
+          "duration": 0.45
+        },
+        {
+          "text": "lips,",
+          "hasTrailingSpace": false,
+          "time": 30.61,
+          "endTime": 34.66,
+          "duration": 4.05
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 34.66,
+          "endTime": 34.87,
+          "duration": 0.21
+        },
+        {
+          "text": "summer",
+          "hasTrailingSpace": true,
+          "time": 34.87,
+          "endTime": 35.89,
+          "duration": 1.02
+        },
+        {
+          "text": "kisses",
+          "hasTrailingSpace": false,
+          "time": 35.89,
+          "endTime": 38.77,
+          "duration": 2.88
+        }
+      ]
+    },
+    {
+      "time": 39.67,
+      "endTime": 50.14,
+      "duration": 10.47,
+      "text": "The sunburned hands I used to hold.",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 39.67,
+          "endTime": 39.88,
+          "duration": 0.21
+        },
+        {
+          "text": "sunburned",
+          "hasTrailingSpace": true,
+          "time": 39.88,
+          "endTime": 40.96,
+          "duration": 1.08
+        },
+        {
+          "text": "hands",
+          "hasTrailingSpace": true,
+          "time": 40.96,
+          "endTime": 44.41,
+          "duration": 3.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 44.41,
+          "endTime": 44.74,
+          "duration": 0.33
+        },
+        {
+          "text": "used",
+          "hasTrailingSpace": true,
+          "time": 44.74,
+          "endTime": 45.73,
+          "duration": 0.99
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 45.73,
+          "endTime": 46.06,
+          "duration": 0.33
+        },
+        {
+          "text": "hold.",
+          "hasTrailingSpace": false,
+          "time": 46.06,
+          "endTime": 50.14,
+          "duration": 4.08
+        }
+      ]
+    },
+    {
+      "time": 50.14,
+      "endTime": 57.82,
+      "duration": 7.68,
+      "text": "Since you went away the days grow long",
+      "words": [
+        {
+          "text": "Since",
+          "hasTrailingSpace": true,
+          "time": 50.14,
+          "endTime": 50.71,
+          "duration": 0.57
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 50.71,
+          "endTime": 50.95,
+          "duration": 0.24
+        },
+        {
+          "text": "went",
+          "hasTrailingSpace": true,
+          "time": 50.95,
+          "endTime": 51.34,
+          "duration": 0.39
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": true,
+          "time": 51.34,
+          "endTime": 53.77,
+          "duration": 2.43
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 53.77,
+          "endTime": 53.98,
+          "duration": 0.21
+        },
+        {
+          "text": "days",
+          "hasTrailingSpace": true,
+          "time": 53.98,
+          "endTime": 54.55,
+          "duration": 0.57
+        },
+        {
+          "text": "grow",
+          "hasTrailingSpace": true,
+          "time": 54.55,
+          "endTime": 54.91,
+          "duration": 0.36
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": false,
+          "time": 54.91,
+          "endTime": 57.22,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 57.82,
+      "endTime": 68.5,
+      "duration": 10.68,
+      "text": "And soon I'll hear old winter's song",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 57.82,
+          "endTime": 58.09,
+          "duration": 0.27
+        },
+        {
+          "text": "soon",
+          "hasTrailingSpace": true,
+          "time": 58.09,
+          "endTime": 58.54,
+          "duration": 0.45
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 58.54,
+          "endTime": 59.02,
+          "duration": 0.48
+        },
+        {
+          "text": "hear",
+          "hasTrailingSpace": true,
+          "time": 59.02,
+          "endTime": 61.63,
+          "duration": 2.61
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 61.63,
+          "endTime": 62.32,
+          "duration": 0.69
+        },
+        {
+          "text": "winter's",
+          "hasTrailingSpace": true,
+          "time": 62.32,
+          "endTime": 64.18,
+          "duration": 1.86
+        },
+        {
+          "text": "song",
+          "hasTrailingSpace": false,
+          "time": 64.18,
+          "endTime": 66.52,
+          "duration": 2.34
+        }
+      ]
+    },
+    {
+      "time": 68.5,
+      "endTime": 79.93,
+      "duration": 11.43,
+      "text": "But I miss you most of all, my darling",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 68.5,
+          "endTime": 69.01,
+          "duration": 0.51
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 69.01,
+          "endTime": 69.25,
+          "duration": 0.24
+        },
+        {
+          "text": "miss",
+          "hasTrailingSpace": true,
+          "time": 69.25,
+          "endTime": 69.7,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 69.7,
+          "endTime": 70.81,
+          "duration": 1.11
+        },
+        {
+          "text": "most",
+          "hasTrailingSpace": true,
+          "time": 70.81,
+          "endTime": 71.62,
+          "duration": 0.81
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 71.62,
+          "endTime": 71.83,
+          "duration": 0.21
+        },
+        {
+          "text": "all,",
+          "hasTrailingSpace": false,
+          "time": 71.83,
+          "endTime": 74.11,
+          "duration": 2.28
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 74.11,
+          "endTime": 74.56,
+          "duration": 0.45
+        },
+        {
+          "text": "darling",
+          "hasTrailingSpace": false,
+          "time": 74.56,
+          "endTime": 79.87,
+          "duration": 5.31
+        }
+      ]
+    },
+    {
+      "time": 79.93,
+      "endTime": 92.59,
+      "duration": 12.66,
+      "text": "When autumn leaves begin to fall.",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 79.93,
+          "endTime": 80.98,
+          "duration": 1.05
+        },
+        {
+          "text": "autumn",
+          "hasTrailingSpace": true,
+          "time": 80.98,
+          "endTime": 83.11,
+          "duration": 2.13
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 83.11,
+          "endTime": 85.9,
+          "duration": 2.79
+        },
+        {
+          "text": "begin",
+          "hasTrailingSpace": true,
+          "time": 85.9,
+          "endTime": 87.67,
+          "duration": 1.77
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 87.67,
+          "endTime": 87.94,
+          "duration": 0.27
+        },
+        {
+          "text": "fall.",
+          "hasTrailingSpace": false,
+          "time": 87.94,
+          "endTime": 92.59,
+          "duration": 4.65
+        }
+      ]
+    },
+    {
+      "time": 92.59,
+      "endTime": 97.36,
+      "duration": 4.77,
+      "text": "C'est une chanson",
+      "words": [
+        {
+          "text": "C'est",
+          "hasTrailingSpace": true,
+          "time": 92.59,
+          "endTime": 93.19,
+          "duration": 0.6
+        },
+        {
+          "text": "une",
+          "hasTrailingSpace": true,
+          "time": 93.19,
+          "endTime": 93.4,
+          "duration": 0.21
+        },
+        {
+          "text": "chanson",
+          "hasTrailingSpace": false,
+          "time": 93.4,
+          "endTime": 94.12,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 97.36,
+      "endTime": 102.58,
+      "duration": 5.22,
+      "text": "Qui nous resemble",
+      "words": [
+        {
+          "text": "Qui",
+          "hasTrailingSpace": true,
+          "time": 97.36,
+          "endTime": 98.17,
+          "duration": 0.81
+        },
+        {
+          "text": "nous",
+          "hasTrailingSpace": true,
+          "time": 98.17,
+          "endTime": 98.68,
+          "duration": 0.51
+        },
+        {
+          "text": "resemble",
+          "hasTrailingSpace": false,
+          "time": 98.68,
+          "endTime": 99.64,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 102.58,
+      "endTime": 108.16,
+      "duration": 5.58,
+      "text": "Toi tu m'aimais",
+      "words": [
+        {
+          "text": "Toi",
+          "hasTrailingSpace": true,
+          "time": 102.58,
+          "endTime": 103.06,
+          "duration": 0.48
+        },
+        {
+          "text": "tu",
+          "hasTrailingSpace": true,
+          "time": 103.06,
+          "endTime": 103.24,
+          "duration": 0.18
+        },
+        {
+          "text": "m'aimais",
+          "hasTrailingSpace": false,
+          "time": 103.24,
+          "endTime": 108.16,
+          "duration": 4.92
+        }
+      ]
+    },
+    {
+      "time": 108.16,
+      "endTime": 112.09,
+      "duration": 3.93,
+      "text": "Et je t'aimais",
+      "words": [
+        {
+          "text": "Et",
+          "hasTrailingSpace": true,
+          "time": 108.16,
+          "endTime": 108.22,
+          "duration": 0.06
+        },
+        {
+          "text": "je",
+          "hasTrailingSpace": true,
+          "time": 108.22,
+          "endTime": 108.49,
+          "duration": 0.27
+        },
+        {
+          "text": "t'aimais",
+          "hasTrailingSpace": false,
+          "time": 108.49,
+          "endTime": 112.09,
+          "duration": 3.6
+        }
+      ]
+    },
+    {
+      "time": 112.09,
+      "endTime": 116.11,
+      "duration": 4.02,
+      "text": "Nous vivions tous",
+      "words": [
+        {
+          "text": "Nous",
+          "hasTrailingSpace": true,
+          "time": 112.09,
+          "endTime": 112.51,
+          "duration": 0.42
+        },
+        {
+          "text": "vivions",
+          "hasTrailingSpace": true,
+          "time": 112.51,
+          "endTime": 113.23,
+          "duration": 0.72
+        },
+        {
+          "text": "tous",
+          "hasTrailingSpace": false,
+          "time": 113.23,
+          "endTime": 113.41,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 116.11,
+      "endTime": 121.12,
+      "duration": 5.01,
+      "text": "Les deux ensemble",
+      "words": [
+        {
+          "text": "Les",
+          "hasTrailingSpace": true,
+          "time": 116.11,
+          "endTime": 116.59,
+          "duration": 0.48
+        },
+        {
+          "text": "deux",
+          "hasTrailingSpace": true,
+          "time": 116.59,
+          "endTime": 117.43,
+          "duration": 0.84
+        },
+        {
+          "text": "ensemble",
+          "hasTrailingSpace": false,
+          "time": 117.43,
+          "endTime": 118.45,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 121.12,
+      "endTime": 125.05,
+      "duration": 3.93,
+      "text": "Toi qui me m'aimais",
+      "words": [
+        {
+          "text": "Toi",
+          "hasTrailingSpace": true,
+          "time": 121.12,
+          "endTime": 121.66,
+          "duration": 0.54
+        },
+        {
+          "text": "qui",
+          "hasTrailingSpace": true,
+          "time": 121.66,
+          "endTime": 121.93,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 121.93,
+          "endTime": 122.23,
+          "duration": 0.3
+        },
+        {
+          "text": "m'aimais",
+          "hasTrailingSpace": false,
+          "time": 122.23,
+          "endTime": 125.05,
+          "duration": 2.82
+        }
+      ]
+    },
+    {
+      "time": 125.05,
+      "endTime": 128.95,
+      "duration": 3.9,
+      "text": "Moi qui t'aimais",
+      "words": [
+        {
+          "text": "Moi",
+          "hasTrailingSpace": true,
+          "time": 125.05,
+          "endTime": 126.28,
+          "duration": 1.23
+        },
+        {
+          "text": "qui",
+          "hasTrailingSpace": true,
+          "time": 126.28,
+          "endTime": 126.55,
+          "duration": 0.27
+        },
+        {
+          "text": "t'aimais",
+          "hasTrailingSpace": false,
+          "time": 126.55,
+          "endTime": 128.95,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 128.95,
+      "endTime": 134.53,
+      "duration": 5.58,
+      "text": "Mais la vie separe",
+      "words": [
+        {
+          "text": "Mais",
+          "hasTrailingSpace": true,
+          "time": 128.95,
+          "endTime": 131.18,
+          "duration": 2.23
+        },
+        {
+          "text": "la",
+          "hasTrailingSpace": true,
+          "time": 131.18,
+          "endTime": 132.3,
+          "duration": 1.12
+        },
+        {
+          "text": "vie",
+          "hasTrailingSpace": true,
+          "time": 132.3,
+          "endTime": 133.41,
+          "duration": 1.12
+        },
+        {
+          "text": "separe",
+          "hasTrailingSpace": false,
+          "time": 133.41,
+          "endTime": 134.53,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 134.53,
+      "endTime": 136.84,
+      "duration": 2.31,
+      "text": "Ceux qui s'aiment",
+      "words": [
+        {
+          "text": "Ceux",
+          "hasTrailingSpace": true,
+          "time": 134.53,
+          "endTime": 134.62,
+          "duration": 0.09
+        },
+        {
+          "text": "qui",
+          "hasTrailingSpace": true,
+          "time": 134.62,
+          "endTime": 134.89,
+          "duration": 0.27
+        },
+        {
+          "text": "s'aiment",
+          "hasTrailingSpace": false,
+          "time": 134.89,
+          "endTime": 136.84,
+          "duration": 1.95
+        }
+      ]
+    },
+    {
+      "time": 136.84,
+      "endTime": 140.77,
+      "duration": 3.93,
+      "text": "Tout doucement",
+      "words": [
+        {
+          "text": "Tout",
+          "hasTrailingSpace": true,
+          "time": 136.84,
+          "endTime": 138.8,
+          "duration": 1.96
+        },
+        {
+          "text": "doucement",
+          "hasTrailingSpace": false,
+          "time": 138.8,
+          "endTime": 139.79,
+          "duration": 0.98
+        }
+      ]
+    },
+    {
+      "time": 140.77,
+      "endTime": 146.62,
+      "duration": 5.85,
+      "text": "Sans faire de bruit",
+      "words": [
+        {
+          "text": "Sans",
+          "hasTrailingSpace": true,
+          "time": 140.77,
+          "endTime": 141.31,
+          "duration": 0.54
+        },
+        {
+          "text": "faire",
+          "hasTrailingSpace": true,
+          "time": 141.31,
+          "endTime": 142.39,
+          "duration": 1.08
+        },
+        {
+          "text": "de",
+          "hasTrailingSpace": true,
+          "time": 142.39,
+          "endTime": 142.63,
+          "duration": 0.24
+        },
+        {
+          "text": "bruit",
+          "hasTrailingSpace": false,
+          "time": 142.63,
+          "endTime": 142.99,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 146.62,
+      "endTime": 155.14,
+      "duration": 8.52,
+      "text": "Et la mer efface sur le sable",
+      "words": [
+        {
+          "text": "Et",
+          "hasTrailingSpace": true,
+          "time": 146.62,
+          "endTime": 147.1,
+          "duration": 0.48
+        },
+        {
+          "text": "la",
+          "hasTrailingSpace": true,
+          "time": 147.1,
+          "endTime": 147.55,
+          "duration": 0.45
+        },
+        {
+          "text": "mer",
+          "hasTrailingSpace": true,
+          "time": 147.55,
+          "endTime": 148.27,
+          "duration": 0.72
+        },
+        {
+          "text": "efface",
+          "hasTrailingSpace": true,
+          "time": 148.27,
+          "endTime": 149.02,
+          "duration": 0.75
+        },
+        {
+          "text": "sur",
+          "hasTrailingSpace": true,
+          "time": 149.02,
+          "endTime": 151.27,
+          "duration": 2.25
+        },
+        {
+          "text": "le",
+          "hasTrailingSpace": true,
+          "time": 151.27,
+          "endTime": 151.6,
+          "duration": 0.33
+        },
+        {
+          "text": "sable",
+          "hasTrailingSpace": false,
+          "time": 151.6,
+          "endTime": 151.99,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 155.14,
+      "endTime": 195.73,
+      "duration": 40.59,
+      "text": "Le pas des amants desunis",
+      "words": [
+        {
+          "text": "Le",
+          "hasTrailingSpace": true,
+          "time": 155.14,
+          "endTime": 165.29,
+          "duration": 10.15
+        },
+        {
+          "text": "pas",
+          "hasTrailingSpace": true,
+          "time": 165.29,
+          "endTime": 175.43,
+          "duration": 10.14
+        },
+        {
+          "text": "des",
+          "hasTrailingSpace": true,
+          "time": 175.43,
+          "endTime": 185.58,
+          "duration": 10.15
+        },
+        {
+          "text": "amants",
+          "hasTrailingSpace": true,
+          "time": 185.58,
+          "endTime": 190.65,
+          "duration": 5.07
+        },
+        {
+          "text": "desunis",
+          "hasTrailingSpace": false,
+          "time": 190.65,
+          "endTime": 195.73,
+          "duration": 5.08
+        }
+      ]
+    },
+    {
+      "time": 195.73,
+      "endTime": 202.84,
+      "duration": 7.11,
+      "text": "Since you went away the days grow long",
+      "words": [
+        {
+          "text": "Since",
+          "hasTrailingSpace": true,
+          "time": 195.73,
+          "endTime": 196.12,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 196.12,
+          "endTime": 196.33,
+          "duration": 0.21
+        },
+        {
+          "text": "went",
+          "hasTrailingSpace": true,
+          "time": 196.33,
+          "endTime": 196.69,
+          "duration": 0.36
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": true,
+          "time": 196.69,
+          "endTime": 199.06,
+          "duration": 2.37
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 199.06,
+          "endTime": 199.3,
+          "duration": 0.24
+        },
+        {
+          "text": "days",
+          "hasTrailingSpace": true,
+          "time": 199.3,
+          "endTime": 199.9,
+          "duration": 0.6
+        },
+        {
+          "text": "grow",
+          "hasTrailingSpace": true,
+          "time": 199.9,
+          "endTime": 200.26,
+          "duration": 0.36
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": false,
+          "time": 200.26,
+          "endTime": 202.45,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 202.84,
+      "endTime": 212.26,
+      "duration": 9.42,
+      "text": "And soon I'll hear old winter's song",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 202.84,
+          "endTime": 203.2,
+          "duration": 0.36
+        },
+        {
+          "text": "soon",
+          "hasTrailingSpace": true,
+          "time": 203.2,
+          "endTime": 203.59,
+          "duration": 0.39
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 203.59,
+          "endTime": 204.13,
+          "duration": 0.54
+        },
+        {
+          "text": "hear",
+          "hasTrailingSpace": true,
+          "time": 204.13,
+          "endTime": 206.5,
+          "duration": 2.37
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 206.5,
+          "endTime": 207.1,
+          "duration": 0.6
+        },
+        {
+          "text": "winter's",
+          "hasTrailingSpace": true,
+          "time": 207.1,
+          "endTime": 208.87,
+          "duration": 1.77
+        },
+        {
+          "text": "song",
+          "hasTrailingSpace": false,
+          "time": 208.87,
+          "endTime": 211.63,
+          "duration": 2.76
+        }
+      ]
+    },
+    {
+      "time": 212.26,
+      "endTime": 223.81,
+      "duration": 11.55,
+      "text": "But I miss you most of all, my darling",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 212.26,
+          "endTime": 212.62,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 212.62,
+          "endTime": 212.92,
+          "duration": 0.3
+        },
+        {
+          "text": "miss",
+          "hasTrailingSpace": true,
+          "time": 212.92,
+          "endTime": 213.4,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 213.4,
+          "endTime": 215.29,
+          "duration": 1.89
+        },
+        {
+          "text": "most",
+          "hasTrailingSpace": true,
+          "time": 215.29,
+          "endTime": 215.95,
+          "duration": 0.66
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 215.95,
+          "endTime": 216.13,
+          "duration": 0.18
+        },
+        {
+          "text": "all,",
+          "hasTrailingSpace": false,
+          "time": 216.13,
+          "endTime": 218.23,
+          "duration": 2.1
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 218.23,
+          "endTime": 218.98,
+          "duration": 0.75
+        },
+        {
+          "text": "darling",
+          "hasTrailingSpace": false,
+          "time": 218.98,
+          "endTime": 222.55,
+          "duration": 3.57
+        }
+      ]
+    },
+    {
+      "time": 223.81,
+      "endTime": 260.05,
+      "duration": 36.24,
+      "text": "When autumn leaves begin to fall",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 223.81,
+          "endTime": 224.32,
+          "duration": 0.51
+        },
+        {
+          "text": "autumn",
+          "hasTrailingSpace": true,
+          "time": 224.32,
+          "endTime": 226.45,
+          "duration": 2.13
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 226.45,
+          "endTime": 230.68,
+          "duration": 4.23
+        },
+        {
+          "text": "begin",
+          "hasTrailingSpace": true,
+          "time": 230.68,
+          "endTime": 232.48,
+          "duration": 1.8
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 232.48,
+          "endTime": 234.07,
+          "duration": 1.59
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": false,
+          "time": 234.07,
+          "endTime": 239.14,
+          "duration": 5.07
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nThe falling leaves drift by the window\nthe autumn leaves of red and gold\nI see your lips, the summer kisses\nThe sunburned hands I used to hold.\nSince you went away the days grow long\nAnd soon I'll hear old winter's song\nBut I miss you most of all, my darling\nWhen autumn leaves begin to fall.\nC'est une chanson\nQui nous resemble\nToi tu m'aimais\nEt je t'aimais\nNous vivions tous\nLes deux ensemble\nToi qui me m'aimais\nMoi qui t'aimais\nMais la vie separe\nCeux qui s'aiment\nTout doucement\nSans faire de bruit\nEt la mer efface sur le sable\nLe pas des amants desunis\nSince you went away the days grow long\nAnd soon I'll hear old winter's song\nBut I miss you most of all, my darling\nWhen autumn leaves begin to fall"
+}

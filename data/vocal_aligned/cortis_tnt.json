@@ -1,0 +1,1408 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 7.26,
+      "duration": 7.26,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 7.56,
+      "endTime": 10.61,
+      "duration": 3.05,
+      "text": "열여섯 여전히 모지 리",
+      "words": [
+        {
+          "text": "열여섯",
+          "time": 7.56,
+          "endTime": 8.84,
+          "duration": 1.28
+        },
+        {
+          "text": "여전히",
+          "time": 8.84,
+          "endTime": 9.55,
+          "duration": 0.71
+        },
+        {
+          "text": "모지",
+          "time": 9.55,
+          "endTime": 10.11,
+          "duration": 0.56
+        },
+        {
+          "text": "리",
+          "time": 10.11,
+          "endTime": 10.61,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 10.88,
+      "endTime": 13.7,
+      "duration": 2.82,
+      "text": "방구 석 매일 밤 다섯 철부 지",
+      "words": [
+        {
+          "text": "방구",
+          "time": 10.88,
+          "endTime": 11.18,
+          "duration": 0.3
+        },
+        {
+          "text": "석",
+          "time": 11.18,
+          "endTime": 11.69,
+          "duration": 0.51
+        },
+        {
+          "text": "매일",
+          "time": 11.69,
+          "endTime": 12.09,
+          "duration": 0.4
+        },
+        {
+          "text": "밤",
+          "time": 12.09,
+          "endTime": 12.5,
+          "duration": 0.41
+        },
+        {
+          "text": "다섯",
+          "time": 12.5,
+          "endTime": 12.89,
+          "duration": 0.39
+        },
+        {
+          "text": "철부",
+          "time": 12.89,
+          "endTime": 13.31,
+          "duration": 0.42
+        },
+        {
+          "text": "지",
+          "time": 13.31,
+          "endTime": 13.7,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 14.17,
+      "endTime": 17.32,
+      "duration": 3.15,
+      "text": "스튜디 오의 컴터 앞 깨어난 DNA",
+      "words": [
+        {
+          "text": "스튜디",
+          "time": 14.17,
+          "endTime": 14.63,
+          "duration": 0.46
+        },
+        {
+          "text": "오의",
+          "time": 14.63,
+          "endTime": 15.1,
+          "duration": 0.47
+        },
+        {
+          "text": "컴터",
+          "time": 15.1,
+          "endTime": 15.49,
+          "duration": 0.39
+        },
+        {
+          "text": "앞",
+          "time": 15.49,
+          "endTime": 15.94,
+          "duration": 0.45
+        },
+        {
+          "text": "깨어난",
+          "time": 15.94,
+          "endTime": 16.36,
+          "duration": 0.42
+        },
+        {
+          "text": "DNA",
+          "time": 16.36,
+          "endTime": 17.32,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 17.62,
+      "endTime": 20.6,
+      "duration": 2.98,
+      "text": "뇌신경에 Bring the fire 마치 TNT",
+      "words": [
+        {
+          "text": "뇌신경에",
+          "time": 17.62,
+          "endTime": 18.44,
+          "duration": 0.82
+        },
+        {
+          "text": "Bring",
+          "time": 18.44,
+          "endTime": 18.61,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 18.61,
+          "endTime": 18.8,
+          "duration": 0.19
+        },
+        {
+          "text": "fire",
+          "time": 18.8,
+          "endTime": 19.29,
+          "duration": 0.49
+        },
+        {
+          "text": "마치",
+          "time": 19.29,
+          "endTime": 19.67,
+          "duration": 0.38
+        },
+        {
+          "text": "TNT",
+          "time": 19.67,
+          "endTime": 20.6,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 20.6,
+      "endTime": 21.33,
+      "duration": 0.73,
+      "text": "Pop out",
+      "words": [
+        {
+          "text": "Pop",
+          "time": 20.6,
+          "endTime": 20.87,
+          "duration": 0.27
+        },
+        {
+          "text": "out",
+          "time": 20.87,
+          "endTime": 21.33,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 21.83,
+      "endTime": 24.68,
+      "duration": 2.85,
+      "text": "CO2에 불을 켜 When I pop out",
+      "words": [
+        {
+          "text": "CO2에",
+          "time": 21.83,
+          "endTime": 22.72,
+          "duration": 0.89
+        },
+        {
+          "text": "불을",
+          "time": 22.72,
+          "endTime": 23.08,
+          "duration": 0.36
+        },
+        {
+          "text": "켜",
+          "time": 23.08,
+          "endTime": 23.44,
+          "duration": 0.36
+        },
+        {
+          "text": "When",
+          "time": 23.44,
+          "endTime": 23.69,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 23.69,
+          "endTime": 23.93,
+          "duration": 0.24
+        },
+        {
+          "text": "pop",
+          "time": 23.93,
+          "endTime": 24.21,
+          "duration": 0.28
+        },
+        {
+          "text": "out",
+          "time": 24.21,
+          "endTime": 24.68,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 25.24,
+      "endTime": 28.03,
+      "duration": 2.79,
+      "text": "고개 까딱거릴 벌스 핏줄 빠딱",
+      "words": [
+        {
+          "text": "고개",
+          "time": 25.24,
+          "endTime": 25.67,
+          "duration": 0.43
+        },
+        {
+          "text": "까딱거릴",
+          "time": 25.67,
+          "endTime": 26.48,
+          "duration": 0.81
+        },
+        {
+          "text": "벌스",
+          "time": 26.48,
+          "endTime": 26.97,
+          "duration": 0.49
+        },
+        {
+          "text": "핏줄",
+          "time": 26.97,
+          "endTime": 27.34,
+          "duration": 0.37
+        },
+        {
+          "text": "빠딱",
+          "time": 27.34,
+          "endTime": 28.03,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 28.61,
+      "endTime": 30.38,
+      "duration": 1.77,
+      "text": "한밤 폭발 같은 Drums",
+      "words": [
+        {
+          "text": "한밤",
+          "time": 28.61,
+          "endTime": 29.01,
+          "duration": 0.4
+        },
+        {
+          "text": "폭발",
+          "time": 29.01,
+          "endTime": 29.5,
+          "duration": 0.49
+        },
+        {
+          "text": "같은",
+          "time": 29.5,
+          "endTime": 29.85,
+          "duration": 0.35
+        },
+        {
+          "text": "Drums",
+          "time": 29.85,
+          "endTime": 30.38,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 30.38,
+      "endTime": 31.7,
+      "duration": 1.32,
+      "text": "We gon rock out",
+      "words": [
+        {
+          "text": "We",
+          "time": 30.38,
+          "endTime": 30.6,
+          "duration": 0.22
+        },
+        {
+          "text": "gon",
+          "time": 30.6,
+          "endTime": 30.92,
+          "duration": 0.32
+        },
+        {
+          "text": "rock",
+          "time": 31.15,
+          "endTime": 31.38,
+          "duration": 0.23
+        },
+        {
+          "text": "out",
+          "time": 31.38,
+          "endTime": 31.7,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 32,
+      "endTime": 33.51,
+      "duration": 1.51,
+      "text": "We gon, we gon",
+      "words": [
+        {
+          "text": "We",
+          "time": 32,
+          "endTime": 32.24,
+          "duration": 0.24
+        },
+        {
+          "text": "gon,",
+          "time": 32.24,
+          "endTime": 32.55,
+          "duration": 0.31
+        },
+        {
+          "text": "we",
+          "time": 32.92,
+          "endTime": 33.16,
+          "duration": 0.24
+        },
+        {
+          "text": "gon",
+          "time": 33.16,
+          "endTime": 33.51,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 33.64,
+      "endTime": 36.47,
+      "duration": 2.83,
+      "text": "Pumpin up 서울 시",
+      "words": [
+        {
+          "text": "Pumpin",
+          "time": 33.64,
+          "endTime": 34.19,
+          "duration": 0.55
+        },
+        {
+          "text": "up",
+          "time": 34.19,
+          "endTime": 35.29,
+          "duration": 1.1
+        },
+        {
+          "text": "서울",
+          "time": 35.29,
+          "endTime": 35.73,
+          "duration": 0.44
+        },
+        {
+          "text": "시",
+          "time": 35.73,
+          "endTime": 36.47,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 37.06,
+      "endTime": 39.68,
+      "duration": 2.62,
+      "text": "밤새 워 시나 위",
+      "words": [
+        {
+          "text": "밤새",
+          "time": 37.06,
+          "endTime": 37.55,
+          "duration": 0.49
+        },
+        {
+          "text": "워",
+          "time": 37.55,
+          "endTime": 38.7,
+          "duration": 1.15
+        },
+        {
+          "text": "시나",
+          "time": 38.7,
+          "endTime": 39.13,
+          "duration": 0.43
+        },
+        {
+          "text": "위",
+          "time": 39.13,
+          "endTime": 39.68,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 40.38,
+      "endTime": 42.98,
+      "duration": 2.6,
+      "text": "춤을 춰 신들 린",
+      "words": [
+        {
+          "text": "춤을",
+          "time": 40.38,
+          "endTime": 40.89,
+          "duration": 0.51
+        },
+        {
+          "text": "춰",
+          "time": 40.89,
+          "endTime": 42.04,
+          "duration": 1.15
+        },
+        {
+          "text": "신들",
+          "time": 42.04,
+          "endTime": 42.49,
+          "duration": 0.45
+        },
+        {
+          "text": "린",
+          "time": 42.49,
+          "endTime": 42.98,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 43.81,
+      "endTime": 46.36,
+      "duration": 2.55,
+      "text": "Who we are? TNT",
+      "words": [
+        {
+          "text": "Who",
+          "time": 43.81,
+          "endTime": 44.03,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 44.03,
+          "endTime": 44.31,
+          "duration": 0.28
+        },
+        {
+          "text": "are?",
+          "time": 44.31,
+          "endTime": 45.56,
+          "duration": 1.25
+        },
+        {
+          "text": "TNT",
+          "time": 45.56,
+          "endTime": 46.36,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 46.37,
+      "endTime": 49.74,
+      "duration": 3.37,
+      "text": "Tell me, I got what u need (TNT)",
+      "words": [
+        {
+          "text": "Tell",
+          "time": 46.37,
+          "endTime": 46.61,
+          "duration": 0.24
+        },
+        {
+          "text": "me,",
+          "time": 46.61,
+          "endTime": 46.86,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 46.86,
+          "endTime": 47.05,
+          "duration": 0.19
+        },
+        {
+          "text": "got",
+          "time": 47.05,
+          "endTime": 47.23,
+          "duration": 0.18
+        },
+        {
+          "text": "what",
+          "time": 47.23,
+          "endTime": 47.39,
+          "duration": 0.16
+        },
+        {
+          "text": "u",
+          "time": 47.39,
+          "endTime": 47.57,
+          "duration": 0.18
+        },
+        {
+          "text": "need",
+          "time": 47.57,
+          "endTime": 48.02,
+          "duration": 0.45
+        },
+        {
+          "text": "(TNT)",
+          "time": 48.88,
+          "endTime": 49.74,
+          "duration": 0.86
+        }
+      ]
+    },
+    {
+      "time": 49.74,
+      "endTime": 53.14,
+      "duration": 3.4,
+      "text": "대포 찍듯 찍어 Hits (TNT)",
+      "words": [
+        {
+          "text": "대포",
+          "time": 49.74,
+          "endTime": 50.17,
+          "duration": 0.43
+        },
+        {
+          "text": "찍듯",
+          "time": 50.17,
+          "endTime": 50.59,
+          "duration": 0.42
+        },
+        {
+          "text": "찍어",
+          "time": 50.59,
+          "endTime": 51,
+          "duration": 0.41
+        },
+        {
+          "text": "Hits",
+          "time": 51,
+          "endTime": 51.56,
+          "duration": 0.56
+        },
+        {
+          "text": "(TNT)",
+          "time": 52.21,
+          "endTime": 53.14,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 53.14,
+      "endTime": 56.49,
+      "duration": 3.35,
+      "text": "좌표 찍고 바로 빵 (What you mean?)",
+      "words": [
+        {
+          "text": "좌표",
+          "time": 53.14,
+          "endTime": 53.62,
+          "duration": 0.48
+        },
+        {
+          "text": "찍고",
+          "time": 53.62,
+          "endTime": 53.98,
+          "duration": 0.36
+        },
+        {
+          "text": "바로",
+          "time": 53.98,
+          "endTime": 54.39,
+          "duration": 0.41
+        },
+        {
+          "text": "빵",
+          "time": 54.39,
+          "endTime": 54.88,
+          "duration": 0.49
+        },
+        {
+          "text": "(What",
+          "time": 55.61,
+          "endTime": 55.76,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "time": 55.76,
+          "endTime": 56.04,
+          "duration": 0.28
+        },
+        {
+          "text": "mean?)",
+          "time": 56.04,
+          "endTime": 56.49,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 56.5,
+      "endTime": 60.01,
+      "duration": 3.51,
+      "text": "I'm about to TNT (TNT)",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 56.5,
+          "endTime": 56.74,
+          "duration": 0.24
+        },
+        {
+          "text": "about",
+          "time": 56.74,
+          "endTime": 57.18,
+          "duration": 0.44
+        },
+        {
+          "text": "to",
+          "time": 57.18,
+          "endTime": 57.38,
+          "duration": 0.2
+        },
+        {
+          "text": "TNT",
+          "time": 57.38,
+          "endTime": 59.06,
+          "duration": 1.68
+        },
+        {
+          "text": "(TNT)",
+          "time": 59.06,
+          "endTime": 60.01,
+          "duration": 0.95
+        }
+      ]
+    },
+    {
+      "time": 61.13,
+      "endTime": 64.45,
+      "duration": 3.32,
+      "text": "인 천 공항 열어 제껴 Roof",
+      "words": [
+        {
+          "text": "인",
+          "time": 61.13,
+          "endTime": 61.41,
+          "duration": 0.28
+        },
+        {
+          "text": "천",
+          "time": 61.96,
+          "endTime": 62.24,
+          "duration": 0.28
+        },
+        {
+          "text": "공항",
+          "time": 62.37,
+          "endTime": 62.78,
+          "duration": 0.41
+        },
+        {
+          "text": "열어",
+          "time": 62.78,
+          "endTime": 63.21,
+          "duration": 0.43
+        },
+        {
+          "text": "제껴",
+          "time": 63.21,
+          "endTime": 63.64,
+          "duration": 0.43
+        },
+        {
+          "text": "Roof",
+          "time": 63.64,
+          "endTime": 64.45,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 64.53,
+      "endTime": 67.85,
+      "duration": 3.32,
+      "text": "김 포 공항 열어 제껴 Roof",
+      "words": [
+        {
+          "text": "김",
+          "time": 64.53,
+          "endTime": 64.81,
+          "duration": 0.28
+        },
+        {
+          "text": "포",
+          "time": 65.36,
+          "endTime": 65.64,
+          "duration": 0.28
+        },
+        {
+          "text": "공항",
+          "time": 65.77,
+          "endTime": 66.18,
+          "duration": 0.41
+        },
+        {
+          "text": "열어",
+          "time": 66.18,
+          "endTime": 66.61,
+          "duration": 0.43
+        },
+        {
+          "text": "제껴",
+          "time": 66.61,
+          "endTime": 67.04,
+          "duration": 0.43
+        },
+        {
+          "text": "Roof",
+          "time": 67.04,
+          "endTime": 67.85,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 67.88,
+      "endTime": 71.25,
+      "duration": 3.37,
+      "text": "3, 2, 1 이젠 거의 미사 일",
+      "words": [
+        {
+          "text": "3,",
+          "time": 67.88,
+          "endTime": 68.31,
+          "duration": 0.43
+        },
+        {
+          "text": "2,",
+          "time": 68.31,
+          "endTime": 68.73,
+          "duration": 0.42
+        },
+        {
+          "text": "1",
+          "time": 68.73,
+          "endTime": 69.13,
+          "duration": 0.4
+        },
+        {
+          "text": "이젠",
+          "time": 69.13,
+          "endTime": 69.63,
+          "duration": 0.5
+        },
+        {
+          "text": "거의",
+          "time": 69.63,
+          "endTime": 70.03,
+          "duration": 0.4
+        },
+        {
+          "text": "미사",
+          "time": 70.03,
+          "endTime": 70.45,
+          "duration": 0.42
+        },
+        {
+          "text": "일",
+          "time": 70.45,
+          "endTime": 71.25,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 71.25,
+      "endTime": 74.54,
+      "duration": 3.29,
+      "text": "NY, LA 도쿄 바다 건너 휘잉",
+      "words": [
+        {
+          "text": "NY,",
+          "time": 71.25,
+          "endTime": 72.08,
+          "duration": 0.83
+        },
+        {
+          "text": "LA",
+          "time": 72.08,
+          "endTime": 72.49,
+          "duration": 0.41
+        },
+        {
+          "text": "도쿄",
+          "time": 72.49,
+          "endTime": 72.99,
+          "duration": 0.5
+        },
+        {
+          "text": "바다",
+          "time": 72.99,
+          "endTime": 73.4,
+          "duration": 0.41
+        },
+        {
+          "text": "건너",
+          "time": 73.4,
+          "endTime": 73.78,
+          "duration": 0.38
+        },
+        {
+          "text": "휘잉",
+          "time": 73.78,
+          "endTime": 74.54,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 74.28,
+      "endTime": 75.39,
+      "duration": 1.11,
+      "text": "And we pop out",
+      "words": [
+        {
+          "text": "And",
+          "time": 74.28,
+          "endTime": 74.42,
+          "duration": 0.14
+        },
+        {
+          "text": "we",
+          "time": 74.42,
+          "endTime": 74.66,
+          "duration": 0.24
+        },
+        {
+          "text": "pop",
+          "time": 74.66,
+          "endTime": 74.9,
+          "duration": 0.24
+        },
+        {
+          "text": "out",
+          "time": 74.9,
+          "endTime": 75.39,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 75.92,
+      "endTime": 78.72,
+      "duration": 2.8,
+      "text": "CO2에 불을 켜 When I pop out",
+      "words": [
+        {
+          "text": "CO2에",
+          "time": 75.92,
+          "endTime": 76.75,
+          "duration": 0.83
+        },
+        {
+          "text": "불을",
+          "time": 76.75,
+          "endTime": 77.14,
+          "duration": 0.39
+        },
+        {
+          "text": "켜",
+          "time": 77.14,
+          "endTime": 77.58,
+          "duration": 0.44
+        },
+        {
+          "text": "When",
+          "time": 77.58,
+          "endTime": 77.83,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 77.83,
+          "endTime": 78.03,
+          "duration": 0.2
+        },
+        {
+          "text": "pop",
+          "time": 78.03,
+          "endTime": 78.28,
+          "duration": 0.25
+        },
+        {
+          "text": "out",
+          "time": 78.28,
+          "endTime": 78.72,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 79.32,
+      "endTime": 82.09,
+      "duration": 2.77,
+      "text": "고개 까딱거릴 벌스 핏줄 빠딱",
+      "words": [
+        {
+          "text": "고개",
+          "time": 79.32,
+          "endTime": 79.74,
+          "duration": 0.42
+        },
+        {
+          "text": "까딱거릴",
+          "time": 79.74,
+          "endTime": 80.51,
+          "duration": 0.77
+        },
+        {
+          "text": "벌스",
+          "time": 80.51,
+          "endTime": 81.02,
+          "duration": 0.51
+        },
+        {
+          "text": "핏줄",
+          "time": 81.02,
+          "endTime": 81.47,
+          "duration": 0.45
+        },
+        {
+          "text": "빠딱",
+          "time": 81.47,
+          "endTime": 82.09,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 82.68,
+      "endTime": 84.4,
+      "duration": 1.72,
+      "text": "한밤 폭발 같은 Drums",
+      "words": [
+        {
+          "text": "한밤",
+          "time": 82.68,
+          "endTime": 83.08,
+          "duration": 0.4
+        },
+        {
+          "text": "폭발",
+          "time": 83.08,
+          "endTime": 83.51,
+          "duration": 0.43
+        },
+        {
+          "text": "같은",
+          "time": 83.51,
+          "endTime": 83.89,
+          "duration": 0.38
+        },
+        {
+          "text": "Drums",
+          "time": 83.89,
+          "endTime": 84.4,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 84.45,
+      "endTime": 85.77,
+      "duration": 1.32,
+      "text": "We gon rock out",
+      "words": [
+        {
+          "text": "We",
+          "time": 84.45,
+          "endTime": 84.67,
+          "duration": 0.22
+        },
+        {
+          "text": "gon",
+          "time": 84.67,
+          "endTime": 84.99,
+          "duration": 0.32
+        },
+        {
+          "text": "rock",
+          "time": 85.22,
+          "endTime": 85.45,
+          "duration": 0.23
+        },
+        {
+          "text": "out",
+          "time": 85.45,
+          "endTime": 85.77,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 86.06,
+      "endTime": 87.56,
+      "duration": 1.5,
+      "text": "We gon, we gon",
+      "words": [
+        {
+          "text": "We",
+          "time": 86.06,
+          "endTime": 86.3,
+          "duration": 0.24
+        },
+        {
+          "text": "gon,",
+          "time": 86.3,
+          "endTime": 86.6,
+          "duration": 0.3
+        },
+        {
+          "text": "we",
+          "time": 86.97,
+          "endTime": 87.22,
+          "duration": 0.25
+        },
+        {
+          "text": "gon",
+          "time": 87.22,
+          "endTime": 87.56,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 87.74,
+      "endTime": 90.58,
+      "duration": 2.84,
+      "text": "Pumpin up 서울 시",
+      "words": [
+        {
+          "text": "Pumpin",
+          "time": 87.74,
+          "endTime": 88.3,
+          "duration": 0.56
+        },
+        {
+          "text": "up",
+          "time": 88.3,
+          "endTime": 89.4,
+          "duration": 1.1
+        },
+        {
+          "text": "서울",
+          "time": 89.4,
+          "endTime": 89.84,
+          "duration": 0.44
+        },
+        {
+          "text": "시",
+          "time": 89.84,
+          "endTime": 90.58,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 91.16,
+      "endTime": 93.78,
+      "duration": 2.62,
+      "text": "밤새 워 시나 위",
+      "words": [
+        {
+          "text": "밤새",
+          "time": 91.16,
+          "endTime": 91.64,
+          "duration": 0.48
+        },
+        {
+          "text": "워",
+          "time": 91.64,
+          "endTime": 92.8,
+          "duration": 1.16
+        },
+        {
+          "text": "시나",
+          "time": 92.8,
+          "endTime": 93.22,
+          "duration": 0.42
+        },
+        {
+          "text": "위",
+          "time": 93.22,
+          "endTime": 93.78,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 94.5,
+      "endTime": 97.1,
+      "duration": 2.6,
+      "text": "춤을 춰 신들 린",
+      "words": [
+        {
+          "text": "춤을",
+          "time": 94.5,
+          "endTime": 95.01,
+          "duration": 0.51
+        },
+        {
+          "text": "춰",
+          "time": 95.01,
+          "endTime": 96.16,
+          "duration": 1.15
+        },
+        {
+          "text": "신들",
+          "time": 96.16,
+          "endTime": 96.61,
+          "duration": 0.45
+        },
+        {
+          "text": "린",
+          "time": 96.61,
+          "endTime": 97.1,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 97.88,
+      "endTime": 100.43,
+      "duration": 2.55,
+      "text": "Who we are? TNT",
+      "words": [
+        {
+          "text": "Who",
+          "time": 97.88,
+          "endTime": 98.1,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 98.1,
+          "endTime": 98.38,
+          "duration": 0.28
+        },
+        {
+          "text": "are?",
+          "time": 98.38,
+          "endTime": 99.63,
+          "duration": 1.25
+        },
+        {
+          "text": "TNT",
+          "time": 99.63,
+          "endTime": 100.43,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 100.41,
+      "endTime": 103.79,
+      "duration": 3.38,
+      "text": "Tell me, I got what u need (TNT)",
+      "words": [
+        {
+          "text": "Tell",
+          "time": 100.41,
+          "endTime": 100.66,
+          "duration": 0.25
+        },
+        {
+          "text": "me,",
+          "time": 100.66,
+          "endTime": 100.9,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 100.9,
+          "endTime": 101.1,
+          "duration": 0.2
+        },
+        {
+          "text": "got",
+          "time": 101.1,
+          "endTime": 101.27,
+          "duration": 0.17
+        },
+        {
+          "text": "what",
+          "time": 101.27,
+          "endTime": 101.44,
+          "duration": 0.17
+        },
+        {
+          "text": "u",
+          "time": 101.44,
+          "endTime": 101.62,
+          "duration": 0.18
+        },
+        {
+          "text": "need",
+          "time": 101.62,
+          "endTime": 102.07,
+          "duration": 0.45
+        },
+        {
+          "text": "(TNT)",
+          "time": 102.92,
+          "endTime": 103.79,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 103.82,
+      "endTime": 107.21,
+      "duration": 3.39,
+      "text": "대포 찍듯 찍어 Hits (TNT)",
+      "words": [
+        {
+          "text": "대포",
+          "time": 103.82,
+          "endTime": 104.25,
+          "duration": 0.43
+        },
+        {
+          "text": "찍듯",
+          "time": 104.25,
+          "endTime": 104.67,
+          "duration": 0.42
+        },
+        {
+          "text": "찍어",
+          "time": 104.67,
+          "endTime": 105.08,
+          "duration": 0.41
+        },
+        {
+          "text": "Hits",
+          "time": 105.08,
+          "endTime": 105.63,
+          "duration": 0.55
+        },
+        {
+          "text": "(TNT)",
+          "time": 106.29,
+          "endTime": 107.21,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 107.22,
+      "endTime": 110.58,
+      "duration": 3.36,
+      "text": "좌표 찍고 바로 빵 (What you mean?)",
+      "words": [
+        {
+          "text": "좌표",
+          "time": 107.22,
+          "endTime": 107.7,
+          "duration": 0.48
+        },
+        {
+          "text": "찍고",
+          "time": 107.7,
+          "endTime": 108.06,
+          "duration": 0.36
+        },
+        {
+          "text": "바로",
+          "time": 108.06,
+          "endTime": 108.48,
+          "duration": 0.42
+        },
+        {
+          "text": "빵",
+          "time": 108.48,
+          "endTime": 108.97,
+          "duration": 0.49
+        },
+        {
+          "text": "(What",
+          "time": 109.7,
+          "endTime": 109.85,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "time": 109.85,
+          "endTime": 110.12,
+          "duration": 0.27
+        },
+        {
+          "text": "mean?)",
+          "time": 110.12,
+          "endTime": 110.58,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 110.62,
+      "endTime": 114.13,
+      "duration": 3.51,
+      "text": "I'm about to TNT (TNT)",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 110.62,
+          "endTime": 110.86,
+          "duration": 0.24
+        },
+        {
+          "text": "about",
+          "time": 110.86,
+          "endTime": 111.3,
+          "duration": 0.44
+        },
+        {
+          "text": "to",
+          "time": 111.3,
+          "endTime": 111.5,
+          "duration": 0.2
+        },
+        {
+          "text": "TNT",
+          "time": 111.5,
+          "endTime": 113.18,
+          "duration": 1.68
+        },
+        {
+          "text": "(TNT)",
+          "time": 113.18,
+          "endTime": 114.13,
+          "duration": 0.95
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\n열여섯 여전히 모지 리\n방구 석 매일 밤 다섯 철부 지\n스튜디 오의 컴터 앞 깨어난 DNA\n뇌신경에 Bring the fire 마치 TNT\nPop out\nCO2에 불을 켜 When I pop out\n고개 까딱거릴 벌스 핏줄 빠딱\n한밤 폭발 같은 Drums\nWe gon rock out\nWe gon, we gon\nPumpin up 서울 시\n밤새 워 시나 위\n춤을 춰 신들 린\nWho we are? TNT\nTell me, I got what u need (TNT)\n대포 찍듯 찍어 Hits (TNT)\n좌표 찍고 바로 빵 (What you mean?)\nI'm about to TNT (TNT)\n인 천 공항 열어 제껴 Roof\n김 포 공항 열어 제껴 Roof\n3, 2, 1 이젠 거의 미사 일\nNY, LA 도쿄 바다 건너 휘잉\nAnd we pop out\nCO2에 불을 켜 When I pop out\n고개 까딱거릴 벌스 핏줄 빠딱\n한밤 폭발 같은 Drums\nWe gon rock out\nWe gon, we gon\nPumpin up 서울 시\n밤새 워 시나 위\n춤을 춰 신들 린\nWho we are? TNT\nTell me, I got what u need (TNT)\n대포 찍듯 찍어 Hits (TNT)\n좌표 찍고 바로 빵 (What you mean?)\nI'm about to TNT (TNT)"
+}

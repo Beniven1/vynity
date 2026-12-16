@@ -1,0 +1,6207 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 3.79,
+      "duration": 3.79,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 4.09,
+      "endTime": 16.24,
+      "duration": 12.15,
+      "text": "吉 他 ： Nile Rodgers",
+      "words": [
+        {
+          "text": "吉",
+          "hasTrailingSpace": false,
+          "time": 4.09,
+          "endTime": 6.52,
+          "duration": 2.43
+        },
+        {
+          "text": "他",
+          "hasTrailingSpace": false,
+          "time": 6.52,
+          "endTime": 8.95,
+          "duration": 2.43
+        },
+        {
+          "text": "：",
+          "hasTrailingSpace": false,
+          "time": 8.95,
+          "endTime": 11.38,
+          "duration": 2.43
+        },
+        {
+          "text": "Nile",
+          "hasTrailingSpace": true,
+          "time": 11.38,
+          "endTime": 13.81,
+          "duration": 2.43
+        },
+        {
+          "text": "Rodgers",
+          "hasTrailingSpace": false,
+          "time": 13.81,
+          "endTime": 16.24,
+          "duration": 2.43
+        }
+      ]
+    },
+    {
+      "time": 31.42,
+      "endTime": 34.09,
+      "duration": 2.67,
+      "text": "Like the legend of the Phoenix",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 31.42,
+          "endTime": 31.81,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 31.81,
+          "endTime": 31.96,
+          "duration": 0.15
+        },
+        {
+          "text": "legend",
+          "hasTrailingSpace": true,
+          "time": 31.96,
+          "endTime": 32.59,
+          "duration": 0.63
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 32.59,
+          "endTime": 32.74,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 32.74,
+          "endTime": 32.86,
+          "duration": 0.12
+        },
+        {
+          "text": "Phoenix",
+          "hasTrailingSpace": false,
+          "time": 32.86,
+          "endTime": 34.09,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 35.98,
+      "endTime": 38.23,
+      "duration": 2.25,
+      "text": "All ends with beginnings",
+      "words": [
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 35.98,
+          "endTime": 36.28,
+          "duration": 0.3
+        },
+        {
+          "text": "ends",
+          "hasTrailingSpace": true,
+          "time": 36.28,
+          "endTime": 36.64,
+          "duration": 0.36
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 36.64,
+          "endTime": 36.85,
+          "duration": 0.21
+        },
+        {
+          "text": "beginnings",
+          "hasTrailingSpace": false,
+          "time": 36.85,
+          "endTime": 38.23,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 39.94,
+      "endTime": 42.43,
+      "duration": 2.49,
+      "text": "What keeps the planet spinning",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 39.94,
+          "endTime": 40.33,
+          "duration": 0.39
+        },
+        {
+          "text": "keeps",
+          "hasTrailingSpace": true,
+          "time": 40.33,
+          "endTime": 40.63,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 40.63,
+          "endTime": 40.75,
+          "duration": 0.12
+        },
+        {
+          "text": "planet",
+          "hasTrailingSpace": true,
+          "time": 40.75,
+          "endTime": 41.17,
+          "duration": 0.42
+        },
+        {
+          "text": "spinning",
+          "hasTrailingSpace": false,
+          "time": 41.17,
+          "endTime": 42.43,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 43.18,
+      "endTime": 44.14,
+      "duration": 0.96,
+      "text": "Ahh",
+      "words": [
+        {
+          "text": "Ahh",
+          "hasTrailingSpace": false,
+          "time": 43.18,
+          "endTime": 44.14,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 44.17,
+      "endTime": 48.73,
+      "duration": 4.56,
+      "text": "The force from the beginning, love",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 44.17,
+          "endTime": 44.38,
+          "duration": 0.21
+        },
+        {
+          "text": "force",
+          "hasTrailingSpace": true,
+          "time": 44.38,
+          "endTime": 44.8,
+          "duration": 0.42
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 44.8,
+          "endTime": 44.92,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 44.92,
+          "endTime": 45.1,
+          "duration": 0.18
+        },
+        {
+          "text": "beginning,",
+          "hasTrailingSpace": false,
+          "time": 45.1,
+          "endTime": 47.8,
+          "duration": 2.7
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 47.8,
+          "endTime": 48.73,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 49.63,
+      "endTime": 52.96,
+      "duration": 3.33,
+      "text": "We've come too far",
+      "words": [
+        {
+          "text": "We've",
+          "hasTrailingSpace": true,
+          "time": 49.63,
+          "endTime": 50.92,
+          "duration": 1.29
+        },
+        {
+          "text": "come",
+          "hasTrailingSpace": true,
+          "time": 50.92,
+          "endTime": 51.19,
+          "duration": 0.27
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": true,
+          "time": 51.19,
+          "endTime": 51.4,
+          "duration": 0.21
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 51.4,
+          "endTime": 52.96,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 52.99,
+      "endTime": 57.28,
+      "duration": 4.29,
+      "text": "To give up who we are",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 52.99,
+          "endTime": 53.32,
+          "duration": 0.33
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 53.32,
+          "endTime": 53.65,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 53.65,
+          "endTime": 54.94,
+          "duration": 1.29
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 54.94,
+          "endTime": 55.33,
+          "duration": 0.39
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 55.33,
+          "endTime": 55.69,
+          "duration": 0.36
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": false,
+          "time": 55.69,
+          "endTime": 57.28,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 57.49,
+      "endTime": 61.24,
+      "duration": 3.75,
+      "text": "So let's raise the bar",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 57.49,
+          "endTime": 57.85,
+          "duration": 0.36
+        },
+        {
+          "text": "let's",
+          "hasTrailingSpace": true,
+          "time": 57.85,
+          "endTime": 59.17,
+          "duration": 1.32
+        },
+        {
+          "text": "raise",
+          "hasTrailingSpace": true,
+          "time": 59.17,
+          "endTime": 59.53,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 59.53,
+          "endTime": 59.65,
+          "duration": 0.12
+        },
+        {
+          "text": "bar",
+          "hasTrailingSpace": false,
+          "time": 59.65,
+          "endTime": 61.24,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 61.3,
+      "endTime": 66.1,
+      "duration": 4.8,
+      "text": "And our cups to the stars",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 61.3,
+          "endTime": 61.66,
+          "duration": 0.36
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 61.66,
+          "endTime": 61.78,
+          "duration": 0.12
+        },
+        {
+          "text": "cups",
+          "hasTrailingSpace": true,
+          "time": 61.78,
+          "endTime": 63.31,
+          "duration": 1.53
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 63.31,
+          "endTime": 63.64,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 63.64,
+          "endTime": 63.76,
+          "duration": 0.12
+        },
+        {
+          "text": "stars",
+          "hasTrailingSpace": false,
+          "time": 63.76,
+          "endTime": 66.1,
+          "duration": 2.34
+        }
+      ]
+    },
+    {
+      "time": 66.31,
+      "endTime": 68.47,
+      "duration": 2.16,
+      "text": "She's up all night to the sun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 66.31,
+          "endTime": 66.7,
+          "duration": 0.39
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 66.7,
+          "endTime": 66.94,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 66.94,
+          "endTime": 67.09,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 67.09,
+          "endTime": 67.36,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 67.36,
+          "endTime": 67.54,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 67.54,
+          "endTime": 67.69,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 67.69,
+          "endTime": 68.47,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 68.53,
+      "endTime": 70.48,
+      "duration": 1.95,
+      "text": "I'm up all night to get some",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 68.53,
+          "endTime": 68.74,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 68.74,
+          "endTime": 68.98,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 68.98,
+          "endTime": 69.16,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 69.16,
+          "endTime": 69.43,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 69.43,
+          "endTime": 69.58,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 69.58,
+          "endTime": 69.76,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 69.76,
+          "endTime": 70.48,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 70.51,
+      "endTime": 72.49,
+      "duration": 1.98,
+      "text": "She's up all night for good fun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 70.51,
+          "endTime": 70.84,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 70.84,
+          "endTime": 71.08,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 71.08,
+          "endTime": 71.23,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 71.23,
+          "endTime": 71.5,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 71.5,
+          "endTime": 71.65,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 71.65,
+          "endTime": 71.86,
+          "duration": 0.21
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 71.86,
+          "endTime": 72.49,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 72.67,
+      "endTime": 74.53,
+      "duration": 1.86,
+      "text": "I'm up all night to get lucky",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 72.67,
+          "endTime": 72.88,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 72.88,
+          "endTime": 73.12,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 73.12,
+          "endTime": 73.27,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 73.27,
+          "endTime": 73.6,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 73.6,
+          "endTime": 73.72,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 73.72,
+          "endTime": 73.93,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 73.93,
+          "endTime": 74.53,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 74.71,
+      "endTime": 76.63,
+      "duration": 1.92,
+      "text": "We're up all night 'til the sun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 74.71,
+          "endTime": 74.98,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 74.98,
+          "endTime": 75.19,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 75.19,
+          "endTime": 75.34,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 75.34,
+          "endTime": 75.64,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 75.64,
+          "endTime": 75.79,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 75.79,
+          "endTime": 75.91,
+          "duration": 0.12
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 75.91,
+          "endTime": 76.63,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 76.78,
+      "endTime": 78.7,
+      "duration": 1.92,
+      "text": "We're up all night to get some",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 76.78,
+          "endTime": 77.05,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 77.05,
+          "endTime": 77.26,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 77.26,
+          "endTime": 77.41,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 77.41,
+          "endTime": 77.71,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 77.71,
+          "endTime": 77.83,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 77.83,
+          "endTime": 78.04,
+          "duration": 0.21
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 78.04,
+          "endTime": 78.7,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 78.82,
+      "endTime": 80.77,
+      "duration": 1.95,
+      "text": "We're up all night for good fun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 78.82,
+          "endTime": 79.12,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 79.12,
+          "endTime": 79.33,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 79.33,
+          "endTime": 79.48,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 79.48,
+          "endTime": 79.75,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 79.75,
+          "endTime": 79.9,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 79.9,
+          "endTime": 80.14,
+          "duration": 0.24
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 80.14,
+          "endTime": 80.77,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 80.89,
+      "endTime": 82.84,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 80.89,
+          "endTime": 81.19,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 81.19,
+          "endTime": 81.4,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 81.4,
+          "endTime": 81.55,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 81.55,
+          "endTime": 81.85,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 81.85,
+          "endTime": 81.97,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 81.97,
+          "endTime": 82.21,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 82.21,
+          "endTime": 82.84,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 82.96,
+      "endTime": 84.91,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 82.96,
+          "endTime": 83.26,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 83.26,
+          "endTime": 83.47,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 83.47,
+          "endTime": 83.62,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 83.62,
+          "endTime": 83.92,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 83.92,
+          "endTime": 84.04,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 84.04,
+          "endTime": 84.28,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 84.28,
+          "endTime": 84.91,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 85.03,
+      "endTime": 86.95,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 85.03,
+          "endTime": 85.33,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 85.33,
+          "endTime": 85.54,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 85.54,
+          "endTime": 85.69,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 85.69,
+          "endTime": 85.99,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 85.99,
+          "endTime": 86.11,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 86.11,
+          "endTime": 86.35,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 86.35,
+          "endTime": 86.95,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 87.1,
+      "endTime": 89.05,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 87.1,
+          "endTime": 87.4,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 87.4,
+          "endTime": 87.61,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 87.61,
+          "endTime": 87.76,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 87.76,
+          "endTime": 88.06,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 88.06,
+          "endTime": 88.18,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 88.18,
+          "endTime": 88.39,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 88.39,
+          "endTime": 89.05,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 89.17,
+      "endTime": 91.39,
+      "duration": 2.22,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 89.17,
+          "endTime": 89.47,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 89.47,
+          "endTime": 89.68,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 89.68,
+          "endTime": 89.83,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 89.83,
+          "endTime": 90.13,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 90.13,
+          "endTime": 90.25,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 90.25,
+          "endTime": 90.46,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 90.46,
+          "endTime": 91.39,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 97.96,
+      "endTime": 100.3,
+      "duration": 2.34,
+      "text": "The present has no ribbon",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 97.96,
+          "endTime": 98.17,
+          "duration": 0.21
+        },
+        {
+          "text": "present",
+          "hasTrailingSpace": true,
+          "time": 98.17,
+          "endTime": 98.65,
+          "duration": 0.48
+        },
+        {
+          "text": "has",
+          "hasTrailingSpace": true,
+          "time": 98.65,
+          "endTime": 98.92,
+          "duration": 0.27
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 98.92,
+          "endTime": 99.13,
+          "duration": 0.21
+        },
+        {
+          "text": "ribbon",
+          "hasTrailingSpace": false,
+          "time": 99.13,
+          "endTime": 100.3,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 102.04,
+      "endTime": 104.59,
+      "duration": 2.55,
+      "text": "Your gift keeps on giving",
+      "words": [
+        {
+          "text": "Your",
+          "hasTrailingSpace": true,
+          "time": 102.04,
+          "endTime": 102.34,
+          "duration": 0.3
+        },
+        {
+          "text": "gift",
+          "hasTrailingSpace": true,
+          "time": 102.34,
+          "endTime": 102.76,
+          "duration": 0.42
+        },
+        {
+          "text": "keeps",
+          "hasTrailingSpace": true,
+          "time": 102.76,
+          "endTime": 103.12,
+          "duration": 0.36
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 103.12,
+          "endTime": 103.3,
+          "duration": 0.18
+        },
+        {
+          "text": "giving",
+          "hasTrailingSpace": false,
+          "time": 103.3,
+          "endTime": 104.59,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 106.3,
+      "endTime": 109.06,
+      "duration": 2.76,
+      "text": "What is this I'm feeling",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 106.3,
+          "endTime": 106.78,
+          "duration": 0.48
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 106.78,
+          "endTime": 106.96,
+          "duration": 0.18
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 106.96,
+          "endTime": 107.26,
+          "duration": 0.3
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 107.26,
+          "endTime": 107.44,
+          "duration": 0.18
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": false,
+          "time": 107.44,
+          "endTime": 109.06,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 110.47,
+      "endTime": 112.69,
+      "duration": 2.22,
+      "text": "If you want to leave I'm with it",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 110.47,
+          "endTime": 110.59,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 110.59,
+          "endTime": 110.71,
+          "duration": 0.12
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 110.71,
+          "endTime": 111.01,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 111.01,
+          "endTime": 111.07,
+          "duration": 0.06
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 111.07,
+          "endTime": 111.4,
+          "duration": 0.33
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 111.4,
+          "endTime": 111.58,
+          "duration": 0.18
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 111.58,
+          "endTime": 111.94,
+          "duration": 0.36
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": false,
+          "time": 111.94,
+          "endTime": 112.69,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 113.53,
+      "endTime": 114.91,
+      "duration": 1.38,
+      "text": "Ahh",
+      "words": [
+        {
+          "text": "Ahh",
+          "hasTrailingSpace": false,
+          "time": 113.53,
+          "endTime": 114.91,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 115.75,
+      "endTime": 119.17,
+      "duration": 3.42,
+      "text": "We've come too far",
+      "words": [
+        {
+          "text": "We've",
+          "hasTrailingSpace": true,
+          "time": 115.75,
+          "endTime": 117.1,
+          "duration": 1.35
+        },
+        {
+          "text": "come",
+          "hasTrailingSpace": true,
+          "time": 117.1,
+          "endTime": 117.37,
+          "duration": 0.27
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": true,
+          "time": 117.37,
+          "endTime": 117.58,
+          "duration": 0.21
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 117.58,
+          "endTime": 119.17,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 119.17,
+      "endTime": 123.49,
+      "duration": 4.32,
+      "text": "To give up who we are",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 119.17,
+          "endTime": 119.5,
+          "duration": 0.33
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 119.5,
+          "endTime": 119.83,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 119.83,
+          "endTime": 121.09,
+          "duration": 1.26
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 121.09,
+          "endTime": 121.51,
+          "duration": 0.42
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 121.51,
+          "endTime": 121.87,
+          "duration": 0.36
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": false,
+          "time": 121.87,
+          "endTime": 123.49,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 123.67,
+      "endTime": 127.42,
+      "duration": 3.75,
+      "text": "So let's raise the bar",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 123.67,
+          "endTime": 124.03,
+          "duration": 0.36
+        },
+        {
+          "text": "let's",
+          "hasTrailingSpace": true,
+          "time": 124.03,
+          "endTime": 125.35,
+          "duration": 1.32
+        },
+        {
+          "text": "raise",
+          "hasTrailingSpace": true,
+          "time": 125.35,
+          "endTime": 125.71,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 125.71,
+          "endTime": 125.86,
+          "duration": 0.15
+        },
+        {
+          "text": "bar",
+          "hasTrailingSpace": false,
+          "time": 125.86,
+          "endTime": 127.42,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 127.48,
+      "endTime": 132.28,
+      "duration": 4.8,
+      "text": "And our cups to the stars",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 127.48,
+          "endTime": 127.84,
+          "duration": 0.36
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 127.84,
+          "endTime": 127.96,
+          "duration": 0.12
+        },
+        {
+          "text": "cups",
+          "hasTrailingSpace": true,
+          "time": 127.96,
+          "endTime": 129.49,
+          "duration": 1.53
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 129.49,
+          "endTime": 129.82,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 129.82,
+          "endTime": 129.97,
+          "duration": 0.15
+        },
+        {
+          "text": "stars",
+          "hasTrailingSpace": false,
+          "time": 129.97,
+          "endTime": 132.28,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 132.49,
+      "endTime": 134.65,
+      "duration": 2.16,
+      "text": "She's up all night 'til the sun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 132.49,
+          "endTime": 132.88,
+          "duration": 0.39
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 132.88,
+          "endTime": 133.12,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 133.12,
+          "endTime": 133.27,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 133.27,
+          "endTime": 133.57,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 133.57,
+          "endTime": 133.72,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 133.72,
+          "endTime": 133.87,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 133.87,
+          "endTime": 134.65,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 134.71,
+      "endTime": 136.66,
+      "duration": 1.95,
+      "text": "I'm up all night to get some",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 134.71,
+          "endTime": 134.92,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 134.92,
+          "endTime": 135.16,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 135.16,
+          "endTime": 135.34,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 135.34,
+          "endTime": 135.64,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 135.64,
+          "endTime": 135.76,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 135.76,
+          "endTime": 135.97,
+          "duration": 0.21
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 135.97,
+          "endTime": 136.66,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 136.69,
+      "endTime": 138.7,
+      "duration": 2.01,
+      "text": "She's up all night for good fun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 136.69,
+          "endTime": 137.02,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 137.02,
+          "endTime": 137.26,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 137.26,
+          "endTime": 137.41,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 137.41,
+          "endTime": 137.68,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 137.68,
+          "endTime": 137.83,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 137.83,
+          "endTime": 138.04,
+          "duration": 0.21
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 138.04,
+          "endTime": 138.7,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 138.85,
+      "endTime": 140.74,
+      "duration": 1.89,
+      "text": "I'm up all night to get lucky",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 138.85,
+          "endTime": 139.09,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 139.09,
+          "endTime": 139.3,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 139.3,
+          "endTime": 139.48,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 139.48,
+          "endTime": 139.78,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 139.78,
+          "endTime": 139.9,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 139.9,
+          "endTime": 140.11,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 140.11,
+          "endTime": 140.74,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 140.89,
+      "endTime": 142.81,
+      "duration": 1.92,
+      "text": "We're up all night 'til the sun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 140.89,
+          "endTime": 141.16,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 141.16,
+          "endTime": 141.37,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 141.37,
+          "endTime": 141.52,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 141.52,
+          "endTime": 141.82,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 141.82,
+          "endTime": 141.97,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 141.97,
+          "endTime": 142.09,
+          "duration": 0.12
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 142.09,
+          "endTime": 142.81,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 142.96,
+      "endTime": 144.88,
+      "duration": 1.92,
+      "text": "We're up all night to get some",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 142.96,
+          "endTime": 143.23,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 143.23,
+          "endTime": 143.44,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 143.44,
+          "endTime": 143.59,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 143.59,
+          "endTime": 143.89,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 143.89,
+          "endTime": 144.01,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 144.01,
+          "endTime": 144.22,
+          "duration": 0.21
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 144.22,
+          "endTime": 144.88,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 145.03,
+      "endTime": 146.95,
+      "duration": 1.92,
+      "text": "We're up all night for good fun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 145.03,
+          "endTime": 145.3,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 145.3,
+          "endTime": 145.51,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 145.51,
+          "endTime": 145.66,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 145.66,
+          "endTime": 145.96,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 145.96,
+          "endTime": 146.08,
+          "duration": 0.12
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 146.08,
+          "endTime": 146.32,
+          "duration": 0.24
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 146.32,
+          "endTime": 146.95,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 147.1,
+      "endTime": 149.02,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 147.1,
+          "endTime": 147.37,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 147.37,
+          "endTime": 147.58,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 147.58,
+          "endTime": 147.73,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 147.73,
+          "endTime": 148.03,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 148.03,
+          "endTime": 148.15,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 148.15,
+          "endTime": 148.39,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 148.39,
+          "endTime": 149.02,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 149.14,
+      "endTime": 151.09,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 149.14,
+          "endTime": 149.44,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 149.44,
+          "endTime": 149.65,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 149.65,
+          "endTime": 149.8,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 149.8,
+          "endTime": 150.1,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 150.1,
+          "endTime": 150.22,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 150.22,
+          "endTime": 150.43,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 150.43,
+          "endTime": 151.09,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 151.21,
+      "endTime": 153.16,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 151.21,
+          "endTime": 151.51,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 151.51,
+          "endTime": 151.72,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 151.72,
+          "endTime": 151.87,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 151.87,
+          "endTime": 152.17,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 152.17,
+          "endTime": 152.29,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 152.29,
+          "endTime": 152.5,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 152.5,
+          "endTime": 153.16,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 153.28,
+      "endTime": 155.23,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 153.28,
+          "endTime": 153.58,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 153.58,
+          "endTime": 153.79,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 153.79,
+          "endTime": 153.94,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 153.94,
+          "endTime": 154.24,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 154.24,
+          "endTime": 154.36,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 154.36,
+          "endTime": 154.57,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 154.57,
+          "endTime": 155.23,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 155.35,
+      "endTime": 157.27,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 155.35,
+          "endTime": 155.65,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 155.65,
+          "endTime": 155.86,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 155.86,
+          "endTime": 156.01,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 156.01,
+          "endTime": 156.31,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 156.31,
+          "endTime": 156.43,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 156.43,
+          "endTime": 156.64,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 156.64,
+          "endTime": 157.27,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 157.33,
+      "endTime": 159.43,
+      "duration": 2.1,
+      "text": "She's up all night 'til the sun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 157.33,
+          "endTime": 157.69,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 157.69,
+          "endTime": 157.93,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 157.93,
+          "endTime": 158.08,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 158.08,
+          "endTime": 158.38,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 158.38,
+          "endTime": 158.53,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 158.53,
+          "endTime": 158.68,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 158.68,
+          "endTime": 159.43,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 159.55,
+      "endTime": 161.44,
+      "duration": 1.89,
+      "text": "I'm up all night to get some",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 159.55,
+          "endTime": 159.76,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 159.76,
+          "endTime": 159.97,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 159.97,
+          "endTime": 160.15,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 160.15,
+          "endTime": 160.45,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 160.45,
+          "endTime": 160.57,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 160.57,
+          "endTime": 160.75,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 160.75,
+          "endTime": 161.44,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 161.5,
+      "endTime": 163.48,
+      "duration": 1.98,
+      "text": "She's up all night for good fun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 161.5,
+          "endTime": 161.83,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 161.83,
+          "endTime": 162.07,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 162.07,
+          "endTime": 162.22,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 162.22,
+          "endTime": 162.49,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 162.49,
+          "endTime": 162.64,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 162.64,
+          "endTime": 162.85,
+          "duration": 0.21
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 162.85,
+          "endTime": 163.48,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 163.66,
+      "endTime": 165.52,
+      "duration": 1.86,
+      "text": "I'm up all night to get lucky",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 163.66,
+          "endTime": 163.9,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 163.9,
+          "endTime": 164.11,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 164.11,
+          "endTime": 164.29,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 164.29,
+          "endTime": 164.59,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 164.59,
+          "endTime": 164.74,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 164.74,
+          "endTime": 164.95,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 164.95,
+          "endTime": 165.52,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 165.7,
+      "endTime": 167.65,
+      "duration": 1.95,
+      "text": "We're up all night 'til the sun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 165.7,
+          "endTime": 166,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 166,
+          "endTime": 166.18,
+          "duration": 0.18
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 166.18,
+          "endTime": 166.36,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 166.36,
+          "endTime": 166.63,
+          "duration": 0.27
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 166.63,
+          "endTime": 166.78,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 166.78,
+          "endTime": 166.93,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 166.93,
+          "endTime": 167.65,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 167.8,
+      "endTime": 169.72,
+      "duration": 1.92,
+      "text": "We're up all night to get some",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 167.8,
+          "endTime": 168.04,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 168.04,
+          "endTime": 168.25,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 168.25,
+          "endTime": 168.4,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 168.4,
+          "endTime": 168.7,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 168.7,
+          "endTime": 168.85,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 168.85,
+          "endTime": 169.03,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 169.03,
+          "endTime": 169.72,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 169.84,
+      "endTime": 171.76,
+      "duration": 1.92,
+      "text": "We're up all night for good fun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 169.84,
+          "endTime": 170.11,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 170.11,
+          "endTime": 170.32,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 170.32,
+          "endTime": 170.47,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 170.47,
+          "endTime": 170.77,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 170.77,
+          "endTime": 170.89,
+          "duration": 0.12
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 170.89,
+          "endTime": 171.13,
+          "duration": 0.24
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 171.13,
+          "endTime": 171.76,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 171.91,
+      "endTime": 173.83,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 171.91,
+          "endTime": 172.18,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 172.18,
+          "endTime": 172.42,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 172.42,
+          "endTime": 172.54,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 172.54,
+          "endTime": 172.84,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 172.84,
+          "endTime": 172.99,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 172.99,
+          "endTime": 173.2,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 173.2,
+          "endTime": 173.83,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 173.95,
+      "endTime": 175.9,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 173.95,
+          "endTime": 174.25,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 174.25,
+          "endTime": 174.49,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 174.49,
+          "endTime": 174.61,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 174.61,
+          "endTime": 174.94,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 174.94,
+          "endTime": 175.06,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 175.06,
+          "endTime": 175.27,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 175.27,
+          "endTime": 175.9,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 176.02,
+      "endTime": 177.97,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 176.02,
+          "endTime": 176.32,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 176.32,
+          "endTime": 176.53,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 176.53,
+          "endTime": 176.68,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 176.68,
+          "endTime": 176.98,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 176.98,
+          "endTime": 177.13,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 177.13,
+          "endTime": 177.34,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 177.34,
+          "endTime": 177.97,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 178.09,
+      "endTime": 180.01,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 178.09,
+          "endTime": 178.39,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 178.39,
+          "endTime": 178.6,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 178.6,
+          "endTime": 178.75,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 178.75,
+          "endTime": 179.05,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 179.05,
+          "endTime": 179.2,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 179.2,
+          "endTime": 179.38,
+          "duration": 0.18
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 179.38,
+          "endTime": 180.01,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 180.16,
+      "endTime": 182.11,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 180.16,
+          "endTime": 180.46,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 180.46,
+          "endTime": 180.67,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 180.67,
+          "endTime": 180.82,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 180.82,
+          "endTime": 181.12,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 181.12,
+          "endTime": 181.24,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 181.24,
+          "endTime": 181.48,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 181.48,
+          "endTime": 182.11,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 182.14,
+      "endTime": 184.24,
+      "duration": 2.1,
+      "text": "She's up all night 'til the sun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 182.14,
+          "endTime": 182.5,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 182.5,
+          "endTime": 182.74,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 182.74,
+          "endTime": 182.89,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 182.89,
+          "endTime": 183.19,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 183.19,
+          "endTime": 183.37,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 183.37,
+          "endTime": 183.52,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 183.52,
+          "endTime": 184.24,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 184.36,
+      "endTime": 186.25,
+      "duration": 1.89,
+      "text": "I'm up all night to get some",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 184.36,
+          "endTime": 184.57,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 184.57,
+          "endTime": 184.81,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 184.81,
+          "endTime": 184.96,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 184.96,
+          "endTime": 185.26,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 185.26,
+          "endTime": 185.41,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 185.41,
+          "endTime": 185.59,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 185.59,
+          "endTime": 186.25,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 186.31,
+      "endTime": 188.32,
+      "duration": 2.01,
+      "text": "She's up all night for good fun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 186.31,
+          "endTime": 186.64,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 186.64,
+          "endTime": 186.88,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 186.88,
+          "endTime": 187.06,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 187.06,
+          "endTime": 187.33,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 187.33,
+          "endTime": 187.45,
+          "duration": 0.12
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 187.45,
+          "endTime": 187.66,
+          "duration": 0.21
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 187.66,
+          "endTime": 188.32,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 188.47,
+      "endTime": 190.36,
+      "duration": 1.89,
+      "text": "I'm up all night to get lucky",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 188.47,
+          "endTime": 188.71,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 188.71,
+          "endTime": 188.92,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 188.92,
+          "endTime": 189.1,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 189.1,
+          "endTime": 189.4,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 189.4,
+          "endTime": 189.55,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 189.55,
+          "endTime": 189.76,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 189.76,
+          "endTime": 190.36,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 190.51,
+      "endTime": 192.46,
+      "duration": 1.95,
+      "text": "We're up all night 'til the sun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 190.51,
+          "endTime": 190.81,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 190.81,
+          "endTime": 190.99,
+          "duration": 0.18
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 190.99,
+          "endTime": 191.17,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 191.17,
+          "endTime": 191.44,
+          "duration": 0.27
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 191.44,
+          "endTime": 191.62,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 191.62,
+          "endTime": 191.74,
+          "duration": 0.12
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 191.74,
+          "endTime": 192.46,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 192.58,
+      "endTime": 194.53,
+      "duration": 1.95,
+      "text": "We're up all night to get some",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 192.58,
+          "endTime": 192.85,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 192.85,
+          "endTime": 193.06,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 193.06,
+          "endTime": 193.21,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 193.21,
+          "endTime": 193.51,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 193.51,
+          "endTime": 193.66,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 193.66,
+          "endTime": 193.84,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 193.84,
+          "endTime": 194.53,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 194.65,
+      "endTime": 196.6,
+      "duration": 1.95,
+      "text": "We're up all night for good fun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 194.65,
+          "endTime": 194.92,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 194.92,
+          "endTime": 195.13,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 195.13,
+          "endTime": 195.28,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 195.28,
+          "endTime": 195.58,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 195.58,
+          "endTime": 195.73,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 195.73,
+          "endTime": 195.97,
+          "duration": 0.24
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 195.97,
+          "endTime": 196.6,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 196.72,
+      "endTime": 198.64,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 196.72,
+          "endTime": 196.99,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 196.99,
+          "endTime": 197.23,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 197.23,
+          "endTime": 197.38,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 197.38,
+          "endTime": 197.65,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 197.65,
+          "endTime": 197.8,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 197.8,
+          "endTime": 198.01,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 198.01,
+          "endTime": 198.64,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 198.79,
+      "endTime": 200.71,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 198.79,
+          "endTime": 199.09,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 199.09,
+          "endTime": 199.3,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 199.3,
+          "endTime": 199.45,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 199.45,
+          "endTime": 199.72,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 199.72,
+          "endTime": 199.87,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 199.87,
+          "endTime": 200.08,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 200.08,
+          "endTime": 200.71,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 200.83,
+      "endTime": 202.78,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 200.83,
+          "endTime": 201.13,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 201.13,
+          "endTime": 201.37,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 201.37,
+          "endTime": 201.49,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 201.49,
+          "endTime": 201.79,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 201.79,
+          "endTime": 201.94,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 201.94,
+          "endTime": 202.15,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 202.15,
+          "endTime": 202.78,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 202.93,
+      "endTime": 204.85,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 202.93,
+          "endTime": 203.2,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 203.2,
+          "endTime": 203.44,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 203.44,
+          "endTime": 203.56,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 203.56,
+          "endTime": 203.86,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 203.86,
+          "endTime": 204.01,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 204.01,
+          "endTime": 204.22,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 204.22,
+          "endTime": 204.85,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 205,
+      "endTime": 207.1,
+      "duration": 2.1,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 205,
+          "endTime": 205.27,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 205.27,
+          "endTime": 205.51,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 205.51,
+          "endTime": 205.63,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 205.63,
+          "endTime": 205.93,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 205.93,
+          "endTime": 206.08,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 206.08,
+          "endTime": 206.29,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 206.29,
+          "endTime": 207.1,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 207.1,
+      "endTime": 207.58,
+      "duration": 0.48,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 207.1,
+          "endTime": 207.18,
+          "duration": 0.08
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 207.18,
+          "endTime": 207.26,
+          "duration": 0.08
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 207.26,
+          "endTime": 207.34,
+          "duration": 0.08
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 207.34,
+          "endTime": 207.42,
+          "duration": 0.08
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 207.42,
+          "endTime": 207.5,
+          "duration": 0.08
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 207.5,
+          "endTime": 207.58,
+          "duration": 0.08
+        }
+      ]
+    },
+    {
+      "time": 207.58,
+      "endTime": 208.39,
+      "duration": 0.81,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 207.58,
+          "endTime": 207.72,
+          "duration": 0.14
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 207.72,
+          "endTime": 207.85,
+          "duration": 0.14
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 207.85,
+          "endTime": 207.99,
+          "duration": 0.14
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 207.99,
+          "endTime": 208.12,
+          "duration": 0.14
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 208.12,
+          "endTime": 208.26,
+          "duration": 0.14
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 208.26,
+          "endTime": 208.39,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 208.39,
+      "endTime": 210.4,
+      "duration": 2.01,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 208.39,
+          "endTime": 208.73,
+          "duration": 0.34
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 208.73,
+          "endTime": 209.06,
+          "duration": 0.34
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 209.06,
+          "endTime": 209.4,
+          "duration": 0.34
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 209.4,
+          "endTime": 209.73,
+          "duration": 0.34
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 209.73,
+          "endTime": 210.07,
+          "duration": 0.34
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 210.07,
+          "endTime": 210.4,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 210.4,
+      "endTime": 212.47,
+      "duration": 2.07,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 210.4,
+          "endTime": 210.75,
+          "duration": 0.35
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 210.75,
+          "endTime": 211.09,
+          "duration": 0.35
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 211.09,
+          "endTime": 211.44,
+          "duration": 0.35
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 211.44,
+          "endTime": 211.78,
+          "duration": 0.35
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 211.78,
+          "endTime": 212.13,
+          "duration": 0.35
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 212.13,
+          "endTime": 212.47,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 212.47,
+      "endTime": 214.57,
+      "duration": 2.1,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 212.47,
+          "endTime": 212.82,
+          "duration": 0.35
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 212.82,
+          "endTime": 213.17,
+          "duration": 0.35
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 213.17,
+          "endTime": 213.52,
+          "duration": 0.35
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 213.52,
+          "endTime": 213.87,
+          "duration": 0.35
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 213.87,
+          "endTime": 214.22,
+          "duration": 0.35
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 214.22,
+          "endTime": 214.57,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 214.57,
+      "endTime": 216.67,
+      "duration": 2.1,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 214.57,
+          "endTime": 214.92,
+          "duration": 0.35
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 214.92,
+          "endTime": 215.27,
+          "duration": 0.35
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 215.27,
+          "endTime": 215.62,
+          "duration": 0.35
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 215.62,
+          "endTime": 215.97,
+          "duration": 0.35
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 215.97,
+          "endTime": 216.32,
+          "duration": 0.35
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 216.32,
+          "endTime": 216.67,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 216.67,
+      "endTime": 217.96,
+      "duration": 1.29,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 216.67,
+          "endTime": 216.89,
+          "duration": 0.22
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 216.89,
+          "endTime": 217.1,
+          "duration": 0.22
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 217.1,
+          "endTime": 217.32,
+          "duration": 0.22
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 217.32,
+          "endTime": 217.53,
+          "duration": 0.22
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 217.53,
+          "endTime": 217.75,
+          "duration": 0.22
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 217.75,
+          "endTime": 217.96,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 217.96,
+      "endTime": 218.65,
+      "duration": 0.69,
+      "text": "We're up all night to get",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 217.96,
+          "endTime": 218.08,
+          "duration": 0.12
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 218.08,
+          "endTime": 218.19,
+          "duration": 0.12
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 218.19,
+          "endTime": 218.31,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 218.31,
+          "endTime": 218.42,
+          "duration": 0.12
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 218.42,
+          "endTime": 218.54,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": false,
+          "time": 218.54,
+          "endTime": 218.65,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 218.65,
+      "endTime": 222.97,
+      "duration": 4.32,
+      "text": "We're up all night to get back together",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 218.65,
+          "endTime": 219.19,
+          "duration": 0.54
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 219.19,
+          "endTime": 219.73,
+          "duration": 0.54
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 219.73,
+          "endTime": 220.27,
+          "duration": 0.54
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 220.27,
+          "endTime": 220.81,
+          "duration": 0.54
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 220.81,
+          "endTime": 221.35,
+          "duration": 0.54
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 221.35,
+          "endTime": 221.89,
+          "duration": 0.54
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 221.89,
+          "endTime": 222.43,
+          "duration": 0.54
+        },
+        {
+          "text": "together",
+          "hasTrailingSpace": false,
+          "time": 222.43,
+          "endTime": 222.97,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 224.65,
+      "endTime": 227.11,
+      "duration": 2.46,
+      "text": "We're up all night (let's get back together)",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 224.65,
+          "endTime": 224.9,
+          "duration": 0.25
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 224.9,
+          "endTime": 225.14,
+          "duration": 0.25
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 225.14,
+          "endTime": 225.39,
+          "duration": 0.25
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 225.39,
+          "endTime": 225.63,
+          "duration": 0.25
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 225.63,
+          "endTime": 225.88,
+          "duration": 0.25
+        },
+        {
+          "text": "let's",
+          "hasTrailingSpace": true,
+          "time": 225.88,
+          "endTime": 226.13,
+          "duration": 0.25
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 226.13,
+          "endTime": 226.37,
+          "duration": 0.25
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 226.37,
+          "endTime": 226.62,
+          "duration": 0.25
+        },
+        {
+          "text": "together)",
+          "hasTrailingSpace": true,
+          "time": 226.62,
+          "endTime": 227.11,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 227.11,
+      "endTime": 229.66,
+      "duration": 2.55,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 227.11,
+          "endTime": 227.47,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 227.47,
+          "endTime": 227.84,
+          "duration": 0.36
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 227.84,
+          "endTime": 228.2,
+          "duration": 0.36
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 228.2,
+          "endTime": 228.57,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 228.57,
+          "endTime": 228.93,
+          "duration": 0.36
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 228.93,
+          "endTime": 229.29,
+          "duration": 0.36
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 229.29,
+          "endTime": 229.66,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 230.32,
+      "endTime": 231.31,
+      "duration": 0.99,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 230.32,
+          "endTime": 230.46,
+          "duration": 0.14
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 230.46,
+          "endTime": 230.6,
+          "duration": 0.14
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 230.6,
+          "endTime": 230.74,
+          "duration": 0.14
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 230.74,
+          "endTime": 230.88,
+          "duration": 0.14
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 230.88,
+          "endTime": 231.03,
+          "duration": 0.14
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 231.03,
+          "endTime": 231.17,
+          "duration": 0.14
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 231.17,
+          "endTime": 231.31,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 231.97,
+      "endTime": 233.98,
+      "duration": 2.01,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 231.97,
+          "endTime": 232.12,
+          "duration": 0.15
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 232.12,
+          "endTime": 232.63,
+          "duration": 0.51
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 232.63,
+          "endTime": 232.69,
+          "duration": 0.06
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 232.69,
+          "endTime": 232.87,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 232.87,
+          "endTime": 232.96,
+          "duration": 0.09
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 232.96,
+          "endTime": 233.2,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 233.2,
+          "endTime": 233.98,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 234.01,
+      "endTime": 236.02,
+      "duration": 2.01,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 234.01,
+          "endTime": 234.22,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 234.22,
+          "endTime": 234.43,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 234.43,
+          "endTime": 234.67,
+          "duration": 0.24
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 234.67,
+          "endTime": 234.91,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 234.91,
+          "endTime": 235.03,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 235.03,
+          "endTime": 235.27,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 235.27,
+          "endTime": 236.02,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 236.11,
+      "endTime": 237.94,
+      "duration": 1.83,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 236.11,
+          "endTime": 236.26,
+          "duration": 0.15
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 236.26,
+          "endTime": 236.56,
+          "duration": 0.3
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 236.56,
+          "endTime": 236.74,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 236.74,
+          "endTime": 236.92,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 236.92,
+          "endTime": 237.1,
+          "duration": 0.18
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 237.1,
+          "endTime": 237.34,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 237.34,
+          "endTime": 237.94,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 238.12,
+      "endTime": 240.16,
+      "duration": 2.04,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 238.12,
+          "endTime": 238.36,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 238.36,
+          "endTime": 238.57,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 238.57,
+          "endTime": 238.75,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 238.75,
+          "endTime": 239.05,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 239.05,
+          "endTime": 239.17,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 239.17,
+          "endTime": 239.41,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 239.41,
+          "endTime": 240.16,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 240.19,
+      "endTime": 242.08,
+      "duration": 1.89,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 240.19,
+          "endTime": 240.4,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 240.4,
+          "endTime": 240.67,
+          "duration": 0.27
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 240.67,
+          "endTime": 240.82,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 240.82,
+          "endTime": 241.15,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 241.15,
+          "endTime": 241.21,
+          "duration": 0.06
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 241.21,
+          "endTime": 241.51,
+          "duration": 0.3
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 241.51,
+          "endTime": 242.08,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 242.32,
+      "endTime": 244.27,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 242.32,
+          "endTime": 242.5,
+          "duration": 0.18
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 242.5,
+          "endTime": 242.74,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 242.74,
+          "endTime": 242.92,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 242.92,
+          "endTime": 243.16,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 243.16,
+          "endTime": 243.31,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 243.31,
+          "endTime": 243.55,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 243.55,
+          "endTime": 244.27,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 244.3,
+      "endTime": 246.22,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 244.3,
+          "endTime": 244.51,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 244.51,
+          "endTime": 244.78,
+          "duration": 0.27
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 244.78,
+          "endTime": 244.84,
+          "duration": 0.06
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 244.84,
+          "endTime": 245.2,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 245.2,
+          "endTime": 245.38,
+          "duration": 0.18
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 245.38,
+          "endTime": 245.59,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 245.59,
+          "endTime": 246.22,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 246.37,
+      "endTime": 248.23,
+      "duration": 1.86,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 246.37,
+          "endTime": 246.61,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 246.61,
+          "endTime": 246.82,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 246.82,
+          "endTime": 247.06,
+          "duration": 0.24
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 247.06,
+          "endTime": 247.33,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 247.33,
+          "endTime": 247.45,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 247.45,
+          "endTime": 247.72,
+          "duration": 0.27
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 247.72,
+          "endTime": 248.23,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 248.29,
+      "endTime": 251.56,
+      "duration": 3.27,
+      "text": "We've come too far",
+      "words": [
+        {
+          "text": "We've",
+          "hasTrailingSpace": true,
+          "time": 248.29,
+          "endTime": 249.49,
+          "duration": 1.2
+        },
+        {
+          "text": "come",
+          "hasTrailingSpace": true,
+          "time": 249.49,
+          "endTime": 249.73,
+          "duration": 0.24
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": true,
+          "time": 249.73,
+          "endTime": 249.97,
+          "duration": 0.24
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 249.97,
+          "endTime": 251.56,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 251.56,
+      "endTime": 255.28,
+      "duration": 3.72,
+      "text": "To give up who we are",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 251.56,
+          "endTime": 251.83,
+          "duration": 0.27
+        },
+        {
+          "text": "give",
+          "hasTrailingSpace": true,
+          "time": 251.83,
+          "endTime": 252.19,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 252.19,
+          "endTime": 253.6,
+          "duration": 1.41
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 253.6,
+          "endTime": 253.87,
+          "duration": 0.27
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 253.87,
+          "endTime": 254.23,
+          "duration": 0.36
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": false,
+          "time": 254.23,
+          "endTime": 255.28,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 255.28,
+      "endTime": 259.66,
+      "duration": 4.38,
+      "text": "So let's raise the bar",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 255.28,
+          "endTime": 255.34,
+          "duration": 0.06
+        },
+        {
+          "text": "let's",
+          "hasTrailingSpace": true,
+          "time": 255.34,
+          "endTime": 257.74,
+          "duration": 2.4
+        },
+        {
+          "text": "raise",
+          "hasTrailingSpace": true,
+          "time": 257.74,
+          "endTime": 258.07,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 258.07,
+          "endTime": 258.25,
+          "duration": 0.18
+        },
+        {
+          "text": "bar",
+          "hasTrailingSpace": false,
+          "time": 258.25,
+          "endTime": 259.66,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 259.87,
+      "endTime": 264.22,
+      "duration": 4.35,
+      "text": "And our cups to the stars",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 259.87,
+          "endTime": 260.17,
+          "duration": 0.3
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 260.17,
+          "endTime": 260.32,
+          "duration": 0.15
+        },
+        {
+          "text": "cups",
+          "hasTrailingSpace": true,
+          "time": 260.32,
+          "endTime": 261.79,
+          "duration": 1.47
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 261.79,
+          "endTime": 262.15,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 262.15,
+          "endTime": 262.33,
+          "duration": 0.18
+        },
+        {
+          "text": "stars",
+          "hasTrailingSpace": false,
+          "time": 262.33,
+          "endTime": 264.22,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 264.85,
+      "endTime": 266.98,
+      "duration": 2.13,
+      "text": "She's up all night 'til the sun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 264.85,
+          "endTime": 265.24,
+          "duration": 0.39
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 265.24,
+          "endTime": 265.48,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 265.48,
+          "endTime": 265.63,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 265.63,
+          "endTime": 265.93,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 265.93,
+          "endTime": 266.08,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 266.08,
+          "endTime": 266.23,
+          "duration": 0.15
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 266.23,
+          "endTime": 266.98,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 267.1,
+      "endTime": 269.02,
+      "duration": 1.92,
+      "text": "I'm up all night to get some",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 267.1,
+          "endTime": 267.31,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 267.31,
+          "endTime": 267.52,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 267.52,
+          "endTime": 267.7,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 267.7,
+          "endTime": 268,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 268,
+          "endTime": 268.12,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 268.12,
+          "endTime": 268.3,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 268.3,
+          "endTime": 269.02,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 269.05,
+      "endTime": 271.15,
+      "duration": 2.1,
+      "text": "She's up all night for good fun",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 269.05,
+          "endTime": 269.38,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 269.38,
+          "endTime": 269.62,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 269.62,
+          "endTime": 269.77,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 269.77,
+          "endTime": 270.04,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 270.04,
+          "endTime": 270.19,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 270.19,
+          "endTime": 270.4,
+          "duration": 0.21
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 270.4,
+          "endTime": 271.15,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 271.21,
+      "endTime": 273.22,
+      "duration": 2.01,
+      "text": "I'm up all night to get lucky",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 271.21,
+          "endTime": 271.45,
+          "duration": 0.24
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 271.45,
+          "endTime": 271.66,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 271.66,
+          "endTime": 271.84,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 271.84,
+          "endTime": 272.14,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 272.14,
+          "endTime": 272.26,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 272.26,
+          "endTime": 272.47,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 272.47,
+          "endTime": 273.22,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 273.25,
+      "endTime": 275.2,
+      "duration": 1.95,
+      "text": "We're up all night 'til the sun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 273.25,
+          "endTime": 273.52,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 273.52,
+          "endTime": 273.73,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 273.73,
+          "endTime": 273.88,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 273.88,
+          "endTime": 274.18,
+          "duration": 0.3
+        },
+        {
+          "text": "'til",
+          "hasTrailingSpace": true,
+          "time": 274.18,
+          "endTime": 274.33,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 274.33,
+          "endTime": 274.45,
+          "duration": 0.12
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 274.45,
+          "endTime": 275.2,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 275.32,
+      "endTime": 277.36,
+      "duration": 2.04,
+      "text": "We're up all night to get some",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 275.32,
+          "endTime": 275.59,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 275.59,
+          "endTime": 275.77,
+          "duration": 0.18
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 275.77,
+          "endTime": 275.95,
+          "duration": 0.18
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 275.95,
+          "endTime": 276.25,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 276.25,
+          "endTime": 276.37,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 276.37,
+          "endTime": 276.58,
+          "duration": 0.21
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": false,
+          "time": 276.58,
+          "endTime": 277.36,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 277.39,
+      "endTime": 279.43,
+      "duration": 2.04,
+      "text": "We're up all night for good fun",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 277.39,
+          "endTime": 277.66,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 277.66,
+          "endTime": 277.87,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 277.87,
+          "endTime": 278.02,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 278.02,
+          "endTime": 278.29,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 278.29,
+          "endTime": 278.44,
+          "duration": 0.15
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 278.44,
+          "endTime": 278.68,
+          "duration": 0.24
+        },
+        {
+          "text": "fun",
+          "hasTrailingSpace": false,
+          "time": 278.68,
+          "endTime": 279.43,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 279.46,
+      "endTime": 281.35,
+      "duration": 1.89,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 279.46,
+          "endTime": 279.73,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 279.73,
+          "endTime": 279.94,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 279.94,
+          "endTime": 280.09,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 280.09,
+          "endTime": 280.39,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 280.39,
+          "endTime": 280.54,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 280.54,
+          "endTime": 280.75,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 280.75,
+          "endTime": 281.35,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 281.5,
+      "endTime": 283.45,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 281.5,
+          "endTime": 281.8,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 281.8,
+          "endTime": 282.01,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 282.01,
+          "endTime": 282.16,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 282.16,
+          "endTime": 282.46,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 282.46,
+          "endTime": 282.58,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 282.58,
+          "endTime": 282.82,
+          "duration": 0.24
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 282.82,
+          "endTime": 283.45,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 283.57,
+      "endTime": 285.61,
+      "duration": 2.04,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 283.57,
+          "endTime": 283.87,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 283.87,
+          "endTime": 284.08,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 284.08,
+          "endTime": 284.23,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 284.23,
+          "endTime": 284.53,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 284.53,
+          "endTime": 284.65,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 284.65,
+          "endTime": 284.86,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 284.86,
+          "endTime": 285.61,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 285.64,
+      "endTime": 287.68,
+      "duration": 2.04,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 285.64,
+          "endTime": 285.94,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 285.94,
+          "endTime": 286.15,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 286.15,
+          "endTime": 286.3,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 286.3,
+          "endTime": 286.6,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 286.6,
+          "endTime": 286.72,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 286.72,
+          "endTime": 286.93,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 286.93,
+          "endTime": 287.68,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 287.71,
+      "endTime": 289.75,
+      "duration": 2.04,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 287.71,
+          "endTime": 288.01,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 288.01,
+          "endTime": 288.22,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 288.22,
+          "endTime": 288.37,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 288.37,
+          "endTime": 288.67,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 288.67,
+          "endTime": 288.79,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 288.79,
+          "endTime": 289,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 289,
+          "endTime": 289.75,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 289.78,
+      "endTime": 291.73,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 289.78,
+          "endTime": 290.08,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 290.08,
+          "endTime": 290.29,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 290.29,
+          "endTime": 290.44,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 290.44,
+          "endTime": 290.74,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 290.74,
+          "endTime": 290.86,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 290.86,
+          "endTime": 291.07,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 291.07,
+          "endTime": 291.73,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 291.85,
+      "endTime": 293.89,
+      "duration": 2.04,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 291.85,
+          "endTime": 292.12,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 292.12,
+          "endTime": 292.36,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 292.36,
+          "endTime": 292.51,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 292.51,
+          "endTime": 292.81,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 292.81,
+          "endTime": 292.93,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 292.93,
+          "endTime": 293.14,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 293.14,
+          "endTime": 293.89,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 293.92,
+      "endTime": 295.84,
+      "duration": 1.92,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 293.92,
+          "endTime": 294.19,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 294.19,
+          "endTime": 294.43,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 294.43,
+          "endTime": 294.58,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 294.58,
+          "endTime": 294.88,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 294.88,
+          "endTime": 295,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 295,
+          "endTime": 295.21,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 295.21,
+          "endTime": 295.84,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 295.96,
+      "endTime": 297.91,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 295.96,
+          "endTime": 296.26,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 296.26,
+          "endTime": 296.5,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 296.5,
+          "endTime": 296.65,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 296.65,
+          "endTime": 296.95,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 296.95,
+          "endTime": 297.07,
+          "duration": 0.12
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 297.07,
+          "endTime": 297.28,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 297.28,
+          "endTime": 297.91,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 298.03,
+      "endTime": 299.98,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 298.03,
+          "endTime": 298.36,
+          "duration": 0.33
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 298.36,
+          "endTime": 298.57,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 298.57,
+          "endTime": 298.72,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 298.72,
+          "endTime": 298.99,
+          "duration": 0.27
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 298.99,
+          "endTime": 299.14,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 299.14,
+          "endTime": 299.35,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 299.35,
+          "endTime": 299.98,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 300.1,
+      "endTime": 302.05,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 300.1,
+          "endTime": 300.4,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 300.4,
+          "endTime": 300.64,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 300.64,
+          "endTime": 300.76,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 300.76,
+          "endTime": 301.06,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 301.06,
+          "endTime": 301.21,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 301.21,
+          "endTime": 301.42,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 301.42,
+          "endTime": 302.05,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 302.17,
+      "endTime": 304.12,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 302.17,
+          "endTime": 302.47,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 302.47,
+          "endTime": 302.71,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 302.71,
+          "endTime": 302.83,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 302.83,
+          "endTime": 303.13,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 303.13,
+          "endTime": 303.28,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 303.28,
+          "endTime": 303.49,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 303.49,
+          "endTime": 304.12,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 304.24,
+      "endTime": 306.19,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 304.24,
+          "endTime": 304.54,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 304.54,
+          "endTime": 304.78,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 304.78,
+          "endTime": 304.9,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 304.9,
+          "endTime": 305.2,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 305.2,
+          "endTime": 305.35,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 305.35,
+          "endTime": 305.56,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 305.56,
+          "endTime": 306.19,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 306.31,
+      "endTime": 308.26,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 306.31,
+          "endTime": 306.61,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 306.61,
+          "endTime": 306.85,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 306.85,
+          "endTime": 306.97,
+          "duration": 0.12
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 306.97,
+          "endTime": 307.27,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 307.27,
+          "endTime": 307.42,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 307.42,
+          "endTime": 307.63,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 307.63,
+          "endTime": 308.26,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 308.38,
+      "endTime": 310.33,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 308.38,
+          "endTime": 308.68,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 308.68,
+          "endTime": 308.89,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 308.89,
+          "endTime": 309.04,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 309.04,
+          "endTime": 309.34,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 309.34,
+          "endTime": 309.49,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 309.49,
+          "endTime": 309.7,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 309.7,
+          "endTime": 310.33,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 310.45,
+      "endTime": 312.4,
+      "duration": 1.95,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 310.45,
+          "endTime": 310.75,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 310.75,
+          "endTime": 310.96,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 310.96,
+          "endTime": 311.11,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 311.11,
+          "endTime": 311.41,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 311.41,
+          "endTime": 311.56,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 311.56,
+          "endTime": 311.77,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 311.77,
+          "endTime": 312.4,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 312.52,
+      "endTime": 314.71,
+      "duration": 2.19,
+      "text": "We're up all night to get lucky",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 312.52,
+          "endTime": 312.82,
+          "duration": 0.3
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 312.82,
+          "endTime": 313.03,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 313.03,
+          "endTime": 313.18,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 313.18,
+          "endTime": 313.48,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 313.48,
+          "endTime": 313.63,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 313.63,
+          "endTime": 313.84,
+          "duration": 0.21
+        },
+        {
+          "text": "lucky",
+          "hasTrailingSpace": false,
+          "time": 313.84,
+          "endTime": 314.71,
+          "duration": 0.87
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\n吉 他 ： Nile Rodgers\nLike the legend of the Phoenix\nAll ends with beginnings\nWhat keeps the planet spinning\nAhh\nThe force from the beginning, love\nWe've come too far\nTo give up who we are\nSo let's raise the bar\nAnd our cups to the stars\nShe's up all night to the sun\nI'm up all night to get some\nShe's up all night for good fun\nI'm up all night to get lucky\nWe're up all night 'til the sun\nWe're up all night to get some\nWe're up all night for good fun\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nThe present has no ribbon\nYour gift keeps on giving\nWhat is this I'm feeling\nIf you want to leave I'm with it\nAhh\nWe've come too far\nTo give up who we are\nSo let's raise the bar\nAnd our cups to the stars\nShe's up all night 'til the sun\nI'm up all night to get some\nShe's up all night for good fun\nI'm up all night to get lucky\nWe're up all night 'til the sun\nWe're up all night to get some\nWe're up all night for good fun\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nShe's up all night 'til the sun\nI'm up all night to get some\nShe's up all night for good fun\nI'm up all night to get lucky\nWe're up all night 'til the sun\nWe're up all night to get some\nWe're up all night for good fun\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nShe's up all night 'til the sun\nI'm up all night to get some\nShe's up all night for good fun\nI'm up all night to get lucky\nWe're up all night 'til the sun\nWe're up all night to get some\nWe're up all night for good fun\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get\nWe're up all night to get back together\nWe're up all night (let's get back together)\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe've come too far\nTo give up who we are\nSo let's raise the bar\nAnd our cups to the stars\nShe's up all night 'til the sun\nI'm up all night to get some\nShe's up all night for good fun\nI'm up all night to get lucky\nWe're up all night 'til the sun\nWe're up all night to get some\nWe're up all night for good fun\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky\nWe're up all night to get lucky"
+}

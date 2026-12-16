@@ -1,0 +1,4642 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 29.2,
+      "duration": 29.2,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 29.5,
+      "endTime": 32.37,
+      "duration": 2.87,
+      "text": "Yo, listen up, here's the story",
+      "words": [
+        {
+          "text": "Yo,",
+          "time": 29.5,
+          "endTime": 30.04,
+          "duration": 0.54
+        },
+        {
+          "text": "listen",
+          "time": 30.04,
+          "endTime": 30.73,
+          "duration": 0.69
+        },
+        {
+          "text": "up,",
+          "time": 30.73,
+          "endTime": 31.18,
+          "duration": 0.45
+        },
+        {
+          "text": "here's",
+          "time": 31.18,
+          "endTime": 31.7,
+          "duration": 0.52
+        },
+        {
+          "text": "the",
+          "time": 31.7,
+          "endTime": 31.9,
+          "duration": 0.2
+        },
+        {
+          "text": "story",
+          "time": 31.9,
+          "endTime": 32.37,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 32.54,
+      "endTime": 36.49,
+      "duration": 3.95,
+      "text": "About a little guy that lives in a blue world",
+      "words": [
+        {
+          "text": "About",
+          "time": 32.54,
+          "endTime": 33.04,
+          "duration": 0.5
+        },
+        {
+          "text": "a",
+          "time": 33.04,
+          "endTime": 33.31,
+          "duration": 0.27
+        },
+        {
+          "text": "little",
+          "time": 33.31,
+          "endTime": 33.72,
+          "duration": 0.41
+        },
+        {
+          "text": "guy",
+          "time": 33.72,
+          "endTime": 34.21,
+          "duration": 0.49
+        },
+        {
+          "text": "that",
+          "time": 34.21,
+          "endTime": 34.46,
+          "duration": 0.25
+        },
+        {
+          "text": "lives",
+          "time": 34.46,
+          "endTime": 34.92,
+          "duration": 0.46
+        },
+        {
+          "text": "in",
+          "time": 34.97,
+          "endTime": 35.42,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "time": 35.42,
+          "endTime": 35.62,
+          "duration": 0.2
+        },
+        {
+          "text": "blue",
+          "time": 35.62,
+          "endTime": 36.11,
+          "duration": 0.49
+        },
+        {
+          "text": "world",
+          "time": 36.11,
+          "endTime": 36.49,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 36.72,
+      "endTime": 41.55,
+      "duration": 4.83,
+      "text": "And all day and all night and everything he sees is just blue",
+      "words": [
+        {
+          "text": "And",
+          "time": 36.72,
+          "endTime": 37.04,
+          "duration": 0.32
+        },
+        {
+          "text": "all",
+          "time": 37.04,
+          "endTime": 37.51,
+          "duration": 0.47
+        },
+        {
+          "text": "day",
+          "time": 37.51,
+          "endTime": 37.74,
+          "duration": 0.23
+        },
+        {
+          "text": "and",
+          "time": 37.74,
+          "endTime": 37.98,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "time": 37.98,
+          "endTime": 38.39,
+          "duration": 0.41
+        },
+        {
+          "text": "night",
+          "time": 38.39,
+          "endTime": 38.63,
+          "duration": 0.24
+        },
+        {
+          "text": "and",
+          "time": 38.63,
+          "endTime": 38.86,
+          "duration": 0.23
+        },
+        {
+          "text": "everything",
+          "time": 38.86,
+          "endTime": 39.62,
+          "duration": 0.76
+        },
+        {
+          "text": "he",
+          "time": 39.62,
+          "endTime": 40.04,
+          "duration": 0.42
+        },
+        {
+          "text": "sees",
+          "time": 40.04,
+          "endTime": 40.51,
+          "duration": 0.47
+        },
+        {
+          "text": "is",
+          "time": 40.51,
+          "endTime": 40.73,
+          "duration": 0.22
+        },
+        {
+          "text": "just",
+          "time": 40.73,
+          "endTime": 41.19,
+          "duration": 0.46
+        },
+        {
+          "text": "blue",
+          "time": 41.19,
+          "endTime": 41.55,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 41.56,
+      "endTime": 44.89,
+      "duration": 3.33,
+      "text": "Like him inside and outside",
+      "words": [
+        {
+          "text": "Like",
+          "time": 41.56,
+          "endTime": 42.16,
+          "duration": 0.6
+        },
+        {
+          "text": "him",
+          "time": 42.16,
+          "endTime": 42.58,
+          "duration": 0.42
+        },
+        {
+          "text": "inside",
+          "time": 42.88,
+          "endTime": 43.78,
+          "duration": 0.9
+        },
+        {
+          "text": "and",
+          "time": 43.78,
+          "endTime": 44,
+          "duration": 0.22
+        },
+        {
+          "text": "outside",
+          "time": 44,
+          "endTime": 44.89,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 44.9,
+      "endTime": 48.17,
+      "duration": 3.27,
+      "text": "Blue his house with a blue little window",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 44.9,
+          "endTime": 45.29,
+          "duration": 0.39
+        },
+        {
+          "text": "his",
+          "time": 45.29,
+          "endTime": 45.71,
+          "duration": 0.42
+        },
+        {
+          "text": "house",
+          "time": 45.71,
+          "endTime": 46.25,
+          "duration": 0.54
+        },
+        {
+          "text": "with",
+          "time": 46.25,
+          "endTime": 46.65,
+          "duration": 0.4
+        },
+        {
+          "text": "a",
+          "time": 46.65,
+          "endTime": 46.87,
+          "duration": 0.22
+        },
+        {
+          "text": "blue",
+          "time": 46.87,
+          "endTime": 47.36,
+          "duration": 0.49
+        },
+        {
+          "text": "little",
+          "time": 47.36,
+          "endTime": 47.79,
+          "duration": 0.43
+        },
+        {
+          "text": "window",
+          "time": 47.79,
+          "endTime": 48.17,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 48.18,
+      "endTime": 52.57,
+      "duration": 4.39,
+      "text": "And a blue Corvette and everything is blue for him",
+      "words": [
+        {
+          "text": "And",
+          "time": 48.18,
+          "endTime": 48.53,
+          "duration": 0.35
+        },
+        {
+          "text": "a",
+          "time": 48.53,
+          "endTime": 48.77,
+          "duration": 0.24
+        },
+        {
+          "text": "blue",
+          "time": 48.77,
+          "endTime": 48.98,
+          "duration": 0.21
+        },
+        {
+          "text": "Corvette",
+          "time": 48.98,
+          "endTime": 49.9,
+          "duration": 0.92
+        },
+        {
+          "text": "and",
+          "time": 49.9,
+          "endTime": 50.13,
+          "duration": 0.23
+        },
+        {
+          "text": "everything",
+          "time": 50.13,
+          "endTime": 50.85,
+          "duration": 0.72
+        },
+        {
+          "text": "is",
+          "time": 50.85,
+          "endTime": 51.32,
+          "duration": 0.47
+        },
+        {
+          "text": "blue",
+          "time": 51.32,
+          "endTime": 51.77,
+          "duration": 0.45
+        },
+        {
+          "text": "for",
+          "time": 51.77,
+          "endTime": 52.22,
+          "duration": 0.45
+        },
+        {
+          "text": "him",
+          "time": 52.22,
+          "endTime": 52.57,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 52.58,
+      "endTime": 55.42,
+      "duration": 2.84,
+      "text": "And his self and everybody around",
+      "words": [
+        {
+          "text": "And",
+          "time": 52.58,
+          "endTime": 52.97,
+          "duration": 0.39
+        },
+        {
+          "text": "his",
+          "time": 52.97,
+          "endTime": 53.26,
+          "duration": 0.29
+        },
+        {
+          "text": "self",
+          "time": 53.26,
+          "endTime": 53.53,
+          "duration": 0.27
+        },
+        {
+          "text": "and",
+          "time": 53.67,
+          "endTime": 53.91,
+          "duration": 0.24
+        },
+        {
+          "text": "everybody",
+          "time": 53.91,
+          "endTime": 54.86,
+          "duration": 0.95
+        },
+        {
+          "text": "around",
+          "time": 54.86,
+          "endTime": 55.42,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 55.43,
+      "endTime": 58.93,
+      "duration": 3.5,
+      "text": "'Cause he ain't got nobody to listen",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 55.43,
+          "endTime": 55.71,
+          "duration": 0.28
+        },
+        {
+          "text": "he",
+          "time": 55.71,
+          "endTime": 55.98,
+          "duration": 0.27
+        },
+        {
+          "text": "ain't",
+          "time": 55.98,
+          "endTime": 56.26,
+          "duration": 0.28
+        },
+        {
+          "text": "got",
+          "time": 56.26,
+          "endTime": 56.75,
+          "duration": 0.49
+        },
+        {
+          "text": "nobody",
+          "time": 56.95,
+          "endTime": 57.65,
+          "duration": 0.7
+        },
+        {
+          "text": "to",
+          "time": 57.92,
+          "endTime": 58.13,
+          "duration": 0.21
+        },
+        {
+          "text": "listen",
+          "time": 58.13,
+          "endTime": 58.93,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 61.33,
+      "endTime": 64.11,
+      "duration": 2.78,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 61.33,
+          "endTime": 61.87,
+          "duration": 0.54
+        },
+        {
+          "text": "blue,",
+          "time": 61.87,
+          "endTime": 62.34,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 62.34,
+          "endTime": 62.59,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 62.59,
+          "endTime": 62.84,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 62.84,
+          "endTime": 63.07,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 63.07,
+          "endTime": 63.31,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 63.31,
+          "endTime": 63.54,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 63.54,
+          "endTime": 64.11,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 64.11,
+      "endTime": 67.89,
+      "duration": 3.78,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 64.11,
+          "endTime": 64.46,
+          "duration": 0.35
+        },
+        {
+          "text": "ba-",
+          "time": 64.46,
+          "endTime": 64.71,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 64.71,
+          "endTime": 65.16,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 65.16,
+          "endTime": 65.38,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 65.38,
+          "endTime": 65.63,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 65.63,
+          "endTime": 66.06,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 66.06,
+          "endTime": 66.3,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 66.3,
+          "endTime": 66.57,
+          "duration": 0.27
+        },
+        {
+          "text": "dee",
+          "time": 66.57,
+          "endTime": 66.8,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 66.8,
+          "endTime": 67.07,
+          "duration": 0.27
+        },
+        {
+          "text": "ba-",
+          "time": 67.07,
+          "endTime": 67.3,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 67.3,
+          "endTime": 67.89,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 67.89,
+      "endTime": 71.64,
+      "duration": 3.75,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 67.89,
+          "endTime": 68.22,
+          "duration": 0.33
+        },
+        {
+          "text": "ba-",
+          "time": 68.22,
+          "endTime": 68.46,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 68.46,
+          "endTime": 68.89,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 68.89,
+          "endTime": 69.14,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 69.14,
+          "endTime": 69.39,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 69.39,
+          "endTime": 69.88,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 69.88,
+          "endTime": 70.09,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 70.09,
+          "endTime": 70.33,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 70.33,
+          "endTime": 70.57,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 70.57,
+          "endTime": 70.79,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 70.79,
+          "endTime": 71.04,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 71.04,
+          "endTime": 71.64,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 71.64,
+      "endTime": 75.65,
+      "duration": 4.01,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 71.64,
+          "endTime": 71.93,
+          "duration": 0.29
+        },
+        {
+          "text": "ba-",
+          "time": 71.93,
+          "endTime": 72.18,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 72.18,
+          "endTime": 72.63,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 72.63,
+          "endTime": 72.9,
+          "duration": 0.27
+        },
+        {
+          "text": "ba-",
+          "time": 72.9,
+          "endTime": 73.13,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 73.13,
+          "endTime": 73.58,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 73.58,
+          "endTime": 73.8,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 73.8,
+          "endTime": 74.05,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 74.05,
+          "endTime": 74.3,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 74.3,
+          "endTime": 74.55,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 74.55,
+          "endTime": 74.78,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 74.78,
+          "endTime": 75.65,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 76.31,
+      "endTime": 79.16,
+      "duration": 2.85,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 76.31,
+          "endTime": 76.86,
+          "duration": 0.55
+        },
+        {
+          "text": "blue,",
+          "time": 76.86,
+          "endTime": 77.35,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 77.35,
+          "endTime": 77.6,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 77.6,
+          "endTime": 77.83,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 77.83,
+          "endTime": 78.05,
+          "duration": 0.22
+        },
+        {
+          "text": "da-",
+          "time": 78.05,
+          "endTime": 78.28,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 78.28,
+          "endTime": 78.52,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 78.52,
+          "endTime": 79.16,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 79.16,
+      "endTime": 82.81,
+      "duration": 3.65,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 79.16,
+          "endTime": 79.47,
+          "duration": 0.31
+        },
+        {
+          "text": "ba-",
+          "time": 79.47,
+          "endTime": 79.7,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 79.7,
+          "endTime": 80.15,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 80.15,
+          "endTime": 80.38,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 80.38,
+          "endTime": 80.62,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 80.62,
+          "endTime": 81.09,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 81.09,
+          "endTime": 81.3,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 81.3,
+          "endTime": 81.54,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 81.54,
+          "endTime": 81.79,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 81.79,
+          "endTime": 82.02,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 82.02,
+          "endTime": 82.27,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 82.27,
+          "endTime": 82.81,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 82.81,
+      "endTime": 86.56,
+      "duration": 3.75,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 82.81,
+          "endTime": 83.24,
+          "duration": 0.43
+        },
+        {
+          "text": "ba-",
+          "time": 83.24,
+          "endTime": 83.47,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 83.47,
+          "endTime": 83.92,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 83.92,
+          "endTime": 84.14,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 84.14,
+          "endTime": 84.37,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 84.37,
+          "endTime": 84.86,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 84.86,
+          "endTime": 85.06,
+          "duration": 0.2
+        },
+        {
+          "text": "ba-",
+          "time": 85.06,
+          "endTime": 85.3,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 85.3,
+          "endTime": 85.54,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 85.54,
+          "endTime": 85.79,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 85.79,
+          "endTime": 86.02,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 86.02,
+          "endTime": 86.56,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 86.56,
+      "endTime": 90.69,
+      "duration": 4.13,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 86.56,
+          "endTime": 86.96,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 86.96,
+          "endTime": 87.19,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 87.19,
+          "endTime": 87.64,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 87.64,
+          "endTime": 87.87,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 87.87,
+          "endTime": 88.11,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 88.11,
+          "endTime": 88.56,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 88.56,
+          "endTime": 88.79,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 88.79,
+          "endTime": 89.04,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 89.04,
+          "endTime": 89.28,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 89.28,
+          "endTime": 89.54,
+          "duration": 0.26
+        },
+        {
+          "text": "ba-",
+          "time": 89.54,
+          "endTime": 89.76,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 89.76,
+          "endTime": 90.69,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 91.3,
+      "endTime": 94.11,
+      "duration": 2.81,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 91.3,
+          "endTime": 91.92,
+          "duration": 0.62
+        },
+        {
+          "text": "blue,",
+          "time": 91.92,
+          "endTime": 92.35,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 92.35,
+          "endTime": 92.58,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 92.58,
+          "endTime": 92.82,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 92.82,
+          "endTime": 93.06,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 93.06,
+          "endTime": 93.3,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 93.3,
+          "endTime": 93.52,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 93.52,
+          "endTime": 94.11,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 94.11,
+      "endTime": 97.83,
+      "duration": 3.72,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 94.11,
+          "endTime": 94.47,
+          "duration": 0.36
+        },
+        {
+          "text": "ba-",
+          "time": 94.47,
+          "endTime": 94.7,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 94.7,
+          "endTime": 95.14,
+          "duration": 0.44
+        },
+        {
+          "text": "da-",
+          "time": 95.14,
+          "endTime": 95.39,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 95.39,
+          "endTime": 95.62,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 95.62,
+          "endTime": 96.09,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 96.09,
+          "endTime": 96.32,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 96.32,
+          "endTime": 96.56,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 96.56,
+          "endTime": 96.77,
+          "duration": 0.21
+        },
+        {
+          "text": "da-",
+          "time": 96.77,
+          "endTime": 97.02,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 97.02,
+          "endTime": 97.27,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 97.27,
+          "endTime": 97.83,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 97.83,
+      "endTime": 101.57,
+      "duration": 3.74,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 97.83,
+          "endTime": 98.22,
+          "duration": 0.39
+        },
+        {
+          "text": "ba-",
+          "time": 98.22,
+          "endTime": 98.44,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 98.44,
+          "endTime": 98.91,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 98.91,
+          "endTime": 99.14,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 99.14,
+          "endTime": 99.38,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 99.38,
+          "endTime": 99.84,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 99.84,
+          "endTime": 100.06,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 100.06,
+          "endTime": 100.31,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 100.31,
+          "endTime": 100.53,
+          "duration": 0.22
+        },
+        {
+          "text": "da-",
+          "time": 100.53,
+          "endTime": 100.78,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 100.78,
+          "endTime": 101.03,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 101.03,
+          "endTime": 101.57,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 101.57,
+      "endTime": 105.67,
+      "duration": 4.1,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 101.57,
+          "endTime": 101.96,
+          "duration": 0.39
+        },
+        {
+          "text": "ba-",
+          "time": 101.96,
+          "endTime": 102.2,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 102.2,
+          "endTime": 102.66,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 102.66,
+          "endTime": 102.9,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 102.9,
+          "endTime": 103.13,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 103.13,
+          "endTime": 103.6,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 103.6,
+          "endTime": 103.81,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 103.81,
+          "endTime": 104.06,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 104.06,
+          "endTime": 104.29,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 104.29,
+          "endTime": 104.53,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 104.53,
+          "endTime": 104.77,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 104.77,
+          "endTime": 105.67,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 106.31,
+      "endTime": 109.13,
+      "duration": 2.82,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 106.31,
+          "endTime": 106.87,
+          "duration": 0.56
+        },
+        {
+          "text": "blue,",
+          "time": 106.87,
+          "endTime": 107.35,
+          "duration": 0.48
+        },
+        {
+          "text": "da-",
+          "time": 107.35,
+          "endTime": 107.58,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 107.58,
+          "endTime": 107.82,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 107.82,
+          "endTime": 108.05,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 108.05,
+          "endTime": 108.3,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 108.3,
+          "endTime": 108.52,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 108.52,
+          "endTime": 109.13,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 109.13,
+      "endTime": 112.85,
+      "duration": 3.72,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 109.13,
+          "endTime": 109.5,
+          "duration": 0.37
+        },
+        {
+          "text": "ba-",
+          "time": 109.5,
+          "endTime": 109.74,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 109.74,
+          "endTime": 110.17,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 110.17,
+          "endTime": 110.39,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 110.39,
+          "endTime": 110.62,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 110.62,
+          "endTime": 111.07,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 111.07,
+          "endTime": 111.32,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 111.32,
+          "endTime": 111.55,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 111.55,
+          "endTime": 111.77,
+          "duration": 0.22
+        },
+        {
+          "text": "da-",
+          "time": 111.77,
+          "endTime": 112.02,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 112.02,
+          "endTime": 112.25,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 112.25,
+          "endTime": 112.85,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 112.85,
+      "endTime": 116.62,
+      "duration": 3.77,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 112.85,
+          "endTime": 113.22,
+          "duration": 0.37
+        },
+        {
+          "text": "ba-",
+          "time": 113.22,
+          "endTime": 113.45,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 113.45,
+          "endTime": 113.9,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 113.9,
+          "endTime": 114.15,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 114.15,
+          "endTime": 114.39,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 114.39,
+          "endTime": 114.84,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 114.84,
+          "endTime": 115.07,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 115.07,
+          "endTime": 115.31,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 115.31,
+          "endTime": 115.54,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 115.54,
+          "endTime": 115.77,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 115.77,
+          "endTime": 116.01,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 116.01,
+          "endTime": 116.62,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 116.62,
+      "endTime": 120.71,
+      "duration": 4.09,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 116.62,
+          "endTime": 116.96,
+          "duration": 0.34
+        },
+        {
+          "text": "ba-",
+          "time": 116.96,
+          "endTime": 117.21,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 117.21,
+          "endTime": 117.66,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 117.66,
+          "endTime": 117.89,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 117.89,
+          "endTime": 118.13,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 118.13,
+          "endTime": 118.59,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 118.59,
+          "endTime": 118.81,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 118.81,
+          "endTime": 119.06,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 119.06,
+          "endTime": 119.29,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 119.29,
+          "endTime": 119.53,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 119.53,
+          "endTime": 119.76,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 119.76,
+          "endTime": 120.71,
+          "duration": 0.95
+        }
+      ]
+    },
+    {
+      "time": 140.79,
+      "endTime": 143.7,
+      "duration": 2.91,
+      "text": "I have a blue house with a blue window",
+      "words": [
+        {
+          "text": "I",
+          "time": 140.79,
+          "endTime": 141.12,
+          "duration": 0.33
+        },
+        {
+          "text": "have",
+          "time": 141.12,
+          "endTime": 141.34,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 141.34,
+          "endTime": 141.57,
+          "duration": 0.23
+        },
+        {
+          "text": "blue",
+          "time": 141.57,
+          "endTime": 141.81,
+          "duration": 0.24
+        },
+        {
+          "text": "house",
+          "time": 141.81,
+          "endTime": 142.04,
+          "duration": 0.23
+        },
+        {
+          "text": "with",
+          "time": 142.04,
+          "endTime": 142.28,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 142.28,
+          "endTime": 142.53,
+          "duration": 0.25
+        },
+        {
+          "text": "blue",
+          "time": 142.53,
+          "endTime": 142.73,
+          "duration": 0.2
+        },
+        {
+          "text": "window",
+          "time": 142.73,
+          "endTime": 143.7,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 144.42,
+      "endTime": 147.77,
+      "duration": 3.35,
+      "text": "Blue is the color of all that I wear",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 144.42,
+          "endTime": 144.83,
+          "duration": 0.41
+        },
+        {
+          "text": "is",
+          "time": 144.83,
+          "endTime": 145.08,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 145.08,
+          "endTime": 145.31,
+          "duration": 0.23
+        },
+        {
+          "text": "color",
+          "time": 145.31,
+          "endTime": 145.73,
+          "duration": 0.42
+        },
+        {
+          "text": "of",
+          "time": 145.96,
+          "endTime": 146.2,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "time": 146.2,
+          "endTime": 146.45,
+          "duration": 0.25
+        },
+        {
+          "text": "that",
+          "time": 146.45,
+          "endTime": 146.75,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 146.75,
+          "endTime": 146.95,
+          "duration": 0.2
+        },
+        {
+          "text": "wear",
+          "time": 146.95,
+          "endTime": 147.77,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 148.28,
+      "endTime": 151.3,
+      "duration": 3.02,
+      "text": "Blue are the streets and all the trees are too",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 148.28,
+          "endTime": 148.6,
+          "duration": 0.32
+        },
+        {
+          "text": "are",
+          "time": 148.6,
+          "endTime": 148.82,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 148.82,
+          "endTime": 149.07,
+          "duration": 0.25
+        },
+        {
+          "text": "streets",
+          "time": 149.07,
+          "endTime": 149.28,
+          "duration": 0.21
+        },
+        {
+          "text": "and",
+          "time": 149.28,
+          "endTime": 149.53,
+          "duration": 0.25
+        },
+        {
+          "text": "all",
+          "time": 149.53,
+          "endTime": 149.77,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 149.77,
+          "endTime": 150.02,
+          "duration": 0.25
+        },
+        {
+          "text": "trees",
+          "time": 150.02,
+          "endTime": 150.25,
+          "duration": 0.23
+        },
+        {
+          "text": "are",
+          "time": 150.25,
+          "endTime": 150.49,
+          "duration": 0.24
+        },
+        {
+          "text": "too",
+          "time": 150.49,
+          "endTime": 151.3,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 152.03,
+      "endTime": 155.23,
+      "duration": 3.2,
+      "text": "I have a girlfriend and she is so blue",
+      "words": [
+        {
+          "text": "I",
+          "time": 152.03,
+          "endTime": 152.35,
+          "duration": 0.32
+        },
+        {
+          "text": "have",
+          "time": 152.35,
+          "endTime": 152.59,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 152.59,
+          "endTime": 152.82,
+          "duration": 0.23
+        },
+        {
+          "text": "girlfriend",
+          "time": 152.82,
+          "endTime": 153.35,
+          "duration": 0.53
+        },
+        {
+          "text": "and",
+          "time": 153.55,
+          "endTime": 153.75,
+          "duration": 0.2
+        },
+        {
+          "text": "she",
+          "time": 153.75,
+          "endTime": 154,
+          "duration": 0.25
+        },
+        {
+          "text": "is",
+          "time": 154,
+          "endTime": 154.24,
+          "duration": 0.24
+        },
+        {
+          "text": "so",
+          "time": 154.24,
+          "endTime": 154.47,
+          "duration": 0.23
+        },
+        {
+          "text": "blue",
+          "time": 154.47,
+          "endTime": 155.23,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 155.77,
+      "endTime": 158.55,
+      "duration": 2.78,
+      "text": "Blue are the people here that walk around",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 155.77,
+          "endTime": 156.11,
+          "duration": 0.34
+        },
+        {
+          "text": "are",
+          "time": 156.11,
+          "endTime": 156.34,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 156.34,
+          "endTime": 156.59,
+          "duration": 0.25
+        },
+        {
+          "text": "people",
+          "time": 156.59,
+          "endTime": 157.06,
+          "duration": 0.47
+        },
+        {
+          "text": "here",
+          "time": 157.06,
+          "endTime": 157.27,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "time": 157.27,
+          "endTime": 157.51,
+          "duration": 0.24
+        },
+        {
+          "text": "walk",
+          "time": 157.51,
+          "endTime": 157.74,
+          "duration": 0.23
+        },
+        {
+          "text": "around",
+          "time": 157.74,
+          "endTime": 158.55,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 159.56,
+      "endTime": 162.78,
+      "duration": 3.22,
+      "text": "Blue like my Corvette, it's standing outside",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 159.56,
+          "endTime": 159.87,
+          "duration": 0.31
+        },
+        {
+          "text": "like",
+          "time": 159.87,
+          "endTime": 160.1,
+          "duration": 0.23
+        },
+        {
+          "text": "my",
+          "time": 160.1,
+          "endTime": 160.32,
+          "duration": 0.22
+        },
+        {
+          "text": "Corvette,",
+          "time": 160.32,
+          "endTime": 161,
+          "duration": 0.68
+        },
+        {
+          "text": "it's",
+          "time": 161,
+          "endTime": 161.26,
+          "duration": 0.26
+        },
+        {
+          "text": "standing",
+          "time": 161.26,
+          "endTime": 161.7,
+          "duration": 0.44
+        },
+        {
+          "text": "outside",
+          "time": 161.7,
+          "endTime": 162.78,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 163.24,
+      "endTime": 166.16,
+      "duration": 2.92,
+      "text": "Blue are the words I say and what I think",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 163.24,
+          "endTime": 163.61,
+          "duration": 0.37
+        },
+        {
+          "text": "are",
+          "time": 163.61,
+          "endTime": 163.82,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "time": 163.82,
+          "endTime": 164.08,
+          "duration": 0.26
+        },
+        {
+          "text": "words",
+          "time": 164.08,
+          "endTime": 164.31,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 164.31,
+          "endTime": 164.56,
+          "duration": 0.25
+        },
+        {
+          "text": "say",
+          "time": 164.56,
+          "endTime": 164.76,
+          "duration": 0.2
+        },
+        {
+          "text": "and",
+          "time": 164.76,
+          "endTime": 165.01,
+          "duration": 0.25
+        },
+        {
+          "text": "what",
+          "time": 165.01,
+          "endTime": 165.24,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 165.24,
+          "endTime": 165.49,
+          "duration": 0.25
+        },
+        {
+          "text": "think",
+          "time": 165.49,
+          "endTime": 166.16,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 167.03,
+      "endTime": 170.05,
+      "duration": 3.02,
+      "text": "Blue are the feelings that live inside me",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 167.03,
+          "endTime": 167.35,
+          "duration": 0.32
+        },
+        {
+          "text": "are",
+          "time": 167.35,
+          "endTime": 167.6,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 167.6,
+          "endTime": 167.83,
+          "duration": 0.23
+        },
+        {
+          "text": "feelings",
+          "time": 167.83,
+          "endTime": 168.35,
+          "duration": 0.52
+        },
+        {
+          "text": "that",
+          "time": 168.51,
+          "endTime": 168.76,
+          "duration": 0.25
+        },
+        {
+          "text": "live",
+          "time": 168.76,
+          "endTime": 169,
+          "duration": 0.24
+        },
+        {
+          "text": "inside",
+          "time": 169,
+          "endTime": 169.21,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "time": 169.21,
+          "endTime": 170.05,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 170.05,
+      "endTime": 172.91,
+      "duration": 2.86,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 170.05,
+          "endTime": 170.65,
+          "duration": 0.6
+        },
+        {
+          "text": "blue,",
+          "time": 170.65,
+          "endTime": 171.12,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 171.12,
+          "endTime": 171.34,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 171.34,
+          "endTime": 171.55,
+          "duration": 0.21
+        },
+        {
+          "text": "dee",
+          "time": 171.55,
+          "endTime": 171.79,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 171.79,
+          "endTime": 172.04,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 172.04,
+          "endTime": 172.29,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 172.29,
+          "endTime": 172.91,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 172.91,
+      "endTime": 176.61,
+      "duration": 3.7,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 172.91,
+          "endTime": 173.21,
+          "duration": 0.3
+        },
+        {
+          "text": "ba-",
+          "time": 173.21,
+          "endTime": 173.46,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 173.46,
+          "endTime": 173.91,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 173.91,
+          "endTime": 174.12,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 174.12,
+          "endTime": 174.36,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 174.36,
+          "endTime": 174.81,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 174.81,
+          "endTime": 175.06,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 175.06,
+          "endTime": 175.29,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 175.29,
+          "endTime": 175.53,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 175.53,
+          "endTime": 175.79,
+          "duration": 0.26
+        },
+        {
+          "text": "ba-",
+          "time": 175.79,
+          "endTime": 176.02,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 176.02,
+          "endTime": 176.61,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 176.61,
+      "endTime": 180.34,
+      "duration": 3.73,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 176.61,
+          "endTime": 176.99,
+          "duration": 0.38
+        },
+        {
+          "text": "ba-",
+          "time": 176.99,
+          "endTime": 177.23,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 177.23,
+          "endTime": 177.68,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 177.68,
+          "endTime": 177.91,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 177.91,
+          "endTime": 178.16,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 178.16,
+          "endTime": 178.59,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 178.59,
+          "endTime": 178.83,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 178.83,
+          "endTime": 179.06,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 179.06,
+          "endTime": 179.31,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 179.31,
+          "endTime": 179.56,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 179.56,
+          "endTime": 179.78,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 179.78,
+          "endTime": 180.34,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 180.34,
+      "endTime": 184.4,
+      "duration": 4.06,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 180.34,
+          "endTime": 180.74,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 180.74,
+          "endTime": 180.98,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 180.98,
+          "endTime": 181.41,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 181.41,
+          "endTime": 181.63,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 181.63,
+          "endTime": 181.88,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 181.88,
+          "endTime": 182.35,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 182.35,
+          "endTime": 182.58,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 182.58,
+          "endTime": 182.83,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 182.83,
+          "endTime": 183.06,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 183.06,
+          "endTime": 183.31,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 183.31,
+          "endTime": 183.53,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 183.53,
+          "endTime": 184.4,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 185.03,
+      "endTime": 187.83,
+      "duration": 2.8,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 185.03,
+          "endTime": 185.63,
+          "duration": 0.6
+        },
+        {
+          "text": "blue,",
+          "time": 185.63,
+          "endTime": 186.1,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 186.1,
+          "endTime": 186.33,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 186.33,
+          "endTime": 186.58,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 186.58,
+          "endTime": 186.82,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 186.82,
+          "endTime": 187.07,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 187.07,
+          "endTime": 187.3,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 187.3,
+          "endTime": 187.83,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 187.83,
+      "endTime": 191.58,
+      "duration": 3.75,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 187.83,
+          "endTime": 188.22,
+          "duration": 0.39
+        },
+        {
+          "text": "ba-",
+          "time": 188.22,
+          "endTime": 188.44,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 188.44,
+          "endTime": 188.91,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 188.91,
+          "endTime": 189.14,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 189.14,
+          "endTime": 189.37,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 189.37,
+          "endTime": 189.84,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 189.84,
+          "endTime": 190.07,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 190.07,
+          "endTime": 190.32,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 190.32,
+          "endTime": 190.56,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 190.56,
+          "endTime": 190.79,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 190.79,
+          "endTime": 191.04,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 191.04,
+          "endTime": 191.58,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 191.58,
+      "endTime": 195.38,
+      "duration": 3.8,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 191.58,
+          "endTime": 191.95,
+          "duration": 0.37
+        },
+        {
+          "text": "ba-",
+          "time": 191.95,
+          "endTime": 192.18,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 192.18,
+          "endTime": 192.68,
+          "duration": 0.5
+        },
+        {
+          "text": "da-",
+          "time": 192.68,
+          "endTime": 192.91,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 192.91,
+          "endTime": 193.13,
+          "duration": 0.22
+        },
+        {
+          "text": "die,",
+          "time": 193.13,
+          "endTime": 193.58,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 193.58,
+          "endTime": 193.83,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 193.83,
+          "endTime": 194.06,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 194.06,
+          "endTime": 194.31,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 194.31,
+          "endTime": 194.56,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 194.56,
+          "endTime": 194.78,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 194.78,
+          "endTime": 195.38,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 195.38,
+      "endTime": 199.43,
+      "duration": 4.05,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 195.38,
+          "endTime": 195.73,
+          "duration": 0.35
+        },
+        {
+          "text": "ba-",
+          "time": 195.73,
+          "endTime": 195.95,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 195.95,
+          "endTime": 196.38,
+          "duration": 0.43
+        },
+        {
+          "text": "da-",
+          "time": 196.38,
+          "endTime": 196.65,
+          "duration": 0.27
+        },
+        {
+          "text": "ba-",
+          "time": 196.65,
+          "endTime": 196.88,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 196.88,
+          "endTime": 197.33,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 197.33,
+          "endTime": 197.55,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 197.55,
+          "endTime": 197.78,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 197.78,
+          "endTime": 198.03,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 198.03,
+          "endTime": 198.26,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 198.26,
+          "endTime": 198.48,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 198.48,
+          "endTime": 199.43,
+          "duration": 0.95
+        }
+      ]
+    },
+    {
+      "time": 230.83,
+      "endTime": 233.52,
+      "duration": 2.69,
+      "text": "I have a blue house with a blue window",
+      "words": [
+        {
+          "text": "I",
+          "time": 230.83,
+          "endTime": 231.11,
+          "duration": 0.28
+        },
+        {
+          "text": "have",
+          "time": 231.11,
+          "endTime": 231.33,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 231.33,
+          "endTime": 231.56,
+          "duration": 0.23
+        },
+        {
+          "text": "blue",
+          "time": 231.56,
+          "endTime": 231.78,
+          "duration": 0.22
+        },
+        {
+          "text": "house",
+          "time": 231.78,
+          "endTime": 232.03,
+          "duration": 0.25
+        },
+        {
+          "text": "with",
+          "time": 232.03,
+          "endTime": 232.27,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 232.27,
+          "endTime": 232.5,
+          "duration": 0.23
+        },
+        {
+          "text": "blue",
+          "time": 232.5,
+          "endTime": 232.72,
+          "duration": 0.22
+        },
+        {
+          "text": "window",
+          "time": 232.72,
+          "endTime": 233.52,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 234.45,
+      "endTime": 237.82,
+      "duration": 3.37,
+      "text": "Blue is the color of all that I wear",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 234.45,
+          "endTime": 234.83,
+          "duration": 0.38
+        },
+        {
+          "text": "is",
+          "time": 234.83,
+          "endTime": 235.08,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 235.08,
+          "endTime": 235.33,
+          "duration": 0.25
+        },
+        {
+          "text": "color",
+          "time": 235.33,
+          "endTime": 235.82,
+          "duration": 0.49
+        },
+        {
+          "text": "of",
+          "time": 236.03,
+          "endTime": 236.25,
+          "duration": 0.22
+        },
+        {
+          "text": "all",
+          "time": 236.25,
+          "endTime": 236.48,
+          "duration": 0.23
+        },
+        {
+          "text": "that",
+          "time": 236.48,
+          "endTime": 236.72,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 236.72,
+          "endTime": 236.95,
+          "duration": 0.23
+        },
+        {
+          "text": "wear",
+          "time": 236.95,
+          "endTime": 237.82,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 238.28,
+      "endTime": 241.17,
+      "duration": 2.89,
+      "text": "Blue are the streets and all the trees are too",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 238.28,
+          "endTime": 238.62,
+          "duration": 0.34
+        },
+        {
+          "text": "are",
+          "time": 238.62,
+          "endTime": 238.84,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 238.84,
+          "endTime": 239.07,
+          "duration": 0.23
+        },
+        {
+          "text": "streets",
+          "time": 239.07,
+          "endTime": 239.32,
+          "duration": 0.25
+        },
+        {
+          "text": "and",
+          "time": 239.32,
+          "endTime": 239.55,
+          "duration": 0.23
+        },
+        {
+          "text": "all",
+          "time": 239.55,
+          "endTime": 239.8,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 239.8,
+          "endTime": 240.03,
+          "duration": 0.23
+        },
+        {
+          "text": "trees",
+          "time": 240.03,
+          "endTime": 240.29,
+          "duration": 0.26
+        },
+        {
+          "text": "are",
+          "time": 240.29,
+          "endTime": 240.52,
+          "duration": 0.23
+        },
+        {
+          "text": "too",
+          "time": 240.52,
+          "endTime": 241.17,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 242.05,
+      "endTime": 245.14,
+      "duration": 3.09,
+      "text": "I have a girlfriend and she is so blue",
+      "words": [
+        {
+          "text": "I",
+          "time": 242.05,
+          "endTime": 242.35,
+          "duration": 0.3
+        },
+        {
+          "text": "have",
+          "time": 242.35,
+          "endTime": 242.59,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 242.59,
+          "endTime": 242.84,
+          "duration": 0.25
+        },
+        {
+          "text": "girlfriend",
+          "time": 242.84,
+          "endTime": 243.54,
+          "duration": 0.7
+        },
+        {
+          "text": "and",
+          "time": 243.54,
+          "endTime": 243.75,
+          "duration": 0.21
+        },
+        {
+          "text": "she",
+          "time": 243.75,
+          "endTime": 244,
+          "duration": 0.25
+        },
+        {
+          "text": "is",
+          "time": 244,
+          "endTime": 244.24,
+          "duration": 0.24
+        },
+        {
+          "text": "so",
+          "time": 244.24,
+          "endTime": 244.46,
+          "duration": 0.22
+        },
+        {
+          "text": "blue",
+          "time": 244.46,
+          "endTime": 245.14,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 245.78,
+      "endTime": 248.6,
+      "duration": 2.82,
+      "text": "Blue are the people here that walk around",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 245.78,
+          "endTime": 246.11,
+          "duration": 0.33
+        },
+        {
+          "text": "are",
+          "time": 246.11,
+          "endTime": 246.34,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 246.34,
+          "endTime": 246.57,
+          "duration": 0.23
+        },
+        {
+          "text": "people",
+          "time": 246.57,
+          "endTime": 247.06,
+          "duration": 0.49
+        },
+        {
+          "text": "here",
+          "time": 247.06,
+          "endTime": 247.27,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "time": 247.27,
+          "endTime": 247.52,
+          "duration": 0.25
+        },
+        {
+          "text": "walk",
+          "time": 247.52,
+          "endTime": 247.76,
+          "duration": 0.24
+        },
+        {
+          "text": "around",
+          "time": 247.76,
+          "endTime": 248.6,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 249.5,
+      "endTime": 252.84,
+      "duration": 3.34,
+      "text": "Blue like my Corvette, it's standing outside",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 249.5,
+          "endTime": 249.88,
+          "duration": 0.38
+        },
+        {
+          "text": "like",
+          "time": 249.88,
+          "endTime": 250.09,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "time": 250.09,
+          "endTime": 250.33,
+          "duration": 0.24
+        },
+        {
+          "text": "Corvette,",
+          "time": 250.33,
+          "endTime": 250.84,
+          "duration": 0.51
+        },
+        {
+          "text": "it's",
+          "time": 251.03,
+          "endTime": 251.24,
+          "duration": 0.21
+        },
+        {
+          "text": "standing",
+          "time": 251.24,
+          "endTime": 251.73,
+          "duration": 0.49
+        },
+        {
+          "text": "outside",
+          "time": 251.73,
+          "endTime": 252.84,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 253.27,
+      "endTime": 256.13,
+      "duration": 2.86,
+      "text": "Blue are the words I say and what I think",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 253.27,
+          "endTime": 253.63,
+          "duration": 0.36
+        },
+        {
+          "text": "are",
+          "time": 253.63,
+          "endTime": 253.86,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 253.86,
+          "endTime": 254.1,
+          "duration": 0.24
+        },
+        {
+          "text": "words",
+          "time": 254.1,
+          "endTime": 254.31,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "time": 254.31,
+          "endTime": 254.55,
+          "duration": 0.24
+        },
+        {
+          "text": "say",
+          "time": 254.55,
+          "endTime": 254.8,
+          "duration": 0.25
+        },
+        {
+          "text": "and",
+          "time": 254.8,
+          "endTime": 255.03,
+          "duration": 0.23
+        },
+        {
+          "text": "what",
+          "time": 255.03,
+          "endTime": 255.26,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 255.26,
+          "endTime": 255.52,
+          "duration": 0.26
+        },
+        {
+          "text": "think",
+          "time": 255.52,
+          "endTime": 256.13,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 257.06,
+      "endTime": 260.08,
+      "duration": 3.02,
+      "text": "Blue are the feelings that live inside me",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 257.06,
+          "endTime": 257.36,
+          "duration": 0.3
+        },
+        {
+          "text": "are",
+          "time": 257.36,
+          "endTime": 257.59,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 257.59,
+          "endTime": 257.81,
+          "duration": 0.22
+        },
+        {
+          "text": "feelings",
+          "time": 257.81,
+          "endTime": 258.31,
+          "duration": 0.5
+        },
+        {
+          "text": "that",
+          "time": 258.53,
+          "endTime": 258.76,
+          "duration": 0.23
+        },
+        {
+          "text": "live",
+          "time": 258.76,
+          "endTime": 259.01,
+          "duration": 0.25
+        },
+        {
+          "text": "inside",
+          "time": 259.01,
+          "endTime": 259.39,
+          "duration": 0.38
+        },
+        {
+          "text": "me",
+          "time": 259.39,
+          "endTime": 260.08,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 260.08,
+      "endTime": 262.79,
+      "duration": 2.71,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 260.08,
+          "endTime": 260.65,
+          "duration": 0.57
+        },
+        {
+          "text": "blue,",
+          "time": 260.65,
+          "endTime": 261.14,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 261.14,
+          "endTime": 261.34,
+          "duration": 0.2
+        },
+        {
+          "text": "ba-",
+          "time": 261.34,
+          "endTime": 261.56,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 261.56,
+          "endTime": 261.79,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 261.79,
+          "endTime": 262.06,
+          "duration": 0.27
+        },
+        {
+          "text": "ba-",
+          "time": 262.06,
+          "endTime": 262.27,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "time": 262.27,
+          "endTime": 262.79,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 262.79,
+      "endTime": 266.56,
+      "duration": 3.77,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 262.79,
+          "endTime": 263.19,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 263.19,
+          "endTime": 263.44,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 263.44,
+          "endTime": 263.94,
+          "duration": 0.5
+        },
+        {
+          "text": "da-",
+          "time": 263.94,
+          "endTime": 264.16,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 264.16,
+          "endTime": 264.37,
+          "duration": 0.21
+        },
+        {
+          "text": "die,",
+          "time": 264.37,
+          "endTime": 264.84,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 264.84,
+          "endTime": 265.06,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 265.06,
+          "endTime": 265.31,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 265.31,
+          "endTime": 265.54,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 265.54,
+          "endTime": 265.77,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 265.77,
+          "endTime": 266.01,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 266.01,
+          "endTime": 266.56,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 266.56,
+      "endTime": 270.35,
+      "duration": 3.79,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 266.56,
+          "endTime": 266.99,
+          "duration": 0.43
+        },
+        {
+          "text": "ba-",
+          "time": 266.99,
+          "endTime": 267.23,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 267.23,
+          "endTime": 267.69,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 267.69,
+          "endTime": 267.89,
+          "duration": 0.2
+        },
+        {
+          "text": "ba-",
+          "time": 267.89,
+          "endTime": 268.14,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 268.14,
+          "endTime": 268.63,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 268.63,
+          "endTime": 268.85,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 268.85,
+          "endTime": 269.08,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 269.08,
+          "endTime": 269.33,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 269.33,
+          "endTime": 269.58,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 269.58,
+          "endTime": 269.8,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 269.8,
+          "endTime": 270.35,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 270.35,
+      "endTime": 274.39,
+      "duration": 4.04,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 270.35,
+          "endTime": 270.75,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 270.75,
+          "endTime": 270.96,
+          "duration": 0.21
+        },
+        {
+          "text": "dee",
+          "time": 270.96,
+          "endTime": 271.45,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 271.45,
+          "endTime": 271.66,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 271.66,
+          "endTime": 271.9,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 271.9,
+          "endTime": 272.36,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 272.36,
+          "endTime": 272.58,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 272.58,
+          "endTime": 272.83,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 272.83,
+          "endTime": 273.06,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 273.06,
+          "endTime": 273.3,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 273.3,
+          "endTime": 273.53,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 273.53,
+          "endTime": 274.39,
+          "duration": 0.86
+        }
+      ]
+    },
+    {
+      "time": 275.06,
+      "endTime": 277.86,
+      "duration": 2.8,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 275.06,
+          "endTime": 275.62,
+          "duration": 0.56
+        },
+        {
+          "text": "blue,",
+          "time": 275.62,
+          "endTime": 276.12,
+          "duration": 0.5
+        },
+        {
+          "text": "da-",
+          "time": 276.12,
+          "endTime": 276.35,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 276.35,
+          "endTime": 276.57,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 276.57,
+          "endTime": 276.8,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 276.8,
+          "endTime": 277.05,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 277.05,
+          "endTime": 277.29,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 277.29,
+          "endTime": 277.86,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 277.86,
+      "endTime": 281.6,
+      "duration": 3.74,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 277.86,
+          "endTime": 278.21,
+          "duration": 0.35
+        },
+        {
+          "text": "ba-",
+          "time": 278.21,
+          "endTime": 278.47,
+          "duration": 0.26
+        },
+        {
+          "text": "dee",
+          "time": 278.47,
+          "endTime": 278.94,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 278.94,
+          "endTime": 279.15,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 279.15,
+          "endTime": 279.39,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 279.39,
+          "endTime": 279.85,
+          "duration": 0.46
+        },
+        {
+          "text": "da-",
+          "time": 279.85,
+          "endTime": 280.09,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 280.09,
+          "endTime": 280.32,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 280.32,
+          "endTime": 280.56,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 280.56,
+          "endTime": 280.81,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 280.81,
+          "endTime": 281.06,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 281.06,
+          "endTime": 281.6,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 281.6,
+      "endTime": 285.37,
+      "duration": 3.77,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 281.6,
+          "endTime": 282.01,
+          "duration": 0.41
+        },
+        {
+          "text": "ba-",
+          "time": 282.01,
+          "endTime": 282.22,
+          "duration": 0.21
+        },
+        {
+          "text": "dee",
+          "time": 282.22,
+          "endTime": 282.66,
+          "duration": 0.44
+        },
+        {
+          "text": "da-",
+          "time": 282.66,
+          "endTime": 282.88,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 282.88,
+          "endTime": 283.11,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 283.11,
+          "endTime": 283.58,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 283.58,
+          "endTime": 283.82,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 283.82,
+          "endTime": 284.06,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 284.06,
+          "endTime": 284.29,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 284.29,
+          "endTime": 284.54,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 284.54,
+          "endTime": 284.76,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 284.76,
+          "endTime": 285.37,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 285.37,
+      "endTime": 289.43,
+      "duration": 4.06,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 285.37,
+          "endTime": 285.73,
+          "duration": 0.36
+        },
+        {
+          "text": "ba-",
+          "time": 285.73,
+          "endTime": 285.98,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 285.98,
+          "endTime": 286.43,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 286.43,
+          "endTime": 286.64,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 286.64,
+          "endTime": 286.88,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 286.88,
+          "endTime": 287.35,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 287.35,
+          "endTime": 287.58,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 287.58,
+          "endTime": 287.81,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 287.81,
+          "endTime": 288.05,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 288.05,
+          "endTime": 288.28,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 288.28,
+          "endTime": 288.53,
+          "duration": 0.25
+        },
+        {
+          "text": "die",
+          "time": 288.53,
+          "endTime": 289.43,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 288.51,
+      "endTime": 290.51,
+      "duration": 2,
+      "text": "Inside and outside",
+      "words": [
+        {
+          "text": "Inside",
+          "time": 288.51,
+          "endTime": 289.5,
+          "duration": 0.99
+        },
+        {
+          "text": "and",
+          "time": 289.5,
+          "endTime": 289.73,
+          "duration": 0.23
+        },
+        {
+          "text": "outside",
+          "time": 289.73,
+          "endTime": 290.51,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 290.52,
+      "endTime": 293.81,
+      "duration": 3.29,
+      "text": "Blue his house with a blue little window",
+      "words": [
+        {
+          "text": "Blue",
+          "time": 290.52,
+          "endTime": 290.89,
+          "duration": 0.37
+        },
+        {
+          "text": "his",
+          "time": 290.89,
+          "endTime": 291.32,
+          "duration": 0.43
+        },
+        {
+          "text": "house",
+          "time": 291.32,
+          "endTime": 291.84,
+          "duration": 0.52
+        },
+        {
+          "text": "with",
+          "time": 291.84,
+          "endTime": 292.32,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "time": 292.32,
+          "endTime": 292.54,
+          "duration": 0.22
+        },
+        {
+          "text": "blue",
+          "time": 292.54,
+          "endTime": 292.99,
+          "duration": 0.45
+        },
+        {
+          "text": "little",
+          "time": 292.99,
+          "endTime": 293.42,
+          "duration": 0.43
+        },
+        {
+          "text": "window",
+          "time": 293.42,
+          "endTime": 293.81,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 293.82,
+      "endTime": 298.17,
+      "duration": 4.35,
+      "text": "And a blue Corvette and everything is blue for him",
+      "words": [
+        {
+          "text": "And",
+          "time": 293.82,
+          "endTime": 294.17,
+          "duration": 0.35
+        },
+        {
+          "text": "a",
+          "time": 294.17,
+          "endTime": 294.4,
+          "duration": 0.23
+        },
+        {
+          "text": "blue",
+          "time": 294.4,
+          "endTime": 294.64,
+          "duration": 0.24
+        },
+        {
+          "text": "Corvette",
+          "time": 294.64,
+          "endTime": 295.38,
+          "duration": 0.74
+        },
+        {
+          "text": "and",
+          "time": 295.56,
+          "endTime": 295.77,
+          "duration": 0.21
+        },
+        {
+          "text": "everything",
+          "time": 295.77,
+          "endTime": 296.51,
+          "duration": 0.74
+        },
+        {
+          "text": "is",
+          "time": 296.51,
+          "endTime": 296.99,
+          "duration": 0.48
+        },
+        {
+          "text": "blue",
+          "time": 296.99,
+          "endTime": 297.43,
+          "duration": 0.44
+        },
+        {
+          "text": "for",
+          "time": 297.43,
+          "endTime": 297.88,
+          "duration": 0.45
+        },
+        {
+          "text": "him",
+          "time": 297.88,
+          "endTime": 298.17,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 298.28,
+      "endTime": 301,
+      "duration": 2.72,
+      "text": "And his self and everybody around",
+      "words": [
+        {
+          "text": "And",
+          "time": 298.28,
+          "endTime": 298.62,
+          "duration": 0.34
+        },
+        {
+          "text": "his",
+          "time": 298.62,
+          "endTime": 298.82,
+          "duration": 0.2
+        },
+        {
+          "text": "self",
+          "time": 298.82,
+          "endTime": 299.16,
+          "duration": 0.34
+        },
+        {
+          "text": "and",
+          "time": 299.32,
+          "endTime": 299.53,
+          "duration": 0.21
+        },
+        {
+          "text": "everybody",
+          "time": 299.53,
+          "endTime": 300.43,
+          "duration": 0.9
+        },
+        {
+          "text": "around",
+          "time": 300.43,
+          "endTime": 301,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 301.01,
+      "endTime": 304.73,
+      "duration": 3.72,
+      "text": "'Cause he ain't got nobody to listen",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 301.01,
+          "endTime": 301.44,
+          "duration": 0.43
+        },
+        {
+          "text": "he",
+          "time": 301.44,
+          "endTime": 301.67,
+          "duration": 0.23
+        },
+        {
+          "text": "ain't",
+          "time": 301.67,
+          "endTime": 301.92,
+          "duration": 0.25
+        },
+        {
+          "text": "got",
+          "time": 301.92,
+          "endTime": 302.3,
+          "duration": 0.38
+        },
+        {
+          "text": "nobody",
+          "time": 302.6,
+          "endTime": 303.32,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "time": 303.52,
+          "endTime": 303.74,
+          "duration": 0.22
+        },
+        {
+          "text": "listen",
+          "time": 303.74,
+          "endTime": 304.73,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 305.06,
+      "endTime": 307.86,
+      "duration": 2.8,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 305.06,
+          "endTime": 305.66,
+          "duration": 0.6
+        },
+        {
+          "text": "blue,",
+          "time": 305.66,
+          "endTime": 306.13,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 306.13,
+          "endTime": 306.34,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 306.34,
+          "endTime": 306.56,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 306.56,
+          "endTime": 306.81,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 306.81,
+          "endTime": 307.06,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 307.06,
+          "endTime": 307.27,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "time": 307.27,
+          "endTime": 307.86,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 307.86,
+      "endTime": 311.58,
+      "duration": 3.72,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 307.86,
+          "endTime": 308.23,
+          "duration": 0.37
+        },
+        {
+          "text": "ba-",
+          "time": 308.23,
+          "endTime": 308.44,
+          "duration": 0.21
+        },
+        {
+          "text": "dee",
+          "time": 308.44,
+          "endTime": 308.95,
+          "duration": 0.51
+        },
+        {
+          "text": "da-",
+          "time": 308.95,
+          "endTime": 309.16,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 309.16,
+          "endTime": 309.4,
+          "duration": 0.24
+        },
+        {
+          "text": "die,",
+          "time": 309.4,
+          "endTime": 309.85,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 309.85,
+          "endTime": 310.08,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 310.08,
+          "endTime": 310.3,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 310.3,
+          "endTime": 310.54,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 310.54,
+          "endTime": 310.78,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 310.78,
+          "endTime": 311.01,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 311.01,
+          "endTime": 311.58,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 311.58,
+      "endTime": 315.33,
+      "duration": 3.75,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 311.58,
+          "endTime": 311.98,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 311.98,
+          "endTime": 312.21,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 312.21,
+          "endTime": 312.68,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 312.68,
+          "endTime": 312.9,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 312.9,
+          "endTime": 313.15,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 313.15,
+          "endTime": 313.62,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 313.62,
+          "endTime": 313.83,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 313.83,
+          "endTime": 314.07,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 314.07,
+          "endTime": 314.32,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 314.32,
+          "endTime": 314.57,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 314.57,
+          "endTime": 314.78,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "time": 314.78,
+          "endTime": 315.33,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 315.33,
+      "endTime": 319.39,
+      "duration": 4.06,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 315.33,
+          "endTime": 315.73,
+          "duration": 0.4
+        },
+        {
+          "text": "ba-",
+          "time": 315.73,
+          "endTime": 315.95,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 315.95,
+          "endTime": 316.42,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 316.42,
+          "endTime": 316.64,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 316.64,
+          "endTime": 316.87,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 316.87,
+          "endTime": 317.35,
+          "duration": 0.48
+        },
+        {
+          "text": "da-",
+          "time": 317.35,
+          "endTime": 317.57,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 317.57,
+          "endTime": 317.82,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 317.82,
+          "endTime": 318.05,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 318.05,
+          "endTime": 318.28,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 318.28,
+          "endTime": 318.5,
+          "duration": 0.22
+        },
+        {
+          "text": "die",
+          "time": 318.5,
+          "endTime": 319.39,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 320.03,
+      "endTime": 322.84,
+      "duration": 2.81,
+      "text": "I'm blue, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 320.03,
+          "endTime": 320.62,
+          "duration": 0.59
+        },
+        {
+          "text": "blue,",
+          "time": 320.62,
+          "endTime": 321.09,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 321.09,
+          "endTime": 321.32,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 321.32,
+          "endTime": 321.57,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 321.57,
+          "endTime": 321.81,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 321.81,
+          "endTime": 322.05,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 322.05,
+          "endTime": 322.29,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 322.29,
+          "endTime": 322.84,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 322.84,
+      "endTime": 326.62,
+      "duration": 3.78,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 322.84,
+          "endTime": 323.22,
+          "duration": 0.38
+        },
+        {
+          "text": "ba-",
+          "time": 323.22,
+          "endTime": 323.45,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 323.45,
+          "endTime": 323.92,
+          "duration": 0.47
+        },
+        {
+          "text": "da-",
+          "time": 323.92,
+          "endTime": 324.14,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 324.14,
+          "endTime": 324.39,
+          "duration": 0.25
+        },
+        {
+          "text": "die,",
+          "time": 324.39,
+          "endTime": 324.87,
+          "duration": 0.48
+        },
+        {
+          "text": "da-",
+          "time": 324.87,
+          "endTime": 325.11,
+          "duration": 0.24
+        },
+        {
+          "text": "ba-",
+          "time": 325.11,
+          "endTime": 325.34,
+          "duration": 0.23
+        },
+        {
+          "text": "dee",
+          "time": 325.34,
+          "endTime": 325.59,
+          "duration": 0.25
+        },
+        {
+          "text": "da-",
+          "time": 325.59,
+          "endTime": 325.81,
+          "duration": 0.22
+        },
+        {
+          "text": "ba-",
+          "time": 325.81,
+          "endTime": 326.04,
+          "duration": 0.23
+        },
+        {
+          "text": "die",
+          "time": 326.04,
+          "endTime": 326.62,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 326.62,
+      "endTime": 330.39,
+      "duration": 3.77,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 326.62,
+          "endTime": 326.97,
+          "duration": 0.35
+        },
+        {
+          "text": "ba-",
+          "time": 326.97,
+          "endTime": 327.22,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 327.22,
+          "endTime": 327.66,
+          "duration": 0.44
+        },
+        {
+          "text": "da-",
+          "time": 327.66,
+          "endTime": 327.91,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 327.91,
+          "endTime": 328.14,
+          "duration": 0.23
+        },
+        {
+          "text": "die,",
+          "time": 328.14,
+          "endTime": 328.63,
+          "duration": 0.49
+        },
+        {
+          "text": "da-",
+          "time": 328.63,
+          "endTime": 328.84,
+          "duration": 0.21
+        },
+        {
+          "text": "ba-",
+          "time": 328.84,
+          "endTime": 329.09,
+          "duration": 0.25
+        },
+        {
+          "text": "dee",
+          "time": 329.09,
+          "endTime": 329.33,
+          "duration": 0.24
+        },
+        {
+          "text": "da-",
+          "time": 329.33,
+          "endTime": 329.58,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 329.58,
+          "endTime": 329.79,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "time": 329.79,
+          "endTime": 330.39,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 330.39,
+      "endTime": 334.46,
+      "duration": 4.07,
+      "text": "Da- ba- dee da- ba- die, da- ba- dee da- ba- die",
+      "words": [
+        {
+          "text": "Da-",
+          "time": 330.39,
+          "endTime": 330.74,
+          "duration": 0.35
+        },
+        {
+          "text": "ba-",
+          "time": 330.74,
+          "endTime": 330.98,
+          "duration": 0.24
+        },
+        {
+          "text": "dee",
+          "time": 330.98,
+          "endTime": 331.46,
+          "duration": 0.48
+        },
+        {
+          "text": "da-",
+          "time": 331.46,
+          "endTime": 331.66,
+          "duration": 0.2
+        },
+        {
+          "text": "ba-",
+          "time": 331.66,
+          "endTime": 331.88,
+          "duration": 0.22
+        },
+        {
+          "text": "die,",
+          "time": 331.88,
+          "endTime": 332.33,
+          "duration": 0.45
+        },
+        {
+          "text": "da-",
+          "time": 332.33,
+          "endTime": 332.56,
+          "duration": 0.23
+        },
+        {
+          "text": "ba-",
+          "time": 332.56,
+          "endTime": 332.78,
+          "duration": 0.22
+        },
+        {
+          "text": "dee",
+          "time": 332.78,
+          "endTime": 333.01,
+          "duration": 0.23
+        },
+        {
+          "text": "da-",
+          "time": 333.01,
+          "endTime": 333.26,
+          "duration": 0.25
+        },
+        {
+          "text": "ba-",
+          "time": 333.26,
+          "endTime": 333.5,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "time": 333.5,
+          "endTime": 334.46,
+          "duration": 0.96
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nYo, listen up, here's the story\nAbout a little guy that lives in a blue world\nAnd all day and all night and everything he sees is just blue\nLike him inside and outside\nBlue his house with a blue little window\nAnd a blue Corvette and everything is blue for him\nAnd his self and everybody around\n'Cause he ain't got nobody to listen\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI have a blue house with a blue window\nBlue is the color of all that I wear\nBlue are the streets and all the trees are too\nI have a girlfriend and she is so blue\nBlue are the people here that walk around\nBlue like my Corvette, it's standing outside\nBlue are the words I say and what I think\nBlue are the feelings that live inside me\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI have a blue house with a blue window\nBlue is the color of all that I wear\nBlue are the streets and all the trees are too\nI have a girlfriend and she is so blue\nBlue are the people here that walk around\nBlue like my Corvette, it's standing outside\nBlue are the words I say and what I think\nBlue are the feelings that live inside me\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nInside and outside\nBlue his house with a blue little window\nAnd a blue Corvette and everything is blue for him\nAnd his self and everybody around\n'Cause he ain't got nobody to listen\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nI'm blue, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die\nDa- ba- dee da- ba- die, da- ba- dee da- ba- die"
+}

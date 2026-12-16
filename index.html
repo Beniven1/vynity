@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="dark" style="background-color: #09090b; color: #f4f4f5;">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="alternate icon" type="image/png" href="/beam.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="canonical" href="https://vynity.app/" />
+
+    <!-- Google Search Engine Meta -->
+    <title>Vynity</title>
+    <meta name="description" content="Ad-free music streaming and personal library. Build your own home with your favorite artists, playlists, and lyrics on Vynity." />
+    <meta name="keywords" content="vynity, music streaming, indie music, underground hip hop, rap, alternative music, record label, ad-free music, high definition audio" />
+    <meta name="author" content="Vynity Records" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph (Facebook / Discord / LinkedIn) -->
+    <meta property="og:site_name" content="Vynity" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vynity.app/" />
+    <meta property="og:title" content="Vynity" />
+    <meta property="og:description" content="Ad-free music streaming and personal library. Build your own home with your favorite artists, playlists, and lyrics." />
+    <meta property="og:image" content="https://vynity.app/icon.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@vynity" />
+    <meta name="twitter:title" content="Vynity" />
+    <meta name="twitter:description" content="Ad-free music streaming and personal library. Build your own home on Vynity." />
+    <meta name="twitter:image" content="https://vynity.app/icon.svg" />
+
+    <!-- Schema.org JSON-LD for Google Knowledge Graph & Music App Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://vynity.app/#app",
+          "name": "Vynity",
+          "url": "https://vynity.app/",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "description": "Ad-free music streaming application with lossless quality playback, instant playlist imports, and indie record label discographies."
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://vynity.app/#organization",
+          "name": "Vynity Records",
+          "url": "https://vynity.app/",
+          "logo": "https://vynity.app/icon.svg",
+          "description": "Independent music streaming platform and alternative record label."
+        }
+      ]
+    }
+    </script>
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      html, body {
+        background-color: #09090b !important;
+        color: #f4f4f5;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+      }
+      @keyframes vynityPulse {
+        0%, 100% { opacity: 0.6; transform: scale(0.96); }
+        50% { opacity: 1; transform: scale(1.04); }
+      }
+    </style>
+  </head>
+  <body class="bg-[#09090b] text-[#f4f4f5] antialiased select-none overflow-hidden h-screen w-screen" style="background-color: #09090b; color: #f4f4f5;">
+    <div id="root" class="h-full w-full" style="background-color: #09090b;">
+      <div id="vynity-init-loader" style="height: 100vh; width: 100vw; display: flex; align-items: center; justify-content: center; background-color: #09090b;">
+        <!-- Official Vynity Solid White Badge with Black Infinity Cutout -->
+        <svg width="48" height="48" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="animation: vynityPulse 1.8s ease-in-out infinite;">
+          <circle cx="50" cy="50" r="48" fill="#ffffff" />
+          <path d="M 50 50 C 40 32 14 32 14 50 C 14 68 40 68 50 50 C 60 32 86 32 86 50 C 86 68 60 68 50 50 Z" stroke="#000000" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

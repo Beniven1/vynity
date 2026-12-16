@@ -1,0 +1,1309 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.18,
+      "endTime": 2.28,
+      "duration": 2.1,
+      "text": "While she's been away",
+      "words": [
+        {
+          "text": "While",
+          "hasTrailingSpace": true,
+          "time": 0.18,
+          "endTime": 0.54,
+          "duration": 0.36
+        },
+        {
+          "text": "she's",
+          "hasTrailingSpace": true,
+          "time": 0.54,
+          "endTime": 0.87,
+          "duration": 0.33
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 0.87,
+          "endTime": 1.14,
+          "duration": 0.27
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 1.14,
+          "endTime": 2.28,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 7.14,
+      "endTime": 15.42,
+      "duration": 8.28,
+      "text": "I found her at my side",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 7.14,
+          "endTime": 12.72,
+          "duration": 5.58
+        },
+        {
+          "text": "found",
+          "hasTrailingSpace": true,
+          "time": 12.72,
+          "endTime": 13.41,
+          "duration": 0.69
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 13.41,
+          "endTime": 13.62,
+          "duration": 0.21
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 13.62,
+          "endTime": 13.86,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 13.86,
+          "endTime": 14.13,
+          "duration": 0.27
+        },
+        {
+          "text": "side",
+          "hasTrailingSpace": false,
+          "time": 14.13,
+          "endTime": 15.42,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 15.87,
+      "endTime": 19.83,
+      "duration": 3.96,
+      "text": "Simply being alive has been rough",
+      "words": [
+        {
+          "text": "Simply",
+          "hasTrailingSpace": true,
+          "time": 15.87,
+          "endTime": 16.65,
+          "duration": 0.78
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 16.65,
+          "endTime": 17.07,
+          "duration": 0.42
+        },
+        {
+          "text": "alive",
+          "hasTrailingSpace": true,
+          "time": 17.07,
+          "endTime": 18.21,
+          "duration": 1.14
+        },
+        {
+          "text": "has",
+          "hasTrailingSpace": true,
+          "time": 18.21,
+          "endTime": 18.45,
+          "duration": 0.24
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 18.45,
+          "endTime": 18.78,
+          "duration": 0.33
+        },
+        {
+          "text": "rough",
+          "hasTrailingSpace": false,
+          "time": 18.78,
+          "endTime": 19.83,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 24.66,
+      "endTime": 28.08,
+      "duration": 3.42,
+      "text": "Know she won't be gone forever",
+      "words": [
+        {
+          "text": "Know",
+          "hasTrailingSpace": true,
+          "time": 24.66,
+          "endTime": 25.17,
+          "duration": 0.51
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 25.17,
+          "endTime": 25.44,
+          "duration": 0.27
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 25.44,
+          "endTime": 26.04,
+          "duration": 0.6
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 26.04,
+          "endTime": 26.22,
+          "duration": 0.18
+        },
+        {
+          "text": "gone",
+          "hasTrailingSpace": true,
+          "time": 26.22,
+          "endTime": 26.79,
+          "duration": 0.57
+        },
+        {
+          "text": "forever",
+          "hasTrailingSpace": false,
+          "time": 26.79,
+          "endTime": 28.08,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 28.8,
+      "endTime": 33.75,
+      "duration": 4.95,
+      "text": "There are many times I find it feels that way",
+      "words": [
+        {
+          "text": "There",
+          "hasTrailingSpace": true,
+          "time": 28.8,
+          "endTime": 29.34,
+          "duration": 0.54
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 29.34,
+          "endTime": 29.43,
+          "duration": 0.09
+        },
+        {
+          "text": "many",
+          "hasTrailingSpace": true,
+          "time": 29.43,
+          "endTime": 29.85,
+          "duration": 0.42
+        },
+        {
+          "text": "times",
+          "hasTrailingSpace": true,
+          "time": 29.85,
+          "endTime": 30.93,
+          "duration": 1.08
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 30.93,
+          "endTime": 30.99,
+          "duration": 0.06
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 30.99,
+          "endTime": 31.74,
+          "duration": 0.75
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 31.74,
+          "endTime": 31.83,
+          "duration": 0.09
+        },
+        {
+          "text": "feels",
+          "hasTrailingSpace": true,
+          "time": 31.83,
+          "endTime": 32.25,
+          "duration": 0.42
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 32.25,
+          "endTime": 32.61,
+          "duration": 0.36
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": false,
+          "time": 32.61,
+          "endTime": 33.75,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 37.44,
+      "endTime": 40.89,
+      "duration": 3.45,
+      "text": "And I'm not trying to forget her",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 37.44,
+          "endTime": 37.68,
+          "duration": 0.24
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 37.68,
+          "endTime": 37.95,
+          "duration": 0.27
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 37.95,
+          "endTime": 38.28,
+          "duration": 0.33
+        },
+        {
+          "text": "trying",
+          "hasTrailingSpace": true,
+          "time": 38.28,
+          "endTime": 39,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 39,
+          "endTime": 39.51,
+          "duration": 0.51
+        },
+        {
+          "text": "forget",
+          "hasTrailingSpace": true,
+          "time": 39.51,
+          "endTime": 40.11,
+          "duration": 0.6
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 40.11,
+          "endTime": 40.89,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 41.34,
+      "endTime": 47.43,
+      "duration": 6.09,
+      "text": "Just understand how I'll be feeling on that day",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 41.34,
+          "endTime": 41.67,
+          "duration": 0.33
+        },
+        {
+          "text": "understand",
+          "hasTrailingSpace": true,
+          "time": 41.67,
+          "endTime": 42.78,
+          "duration": 1.11
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 42.78,
+          "endTime": 43.05,
+          "duration": 0.27
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 43.05,
+          "endTime": 43.32,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 43.32,
+          "endTime": 43.56,
+          "duration": 0.24
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": true,
+          "time": 43.56,
+          "endTime": 44.73,
+          "duration": 1.17
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 44.73,
+          "endTime": 45.09,
+          "duration": 0.36
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 45.09,
+          "endTime": 45.9,
+          "duration": 0.81
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": false,
+          "time": 45.9,
+          "endTime": 47.43,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 49.26,
+      "endTime": 59.1,
+      "duration": 9.84,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 49.26,
+          "endTime": 49.47,
+          "duration": 0.21
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 49.47,
+          "endTime": 49.89,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 49.89,
+          "endTime": 50.19,
+          "duration": 0.3
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 50.19,
+          "endTime": 50.85,
+          "duration": 0.66
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 50.85,
+          "endTime": 53.52,
+          "duration": 2.67
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 53.52,
+          "endTime": 53.88,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 53.88,
+          "endTime": 54,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 54,
+          "endTime": 54.48,
+          "duration": 0.48
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 54.48,
+          "endTime": 56.58,
+          "duration": 2.1
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 56.58,
+          "endTime": 59.1,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 61.98,
+      "endTime": 71.04,
+      "duration": 9.06,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 61.98,
+          "endTime": 62.16,
+          "duration": 0.18
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 62.16,
+          "endTime": 62.61,
+          "duration": 0.45
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 62.61,
+          "endTime": 62.91,
+          "duration": 0.3
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 62.91,
+          "endTime": 63.57,
+          "duration": 0.66
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 63.57,
+          "endTime": 66.24,
+          "duration": 2.67
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 66.24,
+          "endTime": 66.63,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 66.63,
+          "endTime": 66.72,
+          "duration": 0.09
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 66.72,
+          "endTime": 67.2,
+          "duration": 0.48
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 67.2,
+          "endTime": 69.33,
+          "duration": 2.13
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 69.33,
+          "endTime": 71.04,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 76.29,
+      "endTime": 78.84,
+      "duration": 2.55,
+      "text": "The time she's not around",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 76.29,
+          "endTime": 76.47,
+          "duration": 0.18
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 76.47,
+          "endTime": 76.89,
+          "duration": 0.42
+        },
+        {
+          "text": "she's",
+          "hasTrailingSpace": true,
+          "time": 76.89,
+          "endTime": 77.13,
+          "duration": 0.24
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 77.13,
+          "endTime": 77.46,
+          "duration": 0.33
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 77.46,
+          "endTime": 78.84,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 79.44,
+      "endTime": 83.49,
+      "duration": 4.05,
+      "text": "Somewhere out-of-townhas been hard",
+      "words": [
+        {
+          "text": "Somewhere",
+          "hasTrailingSpace": true,
+          "time": 79.44,
+          "endTime": 80.52,
+          "duration": 1.08
+        },
+        {
+          "text": "out-of-townhas",
+          "hasTrailingSpace": true,
+          "time": 80.52,
+          "endTime": 82.05,
+          "duration": 1.53
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 82.05,
+          "endTime": 82.41,
+          "duration": 0.36
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": false,
+          "time": 82.41,
+          "endTime": 83.49,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 89.01,
+      "endTime": 96.27,
+      "duration": 7.26,
+      "text": "Somehow this old heart found time to work it out this far",
+      "words": [
+        {
+          "text": "Somehow",
+          "hasTrailingSpace": true,
+          "time": 89.01,
+          "endTime": 89.85,
+          "duration": 0.84
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 89.85,
+          "endTime": 90.27,
+          "duration": 0.42
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 90.27,
+          "endTime": 90.57,
+          "duration": 0.3
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 90.57,
+          "endTime": 91.86,
+          "duration": 1.29
+        },
+        {
+          "text": "found",
+          "hasTrailingSpace": true,
+          "time": 91.86,
+          "endTime": 92.4,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 92.4,
+          "endTime": 92.85,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 92.85,
+          "endTime": 92.97,
+          "duration": 0.12
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 92.97,
+          "endTime": 93.39,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 93.39,
+          "endTime": 93.54,
+          "duration": 0.15
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 93.54,
+          "endTime": 94.68,
+          "duration": 1.14
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 94.68,
+          "endTime": 95.13,
+          "duration": 0.45
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 95.13,
+          "endTime": 96.27,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 101.04,
+      "endTime": 104.7,
+      "duration": 3.66,
+      "text": "No, I know she's coming home soon",
+      "words": [
+        {
+          "text": "No,",
+          "hasTrailingSpace": false,
+          "time": 101.04,
+          "endTime": 101.46,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 101.46,
+          "endTime": 101.7,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 101.7,
+          "endTime": 102.27,
+          "duration": 0.57
+        },
+        {
+          "text": "she's",
+          "hasTrailingSpace": true,
+          "time": 102.27,
+          "endTime": 102.57,
+          "duration": 0.3
+        },
+        {
+          "text": "coming",
+          "hasTrailingSpace": true,
+          "time": 102.57,
+          "endTime": 103.32,
+          "duration": 0.75
+        },
+        {
+          "text": "home",
+          "hasTrailingSpace": true,
+          "time": 103.32,
+          "endTime": 103.71,
+          "duration": 0.39
+        },
+        {
+          "text": "soon",
+          "hasTrailingSpace": false,
+          "time": 103.71,
+          "endTime": 104.7,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 105.03,
+      "endTime": 109.95,
+      "duration": 4.92,
+      "text": "There are times I find it hard to feel that way",
+      "words": [
+        {
+          "text": "There",
+          "hasTrailingSpace": true,
+          "time": 105.03,
+          "endTime": 105.48,
+          "duration": 0.45
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 105.48,
+          "endTime": 105.66,
+          "duration": 0.18
+        },
+        {
+          "text": "times",
+          "hasTrailingSpace": true,
+          "time": 105.66,
+          "endTime": 106.44,
+          "duration": 0.78
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 106.44,
+          "endTime": 106.53,
+          "duration": 0.09
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 106.53,
+          "endTime": 107.22,
+          "duration": 0.69
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 107.22,
+          "endTime": 107.37,
+          "duration": 0.15
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 107.37,
+          "endTime": 108,
+          "duration": 0.63
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 108,
+          "endTime": 108.06,
+          "duration": 0.06
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 108.06,
+          "endTime": 108.54,
+          "duration": 0.48
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 108.54,
+          "endTime": 108.9,
+          "duration": 0.36
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": false,
+          "time": 108.9,
+          "endTime": 109.95,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 113.7,
+      "endTime": 117.33,
+      "duration": 3.63,
+      "text": "It's not inside me to forget her",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 113.7,
+          "endTime": 113.85,
+          "duration": 0.15
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 113.85,
+          "endTime": 114.21,
+          "duration": 0.36
+        },
+        {
+          "text": "inside",
+          "hasTrailingSpace": true,
+          "time": 114.21,
+          "endTime": 115.05,
+          "duration": 0.84
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 115.05,
+          "endTime": 115.23,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 115.23,
+          "endTime": 115.77,
+          "duration": 0.54
+        },
+        {
+          "text": "forget",
+          "hasTrailingSpace": true,
+          "time": 115.77,
+          "endTime": 116.4,
+          "duration": 0.63
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": false,
+          "time": 116.4,
+          "endTime": 117.33,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 117.57,
+      "endTime": 123.72,
+      "duration": 6.15,
+      "text": "Just understand how I'll be feeling on that day",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 117.57,
+          "endTime": 117.84,
+          "duration": 0.27
+        },
+        {
+          "text": "understand",
+          "hasTrailingSpace": true,
+          "time": 117.84,
+          "endTime": 119.07,
+          "duration": 1.23
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 119.07,
+          "endTime": 119.37,
+          "duration": 0.3
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 119.37,
+          "endTime": 119.64,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 119.64,
+          "endTime": 119.88,
+          "duration": 0.24
+        },
+        {
+          "text": "feeling",
+          "hasTrailingSpace": true,
+          "time": 119.88,
+          "endTime": 121.02,
+          "duration": 1.14
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 121.02,
+          "endTime": 121.41,
+          "duration": 0.39
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 121.41,
+          "endTime": 122.16,
+          "duration": 0.75
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": false,
+          "time": 122.16,
+          "endTime": 123.72,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 125.49,
+      "endTime": 135.39,
+      "duration": 9.9,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 125.49,
+          "endTime": 125.73,
+          "duration": 0.24
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 125.73,
+          "endTime": 126.18,
+          "duration": 0.45
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 126.18,
+          "endTime": 126.48,
+          "duration": 0.3
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 126.48,
+          "endTime": 127.14,
+          "duration": 0.66
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 127.14,
+          "endTime": 129.84,
+          "duration": 2.7
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 129.84,
+          "endTime": 130.17,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 130.17,
+          "endTime": 130.29,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 130.29,
+          "endTime": 130.8,
+          "duration": 0.51
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 130.8,
+          "endTime": 132.9,
+          "duration": 2.1
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 132.9,
+          "endTime": 135.39,
+          "duration": 2.49
+        }
+      ]
+    },
+    {
+      "time": 138.27,
+      "endTime": 147.42,
+      "duration": 9.15,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 138.27,
+          "endTime": 138.45,
+          "duration": 0.18
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 138.45,
+          "endTime": 138.87,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 138.87,
+          "endTime": 139.2,
+          "duration": 0.33
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 139.2,
+          "endTime": 139.83,
+          "duration": 0.63
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 139.83,
+          "endTime": 142.53,
+          "duration": 2.7
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 142.53,
+          "endTime": 142.89,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 142.89,
+          "endTime": 143.01,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 143.01,
+          "endTime": 143.49,
+          "duration": 0.48
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 143.49,
+          "endTime": 145.68,
+          "duration": 2.19
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 145.68,
+          "endTime": 147.42,
+          "duration": 1.74
+        }
+      ]
+    },
+    {
+      "time": 151.14,
+      "endTime": 160.83,
+      "duration": 9.69,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 151.14,
+          "endTime": 151.23,
+          "duration": 0.09
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 151.23,
+          "endTime": 151.65,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 151.65,
+          "endTime": 151.95,
+          "duration": 0.3
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 151.95,
+          "endTime": 152.58,
+          "duration": 0.63
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 152.58,
+          "endTime": 155.22,
+          "duration": 2.64
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 155.22,
+          "endTime": 155.58,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 155.58,
+          "endTime": 155.7,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 155.7,
+          "endTime": 156.21,
+          "duration": 0.51
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 156.21,
+          "endTime": 158.37,
+          "duration": 2.16
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 158.37,
+          "endTime": 160.83,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 163.71,
+      "endTime": 172.95,
+      "duration": 9.24,
+      "text": "It's just like seeing her for the first time again",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 163.71,
+          "endTime": 163.86,
+          "duration": 0.15
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 163.86,
+          "endTime": 164.37,
+          "duration": 0.51
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 164.37,
+          "endTime": 164.67,
+          "duration": 0.3
+        },
+        {
+          "text": "seeing",
+          "hasTrailingSpace": true,
+          "time": 164.67,
+          "endTime": 165.27,
+          "duration": 0.6
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 165.27,
+          "endTime": 167.97,
+          "duration": 2.7
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 167.97,
+          "endTime": 168.3,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 168.3,
+          "endTime": 168.42,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 168.42,
+          "endTime": 168.9,
+          "duration": 0.48
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 168.9,
+          "endTime": 171.06,
+          "duration": 2.16
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 171.06,
+          "endTime": 172.95,
+          "duration": 1.89
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "While she's been away\nI found her at my side\nSimply being alive has been rough\nKnow she won't be gone forever\nThere are many times I find it feels that way\nAnd I'm not trying to forget her\nJust understand how I'll be feeling on that day\nIt's just like seeing her for the first time again\nIt's just like seeing her for the first time again\nThe time she's not around\nSomewhere out-of-townhas been hard\nSomehow this old heart found time to work it out this far\nNo, I know she's coming home soon\nThere are times I find it hard to feel that way\nIt's not inside me to forget her\nJust understand how I'll be feeling on that day\nIt's just like seeing her for the first time again\nIt's just like seeing her for the first time again\nIt's just like seeing her for the first time again\nIt's just like seeing her for the first time again"
+}

@@ -1,0 +1,716 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.09,
+      "endTime": 3.15,
+      "duration": 3.06,
+      "text": "Girl: Hello?",
+      "words": [
+        {
+          "text": "Girl:",
+          "hasTrailingSpace": false,
+          "time": 0.09,
+          "endTime": 2.58,
+          "duration": 2.49
+        },
+        {
+          "text": "Hello?",
+          "hasTrailingSpace": false,
+          "time": 2.58,
+          "endTime": 3.15,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 3.15,
+      "endTime": 3.99,
+      "duration": 0.84,
+      "text": "XXXTentacion: What you doing?",
+      "words": [
+        {
+          "text": "XXXTentacion:",
+          "hasTrailingSpace": false,
+          "time": 3.15,
+          "endTime": 3.54,
+          "duration": 0.39
+        },
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 3.54,
+          "endTime": 3.66,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 3.66,
+          "endTime": 3.78,
+          "duration": 0.12
+        },
+        {
+          "text": "doing?",
+          "hasTrailingSpace": false,
+          "time": 3.78,
+          "endTime": 3.99,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 3.99,
+      "endTime": 6.15,
+      "duration": 2.16,
+      "text": "Girl: Laying in a bikini?",
+      "words": [
+        {
+          "text": "Girl:",
+          "hasTrailingSpace": false,
+          "time": 3.99,
+          "endTime": 4.61,
+          "duration": 0.62
+        },
+        {
+          "text": "Laying",
+          "hasTrailingSpace": true,
+          "time": 4.61,
+          "endTime": 4.91,
+          "duration": 0.31
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 4.91,
+          "endTime": 5.22,
+          "duration": 0.31
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 5.22,
+          "endTime": 5.53,
+          "duration": 0.31
+        },
+        {
+          "text": "bikini?",
+          "hasTrailingSpace": false,
+          "time": 5.53,
+          "endTime": 6.15,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 6.15,
+      "endTime": 7.86,
+      "duration": 1.71,
+      "text": "XXXTentacion: You straight ？?",
+      "words": [
+        {
+          "text": "XXXTentacion:",
+          "hasTrailingSpace": false,
+          "time": 6.15,
+          "endTime": 7.35,
+          "duration": 1.2
+        },
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 7.35,
+          "endTime": 7.44,
+          "duration": 0.09
+        },
+        {
+          "text": "straight",
+          "hasTrailingSpace": false,
+          "time": 7.44,
+          "endTime": 7.86,
+          "duration": 0.42
+        },
+        {
+          "text": "？?",
+          "hasTrailingSpace": false,
+          "time": 7.86,
+          "endTime": 7.86,
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "time": 7.86,
+      "endTime": 12.06,
+      "duration": 4.2,
+      "text": "Girl: Yeah I'm okay?",
+      "words": [
+        {
+          "text": "Girl:",
+          "hasTrailingSpace": false,
+          "time": 7.86,
+          "endTime": 8.97,
+          "duration": 1.11
+        },
+        {
+          "text": "Yeah",
+          "hasTrailingSpace": true,
+          "time": 8.97,
+          "endTime": 9.3,
+          "duration": 0.33
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 9.3,
+          "endTime": 9.42,
+          "duration": 0.12
+        },
+        {
+          "text": "okay?",
+          "hasTrailingSpace": false,
+          "time": 9.42,
+          "endTime": 12.06,
+          "duration": 2.64
+        }
+      ]
+    },
+    {
+      "time": 12.06,
+      "endTime": 12.81,
+      "duration": 0.75,
+      "text": "What are you doing?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 12.06,
+          "endTime": 12.27,
+          "duration": 0.21
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 12.27,
+          "endTime": 12.3,
+          "duration": 0.03
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 12.3,
+          "endTime": 12.48,
+          "duration": 0.18
+        },
+        {
+          "text": "doing?",
+          "hasTrailingSpace": false,
+          "time": 12.48,
+          "endTime": 12.81,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 12.81,
+      "endTime": 14.46,
+      "duration": 1.65,
+      "text": "XXXTentacion: I'm in the studio",
+      "words": [
+        {
+          "text": "XXXTentacion:",
+          "hasTrailingSpace": false,
+          "time": 12.81,
+          "endTime": 13.36,
+          "duration": 0.55
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 13.36,
+          "endTime": 13.64,
+          "duration": 0.28
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 13.64,
+          "endTime": 13.91,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 13.91,
+          "endTime": 14.19,
+          "duration": 0.28
+        },
+        {
+          "text": "studio",
+          "hasTrailingSpace": false,
+          "time": 14.19,
+          "endTime": 14.46,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 16.11,
+      "endTime": 19.5,
+      "duration": 3.39,
+      "text": "Ooh ahh, (What?) love yourself",
+      "words": [
+        {
+          "text": "Ooh",
+          "hasTrailingSpace": true,
+          "time": 16.11,
+          "endTime": 16.59,
+          "duration": 0.48
+        },
+        {
+          "text": "ahh,",
+          "hasTrailingSpace": false,
+          "time": 16.59,
+          "endTime": 17.13,
+          "duration": 0.54
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 17.13,
+          "endTime": 17.13,
+          "duration": 0
+        },
+        {
+          "text": "What?)",
+          "hasTrailingSpace": false,
+          "time": 17.13,
+          "endTime": 17.97,
+          "duration": 0.84
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 17.97,
+          "endTime": 18.63,
+          "duration": 0.66
+        },
+        {
+          "text": "yourself",
+          "hasTrailingSpace": false,
+          "time": 18.63,
+          "endTime": 19.5,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 19.98,
+      "endTime": 22.65,
+      "duration": 2.67,
+      "text": "Take no chances, * * * * that * * * * *",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 19.98,
+          "endTime": 20.55,
+          "duration": 0.57
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 20.55,
+          "endTime": 20.94,
+          "duration": 0.39
+        },
+        {
+          "text": "chances,",
+          "hasTrailingSpace": false,
+          "time": 20.94,
+          "endTime": 22.06,
+          "duration": 1.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.06,
+          "endTime": 22.13,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.13,
+          "endTime": 22.2,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.2,
+          "endTime": 22.27,
+          "duration": 0.07
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 22.27,
+          "endTime": 22.38,
+          "duration": 0.11
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 22.38,
+          "endTime": 22.65,
+          "duration": 0.27
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.65,
+          "endTime": 22.65,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.65,
+          "endTime": 22.65,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.65,
+          "endTime": 22.65,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.65,
+          "endTime": 22.65,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 22.65,
+          "endTime": 22.65,
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "time": 22.65,
+      "endTime": 26.04,
+      "duration": 3.39,
+      "text": "I say ooh ahh",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 22.65,
+          "endTime": 22.68,
+          "duration": 0.03
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": true,
+          "time": 22.68,
+          "endTime": 23.82,
+          "duration": 1.14
+        },
+        {
+          "text": "ooh",
+          "hasTrailingSpace": true,
+          "time": 23.82,
+          "endTime": 25.5,
+          "duration": 1.68
+        },
+        {
+          "text": "ahh",
+          "hasTrailingSpace": false,
+          "time": 25.5,
+          "endTime": 26.04,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 26.85,
+      "endTime": 35.58,
+      "duration": 8.73,
+      "text": "I say ooh ahh, love yourself",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 26.85,
+          "endTime": 27.18,
+          "duration": 0.33
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": true,
+          "time": 27.18,
+          "endTime": 27.27,
+          "duration": 0.09
+        },
+        {
+          "text": "ooh",
+          "hasTrailingSpace": true,
+          "time": 27.27,
+          "endTime": 33.93,
+          "duration": 6.66
+        },
+        {
+          "text": "ahh,",
+          "hasTrailingSpace": false,
+          "time": 33.93,
+          "endTime": 33.99,
+          "duration": 0.06
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 33.99,
+          "endTime": 34.47,
+          "duration": 0.48
+        },
+        {
+          "text": "yourself",
+          "hasTrailingSpace": false,
+          "time": 34.47,
+          "endTime": 35.58,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 36,
+      "endTime": 39.39,
+      "duration": 3.39,
+      "text": "Take no chances, * * * * that * * * * *",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 36,
+          "endTime": 36.57,
+          "duration": 0.57
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 36.57,
+          "endTime": 36.93,
+          "duration": 0.36
+        },
+        {
+          "text": "chances,",
+          "hasTrailingSpace": false,
+          "time": 36.93,
+          "endTime": 38.01,
+          "duration": 1.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.01,
+          "endTime": 38.01,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.01,
+          "endTime": 38.01,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.01,
+          "endTime": 38.01,
+          "duration": 0
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 38.01,
+          "endTime": 38.01,
+          "duration": 0
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 38.01,
+          "endTime": 38.49,
+          "duration": 0.48
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.49,
+          "endTime": 38.67,
+          "duration": 0.18
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.67,
+          "endTime": 38.85,
+          "duration": 0.18
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 38.85,
+          "endTime": 39.03,
+          "duration": 0.18
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 39.03,
+          "endTime": 39.21,
+          "duration": 0.18
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 39.21,
+          "endTime": 39.39,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 39.39,
+      "endTime": 40.98,
+      "duration": 1.59,
+      "text": "I say ooh ahh,",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 39.39,
+          "endTime": 39.69,
+          "duration": 0.3
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": true,
+          "time": 39.69,
+          "endTime": 40.11,
+          "duration": 0.42
+        },
+        {
+          "text": "ooh",
+          "hasTrailingSpace": true,
+          "time": 40.11,
+          "endTime": 40.59,
+          "duration": 0.48
+        },
+        {
+          "text": "ahh,",
+          "hasTrailingSpace": false,
+          "time": 40.59,
+          "endTime": 40.98,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 40.98,
+      "endTime": 41.97,
+      "duration": 0.99,
+      "text": "XXXTentacion: Stop lying",
+      "words": [
+        {
+          "text": "XXXTentacion:",
+          "hasTrailingSpace": false,
+          "time": 40.98,
+          "endTime": 41.37,
+          "duration": 0.39
+        },
+        {
+          "text": "Stop",
+          "hasTrailingSpace": true,
+          "time": 41.37,
+          "endTime": 41.67,
+          "duration": 0.3
+        },
+        {
+          "text": "lying",
+          "hasTrailingSpace": false,
+          "time": 41.67,
+          "endTime": 41.97,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 41.97,
+      "endTime": 48.43,
+      "duration": 6.46,
+      "text": "Girl: No (no no no no)",
+      "words": [
+        {
+          "text": "Girl:",
+          "hasTrailingSpace": false,
+          "time": 41.97,
+          "endTime": 42.51,
+          "duration": 0.54
+        },
+        {
+          "text": "No",
+          "hasTrailingSpace": true,
+          "time": 42.51,
+          "endTime": 42.87,
+          "duration": 0.36
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 42.87,
+          "endTime": 43.65,
+          "duration": 0.78
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 43.65,
+          "endTime": 44.25,
+          "duration": 0.6
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 44.25,
+          "endTime": 44.88,
+          "duration": 0.63
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 44.88,
+          "endTime": 44.97,
+          "duration": 0.09
+        },
+        {
+          "text": "no)",
+          "hasTrailingSpace": false,
+          "time": 44.97,
+          "endTime": 48.43,
+          "duration": 3.46
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Girl: Hello?\nXXXTentacion: What you doing?\nGirl: Laying in a bikini?\nXXXTentacion: You straight ？?\nGirl: Yeah I'm okay?\nWhat are you doing?\nXXXTentacion: I'm in the studio\nOoh ahh, (What?) love yourself\nTake no chances, * * * * that * * * * *\nI say ooh ahh\nI say ooh ahh, love yourself\nTake no chances, * * * * that * * * * *\nI say ooh ahh,\nXXXTentacion: Stop lying\nGirl: No (no no no no)"
+}

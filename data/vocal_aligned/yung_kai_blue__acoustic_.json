@@ -1,0 +1,1296 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 19.28,
+      "duration": 19.28,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 19.58,
+      "endTime": 26.68,
+      "duration": 7.1,
+      "text": "Your morning eyes I could stare like watching stars",
+      "words": [
+        {
+          "text": "Your",
+          "time": 19.58,
+          "endTime": 19.83,
+          "duration": 0.25
+        },
+        {
+          "text": "morning",
+          "time": 19.83,
+          "endTime": 20.7,
+          "duration": 0.87
+        },
+        {
+          "text": "eyes",
+          "time": 20.7,
+          "endTime": 22,
+          "duration": 1.3
+        },
+        {
+          "text": "I",
+          "time": 22,
+          "endTime": 22.25,
+          "duration": 0.25
+        },
+        {
+          "text": "could",
+          "time": 22.25,
+          "endTime": 22.59,
+          "duration": 0.34
+        },
+        {
+          "text": "stare",
+          "time": 22.59,
+          "endTime": 23.09,
+          "duration": 0.5
+        },
+        {
+          "text": "like",
+          "time": 23.09,
+          "endTime": 23.73,
+          "duration": 0.64
+        },
+        {
+          "text": "watching",
+          "time": 23.73,
+          "endTime": 24.36,
+          "duration": 0.63
+        },
+        {
+          "text": "stars",
+          "time": 24.36,
+          "endTime": 26.68,
+          "duration": 2.32
+        }
+      ]
+    },
+    {
+      "time": 26.68,
+      "endTime": 32.62,
+      "duration": 5.94,
+      "text": "I could walk you by and I'll tell without a thought",
+      "words": [
+        {
+          "text": "I",
+          "time": 26.68,
+          "endTime": 26.87,
+          "duration": 0.19
+        },
+        {
+          "text": "could",
+          "time": 26.87,
+          "endTime": 27.12,
+          "duration": 0.25
+        },
+        {
+          "text": "walk",
+          "time": 27.12,
+          "endTime": 27.71,
+          "duration": 0.59
+        },
+        {
+          "text": "you",
+          "time": 27.71,
+          "endTime": 28.06,
+          "duration": 0.35
+        },
+        {
+          "text": "by",
+          "time": 28.06,
+          "endTime": 29.36,
+          "duration": 1.3
+        },
+        {
+          "text": "and",
+          "time": 29.36,
+          "endTime": 29.57,
+          "duration": 0.21
+        },
+        {
+          "text": "I'll",
+          "time": 29.57,
+          "endTime": 29.91,
+          "duration": 0.34
+        },
+        {
+          "text": "tell",
+          "time": 29.91,
+          "endTime": 30.65,
+          "duration": 0.74
+        },
+        {
+          "text": "without",
+          "time": 30.65,
+          "endTime": 31.45,
+          "duration": 0.8
+        },
+        {
+          "text": "a",
+          "time": 31.45,
+          "endTime": 31.75,
+          "duration": 0.3
+        },
+        {
+          "text": "thought",
+          "time": 31.75,
+          "endTime": 32.62,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 32.62,
+      "endTime": 36.7,
+      "duration": 4.08,
+      "text": "You'll be mine would you mind",
+      "words": [
+        {
+          "text": "You'll",
+          "time": 32.62,
+          "endTime": 33.29,
+          "duration": 0.67
+        },
+        {
+          "text": "be",
+          "time": 33.29,
+          "endTime": 33.63,
+          "duration": 0.34
+        },
+        {
+          "text": "mine",
+          "time": 33.63,
+          "endTime": 34.85,
+          "duration": 1.22
+        },
+        {
+          "text": "would",
+          "time": 34.85,
+          "endTime": 35.1,
+          "duration": 0.25
+        },
+        {
+          "text": "you",
+          "time": 35.1,
+          "endTime": 35.39,
+          "duration": 0.29
+        },
+        {
+          "text": "mind",
+          "time": 35.39,
+          "endTime": 36.7,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 36.7,
+      "endTime": 40.33,
+      "duration": 3.63,
+      "text": "If I took your hand tonight",
+      "words": [
+        {
+          "text": "If",
+          "time": 36.7,
+          "endTime": 36.99,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 36.99,
+          "endTime": 37.3,
+          "duration": 0.31
+        },
+        {
+          "text": "took",
+          "time": 37.3,
+          "endTime": 37.88,
+          "duration": 0.58
+        },
+        {
+          "text": "your",
+          "time": 37.88,
+          "endTime": 38.21,
+          "duration": 0.33
+        },
+        {
+          "text": "hand",
+          "time": 38.21,
+          "endTime": 38.84,
+          "duration": 0.63
+        },
+        {
+          "text": "tonight",
+          "time": 38.84,
+          "endTime": 40.33,
+          "duration": 1.49
+        }
+      ]
+    },
+    {
+      "time": 40.33,
+      "endTime": 48.46,
+      "duration": 8.13,
+      "text": "Know you're all that I want is life",
+      "words": [
+        {
+          "text": "Know",
+          "time": 40.33,
+          "endTime": 40.63,
+          "duration": 0.3
+        },
+        {
+          "text": "you're",
+          "time": 40.63,
+          "endTime": 40.99,
+          "duration": 0.36
+        },
+        {
+          "text": "all",
+          "time": 40.99,
+          "endTime": 42.23,
+          "duration": 1.24
+        },
+        {
+          "text": "that",
+          "time": 42.23,
+          "endTime": 42.52,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 42.52,
+          "endTime": 42.87,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 42.87,
+          "endTime": 44.45,
+          "duration": 1.58
+        },
+        {
+          "text": "is",
+          "time": 44.45,
+          "endTime": 44.76,
+          "duration": 0.31
+        },
+        {
+          "text": "life",
+          "time": 44.76,
+          "endTime": 48.46,
+          "duration": 3.7
+        }
+      ]
+    },
+    {
+      "time": 48.46,
+      "endTime": 51.09,
+      "duration": 2.63,
+      "text": "I'll imagine we fell in love",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 48.46,
+          "endTime": 48.78,
+          "duration": 0.32
+        },
+        {
+          "text": "imagine",
+          "time": 48.78,
+          "endTime": 49.34,
+          "duration": 0.56
+        },
+        {
+          "text": "we",
+          "time": 49.34,
+          "endTime": 49.62,
+          "duration": 0.28
+        },
+        {
+          "text": "fell",
+          "time": 49.62,
+          "endTime": 49.85,
+          "duration": 0.23
+        },
+        {
+          "text": "in",
+          "time": 49.85,
+          "endTime": 50.2,
+          "duration": 0.35
+        },
+        {
+          "text": "love",
+          "time": 50.2,
+          "endTime": 51.09,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 51.09,
+      "endTime": 54.86,
+      "duration": 3.77,
+      "text": "I'll nap under moonlight skies with you",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 51.09,
+          "endTime": 51.25,
+          "duration": 0.16
+        },
+        {
+          "text": "nap",
+          "time": 51.25,
+          "endTime": 51.55,
+          "duration": 0.3
+        },
+        {
+          "text": "under",
+          "time": 51.55,
+          "endTime": 52.03,
+          "duration": 0.48
+        },
+        {
+          "text": "moonlight",
+          "time": 52.03,
+          "endTime": 52.93,
+          "duration": 0.9
+        },
+        {
+          "text": "skies",
+          "time": 52.93,
+          "endTime": 53.6,
+          "duration": 0.67
+        },
+        {
+          "text": "with",
+          "time": 53.6,
+          "endTime": 53.95,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 53.95,
+          "endTime": 54.86,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 54.86,
+      "endTime": 58.56,
+      "duration": 3.7,
+      "text": "I think I'll picture us you with the waves",
+      "words": [
+        {
+          "text": "I",
+          "time": 54.86,
+          "endTime": 55.09,
+          "duration": 0.23
+        },
+        {
+          "text": "think",
+          "time": 55.09,
+          "endTime": 55.39,
+          "duration": 0.3
+        },
+        {
+          "text": "I'll",
+          "time": 55.39,
+          "endTime": 55.69,
+          "duration": 0.3
+        },
+        {
+          "text": "picture",
+          "time": 55.69,
+          "endTime": 56.14,
+          "duration": 0.45
+        },
+        {
+          "text": "us",
+          "time": 56.14,
+          "endTime": 56.63,
+          "duration": 0.49
+        },
+        {
+          "text": "you",
+          "time": 56.63,
+          "endTime": 56.93,
+          "duration": 0.3
+        },
+        {
+          "text": "with",
+          "time": 56.93,
+          "endTime": 57.21,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "time": 57.21,
+          "endTime": 57.59,
+          "duration": 0.38
+        },
+        {
+          "text": "waves",
+          "time": 57.59,
+          "endTime": 58.56,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 58.56,
+      "endTime": 62.35,
+      "duration": 3.79,
+      "text": "The oceans colors on your face",
+      "words": [
+        {
+          "text": "The",
+          "time": 58.56,
+          "endTime": 58.71,
+          "duration": 0.15
+        },
+        {
+          "text": "oceans",
+          "time": 58.71,
+          "endTime": 59.4,
+          "duration": 0.69
+        },
+        {
+          "text": "colors",
+          "time": 59.4,
+          "endTime": 60.32,
+          "duration": 0.92
+        },
+        {
+          "text": "on",
+          "time": 60.32,
+          "endTime": 60.96,
+          "duration": 0.64
+        },
+        {
+          "text": "your",
+          "time": 60.96,
+          "endTime": 61.26,
+          "duration": 0.3
+        },
+        {
+          "text": "face",
+          "time": 61.26,
+          "endTime": 62.35,
+          "duration": 1.09
+        }
+      ]
+    },
+    {
+      "time": 62.35,
+      "endTime": 66.54,
+      "duration": 4.19,
+      "text": "I'll leave my heart with your air",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 62.35,
+          "endTime": 62.55,
+          "duration": 0.2
+        },
+        {
+          "text": "leave",
+          "time": 62.55,
+          "endTime": 62.81,
+          "duration": 0.26
+        },
+        {
+          "text": "my",
+          "time": 62.81,
+          "endTime": 63.1,
+          "duration": 0.29
+        },
+        {
+          "text": "heart",
+          "time": 63.1,
+          "endTime": 64.11,
+          "duration": 1.01
+        },
+        {
+          "text": "with",
+          "time": 64.11,
+          "endTime": 64.63,
+          "duration": 0.52
+        },
+        {
+          "text": "your",
+          "time": 64.63,
+          "endTime": 64.97,
+          "duration": 0.34
+        },
+        {
+          "text": "air",
+          "time": 64.97,
+          "endTime": 66.54,
+          "duration": 1.57
+        }
+      ]
+    },
+    {
+      "time": 66.54,
+      "endTime": 70.03,
+      "duration": 3.49,
+      "text": "So let me fly with you",
+      "words": [
+        {
+          "text": "So",
+          "time": 66.54,
+          "endTime": 66.84,
+          "duration": 0.3
+        },
+        {
+          "text": "let",
+          "time": 66.84,
+          "endTime": 67.37,
+          "duration": 0.53
+        },
+        {
+          "text": "me",
+          "time": 67.37,
+          "endTime": 67.69,
+          "duration": 0.32
+        },
+        {
+          "text": "fly",
+          "time": 67.69,
+          "endTime": 68.29,
+          "duration": 0.6
+        },
+        {
+          "text": "with",
+          "time": 68.29,
+          "endTime": 68.64,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 68.64,
+          "endTime": 70.03,
+          "duration": 1.39
+        }
+      ]
+    },
+    {
+      "time": 70.03,
+      "endTime": 107.27,
+      "duration": 37.24,
+      "text": "Will you be forever with me",
+      "words": [
+        {
+          "text": "Will",
+          "time": 70.03,
+          "endTime": 70.22,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 70.22,
+          "endTime": 70.54,
+          "duration": 0.32
+        },
+        {
+          "text": "be",
+          "time": 70.54,
+          "endTime": 71.44,
+          "duration": 0.9
+        },
+        {
+          "text": "forever",
+          "time": 71.44,
+          "endTime": 73.87,
+          "duration": 2.43
+        },
+        {
+          "text": "with",
+          "time": 73.87,
+          "endTime": 74.21,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 74.21,
+          "endTime": 107.27,
+          "duration": 33.06
+        }
+      ]
+    },
+    {
+      "time": 107.27,
+      "endTime": 113.25,
+      "duration": 5.98,
+      "text": "My love will always stay by you",
+      "words": [
+        {
+          "text": "My",
+          "time": 107.27,
+          "endTime": 107.49,
+          "duration": 0.22
+        },
+        {
+          "text": "love",
+          "time": 107.49,
+          "endTime": 108.07,
+          "duration": 0.58
+        },
+        {
+          "text": "will",
+          "time": 108.07,
+          "endTime": 108.37,
+          "duration": 0.3
+        },
+        {
+          "text": "always",
+          "time": 108.37,
+          "endTime": 109.25,
+          "duration": 0.88
+        },
+        {
+          "text": "stay",
+          "time": 109.25,
+          "endTime": 110.22,
+          "duration": 0.97
+        },
+        {
+          "text": "by",
+          "time": 110.22,
+          "endTime": 110.95,
+          "duration": 0.73
+        },
+        {
+          "text": "you",
+          "time": 110.95,
+          "endTime": 113.25,
+          "duration": 2.3
+        }
+      ]
+    },
+    {
+      "time": 113.25,
+      "endTime": 118.27,
+      "duration": 5.02,
+      "text": "I'll keep it safe so don't you worry a thing",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 113.25,
+          "endTime": 113.92,
+          "duration": 0.67
+        },
+        {
+          "text": "keep",
+          "time": 113.92,
+          "endTime": 114.55,
+          "duration": 0.63
+        },
+        {
+          "text": "it",
+          "time": 114.55,
+          "endTime": 114.81,
+          "duration": 0.26
+        },
+        {
+          "text": "safe",
+          "time": 114.81,
+          "endTime": 115.42,
+          "duration": 0.61
+        },
+        {
+          "text": "so",
+          "time": 115.42,
+          "endTime": 115.75,
+          "duration": 0.33
+        },
+        {
+          "text": "don't",
+          "time": 115.75,
+          "endTime": 116.31,
+          "duration": 0.56
+        },
+        {
+          "text": "you",
+          "time": 116.31,
+          "endTime": 116.64,
+          "duration": 0.33
+        },
+        {
+          "text": "worry",
+          "time": 116.64,
+          "endTime": 117.24,
+          "duration": 0.6
+        },
+        {
+          "text": "a",
+          "time": 117.24,
+          "endTime": 117.54,
+          "duration": 0.3
+        },
+        {
+          "text": "thing",
+          "time": 117.54,
+          "endTime": 118.27,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 118.27,
+      "endTime": 121.87,
+      "duration": 3.6,
+      "text": "I'll tell you I love you more",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 118.27,
+          "endTime": 118.55,
+          "duration": 0.28
+        },
+        {
+          "text": "tell",
+          "time": 118.55,
+          "endTime": 118.85,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "time": 118.85,
+          "endTime": 119.1,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 119.1,
+          "endTime": 119.42,
+          "duration": 0.32
+        },
+        {
+          "text": "love",
+          "time": 119.42,
+          "endTime": 120.05,
+          "duration": 0.63
+        },
+        {
+          "text": "you",
+          "time": 120.05,
+          "endTime": 120.38,
+          "duration": 0.33
+        },
+        {
+          "text": "more",
+          "time": 120.38,
+          "endTime": 121.87,
+          "duration": 1.49
+        }
+      ]
+    },
+    {
+      "time": 121.87,
+      "endTime": 125.56,
+      "duration": 3.69,
+      "text": "It's stuck with you forever",
+      "words": [
+        {
+          "text": "It's",
+          "time": 121.87,
+          "endTime": 122.22,
+          "duration": 0.35
+        },
+        {
+          "text": "stuck",
+          "time": 122.22,
+          "endTime": 122.81,
+          "duration": 0.59
+        },
+        {
+          "text": "with",
+          "time": 122.81,
+          "endTime": 123.09,
+          "duration": 0.28
+        },
+        {
+          "text": "you",
+          "time": 123.09,
+          "endTime": 123.78,
+          "duration": 0.69
+        },
+        {
+          "text": "forever",
+          "time": 123.78,
+          "endTime": 125.56,
+          "duration": 1.78
+        }
+      ]
+    },
+    {
+      "time": 125.56,
+      "endTime": 128.8,
+      "duration": 3.24,
+      "text": "So promise you won't let it go",
+      "words": [
+        {
+          "text": "So",
+          "time": 125.56,
+          "endTime": 125.84,
+          "duration": 0.28
+        },
+        {
+          "text": "promise",
+          "time": 125.84,
+          "endTime": 126.49,
+          "duration": 0.65
+        },
+        {
+          "text": "you",
+          "time": 126.49,
+          "endTime": 126.82,
+          "duration": 0.33
+        },
+        {
+          "text": "won't",
+          "time": 126.82,
+          "endTime": 127.09,
+          "duration": 0.27
+        },
+        {
+          "text": "let",
+          "time": 127.09,
+          "endTime": 127.35,
+          "duration": 0.26
+        },
+        {
+          "text": "it",
+          "time": 127.35,
+          "endTime": 127.7,
+          "duration": 0.35
+        },
+        {
+          "text": "go",
+          "time": 127.7,
+          "endTime": 128.8,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "time": 128.8,
+      "endTime": 137.06,
+      "duration": 8.26,
+      "text": "I'll trust the universe will always bring me to you",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 128.8,
+          "endTime": 129.01,
+          "duration": 0.21
+        },
+        {
+          "text": "trust",
+          "time": 129.01,
+          "endTime": 129.26,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 129.26,
+          "endTime": 129.57,
+          "duration": 0.31
+        },
+        {
+          "text": "universe",
+          "time": 129.57,
+          "endTime": 131.12,
+          "duration": 1.55
+        },
+        {
+          "text": "will",
+          "time": 131.12,
+          "endTime": 131.44,
+          "duration": 0.32
+        },
+        {
+          "text": "always",
+          "time": 131.44,
+          "endTime": 132.38,
+          "duration": 0.94
+        },
+        {
+          "text": "bring",
+          "time": 132.38,
+          "endTime": 132.76,
+          "duration": 0.38
+        },
+        {
+          "text": "me",
+          "time": 132.76,
+          "endTime": 132.94,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 132.94,
+          "endTime": 133.27,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "time": 133.27,
+          "endTime": 137.06,
+          "duration": 3.79
+        }
+      ]
+    },
+    {
+      "time": 137.06,
+      "endTime": 139.74,
+      "duration": 2.68,
+      "text": "I'll imagine we fell in love",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 137.06,
+          "endTime": 137.32,
+          "duration": 0.26
+        },
+        {
+          "text": "imagine",
+          "time": 137.32,
+          "endTime": 137.92,
+          "duration": 0.6
+        },
+        {
+          "text": "we",
+          "time": 137.92,
+          "endTime": 138.18,
+          "duration": 0.26
+        },
+        {
+          "text": "fell",
+          "time": 138.18,
+          "endTime": 138.43,
+          "duration": 0.25
+        },
+        {
+          "text": "in",
+          "time": 138.43,
+          "endTime": 138.8,
+          "duration": 0.37
+        },
+        {
+          "text": "love",
+          "time": 138.8,
+          "endTime": 139.74,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 139.74,
+      "endTime": 143.7,
+      "duration": 3.96,
+      "text": "I'll nap under moonlight skies with you",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 139.74,
+          "endTime": 139.9,
+          "duration": 0.16
+        },
+        {
+          "text": "nap",
+          "time": 139.9,
+          "endTime": 140.12,
+          "duration": 0.22
+        },
+        {
+          "text": "under",
+          "time": 140.12,
+          "endTime": 140.66,
+          "duration": 0.54
+        },
+        {
+          "text": "moonlight",
+          "time": 140.66,
+          "endTime": 141.53,
+          "duration": 0.87
+        },
+        {
+          "text": "skies",
+          "time": 141.53,
+          "endTime": 142.22,
+          "duration": 0.69
+        },
+        {
+          "text": "with",
+          "time": 142.22,
+          "endTime": 142.58,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "time": 142.58,
+          "endTime": 143.7,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 143.7,
+      "endTime": 147.02,
+      "duration": 3.32,
+      "text": "I think I'll picture us you with the waves",
+      "words": [
+        {
+          "text": "I",
+          "time": 143.7,
+          "endTime": 143.89,
+          "duration": 0.19
+        },
+        {
+          "text": "think",
+          "time": 143.89,
+          "endTime": 144,
+          "duration": 0.11
+        },
+        {
+          "text": "I'll",
+          "time": 144,
+          "endTime": 144.34,
+          "duration": 0.34
+        },
+        {
+          "text": "picture",
+          "time": 144.34,
+          "endTime": 144.78,
+          "duration": 0.44
+        },
+        {
+          "text": "us",
+          "time": 144.78,
+          "endTime": 145.27,
+          "duration": 0.49
+        },
+        {
+          "text": "you",
+          "time": 145.27,
+          "endTime": 145.53,
+          "duration": 0.26
+        },
+        {
+          "text": "with",
+          "time": 145.53,
+          "endTime": 145.86,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "time": 145.86,
+          "endTime": 146.17,
+          "duration": 0.31
+        },
+        {
+          "text": "waves",
+          "time": 146.17,
+          "endTime": 147.02,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 147.02,
+      "endTime": 150.95,
+      "duration": 3.93,
+      "text": "The oceans colors on your face",
+      "words": [
+        {
+          "text": "The",
+          "time": 147.02,
+          "endTime": 147.2,
+          "duration": 0.18
+        },
+        {
+          "text": "oceans",
+          "time": 147.2,
+          "endTime": 147.99,
+          "duration": 0.79
+        },
+        {
+          "text": "colors",
+          "time": 147.99,
+          "endTime": 148.95,
+          "duration": 0.96
+        },
+        {
+          "text": "on",
+          "time": 148.95,
+          "endTime": 149.56,
+          "duration": 0.61
+        },
+        {
+          "text": "your",
+          "time": 149.56,
+          "endTime": 149.91,
+          "duration": 0.35
+        },
+        {
+          "text": "face",
+          "time": 149.91,
+          "endTime": 150.95,
+          "duration": 1.04
+        }
+      ]
+    },
+    {
+      "time": 150.95,
+      "endTime": 155.12,
+      "duration": 4.17,
+      "text": "I'll leave my heart with your air",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 150.95,
+          "endTime": 151.16,
+          "duration": 0.21
+        },
+        {
+          "text": "leave",
+          "time": 151.16,
+          "endTime": 151.42,
+          "duration": 0.26
+        },
+        {
+          "text": "my",
+          "time": 151.42,
+          "endTime": 151.73,
+          "duration": 0.31
+        },
+        {
+          "text": "heart",
+          "time": 151.73,
+          "endTime": 152.73,
+          "duration": 1
+        },
+        {
+          "text": "with",
+          "time": 152.73,
+          "endTime": 153.26,
+          "duration": 0.53
+        },
+        {
+          "text": "your",
+          "time": 153.26,
+          "endTime": 153.61,
+          "duration": 0.35
+        },
+        {
+          "text": "air",
+          "time": 153.61,
+          "endTime": 155.12,
+          "duration": 1.51
+        }
+      ]
+    },
+    {
+      "time": 155.12,
+      "endTime": 158.63,
+      "duration": 3.51,
+      "text": "So let me fly with you",
+      "words": [
+        {
+          "text": "So",
+          "time": 155.12,
+          "endTime": 155.48,
+          "duration": 0.36
+        },
+        {
+          "text": "let",
+          "time": 155.48,
+          "endTime": 156.01,
+          "duration": 0.53
+        },
+        {
+          "text": "me",
+          "time": 156.01,
+          "endTime": 156.3,
+          "duration": 0.29
+        },
+        {
+          "text": "fly",
+          "time": 156.3,
+          "endTime": 156.91,
+          "duration": 0.61
+        },
+        {
+          "text": "with",
+          "time": 156.91,
+          "endTime": 157.27,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "time": 157.27,
+          "endTime": 158.63,
+          "duration": 1.36
+        }
+      ]
+    },
+    {
+      "time": 158.63,
+      "endTime": 165.84,
+      "duration": 7.21,
+      "text": "Will you be forever with me",
+      "words": [
+        {
+          "text": "Will",
+          "time": 158.63,
+          "endTime": 158.82,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 158.82,
+          "endTime": 159.13,
+          "duration": 0.31
+        },
+        {
+          "text": "be",
+          "time": 159.13,
+          "endTime": 160.05,
+          "duration": 0.92
+        },
+        {
+          "text": "forever",
+          "time": 160.05,
+          "endTime": 162.5,
+          "duration": 2.45
+        },
+        {
+          "text": "with",
+          "time": 162.5,
+          "endTime": 162.84,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 162.84,
+          "endTime": 165.84,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nYour morning eyes I could stare like watching stars\nI could walk you by and I'll tell without a thought\nYou'll be mine would you mind\nIf I took your hand tonight\nKnow you're all that I want is life\nI'll imagine we fell in love\nI'll nap under moonlight skies with you\nI think I'll picture us you with the waves\nThe oceans colors on your face\nI'll leave my heart with your air\nSo let me fly with you\nWill you be forever with me\nMy love will always stay by you\nI'll keep it safe so don't you worry a thing\nI'll tell you I love you more\nIt's stuck with you forever\nSo promise you won't let it go\nI'll trust the universe will always bring me to you\nI'll imagine we fell in love\nI'll nap under moonlight skies with you\nI think I'll picture us you with the waves\nThe oceans colors on your face\nI'll leave my heart with your air\nSo let me fly with you\nWill you be forever with me"
+}

@@ -1,0 +1,701 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 1.77,
+      "duration": 1.77,
+      "text": "Em, it's Paul.",
+      "words": [
+        {
+          "text": "Em,",
+          "hasTrailingSpace": false,
+          "time": 0,
+          "endTime": 1.26,
+          "duration": 1.26
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 1.26,
+          "endTime": 1.38,
+          "duration": 0.12
+        },
+        {
+          "text": "Paul.",
+          "hasTrailingSpace": false,
+          "time": 1.38,
+          "endTime": 1.77,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 1.77,
+      "endTime": 6.51,
+      "duration": 4.74,
+      "text": "Listen, Joel just called me and he said you're in the * * * * * * * back behind his studio,",
+      "words": [
+        {
+          "text": "Listen,",
+          "hasTrailingSpace": false,
+          "time": 1.77,
+          "endTime": 2.82,
+          "duration": 1.05
+        },
+        {
+          "text": "Joel",
+          "hasTrailingSpace": true,
+          "time": 2.82,
+          "endTime": 3.09,
+          "duration": 0.27
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 3.09,
+          "endTime": 3.24,
+          "duration": 0.15
+        },
+        {
+          "text": "called",
+          "hasTrailingSpace": true,
+          "time": 3.24,
+          "endTime": 3.57,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 3.57,
+          "endTime": 3.78,
+          "duration": 0.21
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 3.78,
+          "endTime": 3.9,
+          "duration": 0.12
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 3.9,
+          "endTime": 3.96,
+          "duration": 0.06
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 3.96,
+          "endTime": 4.23,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 4.23,
+          "endTime": 4.41,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 4.41,
+          "endTime": 4.47,
+          "duration": 0.06
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 4.47,
+          "endTime": 4.56,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.56,
+          "endTime": 4.61,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.61,
+          "endTime": 4.66,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.66,
+          "endTime": 4.71,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.71,
+          "endTime": 4.76,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.76,
+          "endTime": 4.81,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 4.81,
+          "endTime": 4.86,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 4.86,
+          "endTime": 4.92,
+          "duration": 0.06
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 4.92,
+          "endTime": 5.22,
+          "duration": 0.3
+        },
+        {
+          "text": "behind",
+          "hasTrailingSpace": true,
+          "time": 5.22,
+          "endTime": 5.52,
+          "duration": 0.3
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 5.52,
+          "endTime": 5.61,
+          "duration": 0.09
+        },
+        {
+          "text": "studio,",
+          "hasTrailingSpace": false,
+          "time": 5.61,
+          "endTime": 6.51,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 6.51,
+      "endTime": 9.93,
+      "duration": 3.42,
+      "text": "shooting your gun off in the air like it's a shooting range.",
+      "words": [
+        {
+          "text": "shooting",
+          "hasTrailingSpace": true,
+          "time": 6.51,
+          "endTime": 6.9,
+          "duration": 0.39
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 6.9,
+          "endTime": 7.05,
+          "duration": 0.15
+        },
+        {
+          "text": "gun",
+          "hasTrailingSpace": true,
+          "time": 7.05,
+          "endTime": 7.26,
+          "duration": 0.21
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 7.26,
+          "endTime": 7.5,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 7.5,
+          "endTime": 7.59,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 7.59,
+          "endTime": 7.71,
+          "duration": 0.12
+        },
+        {
+          "text": "air",
+          "hasTrailingSpace": true,
+          "time": 7.71,
+          "endTime": 7.83,
+          "duration": 0.12
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 7.83,
+          "endTime": 7.98,
+          "duration": 0.15
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 7.98,
+          "endTime": 8.1,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 8.1,
+          "endTime": 8.16,
+          "duration": 0.06
+        },
+        {
+          "text": "shooting",
+          "hasTrailingSpace": true,
+          "time": 8.16,
+          "endTime": 8.55,
+          "duration": 0.39
+        },
+        {
+          "text": "range.",
+          "hasTrailingSpace": false,
+          "time": 8.55,
+          "endTime": 9.93,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 9.93,
+      "endTime": 14.34,
+      "duration": 4.41,
+      "text": "I told you not to * * * * * * * bring your gun around, like an idiot, outside of your home.",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 9.93,
+          "endTime": 10.02,
+          "duration": 0.09
+        },
+        {
+          "text": "told",
+          "hasTrailingSpace": true,
+          "time": 10.02,
+          "endTime": 10.26,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 10.26,
+          "endTime": 10.35,
+          "duration": 0.09
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 10.35,
+          "endTime": 10.53,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 10.53,
+          "endTime": 10.62,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.62,
+          "endTime": 10.67,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.67,
+          "endTime": 10.72,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.72,
+          "endTime": 10.77,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.77,
+          "endTime": 10.82,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.82,
+          "endTime": 10.87,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 10.87,
+          "endTime": 10.92,
+          "duration": 0.05
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 10.92,
+          "endTime": 10.98,
+          "duration": 0.06
+        },
+        {
+          "text": "bring",
+          "hasTrailingSpace": true,
+          "time": 10.98,
+          "endTime": 11.16,
+          "duration": 0.18
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 11.16,
+          "endTime": 11.28,
+          "duration": 0.12
+        },
+        {
+          "text": "gun",
+          "hasTrailingSpace": true,
+          "time": 11.28,
+          "endTime": 11.52,
+          "duration": 0.24
+        },
+        {
+          "text": "around,",
+          "hasTrailingSpace": false,
+          "time": 11.52,
+          "endTime": 11.91,
+          "duration": 0.39
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 11.91,
+          "endTime": 12.15,
+          "duration": 0.24
+        },
+        {
+          "text": "an",
+          "hasTrailingSpace": true,
+          "time": 12.15,
+          "endTime": 12.27,
+          "duration": 0.12
+        },
+        {
+          "text": "idiot,",
+          "hasTrailingSpace": false,
+          "time": 12.27,
+          "endTime": 13.32,
+          "duration": 1.05
+        },
+        {
+          "text": "outside",
+          "hasTrailingSpace": true,
+          "time": 13.32,
+          "endTime": 13.77,
+          "duration": 0.45
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 13.77,
+          "endTime": 13.83,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 13.83,
+          "endTime": 13.98,
+          "duration": 0.15
+        },
+        {
+          "text": "home.",
+          "hasTrailingSpace": false,
+          "time": 13.98,
+          "endTime": 14.34,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 14.34,
+      "endTime": 16.08,
+      "duration": 1.74,
+      "text": "You're gonna get yourself in trouble.",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 14.34,
+          "endTime": 14.46,
+          "duration": 0.12
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 14.46,
+          "endTime": 14.61,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 14.61,
+          "endTime": 14.79,
+          "duration": 0.18
+        },
+        {
+          "text": "yourself",
+          "hasTrailingSpace": true,
+          "time": 14.79,
+          "endTime": 15.15,
+          "duration": 0.36
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 15.15,
+          "endTime": 15.24,
+          "duration": 0.09
+        },
+        {
+          "text": "trouble.",
+          "hasTrailingSpace": false,
+          "time": 15.24,
+          "endTime": 16.08,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 16.08,
+      "endTime": 20.01,
+      "duration": 3.93,
+      "text": "Don't bring your gun outside of your home you can't carry it on you.",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 16.08,
+          "endTime": 16.83,
+          "duration": 0.75
+        },
+        {
+          "text": "bring",
+          "hasTrailingSpace": true,
+          "time": 16.83,
+          "endTime": 17.34,
+          "duration": 0.51
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 17.34,
+          "endTime": 17.49,
+          "duration": 0.15
+        },
+        {
+          "text": "gun",
+          "hasTrailingSpace": true,
+          "time": 17.49,
+          "endTime": 17.73,
+          "duration": 0.24
+        },
+        {
+          "text": "outside",
+          "hasTrailingSpace": true,
+          "time": 17.73,
+          "endTime": 18.12,
+          "duration": 0.39
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 18.12,
+          "endTime": 18.18,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 18.18,
+          "endTime": 18.3,
+          "duration": 0.12
+        },
+        {
+          "text": "home",
+          "hasTrailingSpace": true,
+          "time": 18.3,
+          "endTime": 18.6,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 18.6,
+          "endTime": 18.72,
+          "duration": 0.12
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 18.72,
+          "endTime": 19.05,
+          "duration": 0.33
+        },
+        {
+          "text": "carry",
+          "hasTrailingSpace": true,
+          "time": 19.05,
+          "endTime": 19.35,
+          "duration": 0.3
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 19.35,
+          "endTime": 19.44,
+          "duration": 0.09
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 19.44,
+          "endTime": 19.65,
+          "duration": 0.21
+        },
+        {
+          "text": "you.",
+          "hasTrailingSpace": false,
+          "time": 19.65,
+          "endTime": 20.01,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 20.01,
+      "endTime": 22.74,
+      "duration": 2.73,
+      "text": "Leave your * * * * * * gun at home.",
+      "words": [
+        {
+          "text": "Leave",
+          "hasTrailingSpace": true,
+          "time": 20.01,
+          "endTime": 20.4,
+          "duration": 0.39
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 20.4,
+          "endTime": 20.61,
+          "duration": 0.21
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 20.61,
+          "endTime": 20.69,
+          "duration": 0.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 20.69,
+          "endTime": 20.77,
+          "duration": 0.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 20.77,
+          "endTime": 20.85,
+          "duration": 0.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 20.85,
+          "endTime": 20.93,
+          "duration": 0.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 20.93,
+          "endTime": 21.01,
+          "duration": 0.08
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 21.01,
+          "endTime": 21.12,
+          "duration": 0.11
+        },
+        {
+          "text": "gun",
+          "hasTrailingSpace": true,
+          "time": 21.12,
+          "endTime": 21.57,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 21.57,
+          "endTime": 21.72,
+          "duration": 0.15
+        },
+        {
+          "text": "home.",
+          "hasTrailingSpace": false,
+          "time": 21.72,
+          "endTime": 22.74,
+          "duration": 1.02
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Em, it's Paul.\nListen, Joel just called me and he said you're in the * * * * * * * back behind his studio,\nshooting your gun off in the air like it's a shooting range.\nI told you not to * * * * * * * bring your gun around, like an idiot, outside of your home.\nYou're gonna get yourself in trouble.\nDon't bring your gun outside of your home you can't carry it on you.\nLeave your * * * * * * gun at home."
+}

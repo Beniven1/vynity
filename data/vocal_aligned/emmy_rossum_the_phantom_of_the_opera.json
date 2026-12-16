@@ -1,0 +1,1112 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 22.18,
+      "duration": 22.18,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 22.48,
+      "endTime": 26.26,
+      "duration": 3.78,
+      "text": "In sleep, he sang to me",
+      "words": [
+        {
+          "text": "In",
+          "time": 22.48,
+          "endTime": 23.02,
+          "duration": 0.54
+        },
+        {
+          "text": "sleep,",
+          "time": 23.02,
+          "endTime": 23.59,
+          "duration": 0.57
+        },
+        {
+          "text": "he",
+          "time": 23.59,
+          "endTime": 23.97,
+          "duration": 0.38
+        },
+        {
+          "text": "sang",
+          "time": 23.97,
+          "endTime": 24.82,
+          "duration": 0.85
+        },
+        {
+          "text": "to",
+          "time": 24.82,
+          "endTime": 25.13,
+          "duration": 0.31
+        },
+        {
+          "text": "me",
+          "time": 25.13,
+          "endTime": 26.26,
+          "duration": 1.13
+        }
+      ]
+    },
+    {
+      "time": 26.46,
+      "endTime": 30.35,
+      "duration": 3.89,
+      "text": "In dreams, he came",
+      "words": [
+        {
+          "text": "In",
+          "time": 26.46,
+          "endTime": 27.09,
+          "duration": 0.63
+        },
+        {
+          "text": "dreams,",
+          "time": 27.09,
+          "endTime": 27.85,
+          "duration": 0.76
+        },
+        {
+          "text": "he",
+          "time": 27.85,
+          "endTime": 28.53,
+          "duration": 0.68
+        },
+        {
+          "text": "came",
+          "time": 28.53,
+          "endTime": 30.35,
+          "duration": 1.82
+        }
+      ]
+    },
+    {
+      "time": 30.53,
+      "endTime": 34.3,
+      "duration": 3.77,
+      "text": "That voice which calls to me",
+      "words": [
+        {
+          "text": "That",
+          "time": 30.53,
+          "endTime": 30.97,
+          "duration": 0.44
+        },
+        {
+          "text": "voice",
+          "time": 30.97,
+          "endTime": 31.76,
+          "duration": 0.79
+        },
+        {
+          "text": "which",
+          "time": 31.76,
+          "endTime": 32.08,
+          "duration": 0.32
+        },
+        {
+          "text": "calls",
+          "time": 32.08,
+          "endTime": 33.05,
+          "duration": 0.97
+        },
+        {
+          "text": "to",
+          "time": 33.05,
+          "endTime": 33.33,
+          "duration": 0.28
+        },
+        {
+          "text": "me",
+          "time": 33.33,
+          "endTime": 34.3,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 34.45,
+      "endTime": 38.21,
+      "duration": 3.76,
+      "text": "And speaks my name",
+      "words": [
+        {
+          "text": "And",
+          "time": 34.45,
+          "endTime": 35.1,
+          "duration": 0.65
+        },
+        {
+          "text": "speaks",
+          "time": 35.1,
+          "endTime": 35.74,
+          "duration": 0.64
+        },
+        {
+          "text": "my",
+          "time": 35.74,
+          "endTime": 36.03,
+          "duration": 0.29
+        },
+        {
+          "text": "name",
+          "time": 36.03,
+          "endTime": 38.21,
+          "duration": 2.18
+        }
+      ]
+    },
+    {
+      "time": 38.47,
+      "endTime": 47.4,
+      "duration": 8.93,
+      "text": "And do I dream again? For now, I find",
+      "words": [
+        {
+          "text": "And",
+          "time": 38.47,
+          "endTime": 38.96,
+          "duration": 0.49
+        },
+        {
+          "text": "do",
+          "time": 38.96,
+          "endTime": 39.61,
+          "duration": 0.65
+        },
+        {
+          "text": "I",
+          "time": 39.61,
+          "endTime": 39.97,
+          "duration": 0.36
+        },
+        {
+          "text": "dream",
+          "time": 39.97,
+          "endTime": 41,
+          "duration": 1.03
+        },
+        {
+          "text": "again?",
+          "time": 41,
+          "endTime": 42.23,
+          "duration": 1.23
+        },
+        {
+          "text": "For",
+          "time": 42.5,
+          "endTime": 43.02,
+          "duration": 0.52
+        },
+        {
+          "text": "now,",
+          "time": 43.02,
+          "endTime": 43.85,
+          "duration": 0.83
+        },
+        {
+          "text": "I",
+          "time": 43.85,
+          "endTime": 44.11,
+          "duration": 0.26
+        },
+        {
+          "text": "find",
+          "time": 44.11,
+          "endTime": 47.4,
+          "duration": 3.29
+        }
+      ]
+    },
+    {
+      "time": 47.45,
+      "endTime": 54.25,
+      "duration": 6.8,
+      "text": "The Phantom of the Opera is there",
+      "words": [
+        {
+          "text": "The",
+          "time": 47.45,
+          "endTime": 47.99,
+          "duration": 0.54
+        },
+        {
+          "text": "Phantom",
+          "time": 47.99,
+          "endTime": 50.56,
+          "duration": 2.57
+        },
+        {
+          "text": "of",
+          "time": 50.56,
+          "endTime": 50.81,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 50.81,
+          "endTime": 51.07,
+          "duration": 0.26
+        },
+        {
+          "text": "Opera",
+          "time": 51.07,
+          "endTime": 51.84,
+          "duration": 0.77
+        },
+        {
+          "text": "is",
+          "time": 51.84,
+          "endTime": 52.32,
+          "duration": 0.48
+        },
+        {
+          "text": "there",
+          "time": 52.32,
+          "endTime": 54.25,
+          "duration": 1.93
+        }
+      ]
+    },
+    {
+      "time": 54.48,
+      "endTime": 58.96,
+      "duration": 4.48,
+      "text": "Inside my mind",
+      "words": [
+        {
+          "text": "Inside",
+          "time": 54.48,
+          "endTime": 55.87,
+          "duration": 1.39
+        },
+        {
+          "text": "my",
+          "time": 55.87,
+          "endTime": 56.18,
+          "duration": 0.31
+        },
+        {
+          "text": "mind",
+          "time": 56.18,
+          "endTime": 58.96,
+          "duration": 2.78
+        }
+      ]
+    },
+    {
+      "time": 66.3,
+      "endTime": 73.9,
+      "duration": 7.6,
+      "text": "Sing once again with me our strange duet",
+      "words": [
+        {
+          "text": "Sing",
+          "time": 66.3,
+          "endTime": 67.1,
+          "duration": 0.8
+        },
+        {
+          "text": "once",
+          "time": 67.1,
+          "endTime": 67.63,
+          "duration": 0.53
+        },
+        {
+          "text": "again",
+          "time": 67.63,
+          "endTime": 68.84,
+          "duration": 1.21
+        },
+        {
+          "text": "with",
+          "time": 68.84,
+          "endTime": 69.23,
+          "duration": 0.39
+        },
+        {
+          "text": "me",
+          "time": 69.23,
+          "endTime": 69.91,
+          "duration": 0.68
+        },
+        {
+          "text": "our",
+          "time": 70.56,
+          "endTime": 71.02,
+          "duration": 0.46
+        },
+        {
+          "text": "strange",
+          "time": 71.02,
+          "endTime": 71.87,
+          "duration": 0.85
+        },
+        {
+          "text": "duet",
+          "time": 71.87,
+          "endTime": 73.9,
+          "duration": 2.03
+        }
+      ]
+    },
+    {
+      "time": 74.47,
+      "endTime": 82.19,
+      "duration": 7.72,
+      "text": "My power over you grows stronger yet",
+      "words": [
+        {
+          "text": "My",
+          "time": 74.47,
+          "endTime": 74.98,
+          "duration": 0.51
+        },
+        {
+          "text": "power",
+          "time": 74.98,
+          "endTime": 76.09,
+          "duration": 1.11
+        },
+        {
+          "text": "over",
+          "time": 76.09,
+          "endTime": 77.2,
+          "duration": 1.11
+        },
+        {
+          "text": "you",
+          "time": 77.2,
+          "endTime": 78.09,
+          "duration": 0.89
+        },
+        {
+          "text": "grows",
+          "time": 78.44,
+          "endTime": 79.09,
+          "duration": 0.65
+        },
+        {
+          "text": "stronger",
+          "time": 79.09,
+          "endTime": 80.35,
+          "duration": 1.26
+        },
+        {
+          "text": "yet",
+          "time": 80.35,
+          "endTime": 82.19,
+          "duration": 1.84
+        }
+      ]
+    },
+    {
+      "time": 82.56,
+      "endTime": 90.95,
+      "duration": 8.39,
+      "text": "And though you turn from me to glance behind",
+      "words": [
+        {
+          "text": "And",
+          "time": 82.56,
+          "endTime": 83.02,
+          "duration": 0.46
+        },
+        {
+          "text": "though",
+          "time": 83.02,
+          "endTime": 83.55,
+          "duration": 0.53
+        },
+        {
+          "text": "you",
+          "time": 83.55,
+          "endTime": 84,
+          "duration": 0.45
+        },
+        {
+          "text": "turn",
+          "time": 84,
+          "endTime": 84.77,
+          "duration": 0.77
+        },
+        {
+          "text": "from",
+          "time": 84.77,
+          "endTime": 85.11,
+          "duration": 0.34
+        },
+        {
+          "text": "me",
+          "time": 85.11,
+          "endTime": 86.1,
+          "duration": 0.99
+        },
+        {
+          "text": "to",
+          "time": 86.45,
+          "endTime": 86.91,
+          "duration": 0.46
+        },
+        {
+          "text": "glance",
+          "time": 86.91,
+          "endTime": 87.86,
+          "duration": 0.95
+        },
+        {
+          "text": "behind",
+          "time": 87.86,
+          "endTime": 90.95,
+          "duration": 3.09
+        }
+      ]
+    },
+    {
+      "time": 91.45,
+      "endTime": 98.06,
+      "duration": 6.61,
+      "text": "The Phantom of the Opera is there",
+      "words": [
+        {
+          "text": "The",
+          "time": 91.45,
+          "endTime": 91.98,
+          "duration": 0.53
+        },
+        {
+          "text": "Phantom",
+          "time": 91.98,
+          "endTime": 94.59,
+          "duration": 2.61
+        },
+        {
+          "text": "of",
+          "time": 94.59,
+          "endTime": 94.86,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 94.86,
+          "endTime": 95.15,
+          "duration": 0.29
+        },
+        {
+          "text": "Opera",
+          "time": 95.15,
+          "endTime": 96.05,
+          "duration": 0.9
+        },
+        {
+          "text": "is",
+          "time": 96.05,
+          "endTime": 96.45,
+          "duration": 0.4
+        },
+        {
+          "text": "there",
+          "time": 96.45,
+          "endTime": 98.06,
+          "duration": 1.61
+        }
+      ]
+    },
+    {
+      "time": 98.53,
+      "endTime": 102.4,
+      "duration": 3.87,
+      "text": "Inside your mind",
+      "words": [
+        {
+          "text": "Inside",
+          "time": 98.53,
+          "endTime": 100.07,
+          "duration": 1.54
+        },
+        {
+          "text": "your",
+          "time": 100.07,
+          "endTime": 100.58,
+          "duration": 0.51
+        },
+        {
+          "text": "mind",
+          "time": 100.58,
+          "endTime": 102.4,
+          "duration": 1.82
+        }
+      ]
+    },
+    {
+      "time": 110.46,
+      "endTime": 114.36,
+      "duration": 3.9,
+      "text": "Those who have seen your face",
+      "words": [
+        {
+          "text": "Those",
+          "time": 110.46,
+          "endTime": 111.12,
+          "duration": 0.66
+        },
+        {
+          "text": "who",
+          "time": 111.12,
+          "endTime": 111.59,
+          "duration": 0.47
+        },
+        {
+          "text": "have",
+          "time": 111.59,
+          "endTime": 112.06,
+          "duration": 0.47
+        },
+        {
+          "text": "seen",
+          "time": 112.06,
+          "endTime": 112.85,
+          "duration": 0.79
+        },
+        {
+          "text": "your",
+          "time": 112.85,
+          "endTime": 113.24,
+          "duration": 0.39
+        },
+        {
+          "text": "face",
+          "time": 113.24,
+          "endTime": 114.36,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 114.49,
+      "endTime": 118.21,
+      "duration": 3.72,
+      "text": "Draw back in fear",
+      "words": [
+        {
+          "text": "Draw",
+          "time": 114.49,
+          "endTime": 115.06,
+          "duration": 0.57
+        },
+        {
+          "text": "back",
+          "time": 115.06,
+          "endTime": 115.74,
+          "duration": 0.68
+        },
+        {
+          "text": "in",
+          "time": 115.74,
+          "endTime": 116.1,
+          "duration": 0.36
+        },
+        {
+          "text": "fear",
+          "time": 116.1,
+          "endTime": 118.21,
+          "duration": 2.11
+        }
+      ]
+    },
+    {
+      "time": 118.46,
+      "endTime": 122.55,
+      "duration": 4.09,
+      "text": "I am the mask you wear",
+      "words": [
+        {
+          "text": "I",
+          "time": 118.46,
+          "endTime": 119.02,
+          "duration": 0.56
+        },
+        {
+          "text": "am",
+          "time": 119.02,
+          "endTime": 119.51,
+          "duration": 0.49
+        },
+        {
+          "text": "the",
+          "time": 119.51,
+          "endTime": 120.02,
+          "duration": 0.51
+        },
+        {
+          "text": "mask",
+          "time": 120.02,
+          "endTime": 120.81,
+          "duration": 0.79
+        },
+        {
+          "text": "you",
+          "time": 120.81,
+          "endTime": 121.29,
+          "duration": 0.48
+        },
+        {
+          "text": "wear",
+          "time": 121.29,
+          "endTime": 122.55,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 122.55,
+      "endTime": 126.11,
+      "duration": 3.56,
+      "text": "It's me they hear",
+      "words": [
+        {
+          "text": "It's",
+          "time": 122.55,
+          "endTime": 123.02,
+          "duration": 0.47
+        },
+        {
+          "text": "me",
+          "time": 123.02,
+          "endTime": 123.82,
+          "duration": 0.8
+        },
+        {
+          "text": "they",
+          "time": 123.82,
+          "endTime": 124.32,
+          "duration": 0.5
+        },
+        {
+          "text": "hear",
+          "time": 124.32,
+          "endTime": 126.11,
+          "duration": 1.79
+        }
+      ]
+    },
+    {
+      "time": 126.46,
+      "endTime": 130.4,
+      "duration": 3.94,
+      "text": "Your spirit and my voice",
+      "words": [
+        {
+          "text": "Your",
+          "time": 126.46,
+          "endTime": 127,
+          "duration": 0.54
+        },
+        {
+          "text": "spirit",
+          "time": 127,
+          "endTime": 128.06,
+          "duration": 1.06
+        },
+        {
+          "text": "and",
+          "time": 128.06,
+          "endTime": 128.78,
+          "duration": 0.72
+        },
+        {
+          "text": "my",
+          "time": 128.78,
+          "endTime": 129.29,
+          "duration": 0.51
+        },
+        {
+          "text": "voice",
+          "time": 129.29,
+          "endTime": 130.4,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 126.5,
+      "endTime": 130.4,
+      "duration": 3.9,
+      "text": "My spirit and your voice",
+      "words": [
+        {
+          "text": "My",
+          "time": 126.5,
+          "endTime": 126.96,
+          "duration": 0.46
+        },
+        {
+          "text": "spirit",
+          "time": 126.96,
+          "endTime": 128.03,
+          "duration": 1.07
+        },
+        {
+          "text": "and",
+          "time": 128.03,
+          "endTime": 128.78,
+          "duration": 0.75
+        },
+        {
+          "text": "your",
+          "time": 128.78,
+          "endTime": 129.28,
+          "duration": 0.5
+        },
+        {
+          "text": "voice",
+          "time": 129.28,
+          "endTime": 130.4,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 130.5,
+      "endTime": 135.49,
+      "duration": 4.99,
+      "text": "In one, combined",
+      "words": [
+        {
+          "text": "In",
+          "time": 130.5,
+          "endTime": 131.03,
+          "duration": 0.53
+        },
+        {
+          "text": "one,",
+          "time": 131.03,
+          "endTime": 131.77,
+          "duration": 0.74
+        },
+        {
+          "text": "combined",
+          "time": 131.77,
+          "endTime": 135.49,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 135.49,
+      "endTime": 142.3,
+      "duration": 6.81,
+      "text": "The Phantom of the Opera is there",
+      "words": [
+        {
+          "text": "The",
+          "time": 135.49,
+          "endTime": 136.06,
+          "duration": 0.57
+        },
+        {
+          "text": "Phantom",
+          "time": 136.06,
+          "endTime": 138.59,
+          "duration": 2.53
+        },
+        {
+          "text": "of",
+          "time": 138.59,
+          "endTime": 138.83,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 138.83,
+          "endTime": 139.07,
+          "duration": 0.24
+        },
+        {
+          "text": "Opera",
+          "time": 139.07,
+          "endTime": 139.86,
+          "duration": 0.79
+        },
+        {
+          "text": "is",
+          "time": 139.86,
+          "endTime": 140.25,
+          "duration": 0.39
+        },
+        {
+          "text": "there",
+          "time": 140.25,
+          "endTime": 142.3,
+          "duration": 2.05
+        }
+      ]
+    },
+    {
+      "time": 142.55,
+      "endTime": 147.26,
+      "duration": 4.71,
+      "text": "Inside my mind",
+      "words": [
+        {
+          "text": "Inside",
+          "time": 142.55,
+          "endTime": 143.82,
+          "duration": 1.27
+        },
+        {
+          "text": "my",
+          "time": 143.82,
+          "endTime": 144.13,
+          "duration": 0.31
+        },
+        {
+          "text": "mind",
+          "time": 144.13,
+          "endTime": 147.26,
+          "duration": 3.13
+        }
+      ]
+    },
+    {
+      "time": 142.55,
+      "endTime": 147.25,
+      "duration": 4.7,
+      "text": "Inside your mind",
+      "words": [
+        {
+          "text": "Inside",
+          "time": 142.55,
+          "endTime": 143.92,
+          "duration": 1.37
+        },
+        {
+          "text": "your",
+          "time": 143.92,
+          "endTime": 144.34,
+          "duration": 0.42
+        },
+        {
+          "text": "mind",
+          "time": 144.34,
+          "endTime": 147.25,
+          "duration": 2.91
+        }
+      ]
+    },
+    {
+      "time": 143.83,
+      "endTime": 159.5,
+      "duration": 15.67,
+      "text": "He's there, the Phantom of the Opera",
+      "words": [
+        {
+          "text": "He's",
+          "time": 151.51,
+          "endTime": 152.04,
+          "duration": 0.53
+        },
+        {
+          "text": "there,",
+          "time": 152.04,
+          "endTime": 153.22,
+          "duration": 1.18
+        },
+        {
+          "text": "the",
+          "time": 153.51,
+          "endTime": 153.97,
+          "duration": 0.46
+        },
+        {
+          "text": "Phantom",
+          "time": 153.97,
+          "endTime": 155.06,
+          "duration": 1.09
+        },
+        {
+          "text": "of",
+          "time": 155.06,
+          "endTime": 155.78,
+          "duration": 0.72
+        },
+        {
+          "text": "the",
+          "time": 155.78,
+          "endTime": 156.07,
+          "duration": 0.29
+        },
+        {
+          "text": "Opera",
+          "time": 156.07,
+          "endTime": 159.5,
+          "duration": 3.43
+        }
+      ]
+    },
+    {
+      "time": 165.65,
+      "endTime": 169.05,
+      "duration": 3.4,
+      "text": "Sing, my angel of music",
+      "words": [
+        {
+          "text": "Sing,",
+          "time": 165.65,
+          "endTime": 166.49,
+          "duration": 0.84
+        },
+        {
+          "text": "my",
+          "time": 166.49,
+          "endTime": 166.83,
+          "duration": 0.34
+        },
+        {
+          "text": "angel",
+          "time": 166.83,
+          "endTime": 167.59,
+          "duration": 0.76
+        },
+        {
+          "text": "of",
+          "time": 167.59,
+          "endTime": 167.91,
+          "duration": 0.32
+        },
+        {
+          "text": "music",
+          "time": 167.91,
+          "endTime": 169.05,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 174.41,
+      "endTime": 178.21,
+      "duration": 3.8,
+      "text": "Sing, my angel",
+      "words": [
+        {
+          "text": "Sing,",
+          "time": 174.41,
+          "endTime": 175.64,
+          "duration": 1.23
+        },
+        {
+          "text": "my",
+          "time": 175.64,
+          "endTime": 176.11,
+          "duration": 0.47
+        },
+        {
+          "text": "angel",
+          "time": 176.11,
+          "endTime": 178.21,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 181.9,
+      "endTime": 184.29,
+      "duration": 2.39,
+      "text": "Sing for me",
+      "words": [
+        {
+          "text": "Sing",
+          "time": 181.9,
+          "endTime": 182.75,
+          "duration": 0.85
+        },
+        {
+          "text": "for",
+          "time": 182.75,
+          "endTime": 183.08,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "time": 183.08,
+          "endTime": 184.29,
+          "duration": 1.21
+        }
+      ]
+    },
+    {
+      "time": 190.41,
+      "endTime": 192.55,
+      "duration": 2.14,
+      "text": "Sing",
+      "words": [
+        {
+          "text": "Sing",
+          "time": 190.41,
+          "endTime": 192.55,
+          "duration": 2.14
+        }
+      ]
+    },
+    {
+      "time": 194.66,
+      "endTime": 197.7,
+      "duration": 3.04,
+      "text": "Sing, my angel",
+      "words": [
+        {
+          "text": "Sing,",
+          "time": 194.66,
+          "endTime": 195.62,
+          "duration": 0.96
+        },
+        {
+          "text": "my",
+          "time": 195.62,
+          "endTime": 196.02,
+          "duration": 0.4
+        },
+        {
+          "text": "angel",
+          "time": 196.02,
+          "endTime": 197.7,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 200.77,
+      "endTime": 203.55,
+      "duration": 2.78,
+      "text": "Sing for me",
+      "words": [
+        {
+          "text": "Sing",
+          "time": 200.77,
+          "endTime": 201.66,
+          "duration": 0.89
+        },
+        {
+          "text": "for",
+          "time": 201.66,
+          "endTime": 202.01,
+          "duration": 0.35
+        },
+        {
+          "text": "me",
+          "time": 202.01,
+          "endTime": 203.55,
+          "duration": 1.54
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nIn sleep, he sang to me\nIn dreams, he came\nThat voice which calls to me\nAnd speaks my name\nAnd do I dream again? For now, I find\nThe Phantom of the Opera is there\nInside my mind\nSing once again with me our strange duet\nMy power over you grows stronger yet\nAnd though you turn from me to glance behind\nThe Phantom of the Opera is there\nInside your mind\nThose who have seen your face\nDraw back in fear\nI am the mask you wear\nIt's me they hear\nYour spirit and my voice\nMy spirit and your voice\nIn one, combined\nThe Phantom of the Opera is there\nInside my mind\nInside your mind\nHe's there, the Phantom of the Opera\nSing, my angel of music\nSing, my angel\nSing for me\nSing\nSing, my angel\nSing for me"
+}

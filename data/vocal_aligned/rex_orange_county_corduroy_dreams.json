@@ -1,0 +1,1616 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 20.43,
+      "duration": 20.43,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 20.73,
+      "endTime": 22.82,
+      "duration": 2.09,
+      "text": "How could I ignore you?",
+      "words": [
+        {
+          "text": "How",
+          "time": 20.73,
+          "endTime": 21.17,
+          "duration": 0.44
+        },
+        {
+          "text": "could",
+          "time": 21.17,
+          "endTime": 21.39,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 21.39,
+          "endTime": 21.66,
+          "duration": 0.27
+        },
+        {
+          "text": "ignore",
+          "time": 21.66,
+          "endTime": 22.27,
+          "duration": 0.61
+        },
+        {
+          "text": "you?",
+          "time": 22.27,
+          "endTime": 22.82,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 22.86,
+      "endTime": 25.53,
+      "duration": 2.67,
+      "text": "Trust me I adore you",
+      "words": [
+        {
+          "text": "Trust",
+          "time": 22.86,
+          "endTime": 23.28,
+          "duration": 0.42
+        },
+        {
+          "text": "me",
+          "time": 23.28,
+          "endTime": 23.5,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 23.5,
+          "endTime": 23.91,
+          "duration": 0.41
+        },
+        {
+          "text": "adore",
+          "time": 23.91,
+          "endTime": 24.46,
+          "duration": 0.55
+        },
+        {
+          "text": "you",
+          "time": 24.46,
+          "endTime": 25.53,
+          "duration": 1.07
+        }
+      ]
+    },
+    {
+      "time": 25.81,
+      "endTime": 28.92,
+      "duration": 3.11,
+      "text": "We're swimming through our dreams",
+      "words": [
+        {
+          "text": "We're",
+          "time": 25.81,
+          "endTime": 26.01,
+          "duration": 0.2
+        },
+        {
+          "text": "swimming",
+          "time": 26.01,
+          "endTime": 26.48,
+          "duration": 0.47
+        },
+        {
+          "text": "through",
+          "time": 26.48,
+          "endTime": 26.77,
+          "duration": 0.29
+        },
+        {
+          "text": "our",
+          "time": 26.77,
+          "endTime": 27.46,
+          "duration": 0.69
+        },
+        {
+          "text": "dreams",
+          "time": 27.46,
+          "endTime": 28.92,
+          "duration": 1.46
+        }
+      ]
+    },
+    {
+      "time": 29.24,
+      "endTime": 31.28,
+      "duration": 2.04,
+      "text": "Kiss me in the shower",
+      "words": [
+        {
+          "text": "Kiss",
+          "time": 29.24,
+          "endTime": 29.63,
+          "duration": 0.39
+        },
+        {
+          "text": "me",
+          "time": 29.63,
+          "endTime": 29.84,
+          "duration": 0.21
+        },
+        {
+          "text": "in",
+          "time": 29.84,
+          "endTime": 30.12,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "time": 30.12,
+          "endTime": 30.29,
+          "duration": 0.17
+        },
+        {
+          "text": "shower",
+          "time": 30.29,
+          "endTime": 31.28,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 31.29,
+      "endTime": 33.84,
+      "duration": 2.55,
+      "text": "For a couple hours",
+      "words": [
+        {
+          "text": "For",
+          "time": 31.29,
+          "endTime": 31.72,
+          "duration": 0.43
+        },
+        {
+          "text": "a",
+          "time": 31.72,
+          "endTime": 31.92,
+          "duration": 0.2
+        },
+        {
+          "text": "couple",
+          "time": 31.92,
+          "endTime": 32.39,
+          "duration": 0.47
+        },
+        {
+          "text": "hours",
+          "time": 32.39,
+          "endTime": 33.84,
+          "duration": 1.45
+        }
+      ]
+    },
+    {
+      "time": 34.12,
+      "endTime": 36.53,
+      "duration": 2.41,
+      "text": "Though we're only sixteen",
+      "words": [
+        {
+          "text": "Though",
+          "time": 34.12,
+          "endTime": 34.28,
+          "duration": 0.16
+        },
+        {
+          "text": "we're",
+          "time": 34.28,
+          "endTime": 34.51,
+          "duration": 0.23
+        },
+        {
+          "text": "only",
+          "time": 34.51,
+          "endTime": 34.92,
+          "duration": 0.41
+        },
+        {
+          "text": "sixteen",
+          "time": 34.92,
+          "endTime": 36.53,
+          "duration": 1.61
+        }
+      ]
+    },
+    {
+      "time": 37.32,
+      "endTime": 39.56,
+      "duration": 2.24,
+      "text": "And sit down beside me",
+      "words": [
+        {
+          "text": "And",
+          "time": 37.32,
+          "endTime": 37.57,
+          "duration": 0.25
+        },
+        {
+          "text": "sit",
+          "time": 37.57,
+          "endTime": 38.12,
+          "duration": 0.55
+        },
+        {
+          "text": "down",
+          "time": 38.12,
+          "endTime": 38.52,
+          "duration": 0.4
+        },
+        {
+          "text": "beside",
+          "time": 38.52,
+          "endTime": 39.19,
+          "duration": 0.67
+        },
+        {
+          "text": "me",
+          "time": 39.19,
+          "endTime": 39.56,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 39.61,
+      "endTime": 42.12,
+      "duration": 2.51,
+      "text": "Don't call me Daddy",
+      "words": [
+        {
+          "text": "Don't",
+          "time": 39.61,
+          "endTime": 40.16,
+          "duration": 0.55
+        },
+        {
+          "text": "call",
+          "time": 40.16,
+          "endTime": 40.51,
+          "duration": 0.35
+        },
+        {
+          "text": "me",
+          "time": 40.51,
+          "endTime": 40.8,
+          "duration": 0.29
+        },
+        {
+          "text": "Daddy",
+          "time": 40.8,
+          "endTime": 42.12,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 42.43,
+      "endTime": 45.19,
+      "duration": 2.76,
+      "text": "'Cause that's just fucking weird",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 42.43,
+          "endTime": 42.85,
+          "duration": 0.42
+        },
+        {
+          "text": "that's",
+          "time": 42.85,
+          "endTime": 43.16,
+          "duration": 0.31
+        },
+        {
+          "text": "just",
+          "time": 43.16,
+          "endTime": 43.46,
+          "duration": 0.3
+        },
+        {
+          "text": "fucking",
+          "time": 43.46,
+          "endTime": 43.96,
+          "duration": 0.5
+        },
+        {
+          "text": "weird",
+          "time": 43.96,
+          "endTime": 45.19,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 45.91,
+      "endTime": 48.01,
+      "duration": 2.1,
+      "text": "Promise that you'll stay here",
+      "words": [
+        {
+          "text": "Promise",
+          "time": 45.91,
+          "endTime": 46.54,
+          "duration": 0.63
+        },
+        {
+          "text": "that",
+          "time": 46.54,
+          "endTime": 46.85,
+          "duration": 0.31
+        },
+        {
+          "text": "you'll",
+          "time": 46.85,
+          "endTime": 47.04,
+          "duration": 0.19
+        },
+        {
+          "text": "stay",
+          "time": 47.04,
+          "endTime": 47.45,
+          "duration": 0.41
+        },
+        {
+          "text": "here",
+          "time": 47.45,
+          "endTime": 48.01,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 48.02,
+      "endTime": 50.53,
+      "duration": 2.51,
+      "text": "You and I can lay here",
+      "words": [
+        {
+          "text": "You",
+          "time": 48.02,
+          "endTime": 48.42,
+          "duration": 0.4
+        },
+        {
+          "text": "and",
+          "time": 48.42,
+          "endTime": 48.6,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "time": 48.6,
+          "endTime": 48.94,
+          "duration": 0.34
+        },
+        {
+          "text": "can",
+          "time": 48.94,
+          "endTime": 49.17,
+          "duration": 0.23
+        },
+        {
+          "text": "lay",
+          "time": 49.17,
+          "endTime": 49.72,
+          "duration": 0.55
+        },
+        {
+          "text": "here",
+          "time": 49.72,
+          "endTime": 50.53,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 50.89,
+      "endTime": 53.63,
+      "duration": 2.74,
+      "text": "Until the end of time",
+      "words": [
+        {
+          "text": "Until",
+          "time": 50.89,
+          "endTime": 51.56,
+          "duration": 0.67
+        },
+        {
+          "text": "the",
+          "time": 51.56,
+          "endTime": 51.76,
+          "duration": 0.2
+        },
+        {
+          "text": "end",
+          "time": 51.76,
+          "endTime": 52.09,
+          "duration": 0.33
+        },
+        {
+          "text": "of",
+          "time": 52.09,
+          "endTime": 52.51,
+          "duration": 0.42
+        },
+        {
+          "text": "time",
+          "time": 52.51,
+          "endTime": 53.63,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 54.1,
+      "endTime": 56.2,
+      "duration": 2.1,
+      "text": "But girl",
+      "words": [
+        {
+          "text": "But",
+          "time": 54.1,
+          "endTime": 54.44,
+          "duration": 0.34
+        },
+        {
+          "text": "girl",
+          "time": 54.44,
+          "endTime": 56.2,
+          "duration": 1.76
+        }
+      ]
+    },
+    {
+      "time": 56.78,
+      "endTime": 60.48,
+      "duration": 3.7,
+      "text": "Well don't you worry 'bout me",
+      "words": [
+        {
+          "text": "Well",
+          "time": 56.78,
+          "endTime": 56.93,
+          "duration": 0.15
+        },
+        {
+          "text": "don't",
+          "time": 56.93,
+          "endTime": 57.29,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "time": 57.29,
+          "endTime": 57.48,
+          "duration": 0.19
+        },
+        {
+          "text": "worry",
+          "time": 57.48,
+          "endTime": 57.92,
+          "duration": 0.44
+        },
+        {
+          "text": "'bout",
+          "time": 57.92,
+          "endTime": 58.52,
+          "duration": 0.6
+        },
+        {
+          "text": "me",
+          "time": 58.52,
+          "endTime": 60.48,
+          "duration": 1.96
+        }
+      ]
+    },
+    {
+      "time": 61.61,
+      "endTime": 64.59,
+      "duration": 2.98,
+      "text": "It ain't new to me",
+      "words": [
+        {
+          "text": "It",
+          "time": 61.61,
+          "endTime": 62.05,
+          "duration": 0.44
+        },
+        {
+          "text": "ain't",
+          "time": 62.05,
+          "endTime": 62.53,
+          "duration": 0.48
+        },
+        {
+          "text": "new",
+          "time": 62.53,
+          "endTime": 62.96,
+          "duration": 0.43
+        },
+        {
+          "text": "to",
+          "time": 62.96,
+          "endTime": 63.33,
+          "duration": 0.37
+        },
+        {
+          "text": "me",
+          "time": 63.33,
+          "endTime": 64.59,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 65.75,
+      "endTime": 70.61,
+      "duration": 4.86,
+      "text": "Feeling this lonely, darling",
+      "words": [
+        {
+          "text": "Feeling",
+          "time": 65.75,
+          "endTime": 66.62,
+          "duration": 0.87
+        },
+        {
+          "text": "this",
+          "time": 66.62,
+          "endTime": 67.4,
+          "duration": 0.78
+        },
+        {
+          "text": "lonely,",
+          "time": 67.4,
+          "endTime": 69.8,
+          "duration": 2.4
+        },
+        {
+          "text": "darling",
+          "time": 69.8,
+          "endTime": 70.61,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 71.91,
+      "endTime": 76.42,
+      "duration": 4.51,
+      "text": "Girl, don't worry 'bout me",
+      "words": [
+        {
+          "text": "Girl,",
+          "time": 71.91,
+          "endTime": 72.93,
+          "duration": 1.02
+        },
+        {
+          "text": "don't",
+          "time": 73.78,
+          "endTime": 74.02,
+          "duration": 0.24
+        },
+        {
+          "text": "worry",
+          "time": 74.02,
+          "endTime": 74.55,
+          "duration": 0.53
+        },
+        {
+          "text": "'bout",
+          "time": 74.55,
+          "endTime": 75.22,
+          "duration": 0.67
+        },
+        {
+          "text": "me",
+          "time": 75.22,
+          "endTime": 76.42,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 78.24,
+      "endTime": 82.65,
+      "duration": 4.41,
+      "text": "But if you're ever unhappy",
+      "words": [
+        {
+          "text": "But",
+          "time": 78.24,
+          "endTime": 78.61,
+          "duration": 0.37
+        },
+        {
+          "text": "if",
+          "time": 78.61,
+          "endTime": 78.92,
+          "duration": 0.31
+        },
+        {
+          "text": "you're",
+          "time": 78.92,
+          "endTime": 79.26,
+          "duration": 0.34
+        },
+        {
+          "text": "ever",
+          "time": 79.26,
+          "endTime": 80.03,
+          "duration": 0.77
+        },
+        {
+          "text": "unhappy",
+          "time": 80.03,
+          "endTime": 82.65,
+          "duration": 2.62
+        }
+      ]
+    },
+    {
+      "time": 82.97,
+      "endTime": 88.17,
+      "duration": 5.2,
+      "text": "Then maybe, baby, I must let you go",
+      "words": [
+        {
+          "text": "Then",
+          "time": 82.97,
+          "endTime": 83.31,
+          "duration": 0.34
+        },
+        {
+          "text": "maybe,",
+          "time": 83.31,
+          "endTime": 84.38,
+          "duration": 1.07
+        },
+        {
+          "text": "baby,",
+          "time": 84.38,
+          "endTime": 85.32,
+          "duration": 0.94
+        },
+        {
+          "text": "I",
+          "time": 85.32,
+          "endTime": 85.83,
+          "duration": 0.51
+        },
+        {
+          "text": "must",
+          "time": 86.04,
+          "endTime": 86.37,
+          "duration": 0.33
+        },
+        {
+          "text": "let",
+          "time": 86.37,
+          "endTime": 86.87,
+          "duration": 0.5
+        },
+        {
+          "text": "you",
+          "time": 86.87,
+          "endTime": 87.37,
+          "duration": 0.5
+        },
+        {
+          "text": "go",
+          "time": 87.37,
+          "endTime": 88.17,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 90.44,
+      "endTime": 92.69,
+      "duration": 2.25,
+      "text": "Let you go",
+      "words": [
+        {
+          "text": "Let",
+          "time": 90.44,
+          "endTime": 90.87,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 90.87,
+          "endTime": 91.4,
+          "duration": 0.53
+        },
+        {
+          "text": "go",
+          "time": 92.06,
+          "endTime": 92.69,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 95.82,
+      "endTime": 97.72,
+      "duration": 1.9,
+      "text": "Baby, now it's best here",
+      "words": [
+        {
+          "text": "Baby,",
+          "time": 95.82,
+          "endTime": 96.46,
+          "duration": 0.64
+        },
+        {
+          "text": "now",
+          "time": 96.46,
+          "endTime": 96.79,
+          "duration": 0.33
+        },
+        {
+          "text": "it's",
+          "time": 96.79,
+          "endTime": 96.99,
+          "duration": 0.2
+        },
+        {
+          "text": "best",
+          "time": 96.99,
+          "endTime": 97.31,
+          "duration": 0.32
+        },
+        {
+          "text": "here",
+          "time": 97.31,
+          "endTime": 97.72,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 97.77,
+      "endTime": 100.53,
+      "duration": 2.76,
+      "text": "To lay me down and rest here",
+      "words": [
+        {
+          "text": "To",
+          "time": 97.77,
+          "endTime": 98.06,
+          "duration": 0.29
+        },
+        {
+          "text": "lay",
+          "time": 98.06,
+          "endTime": 98.39,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "time": 98.39,
+          "endTime": 98.57,
+          "duration": 0.18
+        },
+        {
+          "text": "down",
+          "time": 98.57,
+          "endTime": 98.94,
+          "duration": 0.37
+        },
+        {
+          "text": "and",
+          "time": 98.94,
+          "endTime": 99.14,
+          "duration": 0.2
+        },
+        {
+          "text": "rest",
+          "time": 99.14,
+          "endTime": 99.68,
+          "duration": 0.54
+        },
+        {
+          "text": "here",
+          "time": 99.68,
+          "endTime": 100.53,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 100.89,
+      "endTime": 103.62,
+      "duration": 2.73,
+      "text": "Let's dream of corduroy",
+      "words": [
+        {
+          "text": "Let's",
+          "time": 100.89,
+          "endTime": 101.25,
+          "duration": 0.36
+        },
+        {
+          "text": "dream",
+          "time": 101.25,
+          "endTime": 101.62,
+          "duration": 0.37
+        },
+        {
+          "text": "of",
+          "time": 101.62,
+          "endTime": 101.82,
+          "duration": 0.2
+        },
+        {
+          "text": "corduroy",
+          "time": 101.82,
+          "endTime": 103.62,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 104.27,
+      "endTime": 106.31,
+      "duration": 2.04,
+      "text": "Work for what you love to do",
+      "words": [
+        {
+          "text": "Work",
+          "time": 104.27,
+          "endTime": 104.72,
+          "duration": 0.45
+        },
+        {
+          "text": "for",
+          "time": 104.72,
+          "endTime": 104.96,
+          "duration": 0.24
+        },
+        {
+          "text": "what",
+          "time": 104.96,
+          "endTime": 105.27,
+          "duration": 0.31
+        },
+        {
+          "text": "you",
+          "time": 105.27,
+          "endTime": 105.47,
+          "duration": 0.2
+        },
+        {
+          "text": "love",
+          "time": 105.47,
+          "endTime": 105.76,
+          "duration": 0.29
+        },
+        {
+          "text": "to",
+          "time": 105.76,
+          "endTime": 105.96,
+          "duration": 0.2
+        },
+        {
+          "text": "do",
+          "time": 105.96,
+          "endTime": 106.31,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 106.32,
+      "endTime": 108.99,
+      "duration": 2.67,
+      "text": "And I will watch right over you",
+      "words": [
+        {
+          "text": "And",
+          "time": 106.32,
+          "endTime": 106.62,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 106.62,
+          "endTime": 106.87,
+          "duration": 0.25
+        },
+        {
+          "text": "will",
+          "time": 106.87,
+          "endTime": 107.07,
+          "duration": 0.2
+        },
+        {
+          "text": "watch",
+          "time": 107.07,
+          "endTime": 107.35,
+          "duration": 0.28
+        },
+        {
+          "text": "right",
+          "time": 107.35,
+          "endTime": 107.64,
+          "duration": 0.29
+        },
+        {
+          "text": "over",
+          "time": 107.64,
+          "endTime": 108.12,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "time": 108.12,
+          "endTime": 108.99,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 109.22,
+      "endTime": 111.99,
+      "duration": 2.77,
+      "text": "With your heart I'll never toy",
+      "words": [
+        {
+          "text": "With",
+          "time": 109.22,
+          "endTime": 109.42,
+          "duration": 0.2
+        },
+        {
+          "text": "your",
+          "time": 109.42,
+          "endTime": 109.62,
+          "duration": 0.2
+        },
+        {
+          "text": "heart",
+          "time": 109.62,
+          "endTime": 109.94,
+          "duration": 0.32
+        },
+        {
+          "text": "I'll",
+          "time": 109.94,
+          "endTime": 110.31,
+          "duration": 0.37
+        },
+        {
+          "text": "never",
+          "time": 110.31,
+          "endTime": 110.74,
+          "duration": 0.43
+        },
+        {
+          "text": "toy",
+          "time": 110.74,
+          "endTime": 111.99,
+          "duration": 1.25
+        }
+      ]
+    },
+    {
+      "time": 112.5,
+      "endTime": 114.67,
+      "duration": 2.17,
+      "text": "And you're the other half of me",
+      "words": [
+        {
+          "text": "And",
+          "time": 112.5,
+          "endTime": 112.77,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "time": 112.77,
+          "endTime": 113.07,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "time": 113.07,
+          "endTime": 113.27,
+          "duration": 0.2
+        },
+        {
+          "text": "other",
+          "time": 113.27,
+          "endTime": 113.73,
+          "duration": 0.46
+        },
+        {
+          "text": "half",
+          "time": 113.73,
+          "endTime": 114.11,
+          "duration": 0.38
+        },
+        {
+          "text": "of",
+          "time": 114.11,
+          "endTime": 114.23,
+          "duration": 0.12
+        },
+        {
+          "text": "me",
+          "time": 114.23,
+          "endTime": 114.67,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 114.72,
+      "endTime": 117.61,
+      "duration": 2.89,
+      "text": "Dream and sleep and laugh with me",
+      "words": [
+        {
+          "text": "Dream",
+          "time": 114.72,
+          "endTime": 115.23,
+          "duration": 0.51
+        },
+        {
+          "text": "and",
+          "time": 115.23,
+          "endTime": 115.39,
+          "duration": 0.16
+        },
+        {
+          "text": "sleep",
+          "time": 115.39,
+          "endTime": 115.69,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "time": 115.69,
+          "endTime": 115.87,
+          "duration": 0.18
+        },
+        {
+          "text": "laugh",
+          "time": 115.87,
+          "endTime": 116.18,
+          "duration": 0.31
+        },
+        {
+          "text": "with",
+          "time": 116.18,
+          "endTime": 116.36,
+          "duration": 0.18
+        },
+        {
+          "text": "me",
+          "time": 116.36,
+          "endTime": 117.61,
+          "duration": 1.25
+        }
+      ]
+    },
+    {
+      "time": 117.8,
+      "endTime": 120.46,
+      "duration": 2.66,
+      "text": "Save me from myself",
+      "words": [
+        {
+          "text": "Save",
+          "time": 117.8,
+          "endTime": 118.3,
+          "duration": 0.5
+        },
+        {
+          "text": "me",
+          "time": 118.3,
+          "endTime": 118.5,
+          "duration": 0.2
+        },
+        {
+          "text": "from",
+          "time": 118.5,
+          "endTime": 118.84,
+          "duration": 0.34
+        },
+        {
+          "text": "myself",
+          "time": 118.84,
+          "endTime": 120.46,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 120.78,
+      "endTime": 123.06,
+      "duration": 2.28,
+      "text": "See I'm a fucking basket-case",
+      "words": [
+        {
+          "text": "See",
+          "time": 120.78,
+          "endTime": 121.13,
+          "duration": 0.35
+        },
+        {
+          "text": "I'm",
+          "time": 121.13,
+          "endTime": 121.42,
+          "duration": 0.29
+        },
+        {
+          "text": "a",
+          "time": 121.42,
+          "endTime": 121.6,
+          "duration": 0.18
+        },
+        {
+          "text": "fucking",
+          "time": 121.6,
+          "endTime": 122.18,
+          "duration": 0.58
+        },
+        {
+          "text": "basket-case",
+          "time": 122.18,
+          "endTime": 123.06,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 123.07,
+      "endTime": 125.77,
+      "duration": 2.7,
+      "text": "Until I'm able to see your face",
+      "words": [
+        {
+          "text": "Until",
+          "time": 123.07,
+          "endTime": 123.49,
+          "duration": 0.42
+        },
+        {
+          "text": "I'm",
+          "time": 123.49,
+          "endTime": 123.72,
+          "duration": 0.23
+        },
+        {
+          "text": "able",
+          "time": 123.72,
+          "endTime": 124.09,
+          "duration": 0.37
+        },
+        {
+          "text": "to",
+          "time": 124.09,
+          "endTime": 124.27,
+          "duration": 0.18
+        },
+        {
+          "text": "see",
+          "time": 124.27,
+          "endTime": 124.61,
+          "duration": 0.34
+        },
+        {
+          "text": "your",
+          "time": 124.61,
+          "endTime": 124.86,
+          "duration": 0.25
+        },
+        {
+          "text": "face",
+          "time": 124.86,
+          "endTime": 125.77,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 126.02,
+      "endTime": 129.23,
+      "duration": 3.21,
+      "text": "You saved me from myself",
+      "words": [
+        {
+          "text": "You",
+          "time": 126.02,
+          "endTime": 126.31,
+          "duration": 0.29
+        },
+        {
+          "text": "saved",
+          "time": 126.31,
+          "endTime": 126.67,
+          "duration": 0.36
+        },
+        {
+          "text": "me",
+          "time": 126.67,
+          "endTime": 126.87,
+          "duration": 0.2
+        },
+        {
+          "text": "from",
+          "time": 126.87,
+          "endTime": 127.17,
+          "duration": 0.3
+        },
+        {
+          "text": "myself",
+          "time": 127.17,
+          "endTime": 129.23,
+          "duration": 2.06
+        }
+      ]
+    },
+    {
+      "time": 129.27,
+      "endTime": 131.43,
+      "duration": 2.16,
+      "text": "But girl",
+      "words": [
+        {
+          "text": "But",
+          "time": 129.27,
+          "endTime": 129.56,
+          "duration": 0.29
+        },
+        {
+          "text": "girl",
+          "time": 129.56,
+          "endTime": 131.43,
+          "duration": 1.87
+        }
+      ]
+    },
+    {
+      "time": 131.96,
+      "endTime": 135.04,
+      "duration": 3.08,
+      "text": "Don't worry 'bout me",
+      "words": [
+        {
+          "text": "Don't",
+          "time": 131.96,
+          "endTime": 132.52,
+          "duration": 0.56
+        },
+        {
+          "text": "worry",
+          "time": 132.52,
+          "endTime": 133.04,
+          "duration": 0.52
+        },
+        {
+          "text": "'bout",
+          "time": 133.04,
+          "endTime": 133.66,
+          "duration": 0.62
+        },
+        {
+          "text": "me",
+          "time": 133.66,
+          "endTime": 135.04,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 136.48,
+      "endTime": 140.45,
+      "duration": 3.97,
+      "text": "'Cause it ain't new to me",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 136.48,
+          "endTime": 136.85,
+          "duration": 0.37
+        },
+        {
+          "text": "it",
+          "time": 136.85,
+          "endTime": 137.06,
+          "duration": 0.21
+        },
+        {
+          "text": "ain't",
+          "time": 137.06,
+          "endTime": 137.6,
+          "duration": 0.54
+        },
+        {
+          "text": "new",
+          "time": 137.6,
+          "endTime": 138.32,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "time": 138.32,
+          "endTime": 138.63,
+          "duration": 0.31
+        },
+        {
+          "text": "me",
+          "time": 138.63,
+          "endTime": 140.45,
+          "duration": 1.82
+        }
+      ]
+    },
+    {
+      "time": 140.84,
+      "endTime": 146.44,
+      "duration": 5.6,
+      "text": "Feeling this lonely, darling, baby",
+      "words": [
+        {
+          "text": "Feeling",
+          "time": 140.84,
+          "endTime": 141.79,
+          "duration": 0.95
+        },
+        {
+          "text": "this",
+          "time": 141.79,
+          "endTime": 142.65,
+          "duration": 0.86
+        },
+        {
+          "text": "lonely,",
+          "time": 142.65,
+          "endTime": 144.42,
+          "duration": 1.77
+        },
+        {
+          "text": "darling,",
+          "time": 144.99,
+          "endTime": 145.62,
+          "duration": 0.63
+        },
+        {
+          "text": "baby",
+          "time": 145.62,
+          "endTime": 146.44,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 147.42,
+      "endTime": 151.32,
+      "duration": 3.9,
+      "text": "Girl, don't worry 'bout me",
+      "words": [
+        {
+          "text": "Girl,",
+          "time": 147.42,
+          "endTime": 148.05,
+          "duration": 0.63
+        },
+        {
+          "text": "don't",
+          "time": 148.95,
+          "endTime": 149.22,
+          "duration": 0.27
+        },
+        {
+          "text": "worry",
+          "time": 149.22,
+          "endTime": 149.67,
+          "duration": 0.45
+        },
+        {
+          "text": "'bout",
+          "time": 149.67,
+          "endTime": 150.12,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "time": 150.12,
+          "endTime": 151.32,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 153.33,
+      "endTime": 157.34,
+      "duration": 4.01,
+      "text": "'Cause if you're ever unhappy",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 153.33,
+          "endTime": 153.72,
+          "duration": 0.39
+        },
+        {
+          "text": "if",
+          "time": 153.72,
+          "endTime": 154.03,
+          "duration": 0.31
+        },
+        {
+          "text": "you're",
+          "time": 154.03,
+          "endTime": 154.27,
+          "duration": 0.24
+        },
+        {
+          "text": "ever",
+          "time": 154.27,
+          "endTime": 155.15,
+          "duration": 0.88
+        },
+        {
+          "text": "unhappy",
+          "time": 155.15,
+          "endTime": 157.34,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 157.83,
+      "endTime": 161.69,
+      "duration": 3.86,
+      "text": "If you're ever unhappy",
+      "words": [
+        {
+          "text": "If",
+          "time": 157.83,
+          "endTime": 158.22,
+          "duration": 0.39
+        },
+        {
+          "text": "you're",
+          "time": 158.22,
+          "endTime": 158.55,
+          "duration": 0.33
+        },
+        {
+          "text": "ever",
+          "time": 158.55,
+          "endTime": 159.26,
+          "duration": 0.71
+        },
+        {
+          "text": "unhappy",
+          "time": 159.26,
+          "endTime": 161.69,
+          "duration": 2.43
+        }
+      ]
+    },
+    {
+      "time": 162.02,
+      "endTime": 168.13,
+      "duration": 6.11,
+      "text": "If you're ever ever unhappy",
+      "words": [
+        {
+          "text": "If",
+          "time": 162.02,
+          "endTime": 162.29,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "time": 162.29,
+          "endTime": 162.51,
+          "duration": 0.22
+        },
+        {
+          "text": "ever",
+          "time": 162.51,
+          "endTime": 163.14,
+          "duration": 0.63
+        },
+        {
+          "text": "ever",
+          "time": 163.14,
+          "endTime": 163.67,
+          "duration": 0.53
+        },
+        {
+          "text": "unhappy",
+          "time": 163.67,
+          "endTime": 168.13,
+          "duration": 4.46
+        }
+      ]
+    },
+    {
+      "time": 169.02,
+      "endTime": 177.53,
+      "duration": 8.51,
+      "text": "Then maybe, maybe, baby, I must let you go",
+      "words": [
+        {
+          "text": "Then",
+          "time": 169.02,
+          "endTime": 169.54,
+          "duration": 0.52
+        },
+        {
+          "text": "maybe,",
+          "time": 169.54,
+          "endTime": 171.17,
+          "duration": 1.63
+        },
+        {
+          "text": "maybe,",
+          "time": 171.65,
+          "endTime": 172.08,
+          "duration": 0.43
+        },
+        {
+          "text": "baby,",
+          "time": 172.08,
+          "endTime": 172.65,
+          "duration": 0.57
+        },
+        {
+          "text": "I",
+          "time": 172.65,
+          "endTime": 173.43,
+          "duration": 0.78
+        },
+        {
+          "text": "must",
+          "time": 173.57,
+          "endTime": 174.03,
+          "duration": 0.46
+        },
+        {
+          "text": "let",
+          "time": 174.03,
+          "endTime": 174.61,
+          "duration": 0.58
+        },
+        {
+          "text": "you",
+          "time": 174.82,
+          "endTime": 175.97,
+          "duration": 1.15
+        },
+        {
+          "text": "go",
+          "time": 176.99,
+          "endTime": 177.53,
+          "duration": 0.54
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nHow could I ignore you?\nTrust me I adore you\nWe're swimming through our dreams\nKiss me in the shower\nFor a couple hours\nThough we're only sixteen\nAnd sit down beside me\nDon't call me Daddy\n'Cause that's just fucking weird\nPromise that you'll stay here\nYou and I can lay here\nUntil the end of time\nBut girl\nWell don't you worry 'bout me\nIt ain't new to me\nFeeling this lonely, darling\nGirl, don't worry 'bout me\nBut if you're ever unhappy\nThen maybe, baby, I must let you go\nLet you go\nBaby, now it's best here\nTo lay me down and rest here\nLet's dream of corduroy\nWork for what you love to do\nAnd I will watch right over you\nWith your heart I'll never toy\nAnd you're the other half of me\nDream and sleep and laugh with me\nSave me from myself\nSee I'm a fucking basket-case\nUntil I'm able to see your face\nYou saved me from myself\nBut girl\nDon't worry 'bout me\n'Cause it ain't new to me\nFeeling this lonely, darling, baby\nGirl, don't worry 'bout me\n'Cause if you're ever unhappy\nIf you're ever unhappy\nIf you're ever ever unhappy\nThen maybe, maybe, baby, I must let you go"
+}

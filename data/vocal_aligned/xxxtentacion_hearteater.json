@@ -1,0 +1,836 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 5.13,
+      "duration": 5.13,
+      "text": "Hearteater, why'd you eat my heart alive?",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 0,
+          "endTime": 1.86,
+          "duration": 1.86
+        },
+        {
+          "text": "why'd",
+          "hasTrailingSpace": true,
+          "time": 1.86,
+          "endTime": 2.7,
+          "duration": 0.84
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 2.7,
+          "endTime": 2.94,
+          "duration": 0.24
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 2.94,
+          "endTime": 3.27,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 3.27,
+          "endTime": 3.45,
+          "duration": 0.18
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 3.45,
+          "endTime": 4.29,
+          "duration": 0.84
+        },
+        {
+          "text": "alive?",
+          "hasTrailingSpace": false,
+          "time": 4.29,
+          "endTime": 5.13,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 5.13,
+      "endTime": 9.99,
+      "duration": 4.86,
+      "text": "Still breathing, why you looking so surprised?",
+      "words": [
+        {
+          "text": "Still",
+          "hasTrailingSpace": true,
+          "time": 5.13,
+          "endTime": 5.94,
+          "duration": 0.81
+        },
+        {
+          "text": "breathing,",
+          "hasTrailingSpace": false,
+          "time": 5.94,
+          "endTime": 6.81,
+          "duration": 0.87
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 6.81,
+          "endTime": 7.5,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 7.5,
+          "endTime": 7.77,
+          "duration": 0.27
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 7.77,
+          "endTime": 8.22,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 8.22,
+          "endTime": 8.88,
+          "duration": 0.66
+        },
+        {
+          "text": "surprised?",
+          "hasTrailingSpace": false,
+          "time": 8.88,
+          "endTime": 9.99,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 9.99,
+      "endTime": 19.77,
+      "duration": 9.78,
+      "text": "Hearteater, try but you will not suffice",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 9.99,
+          "endTime": 11.58,
+          "duration": 1.59
+        },
+        {
+          "text": "try",
+          "hasTrailingSpace": true,
+          "time": 11.58,
+          "endTime": 12.3,
+          "duration": 0.72
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 12.3,
+          "endTime": 12.63,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 12.63,
+          "endTime": 12.84,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 12.84,
+          "endTime": 13.08,
+          "duration": 0.24
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 13.08,
+          "endTime": 19.62,
+          "duration": 6.54
+        },
+        {
+          "text": "suffice",
+          "hasTrailingSpace": false,
+          "time": 19.62,
+          "endTime": 19.77,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 19.77,
+      "endTime": 24.36,
+      "duration": 4.59,
+      "text": "Hearteater, why'd you eat my heart alive?",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 19.77,
+          "endTime": 21.18,
+          "duration": 1.41
+        },
+        {
+          "text": "why'd",
+          "hasTrailingSpace": true,
+          "time": 21.18,
+          "endTime": 21.93,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 21.93,
+          "endTime": 22.14,
+          "duration": 0.21
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 22.14,
+          "endTime": 22.47,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 22.47,
+          "endTime": 22.65,
+          "duration": 0.18
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 22.65,
+          "endTime": 23.49,
+          "duration": 0.84
+        },
+        {
+          "text": "alive?",
+          "hasTrailingSpace": false,
+          "time": 23.49,
+          "endTime": 24.36,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 24.36,
+      "endTime": 29.16,
+      "duration": 4.8,
+      "text": "Still breathing, why you looking so surprised?",
+      "words": [
+        {
+          "text": "Still",
+          "hasTrailingSpace": true,
+          "time": 24.36,
+          "endTime": 25.14,
+          "duration": 0.78
+        },
+        {
+          "text": "breathing,",
+          "hasTrailingSpace": false,
+          "time": 25.14,
+          "endTime": 26.01,
+          "duration": 0.87
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 26.01,
+          "endTime": 26.7,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 26.7,
+          "endTime": 27.03,
+          "duration": 0.33
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 27.03,
+          "endTime": 27.42,
+          "duration": 0.39
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 27.42,
+          "endTime": 28.08,
+          "duration": 0.66
+        },
+        {
+          "text": "surprised?",
+          "hasTrailingSpace": false,
+          "time": 28.08,
+          "endTime": 29.16,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 29.16,
+      "endTime": 33.93,
+      "duration": 4.77,
+      "text": "Hearteater, try but you will not suffice",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 29.16,
+          "endTime": 30.78,
+          "duration": 1.62
+        },
+        {
+          "text": "try",
+          "hasTrailingSpace": true,
+          "time": 30.78,
+          "endTime": 31.5,
+          "duration": 0.72
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 31.5,
+          "endTime": 31.83,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 31.83,
+          "endTime": 32.04,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 32.04,
+          "endTime": 32.25,
+          "duration": 0.21
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 32.25,
+          "endTime": 32.91,
+          "duration": 0.66
+        },
+        {
+          "text": "suffice",
+          "hasTrailingSpace": false,
+          "time": 32.91,
+          "endTime": 33.93,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 34.05,
+      "endTime": 39.6,
+      "duration": 5.55,
+      "text": "Ooh, you're poison",
+      "words": [
+        {
+          "text": "Ooh,",
+          "hasTrailingSpace": false,
+          "time": 34.05,
+          "endTime": 37.17,
+          "duration": 3.12
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 37.17,
+          "endTime": 37.98,
+          "duration": 0.81
+        },
+        {
+          "text": "poison",
+          "hasTrailingSpace": false,
+          "time": 37.98,
+          "endTime": 39.6,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 40.41,
+      "endTime": 44.4,
+      "duration": 3.99,
+      "text": "Poison, filled with poison",
+      "words": [
+        {
+          "text": "Poison,",
+          "hasTrailingSpace": false,
+          "time": 40.41,
+          "endTime": 41.58,
+          "duration": 1.17
+        },
+        {
+          "text": "filled",
+          "hasTrailingSpace": true,
+          "time": 41.58,
+          "endTime": 42.27,
+          "duration": 0.69
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 42.27,
+          "endTime": 42.78,
+          "duration": 0.51
+        },
+        {
+          "text": "poison",
+          "hasTrailingSpace": false,
+          "time": 42.78,
+          "endTime": 44.4,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 45.15,
+      "endTime": 49.23,
+      "duration": 4.08,
+      "text": "Fill my veins with poison",
+      "words": [
+        {
+          "text": "Fill",
+          "hasTrailingSpace": true,
+          "time": 45.15,
+          "endTime": 45.78,
+          "duration": 0.63
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 45.78,
+          "endTime": 46.38,
+          "duration": 0.6
+        },
+        {
+          "text": "veins",
+          "hasTrailingSpace": true,
+          "time": 46.38,
+          "endTime": 47.13,
+          "duration": 0.75
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 47.13,
+          "endTime": 47.58,
+          "duration": 0.45
+        },
+        {
+          "text": "poison",
+          "hasTrailingSpace": false,
+          "time": 47.58,
+          "endTime": 49.23,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 50.01,
+      "endTime": 77.55,
+      "duration": 27.54,
+      "text": "Poison, filled with poison",
+      "words": [
+        {
+          "text": "Poison,",
+          "hasTrailingSpace": false,
+          "time": 50.01,
+          "endTime": 51.18,
+          "duration": 1.17
+        },
+        {
+          "text": "filled",
+          "hasTrailingSpace": true,
+          "time": 51.18,
+          "endTime": 51.84,
+          "duration": 0.66
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 51.84,
+          "endTime": 77.25,
+          "duration": 25.41
+        },
+        {
+          "text": "poison",
+          "hasTrailingSpace": false,
+          "time": 77.25,
+          "endTime": 77.55,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 77.55,
+      "endTime": 81.96,
+      "duration": 4.41,
+      "text": "Hearteater, why'd you eat my heart alive?",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 77.55,
+          "endTime": 78.66,
+          "duration": 1.11
+        },
+        {
+          "text": "why'd",
+          "hasTrailingSpace": true,
+          "time": 78.66,
+          "endTime": 79.5,
+          "duration": 0.84
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 79.5,
+          "endTime": 79.77,
+          "duration": 0.27
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 79.77,
+          "endTime": 80.07,
+          "duration": 0.3
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 80.07,
+          "endTime": 80.31,
+          "duration": 0.24
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 80.31,
+          "endTime": 81.09,
+          "duration": 0.78
+        },
+        {
+          "text": "alive?",
+          "hasTrailingSpace": false,
+          "time": 81.09,
+          "endTime": 81.96,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 81.96,
+      "endTime": 86.82,
+      "duration": 4.86,
+      "text": "Still breathing, why you looking so surprised?",
+      "words": [
+        {
+          "text": "Still",
+          "hasTrailingSpace": true,
+          "time": 81.96,
+          "endTime": 82.74,
+          "duration": 0.78
+        },
+        {
+          "text": "breathing,",
+          "hasTrailingSpace": false,
+          "time": 82.74,
+          "endTime": 83.64,
+          "duration": 0.9
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 83.64,
+          "endTime": 84.3,
+          "duration": 0.66
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 84.3,
+          "endTime": 84.63,
+          "duration": 0.33
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 84.63,
+          "endTime": 85.02,
+          "duration": 0.39
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 85.02,
+          "endTime": 85.68,
+          "duration": 0.66
+        },
+        {
+          "text": "surprised?",
+          "hasTrailingSpace": false,
+          "time": 85.68,
+          "endTime": 86.82,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 86.82,
+      "endTime": 96.57,
+      "duration": 9.75,
+      "text": "Hearteater, try but you will not suffice",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 86.82,
+          "endTime": 88.38,
+          "duration": 1.56
+        },
+        {
+          "text": "try",
+          "hasTrailingSpace": true,
+          "time": 88.38,
+          "endTime": 89.1,
+          "duration": 0.72
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 89.1,
+          "endTime": 89.43,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 89.43,
+          "endTime": 89.64,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 89.64,
+          "endTime": 89.88,
+          "duration": 0.24
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 89.88,
+          "endTime": 96.42,
+          "duration": 6.54
+        },
+        {
+          "text": "suffice",
+          "hasTrailingSpace": false,
+          "time": 96.42,
+          "endTime": 96.57,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 96.57,
+      "endTime": 101.16,
+      "duration": 4.59,
+      "text": "Hearteater, why'd you eat my heart alive?",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 96.57,
+          "endTime": 97.98,
+          "duration": 1.41
+        },
+        {
+          "text": "why'd",
+          "hasTrailingSpace": true,
+          "time": 97.98,
+          "endTime": 98.73,
+          "duration": 0.75
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 98.73,
+          "endTime": 98.97,
+          "duration": 0.24
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 98.97,
+          "endTime": 99.27,
+          "duration": 0.3
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 99.27,
+          "endTime": 99.45,
+          "duration": 0.18
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 99.45,
+          "endTime": 100.29,
+          "duration": 0.84
+        },
+        {
+          "text": "alive?",
+          "hasTrailingSpace": false,
+          "time": 100.29,
+          "endTime": 101.16,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 101.16,
+      "endTime": 106.08,
+      "duration": 4.92,
+      "text": "Still breathing, why you looking so surprised?",
+      "words": [
+        {
+          "text": "Still",
+          "hasTrailingSpace": true,
+          "time": 101.16,
+          "endTime": 101.94,
+          "duration": 0.78
+        },
+        {
+          "text": "breathing,",
+          "hasTrailingSpace": false,
+          "time": 101.94,
+          "endTime": 102.81,
+          "duration": 0.87
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 102.81,
+          "endTime": 103.5,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 103.5,
+          "endTime": 103.83,
+          "duration": 0.33
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 103.83,
+          "endTime": 104.22,
+          "duration": 0.39
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 104.22,
+          "endTime": 104.88,
+          "duration": 0.66
+        },
+        {
+          "text": "surprised?",
+          "hasTrailingSpace": false,
+          "time": 104.88,
+          "endTime": 106.08,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 106.08,
+      "endTime": 110.91,
+      "duration": 4.83,
+      "text": "Hearteater, try but you will not suffice",
+      "words": [
+        {
+          "text": "Hearteater,",
+          "hasTrailingSpace": false,
+          "time": 106.08,
+          "endTime": 107.58,
+          "duration": 1.5
+        },
+        {
+          "text": "try",
+          "hasTrailingSpace": true,
+          "time": 107.58,
+          "endTime": 108.3,
+          "duration": 0.72
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 108.3,
+          "endTime": 108.66,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 108.66,
+          "endTime": 108.84,
+          "duration": 0.18
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 108.84,
+          "endTime": 109.08,
+          "duration": 0.24
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 109.08,
+          "endTime": 109.71,
+          "duration": 0.63
+        },
+        {
+          "text": "suffice",
+          "hasTrailingSpace": false,
+          "time": 109.71,
+          "endTime": 110.91,
+          "duration": 1.2
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Hearteater, why'd you eat my heart alive?\nStill breathing, why you looking so surprised?\nHearteater, try but you will not suffice\nHearteater, why'd you eat my heart alive?\nStill breathing, why you looking so surprised?\nHearteater, try but you will not suffice\nOoh, you're poison\nPoison, filled with poison\nFill my veins with poison\nPoison, filled with poison\nHearteater, why'd you eat my heart alive?\nStill breathing, why you looking so surprised?\nHearteater, try but you will not suffice\nHearteater, why'd you eat my heart alive?\nStill breathing, why you looking so surprised?\nHearteater, try but you will not suffice"
+}

@@ -1,0 +1,2978 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 6.34,
+      "duration": 6.34,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 6.64,
+      "endTime": 9.39,
+      "duration": 2.75,
+      "text": "Around the world Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 6.64,
+          "endTime": 6.84,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 6.84,
+          "endTime": 7.23,
+          "duration": 0.39
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 7.23,
+          "endTime": 7.98,
+          "duration": 0.75
+        },
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 7.98,
+          "endTime": 8.3,
+          "duration": 0.32
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 8.3,
+          "endTime": 8.73,
+          "duration": 0.43
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 8.73,
+          "endTime": 9.39,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 21.89,
+      "endTime": 24.64,
+      "duration": 2.75,
+      "text": "Around the world Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 21.89,
+          "endTime": 22.16,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 22.16,
+          "endTime": 22.58,
+          "duration": 0.42
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 22.58,
+          "endTime": 23.32,
+          "duration": 0.74
+        },
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 23.32,
+          "endTime": 23.58,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 23.58,
+          "endTime": 23.94,
+          "duration": 0.36
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 23.94,
+          "endTime": 24.64,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 31.11,
+      "endTime": 32.68,
+      "duration": 1.57,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 31.11,
+          "endTime": 31.32,
+          "duration": 0.21
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 31.32,
+          "endTime": 31.77,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 31.77,
+          "endTime": 32.04,
+          "duration": 0.27
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 32.04,
+          "endTime": 32.68,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 32.68,
+      "endTime": 34.8,
+      "duration": 2.12,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 32.68,
+          "endTime": 32.99,
+          "duration": 0.31
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 32.99,
+          "endTime": 33.8,
+          "duration": 0.81
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 33.8,
+          "endTime": 34.13,
+          "duration": 0.33
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 34.13,
+          "endTime": 34.8,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 34.8,
+      "endTime": 36.73,
+      "duration": 1.93,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 34.8,
+          "endTime": 35.05,
+          "duration": 0.25
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 35.05,
+          "endTime": 35.76,
+          "duration": 0.71
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 35.76,
+          "endTime": 36.01,
+          "duration": 0.25
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 36.01,
+          "endTime": 36.73,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 36.73,
+      "endTime": 38.65,
+      "duration": 1.92,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 36.73,
+          "endTime": 37.02,
+          "duration": 0.29
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 37.02,
+          "endTime": 37.65,
+          "duration": 0.63
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 37.65,
+          "endTime": 37.98,
+          "duration": 0.33
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 37.98,
+          "endTime": 38.65,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 38.65,
+      "endTime": 40.52,
+      "duration": 1.87,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 38.65,
+          "endTime": 38.89,
+          "duration": 0.24
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 38.89,
+          "endTime": 39.57,
+          "duration": 0.68
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 39.57,
+          "endTime": 39.78,
+          "duration": 0.21
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 39.78,
+          "endTime": 40.52,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 40.52,
+      "endTime": 42.4,
+      "duration": 1.88,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 40.52,
+          "endTime": 40.73,
+          "duration": 0.21
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 40.73,
+          "endTime": 41.4,
+          "duration": 0.67
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 41.4,
+          "endTime": 41.63,
+          "duration": 0.23
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 41.63,
+          "endTime": 42.4,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 42.4,
+      "endTime": 44.22,
+      "duration": 1.82,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 42.4,
+          "endTime": 42.6,
+          "duration": 0.2
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 42.6,
+          "endTime": 43.29,
+          "duration": 0.69
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 43.29,
+          "endTime": 43.47,
+          "duration": 0.18
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 43.47,
+          "endTime": 44.22,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 44.22,
+      "endTime": 46.07,
+      "duration": 1.85,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 44.22,
+          "endTime": 44.42,
+          "duration": 0.2
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 44.42,
+          "endTime": 45.21,
+          "duration": 0.79
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 45.21,
+          "endTime": 45.37,
+          "duration": 0.16
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 45.37,
+          "endTime": 46.07,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 46.07,
+      "endTime": 47.93,
+      "duration": 1.86,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 46.07,
+          "endTime": 46.27,
+          "duration": 0.2
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 46.27,
+          "endTime": 46.95,
+          "duration": 0.68
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 46.95,
+          "endTime": 47.18,
+          "duration": 0.23
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 47.18,
+          "endTime": 47.93,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 47.93,
+      "endTime": 49.94,
+      "duration": 2.01,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 47.93,
+          "endTime": 48.15,
+          "duration": 0.22
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 48.15,
+          "endTime": 49.06,
+          "duration": 0.91
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 49.06,
+          "endTime": 49.24,
+          "duration": 0.18
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 49.24,
+          "endTime": 49.94,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 49.94,
+      "endTime": 51.88,
+      "duration": 1.94,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 49.94,
+          "endTime": 50.16,
+          "duration": 0.22
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 50.16,
+          "endTime": 51.01,
+          "duration": 0.85
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 51.01,
+          "endTime": 51.19,
+          "duration": 0.18
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 51.19,
+          "endTime": 51.88,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 51.88,
+      "endTime": 53.69,
+      "duration": 1.81,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 51.88,
+          "endTime": 52.07,
+          "duration": 0.19
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 52.07,
+          "endTime": 52.77,
+          "duration": 0.7
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 52.77,
+          "endTime": 52.97,
+          "duration": 0.2
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 52.97,
+          "endTime": 53.69,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 53.69,
+      "endTime": 55.78,
+      "duration": 2.09,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 53.69,
+          "endTime": 53.92,
+          "duration": 0.23
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 53.92,
+          "endTime": 54.84,
+          "duration": 0.92
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 54.84,
+          "endTime": 55.02,
+          "duration": 0.18
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 55.02,
+          "endTime": 55.78,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 55.78,
+      "endTime": 57.52,
+      "duration": 1.74,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 55.78,
+          "endTime": 56,
+          "duration": 0.22
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 56,
+          "endTime": 56.71,
+          "duration": 0.71
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 56.71,
+          "endTime": 56.92,
+          "duration": 0.21
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 56.92,
+          "endTime": 57.52,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 57.52,
+      "endTime": 59.26,
+      "duration": 1.74,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 57.52,
+          "endTime": 57.76,
+          "duration": 0.24
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 57.76,
+          "endTime": 58.51,
+          "duration": 0.75
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 58.51,
+          "endTime": 58.74,
+          "duration": 0.23
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 58.74,
+          "endTime": 59.26,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 59.26,
+      "endTime": 60.62,
+      "duration": 1.36,
+      "text": "The world the world",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 59.26,
+          "endTime": 59.45,
+          "duration": 0.19
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 59.45,
+          "endTime": 59.82,
+          "duration": 0.37
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 59.82,
+          "endTime": 60.05,
+          "duration": 0.23
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 60.05,
+          "endTime": 60.62,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 60.62,
+      "endTime": 64.28,
+      "duration": 3.66,
+      "text": "Work it make it do it makes us",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 60.62,
+          "endTime": 60.81,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 60.81,
+          "endTime": 61.6,
+          "duration": 0.79
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 61.6,
+          "endTime": 61.89,
+          "duration": 0.29
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 61.89,
+          "endTime": 62.67,
+          "duration": 0.78
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 62.67,
+          "endTime": 62.86,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 62.86,
+          "endTime": 63.65,
+          "duration": 0.79
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 63.65,
+          "endTime": 63.86,
+          "duration": 0.21
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": false,
+          "time": 63.86,
+          "endTime": 64.28,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 69.34,
+      "endTime": 73.75,
+      "duration": 4.41,
+      "text": "Harder better faster stronger",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 69.34,
+          "endTime": 70.21,
+          "duration": 0.87
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 70.21,
+          "endTime": 71.04,
+          "duration": 0.83
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 71.04,
+          "endTime": 72.06,
+          "duration": 1.02
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 72.06,
+          "endTime": 73.75,
+          "duration": 1.69
+        }
+      ]
+    },
+    {
+      "time": 76.52,
+      "endTime": 80.58,
+      "duration": 4.06,
+      "text": "More than hour our never",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 76.52,
+          "endTime": 76.91,
+          "duration": 0.39
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 76.91,
+          "endTime": 77.44,
+          "duration": 0.53
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 77.44,
+          "endTime": 78.16,
+          "duration": 0.72
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 78.16,
+          "endTime": 79.15,
+          "duration": 0.99
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": false,
+          "time": 79.15,
+          "endTime": 80.58,
+          "duration": 1.43
+        }
+      ]
+    },
+    {
+      "time": 84.57,
+      "endTime": 87.94,
+      "duration": 3.37,
+      "text": "Ever after working over",
+      "words": [
+        {
+          "text": "Ever",
+          "hasTrailingSpace": true,
+          "time": 84.57,
+          "endTime": 85.44,
+          "duration": 0.87
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": true,
+          "time": 85.44,
+          "endTime": 86.32,
+          "duration": 0.88
+        },
+        {
+          "text": "working",
+          "hasTrailingSpace": true,
+          "time": 86.32,
+          "endTime": 87.26,
+          "duration": 0.94
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 87.26,
+          "endTime": 87.94,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 91.68,
+      "endTime": 94.68,
+      "duration": 3.01,
+      "text": "Work it make it do it makes us",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 91.68,
+          "endTime": 91.87,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 91.87,
+          "endTime": 92.53,
+          "duration": 0.66
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 92.53,
+          "endTime": 92.7,
+          "duration": 0.17
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 92.7,
+          "endTime": 93.28,
+          "duration": 0.58
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 93.28,
+          "endTime": 93.45,
+          "duration": 0.17
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 93.45,
+          "endTime": 94.1,
+          "duration": 0.65
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 94.1,
+          "endTime": 94.33,
+          "duration": 0.23
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": false,
+          "time": 94.33,
+          "endTime": 94.68,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 94.68,
+      "endTime": 97.69,
+      "duration": 3.01,
+      "text": "Around the world Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 94.68,
+          "endTime": 94.85,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 94.85,
+          "endTime": 95.01,
+          "duration": 0.16
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 95.01,
+          "endTime": 95.77,
+          "duration": 0.76
+        },
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 95.77,
+          "endTime": 96.73,
+          "duration": 0.96
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 96.73,
+          "endTime": 97.15,
+          "duration": 0.42
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 97.15,
+          "endTime": 97.69,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 97.69,
+      "endTime": 99.02,
+      "duration": 1.33,
+      "text": "Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 97.69,
+          "endTime": 98.16,
+          "duration": 0.47
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 98.16,
+          "endTime": 98.63,
+          "duration": 0.47
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 98.63,
+          "endTime": 99.02,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 99.59,
+      "endTime": 103.09,
+      "duration": 3.5,
+      "text": "Harder better faster stronger",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 99.59,
+          "endTime": 100.4,
+          "duration": 0.81
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 100.4,
+          "endTime": 101.43,
+          "duration": 1.03
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 101.43,
+          "endTime": 102.31,
+          "duration": 0.88
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 102.31,
+          "endTime": 103.09,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 106.97,
+      "endTime": 110.17,
+      "duration": 3.2,
+      "text": "More than hour our never",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 106.97,
+          "endTime": 107.2,
+          "duration": 0.23
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 107.2,
+          "endTime": 107.93,
+          "duration": 0.73
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 107.93,
+          "endTime": 108.72,
+          "duration": 0.79
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 108.72,
+          "endTime": 109.6,
+          "duration": 0.88
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": false,
+          "time": 109.6,
+          "endTime": 110.17,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 115.09,
+      "endTime": 118.18,
+      "duration": 3.09,
+      "text": "Ever after working over",
+      "words": [
+        {
+          "text": "Ever",
+          "hasTrailingSpace": true,
+          "time": 115.09,
+          "endTime": 115.98,
+          "duration": 0.89
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": true,
+          "time": 115.98,
+          "endTime": 116.69,
+          "duration": 0.71
+        },
+        {
+          "text": "working",
+          "hasTrailingSpace": true,
+          "time": 116.69,
+          "endTime": 117.83,
+          "duration": 1.14
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 117.83,
+          "endTime": 118.18,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 118.18,
+      "endTime": 120.64,
+      "duration": 2.46,
+      "text": "Around the world Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 118.18,
+          "endTime": 118.4,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 118.4,
+          "endTime": 118.6,
+          "duration": 0.2
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 118.6,
+          "endTime": 118.96,
+          "duration": 0.36
+        },
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 118.96,
+          "endTime": 119.45,
+          "duration": 0.49
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 119.45,
+          "endTime": 119.92,
+          "duration": 0.47
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 119.92,
+          "endTime": 120.64,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 120.64,
+      "endTime": 124.25,
+      "duration": 3.61,
+      "text": "Around the world Around the world",
+      "words": [
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 120.64,
+          "endTime": 121.13,
+          "duration": 0.49
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 121.13,
+          "endTime": 121.53,
+          "duration": 0.4
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 121.53,
+          "endTime": 123.07,
+          "duration": 1.54
+        },
+        {
+          "text": "Around",
+          "hasTrailingSpace": true,
+          "time": 123.07,
+          "endTime": 123.55,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 123.55,
+          "endTime": 123.77,
+          "duration": 0.22
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": false,
+          "time": 123.77,
+          "endTime": 124.25,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 152.92,
+      "endTime": 153.53,
+      "duration": 0.61,
+      "text": "Work it harder",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 152.92,
+          "endTime": 153.12,
+          "duration": 0.2
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 153.12,
+          "endTime": 153.25,
+          "duration": 0.13
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 153.25,
+          "endTime": 153.53,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 153.53,
+      "endTime": 154.33,
+      "duration": 0.8,
+      "text": "Make it better",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 153.53,
+          "endTime": 153.69,
+          "duration": 0.16
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 153.69,
+          "endTime": 153.86,
+          "duration": 0.17
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 153.86,
+          "endTime": 154.33,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 154.33,
+      "endTime": 155.47,
+      "duration": 1.14,
+      "text": "Do it faster",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 154.33,
+          "endTime": 154.54,
+          "duration": 0.21
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 154.54,
+          "endTime": 154.69,
+          "duration": 0.15
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 154.69,
+          "endTime": 155.47,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 155.47,
+      "endTime": 156.29,
+      "duration": 0.82,
+      "text": "Makes us stronger",
+      "words": [
+        {
+          "text": "Makes",
+          "hasTrailingSpace": true,
+          "time": 155.47,
+          "endTime": 155.64,
+          "duration": 0.17
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 155.64,
+          "endTime": 155.77,
+          "duration": 0.13
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 155.77,
+          "endTime": 156.29,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 156.29,
+      "endTime": 157.28,
+      "duration": 0.99,
+      "text": "More than ever",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 156.29,
+          "endTime": 156.5,
+          "duration": 0.21
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 156.5,
+          "endTime": 156.72,
+          "duration": 0.22
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": false,
+          "time": 156.72,
+          "endTime": 157.28,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 157.28,
+      "endTime": 158.35,
+      "duration": 1.07,
+      "text": "Hour after our",
+      "words": [
+        {
+          "text": "Hour",
+          "hasTrailingSpace": true,
+          "time": 157.28,
+          "endTime": 157.55,
+          "duration": 0.27
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": true,
+          "time": 157.55,
+          "endTime": 157.75,
+          "duration": 0.2
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": false,
+          "time": 157.75,
+          "endTime": 158.35,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 158.35,
+      "endTime": 160.04,
+      "duration": 1.69,
+      "text": "Work is never over",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 158.35,
+          "endTime": 158.53,
+          "duration": 0.18
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 158.53,
+          "endTime": 158.88,
+          "duration": 0.35
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 158.88,
+          "endTime": 159.42,
+          "duration": 0.54
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 159.42,
+          "endTime": 160.04,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 160.04,
+      "endTime": 161.06,
+      "duration": 1.02,
+      "text": "Work it harder",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 160.04,
+          "endTime": 160.26,
+          "duration": 0.22
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 160.26,
+          "endTime": 160.55,
+          "duration": 0.29
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 160.55,
+          "endTime": 161.06,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 161.06,
+      "endTime": 162.04,
+      "duration": 0.98,
+      "text": "Make it better",
+      "words": [
+        {
+          "text": "Make",
+          "hasTrailingSpace": true,
+          "time": 161.06,
+          "endTime": 161.27,
+          "duration": 0.21
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 161.27,
+          "endTime": 161.45,
+          "duration": 0.18
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 161.45,
+          "endTime": 162.04,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 162.04,
+      "endTime": 162.86,
+      "duration": 0.82,
+      "text": "Do it faster",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 162.04,
+          "endTime": 162.25,
+          "duration": 0.21
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 162.25,
+          "endTime": 162.5,
+          "duration": 0.25
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 162.5,
+          "endTime": 162.86,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 162.86,
+      "endTime": 163.86,
+      "duration": 1,
+      "text": "Makes us stronger",
+      "words": [
+        {
+          "text": "Makes",
+          "hasTrailingSpace": true,
+          "time": 162.86,
+          "endTime": 163.1,
+          "duration": 0.24
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 163.1,
+          "endTime": 163.66,
+          "duration": 0.56
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 163.66,
+          "endTime": 163.86,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 163.86,
+      "endTime": 164.73,
+      "duration": 0.87,
+      "text": "More than ever",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 163.86,
+          "endTime": 164.03,
+          "duration": 0.17
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 164.03,
+          "endTime": 164.38,
+          "duration": 0.35
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": false,
+          "time": 164.38,
+          "endTime": 164.73,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 164.73,
+      "endTime": 165.66,
+      "duration": 0.93,
+      "text": "Hour after our",
+      "words": [
+        {
+          "text": "Hour",
+          "hasTrailingSpace": true,
+          "time": 164.73,
+          "endTime": 164.91,
+          "duration": 0.18
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": true,
+          "time": 164.91,
+          "endTime": 165.08,
+          "duration": 0.17
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": false,
+          "time": 165.08,
+          "endTime": 165.66,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 165.66,
+      "endTime": 167.74,
+      "duration": 2.08,
+      "text": "Work is never over",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 165.66,
+          "endTime": 166.03,
+          "duration": 0.37
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 166.03,
+          "endTime": 166.22,
+          "duration": 0.19
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 166.22,
+          "endTime": 166.41,
+          "duration": 0.19
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 166.41,
+          "endTime": 167.74,
+          "duration": 1.33
+        }
+      ]
+    },
+    {
+      "time": 167.74,
+      "endTime": 169.74,
+      "duration": 2,
+      "text": "Work it harder make it better",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 167.74,
+          "endTime": 167.98,
+          "duration": 0.24
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 167.98,
+          "endTime": 168.17,
+          "duration": 0.19
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 168.17,
+          "endTime": 168.78,
+          "duration": 0.61
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 168.78,
+          "endTime": 168.94,
+          "duration": 0.16
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 168.94,
+          "endTime": 169.21,
+          "duration": 0.27
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 169.21,
+          "endTime": 169.74,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 169.74,
+      "endTime": 171.92,
+      "duration": 2.18,
+      "text": "Do it faster makes us stronger",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 169.74,
+          "endTime": 169.92,
+          "duration": 0.18
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 169.92,
+          "endTime": 170.06,
+          "duration": 0.14
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 170.06,
+          "endTime": 170.52,
+          "duration": 0.46
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 170.52,
+          "endTime": 170.72,
+          "duration": 0.2
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 170.72,
+          "endTime": 170.91,
+          "duration": 0.19
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 170.91,
+          "endTime": 171.92,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 171.92,
+      "endTime": 173.47,
+      "duration": 1.55,
+      "text": "More than ever hour after",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 171.92,
+          "endTime": 172.52,
+          "duration": 0.6
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 172.52,
+          "endTime": 172.74,
+          "duration": 0.22
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 172.74,
+          "endTime": 172.97,
+          "duration": 0.23
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 172.97,
+          "endTime": 173.17,
+          "duration": 0.2
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": false,
+          "time": 173.17,
+          "endTime": 173.47,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 173.47,
+      "endTime": 175.17,
+      "duration": 1.7,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 173.47,
+          "endTime": 173.69,
+          "duration": 0.22
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 173.69,
+          "endTime": 174.28,
+          "duration": 0.59
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 174.28,
+          "endTime": 174.52,
+          "duration": 0.24
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 174.52,
+          "endTime": 174.72,
+          "duration": 0.2
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 174.72,
+          "endTime": 175.17,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 175.17,
+      "endTime": 177.2,
+      "duration": 2.03,
+      "text": "Work it harder make it better",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 175.17,
+          "endTime": 175.37,
+          "duration": 0.2
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 175.37,
+          "endTime": 175.55,
+          "duration": 0.18
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 175.55,
+          "endTime": 176.08,
+          "duration": 0.53
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 176.08,
+          "endTime": 176.49,
+          "duration": 0.41
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 176.49,
+          "endTime": 176.68,
+          "duration": 0.19
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 176.68,
+          "endTime": 177.2,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 177.2,
+      "endTime": 178.93,
+      "duration": 1.73,
+      "text": "Do it faster makes us stronger",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 177.2,
+          "endTime": 177.36,
+          "duration": 0.16
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 177.36,
+          "endTime": 177.52,
+          "duration": 0.16
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 177.52,
+          "endTime": 177.69,
+          "duration": 0.17
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 177.69,
+          "endTime": 177.85,
+          "duration": 0.16
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 177.85,
+          "endTime": 178.11,
+          "duration": 0.26
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 178.11,
+          "endTime": 178.93,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 178.93,
+      "endTime": 180.64,
+      "duration": 1.71,
+      "text": "More than ever hour after",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 178.93,
+          "endTime": 179.17,
+          "duration": 0.24
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 179.17,
+          "endTime": 179.45,
+          "duration": 0.28
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 179.45,
+          "endTime": 179.67,
+          "duration": 0.22
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 179.67,
+          "endTime": 180.02,
+          "duration": 0.35
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": false,
+          "time": 180.02,
+          "endTime": 180.64,
+          "duration": 0.62
+        }
+      ]
+    },
+    {
+      "time": 181.23,
+      "endTime": 182.86,
+      "duration": 1.63,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 181.23,
+          "endTime": 181.7,
+          "duration": 0.47
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 181.7,
+          "endTime": 181.92,
+          "duration": 0.22
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 181.92,
+          "endTime": 182.23,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 182.23,
+          "endTime": 182.44,
+          "duration": 0.21
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 182.44,
+          "endTime": 182.86,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 182.86,
+      "endTime": 184.79,
+      "duration": 1.93,
+      "text": "Work it harder make it better",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 182.86,
+          "endTime": 183.07,
+          "duration": 0.21
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 183.07,
+          "endTime": 183.31,
+          "duration": 0.24
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 183.31,
+          "endTime": 183.72,
+          "duration": 0.41
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 183.72,
+          "endTime": 183.94,
+          "duration": 0.22
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 183.94,
+          "endTime": 184.28,
+          "duration": 0.34
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 184.28,
+          "endTime": 184.79,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 184.79,
+      "endTime": 186.47,
+      "duration": 1.68,
+      "text": "Do it faster makes us stronger",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 184.79,
+          "endTime": 185,
+          "duration": 0.21
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 185,
+          "endTime": 185.17,
+          "duration": 0.17
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 185.17,
+          "endTime": 185.36,
+          "duration": 0.19
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 185.36,
+          "endTime": 185.58,
+          "duration": 0.22
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 185.58,
+          "endTime": 185.77,
+          "duration": 0.19
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 185.77,
+          "endTime": 186.47,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 186.47,
+      "endTime": 187.83,
+      "duration": 1.36,
+      "text": "More than ever hour after",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 186.47,
+          "endTime": 186.81,
+          "duration": 0.34
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 186.81,
+          "endTime": 187,
+          "duration": 0.19
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 187,
+          "endTime": 187.17,
+          "duration": 0.17
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 187.17,
+          "endTime": 187.44,
+          "duration": 0.27
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": false,
+          "time": 187.44,
+          "endTime": 187.83,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 187.83,
+      "endTime": 190.65,
+      "duration": 2.82,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 187.83,
+          "endTime": 188.03,
+          "duration": 0.2
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 188.03,
+          "endTime": 188.31,
+          "duration": 0.28
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 188.31,
+          "endTime": 188.65,
+          "duration": 0.34
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 188.65,
+          "endTime": 189.61,
+          "duration": 0.96
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 189.61,
+          "endTime": 190.65,
+          "duration": 1.04
+        }
+      ]
+    },
+    {
+      "time": 191.11,
+      "endTime": 192.74,
+      "duration": 1.63,
+      "text": "Work it harder make it better",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 191.11,
+          "endTime": 191.3,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 191.3,
+          "endTime": 191.65,
+          "duration": 0.35
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 191.65,
+          "endTime": 191.89,
+          "duration": 0.24
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 191.89,
+          "endTime": 192.41,
+          "duration": 0.52
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 192.41,
+          "endTime": 192.58,
+          "duration": 0.17
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 192.58,
+          "endTime": 192.74,
+          "duration": 0.16
+        }
+      ]
+    },
+    {
+      "time": 192.74,
+      "endTime": 194.66,
+      "duration": 1.92,
+      "text": "Do it faster makes us stronger",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 192.74,
+          "endTime": 192.98,
+          "duration": 0.24
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 192.98,
+          "endTime": 193.17,
+          "duration": 0.19
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 193.17,
+          "endTime": 193.33,
+          "duration": 0.16
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 193.33,
+          "endTime": 193.5,
+          "duration": 0.17
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 193.5,
+          "endTime": 193.74,
+          "duration": 0.24
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 193.74,
+          "endTime": 194.66,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 194.66,
+      "endTime": 197.47,
+      "duration": 2.81,
+      "text": "More than ever hour after",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 194.66,
+          "endTime": 194.83,
+          "duration": 0.17
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 194.83,
+          "endTime": 194.99,
+          "duration": 0.16
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 194.99,
+          "endTime": 196.59,
+          "duration": 1.6
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 196.59,
+          "endTime": 196.75,
+          "duration": 0.16
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": false,
+          "time": 196.75,
+          "endTime": 197.47,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 197.47,
+      "endTime": 199.54,
+      "duration": 2.07,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 197.47,
+          "endTime": 197.68,
+          "duration": 0.21
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 197.68,
+          "endTime": 197.87,
+          "duration": 0.19
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 197.87,
+          "endTime": 198.07,
+          "duration": 0.2
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 198.07,
+          "endTime": 198.32,
+          "duration": 0.25
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 198.32,
+          "endTime": 199.54,
+          "duration": 1.22
+        }
+      ]
+    },
+    {
+      "time": 199.54,
+      "endTime": 201.1,
+      "duration": 1.56,
+      "text": "Work it harder make it better",
+      "words": [
+        {
+          "text": "Work",
+          "hasTrailingSpace": true,
+          "time": 199.54,
+          "endTime": 199.73,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 199.73,
+          "endTime": 199.89,
+          "duration": 0.16
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 199.89,
+          "endTime": 200.1,
+          "duration": 0.21
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 200.1,
+          "endTime": 200.55,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 200.55,
+          "endTime": 200.74,
+          "duration": 0.19
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": false,
+          "time": 200.74,
+          "endTime": 201.1,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 201.1,
+      "endTime": 202.77,
+      "duration": 1.67,
+      "text": "Do it faster makes us stronger",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 201.1,
+          "endTime": 201.27,
+          "duration": 0.17
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 201.27,
+          "endTime": 201.45,
+          "duration": 0.18
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 201.45,
+          "endTime": 201.61,
+          "duration": 0.16
+        },
+        {
+          "text": "makes",
+          "hasTrailingSpace": true,
+          "time": 201.61,
+          "endTime": 201.9,
+          "duration": 0.29
+        },
+        {
+          "text": "us",
+          "hasTrailingSpace": true,
+          "time": 201.9,
+          "endTime": 202.13,
+          "duration": 0.23
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 202.13,
+          "endTime": 202.77,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 202.77,
+      "endTime": 204.18,
+      "duration": 1.41,
+      "text": "More than ever hour after",
+      "words": [
+        {
+          "text": "More",
+          "hasTrailingSpace": true,
+          "time": 202.77,
+          "endTime": 203.08,
+          "duration": 0.31
+        },
+        {
+          "text": "than",
+          "hasTrailingSpace": true,
+          "time": 203.08,
+          "endTime": 203.31,
+          "duration": 0.23
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 203.31,
+          "endTime": 203.5,
+          "duration": 0.19
+        },
+        {
+          "text": "hour",
+          "hasTrailingSpace": true,
+          "time": 203.5,
+          "endTime": 203.83,
+          "duration": 0.33
+        },
+        {
+          "text": "after",
+          "hasTrailingSpace": false,
+          "time": 203.83,
+          "endTime": 204.18,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 204.18,
+      "endTime": 205.85,
+      "duration": 1.67,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 204.18,
+          "endTime": 204.39,
+          "duration": 0.21
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 204.39,
+          "endTime": 204.56,
+          "duration": 0.17
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 204.56,
+          "endTime": 204.87,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 204.87,
+          "endTime": 205.28,
+          "duration": 0.41
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 205.28,
+          "endTime": 205.85,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 223.44,
+      "endTime": 227.58,
+      "duration": 4.14,
+      "text": "Harder harder harder harder faster faster faster faster",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 223.44,
+          "endTime": 223.73,
+          "duration": 0.29
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 223.73,
+          "endTime": 223.95,
+          "duration": 0.22
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 223.95,
+          "endTime": 224.36,
+          "duration": 0.41
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 224.36,
+          "endTime": 225.7,
+          "duration": 1.34
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 225.7,
+          "endTime": 226.06,
+          "duration": 0.36
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 226.06,
+          "endTime": 226.28,
+          "duration": 0.22
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 226.28,
+          "endTime": 226.59,
+          "duration": 0.31
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 226.59,
+          "endTime": 227.58,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 230.91,
+      "endTime": 233.96,
+      "duration": 3.05,
+      "text": "Harder harder harder harder faster faster faster faster",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 230.91,
+          "endTime": 231.2,
+          "duration": 0.29
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 231.2,
+          "endTime": 231.54,
+          "duration": 0.34
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 231.54,
+          "endTime": 231.94,
+          "duration": 0.4
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 231.94,
+          "endTime": 232.46,
+          "duration": 0.52
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 232.46,
+          "endTime": 232.78,
+          "duration": 0.32
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 232.78,
+          "endTime": 233.19,
+          "duration": 0.41
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 233.19,
+          "endTime": 233.57,
+          "duration": 0.38
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 233.57,
+          "endTime": 233.96,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 238.53,
+      "endTime": 241.75,
+      "duration": 3.22,
+      "text": "Harder harder harder harder faster faster faster faster",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 238.53,
+          "endTime": 238.85,
+          "duration": 0.32
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 238.85,
+          "endTime": 239.21,
+          "duration": 0.36
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 239.21,
+          "endTime": 239.59,
+          "duration": 0.38
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 239.59,
+          "endTime": 240.17,
+          "duration": 0.58
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 240.17,
+          "endTime": 240.42,
+          "duration": 0.25
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 240.42,
+          "endTime": 240.87,
+          "duration": 0.45
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 240.87,
+          "endTime": 241.27,
+          "duration": 0.4
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 241.27,
+          "endTime": 241.75,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 246.09,
+      "endTime": 249.22,
+      "duration": 3.13,
+      "text": "Harder harder harder harder faster faster faster faster",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 246.09,
+          "endTime": 246.4,
+          "duration": 0.31
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 246.4,
+          "endTime": 246.69,
+          "duration": 0.29
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 246.69,
+          "endTime": 247.04,
+          "duration": 0.35
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 247.04,
+          "endTime": 247.69,
+          "duration": 0.65
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 247.69,
+          "endTime": 247.9,
+          "duration": 0.21
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 247.9,
+          "endTime": 248.29,
+          "duration": 0.39
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 248.29,
+          "endTime": 248.67,
+          "duration": 0.38
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 248.67,
+          "endTime": 249.22,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 253.62,
+      "endTime": 256.92,
+      "duration": 3.3,
+      "text": "Harder harder harder harder faster faster faster faster",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 253.62,
+          "endTime": 253.9,
+          "duration": 0.28
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 253.9,
+          "endTime": 254.25,
+          "duration": 0.35
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 254.25,
+          "endTime": 254.6,
+          "duration": 0.35
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 254.6,
+          "endTime": 255.12,
+          "duration": 0.52
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 255.12,
+          "endTime": 255.44,
+          "duration": 0.32
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 255.44,
+          "endTime": 255.85,
+          "duration": 0.41
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": true,
+          "time": 255.85,
+          "endTime": 256.31,
+          "duration": 0.46
+        },
+        {
+          "text": "faster",
+          "hasTrailingSpace": false,
+          "time": 256.31,
+          "endTime": 256.92,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 261.28,
+      "endTime": 262.76,
+      "duration": 1.48,
+      "text": "Harder harder harder harder",
+      "words": [
+        {
+          "text": "Harder",
+          "hasTrailingSpace": true,
+          "time": 261.28,
+          "endTime": 261.6,
+          "duration": 0.32
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 261.6,
+          "endTime": 261.86,
+          "duration": 0.26
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": true,
+          "time": 261.86,
+          "endTime": 262.25,
+          "duration": 0.39
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 262.25,
+          "endTime": 262.76,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 265.08,
+      "endTime": 266.75,
+      "duration": 1.67,
+      "text": "Our work is never over",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 265.08,
+          "endTime": 265.29,
+          "duration": 0.21
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 265.29,
+          "endTime": 265.53,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 265.53,
+          "endTime": 265.8,
+          "duration": 0.27
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 265.8,
+          "endTime": 266.12,
+          "duration": 0.32
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 266.12,
+          "endTime": 266.75,
+          "duration": 0.63
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nAround the world Around the world\nAround the world Around the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nThe world the world\nWork it make it do it makes us\nHarder better faster stronger\nMore than hour our never\nEver after working over\nWork it make it do it makes us\nAround the world Around the world\nAround the world\nHarder better faster stronger\nMore than hour our never\nEver after working over\nAround the world Around the world\nAround the world Around the world\nWork it harder\nMake it better\nDo it faster\nMakes us stronger\nMore than ever\nHour after our\nWork is never over\nWork it harder\nMake it better\nDo it faster\nMakes us stronger\nMore than ever\nHour after our\nWork is never over\nWork it harder make it better\nDo it faster makes us stronger\nMore than ever hour after\nOur work is never over\nWork it harder make it better\nDo it faster makes us stronger\nMore than ever hour after\nOur work is never over\nWork it harder make it better\nDo it faster makes us stronger\nMore than ever hour after\nOur work is never over\nWork it harder make it better\nDo it faster makes us stronger\nMore than ever hour after\nOur work is never over\nWork it harder make it better\nDo it faster makes us stronger\nMore than ever hour after\nOur work is never over\nHarder harder harder harder faster faster faster faster\nHarder harder harder harder faster faster faster faster\nHarder harder harder harder faster faster faster faster\nHarder harder harder harder faster faster faster faster\nHarder harder harder harder faster faster faster faster\nHarder harder harder harder\nOur work is never over"
+}

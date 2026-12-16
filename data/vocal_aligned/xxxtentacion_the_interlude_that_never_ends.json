@@ -1,0 +1,1432 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 24,
+      "duration": 24,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 24.3,
+      "endTime": 24.66,
+      "duration": 0.36,
+      "text": "[Chorus]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 24.3,
+          "endTime": 24.42,
+          "duration": 0.12
+        },
+        {
+          "text": "Chorus]",
+          "hasTrailingSpace": false,
+          "time": 24.42,
+          "endTime": 24.66,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 24.69,
+      "endTime": 30.72,
+      "duration": 6.03,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 24.69,
+          "endTime": 25.38,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 25.38,
+          "endTime": 25.71,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 25.71,
+          "endTime": 26.61,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 26.61,
+          "endTime": 26.97,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 26.97,
+          "endTime": 27.39,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 27.39,
+          "endTime": 27.99,
+          "duration": 0.6
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 27.99,
+          "endTime": 28.41,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 28.41,
+          "endTime": 28.44,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 28.44,
+          "endTime": 29.34,
+          "duration": 0.9
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 29.34,
+          "endTime": 30.72,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 30.78,
+      "endTime": 36.81,
+      "duration": 6.03,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 30.78,
+          "endTime": 31.47,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 31.47,
+          "endTime": 31.8,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 31.8,
+          "endTime": 32.7,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 32.7,
+          "endTime": 33.03,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 33.03,
+          "endTime": 33.45,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 33.45,
+          "endTime": 34.08,
+          "duration": 0.63
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 34.08,
+          "endTime": 34.77,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 34.77,
+          "endTime": 34.8,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 34.8,
+          "endTime": 35.34,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 35.34,
+          "endTime": 36.81,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 36.84,
+      "endTime": 42.63,
+      "duration": 5.79,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 36.84,
+          "endTime": 37.53,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 37.53,
+          "endTime": 37.86,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 37.86,
+          "endTime": 38.76,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 38.76,
+          "endTime": 39.12,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 39.12,
+          "endTime": 39.54,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 39.54,
+          "endTime": 40.14,
+          "duration": 0.6
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 40.14,
+          "endTime": 40.56,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 40.56,
+          "endTime": 40.59,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 40.59,
+          "endTime": 41.49,
+          "duration": 0.9
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 41.49,
+          "endTime": 42.63,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 42.93,
+      "endTime": 49.08,
+      "duration": 6.15,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 42.93,
+          "endTime": 43.62,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 43.62,
+          "endTime": 43.95,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 43.95,
+          "endTime": 44.85,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 44.85,
+          "endTime": 45.18,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 45.18,
+          "endTime": 45.6,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 45.6,
+          "endTime": 46.23,
+          "duration": 0.63
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 46.23,
+          "endTime": 46.92,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 46.92,
+          "endTime": 46.95,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 46.95,
+          "endTime": 47.49,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 47.49,
+          "endTime": 49.08,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 72.51,
+      "endTime": 73.26,
+      "duration": 0.75,
+      "text": "[Interlude]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 72.51,
+          "endTime": 72.76,
+          "duration": 0.25
+        },
+        {
+          "text": "Interlude]",
+          "hasTrailingSpace": false,
+          "time": 72.76,
+          "endTime": 73.26,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 73.26,
+      "endTime": 79.33,
+      "duration": 6.07,
+      "text": "(She's been waiting in the dark for a long time)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 73.26,
+          "endTime": 73.29,
+          "duration": 0.03
+        },
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 73.29,
+          "endTime": 73.98,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 73.98,
+          "endTime": 74.34,
+          "duration": 0.36
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 74.34,
+          "endTime": 75.24,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 75.24,
+          "endTime": 75.57,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 75.57,
+          "endTime": 75.9,
+          "duration": 0.33
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 75.9,
+          "endTime": 76.62,
+          "duration": 0.72
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 76.62,
+          "endTime": 77.1,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 77.1,
+          "endTime": 77.19,
+          "duration": 0.09
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 77.19,
+          "endTime": 77.97,
+          "duration": 0.78
+        },
+        {
+          "text": "time)",
+          "hasTrailingSpace": false,
+          "time": 77.97,
+          "endTime": 79.33,
+          "duration": 1.36
+        }
+      ]
+    },
+    {
+      "time": 79.33,
+      "endTime": 85.08,
+      "duration": 5.75,
+      "text": "(She's been waiting in the dark for a long time)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 79.33,
+          "endTime": 79.35,
+          "duration": 0.02
+        },
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 79.35,
+          "endTime": 80.07,
+          "duration": 0.72
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 80.07,
+          "endTime": 80.4,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 80.4,
+          "endTime": 81.3,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 81.3,
+          "endTime": 81.63,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 81.63,
+          "endTime": 81.96,
+          "duration": 0.33
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 81.96,
+          "endTime": 82.68,
+          "duration": 0.72
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 82.68,
+          "endTime": 83.16,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 83.16,
+          "endTime": 83.28,
+          "duration": 0.12
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 83.28,
+          "endTime": 83.94,
+          "duration": 0.66
+        },
+        {
+          "text": "time)",
+          "hasTrailingSpace": false,
+          "time": 83.94,
+          "endTime": 85.08,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 85.08,
+      "endTime": 85.41,
+      "duration": 0.33,
+      "text": "[Chorus]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 85.08,
+          "endTime": 85.19,
+          "duration": 0.11
+        },
+        {
+          "text": "Chorus]",
+          "hasTrailingSpace": false,
+          "time": 85.19,
+          "endTime": 85.41,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 85.44,
+      "endTime": 91.17,
+      "duration": 5.73,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 85.44,
+          "endTime": 86.16,
+          "duration": 0.72
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 86.16,
+          "endTime": 86.49,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 86.49,
+          "endTime": 87.39,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 87.39,
+          "endTime": 87.72,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 87.72,
+          "endTime": 88.05,
+          "duration": 0.33
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 88.05,
+          "endTime": 88.77,
+          "duration": 0.72
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 88.77,
+          "endTime": 89.46,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 89.46,
+          "endTime": 89.49,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 89.49,
+          "endTime": 90.12,
+          "duration": 0.63
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 90.12,
+          "endTime": 91.17,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 91.53,
+      "endTime": 97.56,
+      "duration": 6.03,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 91.53,
+          "endTime": 92.22,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 92.22,
+          "endTime": 92.52,
+          "duration": 0.3
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 92.52,
+          "endTime": 93.48,
+          "duration": 0.96
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 93.48,
+          "endTime": 93.78,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 93.78,
+          "endTime": 94.14,
+          "duration": 0.36
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 94.14,
+          "endTime": 94.83,
+          "duration": 0.69
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 94.83,
+          "endTime": 95.52,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 95.52,
+          "endTime": 95.55,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 95.55,
+          "endTime": 96.09,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 96.09,
+          "endTime": 97.56,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 97.59,
+      "endTime": 101.4,
+      "duration": 3.81,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 97.59,
+          "endTime": 98.31,
+          "duration": 0.72
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 98.31,
+          "endTime": 98.67,
+          "duration": 0.36
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 98.67,
+          "endTime": 99.54,
+          "duration": 0.87
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 99.54,
+          "endTime": 99.87,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 99.87,
+          "endTime": 100.08,
+          "duration": 0.21
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 100.08,
+          "endTime": 100.5,
+          "duration": 0.42
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 100.5,
+          "endTime": 100.56,
+          "duration": 0.06
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 100.56,
+          "endTime": 100.59,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 100.59,
+          "endTime": 101.04,
+          "duration": 0.45
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 101.04,
+          "endTime": 101.4,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 103.71,
+      "endTime": 108.21,
+      "duration": 4.5,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 103.71,
+          "endTime": 104.4,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 104.4,
+          "endTime": 104.7,
+          "duration": 0.3
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 104.7,
+          "endTime": 105.63,
+          "duration": 0.93
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 105.63,
+          "endTime": 105.93,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 105.93,
+          "endTime": 106.5,
+          "duration": 0.57
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 106.5,
+          "endTime": 106.74,
+          "duration": 0.24
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 106.74,
+          "endTime": 107.4,
+          "duration": 0.66
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 107.4,
+          "endTime": 107.43,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 107.43,
+          "endTime": 107.67,
+          "duration": 0.24
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 107.67,
+          "endTime": 108.21,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 108.21,
+      "endTime": 109.47,
+      "duration": 1.26,
+      "text": "[Post-Chorus]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 108.21,
+          "endTime": 108.46,
+          "duration": 0.25
+        },
+        {
+          "text": "Post-Chorus]",
+          "hasTrailingSpace": false,
+          "time": 108.46,
+          "endTime": 109.47,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 109.77,
+      "endTime": 114.66,
+      "duration": 4.89,
+      "text": "She's been waiting in the —",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 109.77,
+          "endTime": 110.46,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 110.46,
+          "endTime": 110.82,
+          "duration": 0.36
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 110.82,
+          "endTime": 111.69,
+          "duration": 0.87
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 111.69,
+          "endTime": 112.02,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": false,
+          "time": 112.02,
+          "endTime": 112.53,
+          "duration": 0.51
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 112.53,
+          "endTime": 114.66,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 114.66,
+      "endTime": 115.56,
+      "duration": 0.9,
+      "text": "She's been waiting in the —",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 114.66,
+          "endTime": 114.81,
+          "duration": 0.15
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 114.81,
+          "endTime": 114.96,
+          "duration": 0.15
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 114.96,
+          "endTime": 115.11,
+          "duration": 0.15
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 115.11,
+          "endTime": 115.26,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": false,
+          "time": 115.26,
+          "endTime": 115.41,
+          "duration": 0.15
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 115.41,
+          "endTime": 115.56,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 115.86,
+      "endTime": 119.1,
+      "duration": 3.24,
+      "text": "She's been waiting in the —",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 115.86,
+          "endTime": 116.55,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 116.55,
+          "endTime": 116.85,
+          "duration": 0.3
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 116.85,
+          "endTime": 117.78,
+          "duration": 0.93
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 117.78,
+          "endTime": 118.11,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": false,
+          "time": 118.11,
+          "endTime": 118.83,
+          "duration": 0.72
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 118.83,
+          "endTime": 119.1,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 119.1,
+      "endTime": 120.39,
+      "duration": 1.29,
+      "text": "She's been waiting in the —",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 119.1,
+          "endTime": 119.32,
+          "duration": 0.22
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 119.32,
+          "endTime": 119.53,
+          "duration": 0.22
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 119.53,
+          "endTime": 119.75,
+          "duration": 0.22
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 119.75,
+          "endTime": 119.96,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": false,
+          "time": 119.96,
+          "endTime": 120.18,
+          "duration": 0.22
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 120.18,
+          "endTime": 120.39,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 120.39,
+      "endTime": 121.53,
+      "duration": 1.14,
+      "text": "[Outro]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 120.39,
+          "endTime": 120.54,
+          "duration": 0.15
+        },
+        {
+          "text": "Outro]",
+          "hasTrailingSpace": false,
+          "time": 120.54,
+          "endTime": 121.53,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 121.92,
+      "endTime": 127.95,
+      "duration": 6.03,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 121.92,
+          "endTime": 122.61,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 122.61,
+          "endTime": 122.94,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 122.94,
+          "endTime": 123.84,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 123.84,
+          "endTime": 124.17,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 124.17,
+          "endTime": 124.62,
+          "duration": 0.45
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 124.62,
+          "endTime": 125.22,
+          "duration": 0.6
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 125.22,
+          "endTime": 125.61,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 125.61,
+          "endTime": 125.64,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 125.64,
+          "endTime": 126.57,
+          "duration": 0.93
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 126.57,
+          "endTime": 127.95,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 127.98,
+      "endTime": 134.04,
+      "duration": 6.06,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 127.98,
+          "endTime": 128.67,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 128.67,
+          "endTime": 129,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 129,
+          "endTime": 129.84,
+          "duration": 0.84
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 129.84,
+          "endTime": 130.23,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 130.23,
+          "endTime": 130.68,
+          "duration": 0.45
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 130.68,
+          "endTime": 131.28,
+          "duration": 0.6
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 131.28,
+          "endTime": 131.97,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 131.97,
+          "endTime": 132,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 132,
+          "endTime": 132.54,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 132.54,
+          "endTime": 134.04,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 134.07,
+      "endTime": 139.77,
+      "duration": 5.7,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 134.07,
+          "endTime": 134.76,
+          "duration": 0.69
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 134.76,
+          "endTime": 135.09,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 135.09,
+          "endTime": 135.99,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 135.99,
+          "endTime": 136.32,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 136.32,
+          "endTime": 136.74,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 136.74,
+          "endTime": 137.37,
+          "duration": 0.63
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 137.37,
+          "endTime": 138.18,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 138.18,
+          "endTime": 138.21,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 138.21,
+          "endTime": 138.72,
+          "duration": 0.51
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 138.72,
+          "endTime": 139.77,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 140.19,
+      "endTime": 145.44,
+      "duration": 5.25,
+      "text": "She's been waiting in the dark for a long time",
+      "words": [
+        {
+          "text": "She's",
+          "hasTrailingSpace": true,
+          "time": 140.19,
+          "endTime": 140.85,
+          "duration": 0.66
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 140.85,
+          "endTime": 141.18,
+          "duration": 0.33
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 141.18,
+          "endTime": 142.05,
+          "duration": 0.87
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 142.05,
+          "endTime": 142.41,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 142.41,
+          "endTime": 142.83,
+          "duration": 0.42
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 142.83,
+          "endTime": 144.21,
+          "duration": 1.38
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 144.21,
+          "endTime": 144.33,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 144.33,
+          "endTime": 144.36,
+          "duration": 0.03
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 144.36,
+          "endTime": 144.78,
+          "duration": 0.42
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 144.78,
+          "endTime": 145.44,
+          "duration": 0.66
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\n[Chorus]\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\n[Interlude]\n(She's been waiting in the dark for a long time)\n(She's been waiting in the dark for a long time)\n[Chorus]\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\n[Post-Chorus]\nShe's been waiting in the —\nShe's been waiting in the —\nShe's been waiting in the —\nShe's been waiting in the —\n[Outro]\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time\nShe's been waiting in the dark for a long time"
+}

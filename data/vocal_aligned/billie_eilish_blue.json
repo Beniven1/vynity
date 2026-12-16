@@ -1,0 +1,2004 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 9.12,
+      "duration": 9.12,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 9.42,
+      "endTime": 17.46,
+      "duration": 8.04,
+      "text": "I TRY TO LIVE IN BLACK AND WHITE, BUT I'M SO BLUE",
+      "words": [
+        {
+          "text": "I",
+          "time": 9.42,
+          "endTime": 11.65,
+          "duration": 2.23
+        },
+        {
+          "text": "TRY",
+          "time": 11.65,
+          "endTime": 13.66,
+          "duration": 2.01
+        },
+        {
+          "text": "TO",
+          "time": 13.66,
+          "endTime": 13.94,
+          "duration": 0.28
+        },
+        {
+          "text": "LIVE",
+          "time": 13.94,
+          "endTime": 14.28,
+          "duration": 0.34
+        },
+        {
+          "text": "IN",
+          "time": 14.28,
+          "endTime": 14.45,
+          "duration": 0.17
+        },
+        {
+          "text": "BLACK",
+          "time": 14.45,
+          "endTime": 14.85,
+          "duration": 0.4
+        },
+        {
+          "text": "AND",
+          "time": 14.85,
+          "endTime": 15.04,
+          "duration": 0.19
+        },
+        {
+          "text": "WHITE,",
+          "time": 15.04,
+          "endTime": 15.36,
+          "duration": 0.32
+        },
+        {
+          "text": "BUT",
+          "time": 15.36,
+          "endTime": 15.65,
+          "duration": 0.29
+        },
+        {
+          "text": "I'M",
+          "time": 15.65,
+          "endTime": 15.94,
+          "duration": 0.29
+        },
+        {
+          "text": "SO",
+          "time": 15.94,
+          "endTime": 16.25,
+          "duration": 0.31
+        },
+        {
+          "text": "BLUE",
+          "time": 16.25,
+          "endTime": 17.46,
+          "duration": 1.21
+        }
+      ]
+    },
+    {
+      "time": 18.49,
+      "endTime": 26.42,
+      "duration": 7.93,
+      "text": "I'D LIKE TO MEAN IT WHEN I SAY I'M OVER YOU",
+      "words": [
+        {
+          "text": "I'D",
+          "time": 18.49,
+          "endTime": 20.81,
+          "duration": 2.32
+        },
+        {
+          "text": "LIKE",
+          "time": 20.81,
+          "endTime": 22.82,
+          "duration": 2.01
+        },
+        {
+          "text": "TO",
+          "time": 22.82,
+          "endTime": 23.06,
+          "duration": 0.24
+        },
+        {
+          "text": "MEAN",
+          "time": 23.06,
+          "endTime": 23.4,
+          "duration": 0.34
+        },
+        {
+          "text": "IT",
+          "time": 23.4,
+          "endTime": 23.59,
+          "duration": 0.19
+        },
+        {
+          "text": "WHEN",
+          "time": 23.59,
+          "endTime": 24.05,
+          "duration": 0.46
+        },
+        {
+          "text": "I",
+          "time": 24.05,
+          "endTime": 24.19,
+          "duration": 0.14
+        },
+        {
+          "text": "SAY",
+          "time": 24.19,
+          "endTime": 24.55,
+          "duration": 0.36
+        },
+        {
+          "text": "I'M",
+          "time": 24.55,
+          "endTime": 24.82,
+          "duration": 0.27
+        },
+        {
+          "text": "OVER",
+          "time": 24.82,
+          "endTime": 25.36,
+          "duration": 0.54
+        },
+        {
+          "text": "YOU",
+          "time": 25.36,
+          "endTime": 26.42,
+          "duration": 1.06
+        }
+      ]
+    },
+    {
+      "time": 26.73,
+      "endTime": 28.36,
+      "duration": 1.63,
+      "text": "BUT THAT'S STILL NOT TRUE",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 26.73,
+          "endTime": 26.87,
+          "duration": 0.14
+        },
+        {
+          "text": "THAT'S",
+          "time": 26.87,
+          "endTime": 27.13,
+          "duration": 0.26
+        },
+        {
+          "text": "STILL",
+          "time": 27.13,
+          "endTime": 27.39,
+          "duration": 0.26
+        },
+        {
+          "text": "NOT",
+          "time": 27.39,
+          "endTime": 27.67,
+          "duration": 0.28
+        },
+        {
+          "text": "TRUE",
+          "time": 27.67,
+          "endTime": 28.36,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 31.31,
+      "endTime": 32.92,
+      "duration": 1.61,
+      "text": "AND I'M STILL SO BLUE",
+      "words": [
+        {
+          "text": "AND",
+          "time": 31.31,
+          "endTime": 31.43,
+          "duration": 0.12
+        },
+        {
+          "text": "I'M",
+          "time": 31.43,
+          "endTime": 31.65,
+          "duration": 0.22
+        },
+        {
+          "text": "STILL",
+          "time": 31.65,
+          "endTime": 31.94,
+          "duration": 0.29
+        },
+        {
+          "text": "SO",
+          "time": 31.94,
+          "endTime": 32.27,
+          "duration": 0.33
+        },
+        {
+          "text": "BLUE",
+          "time": 32.27,
+          "endTime": 32.92,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 36.9,
+      "endTime": 39.6,
+      "duration": 2.7,
+      "text": "I THOUGHT WE WERE THE SAME",
+      "words": [
+        {
+          "text": "I",
+          "time": 36.9,
+          "endTime": 37.62,
+          "duration": 0.72
+        },
+        {
+          "text": "THOUGHT",
+          "time": 37.62,
+          "endTime": 38.05,
+          "duration": 0.43
+        },
+        {
+          "text": "WE",
+          "time": 38.05,
+          "endTime": 38.18,
+          "duration": 0.13
+        },
+        {
+          "text": "WERE",
+          "time": 38.18,
+          "endTime": 38.55,
+          "duration": 0.37
+        },
+        {
+          "text": "THE",
+          "time": 38.55,
+          "endTime": 38.84,
+          "duration": 0.29
+        },
+        {
+          "text": "SAME",
+          "time": 38.84,
+          "endTime": 39.6,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 40.27,
+      "endTime": 44.31,
+      "duration": 4.04,
+      "text": "BIRDS OF A FEATHER, NOW I'M ASHAMED",
+      "words": [
+        {
+          "text": "BIRDS",
+          "time": 40.27,
+          "endTime": 40.59,
+          "duration": 0.32
+        },
+        {
+          "text": "OF",
+          "time": 40.59,
+          "endTime": 40.85,
+          "duration": 0.26
+        },
+        {
+          "text": "A",
+          "time": 40.85,
+          "endTime": 41.05,
+          "duration": 0.2
+        },
+        {
+          "text": "FEATHER,",
+          "time": 41.05,
+          "endTime": 42.06,
+          "duration": 1.01
+        },
+        {
+          "text": "NOW",
+          "time": 42.56,
+          "endTime": 42.83,
+          "duration": 0.27
+        },
+        {
+          "text": "I'M",
+          "time": 42.83,
+          "endTime": 43.11,
+          "duration": 0.28
+        },
+        {
+          "text": "ASHAMED",
+          "time": 43.11,
+          "endTime": 44.31,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 44.56,
+      "endTime": 48.86,
+      "duration": 4.3,
+      "text": "I TOLD YOU A LIE, DÉSOLÉE, MON AMOUR",
+      "words": [
+        {
+          "text": "I",
+          "time": 44.56,
+          "endTime": 44.72,
+          "duration": 0.16
+        },
+        {
+          "text": "TOLD",
+          "time": 44.72,
+          "endTime": 45.15,
+          "duration": 0.43
+        },
+        {
+          "text": "YOU",
+          "time": 45.15,
+          "endTime": 45.45,
+          "duration": 0.3
+        },
+        {
+          "text": "A",
+          "time": 45.45,
+          "endTime": 45.71,
+          "duration": 0.26
+        },
+        {
+          "text": "LIE,",
+          "time": 45.71,
+          "endTime": 46.42,
+          "duration": 0.71
+        },
+        {
+          "text": "DÉSOLÉE,",
+          "time": 46.57,
+          "endTime": 47.36,
+          "duration": 0.79
+        },
+        {
+          "text": "MON",
+          "time": 47.36,
+          "endTime": 47.65,
+          "duration": 0.29
+        },
+        {
+          "text": "AMOUR",
+          "time": 47.65,
+          "endTime": 48.86,
+          "duration": 1.21
+        }
+      ]
+    },
+    {
+      "time": 49.16,
+      "endTime": 53.49,
+      "duration": 4.33,
+      "text": "I'M TRYING MY BEST, DON'T KNOW WHAT'S IN STORE",
+      "words": [
+        {
+          "text": "I'M",
+          "time": 49.16,
+          "endTime": 49.4,
+          "duration": 0.24
+        },
+        {
+          "text": "TRYING",
+          "time": 49.4,
+          "endTime": 49.93,
+          "duration": 0.53
+        },
+        {
+          "text": "MY",
+          "time": 49.93,
+          "endTime": 50.26,
+          "duration": 0.33
+        },
+        {
+          "text": "BEST,",
+          "time": 50.26,
+          "endTime": 51.11,
+          "duration": 0.85
+        },
+        {
+          "text": "DON'T",
+          "time": 51.35,
+          "endTime": 51.67,
+          "duration": 0.32
+        },
+        {
+          "text": "KNOW",
+          "time": 51.67,
+          "endTime": 51.96,
+          "duration": 0.29
+        },
+        {
+          "text": "WHAT'S",
+          "time": 51.96,
+          "endTime": 52.27,
+          "duration": 0.31
+        },
+        {
+          "text": "IN",
+          "time": 52.27,
+          "endTime": 52.52,
+          "duration": 0.25
+        },
+        {
+          "text": "STORE",
+          "time": 52.52,
+          "endTime": 53.49,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 53.66,
+      "endTime": 55.56,
+      "duration": 1.9,
+      "text": "OPEN UP THE DOOR",
+      "words": [
+        {
+          "text": "OPEN",
+          "time": 53.66,
+          "endTime": 54.29,
+          "duration": 0.63
+        },
+        {
+          "text": "UP",
+          "time": 54.29,
+          "endTime": 54.57,
+          "duration": 0.28
+        },
+        {
+          "text": "THE",
+          "time": 54.57,
+          "endTime": 54.84,
+          "duration": 0.27
+        },
+        {
+          "text": "DOOR",
+          "time": 54.84,
+          "endTime": 55.56,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 55.76,
+      "endTime": 60.35,
+      "duration": 4.59,
+      "text": "IN THE BACK OF MY MIND, I'M STILL OVERSEAS",
+      "words": [
+        {
+          "text": "IN",
+          "time": 55.76,
+          "endTime": 55.95,
+          "duration": 0.19
+        },
+        {
+          "text": "THE",
+          "time": 55.95,
+          "endTime": 56.21,
+          "duration": 0.26
+        },
+        {
+          "text": "BACK",
+          "time": 56.21,
+          "endTime": 56.54,
+          "duration": 0.33
+        },
+        {
+          "text": "OF",
+          "time": 56.54,
+          "endTime": 56.81,
+          "duration": 0.27
+        },
+        {
+          "text": "MY",
+          "time": 56.81,
+          "endTime": 57.11,
+          "duration": 0.3
+        },
+        {
+          "text": "MIND,",
+          "time": 57.11,
+          "endTime": 57.81,
+          "duration": 0.7
+        },
+        {
+          "text": "I'M",
+          "time": 58.23,
+          "endTime": 58.51,
+          "duration": 0.28
+        },
+        {
+          "text": "STILL",
+          "time": 58.51,
+          "endTime": 58.86,
+          "duration": 0.35
+        },
+        {
+          "text": "OVERSEAS",
+          "time": 58.86,
+          "endTime": 60.35,
+          "duration": 1.49
+        }
+      ]
+    },
+    {
+      "time": 60.47,
+      "endTime": 64.94,
+      "duration": 4.47,
+      "text": "A BIRD IN A CAGE, THOUGHT YOU WERE MADE FOR ME",
+      "words": [
+        {
+          "text": "A",
+          "time": 60.47,
+          "endTime": 60.67,
+          "duration": 0.2
+        },
+        {
+          "text": "BIRD",
+          "time": 60.67,
+          "endTime": 61.13,
+          "duration": 0.46
+        },
+        {
+          "text": "IN",
+          "time": 61.13,
+          "endTime": 61.34,
+          "duration": 0.21
+        },
+        {
+          "text": "A",
+          "time": 61.34,
+          "endTime": 61.53,
+          "duration": 0.19
+        },
+        {
+          "text": "CAGE,",
+          "time": 61.53,
+          "endTime": 62.36,
+          "duration": 0.83
+        },
+        {
+          "text": "THOUGHT",
+          "time": 62.36,
+          "endTime": 62.81,
+          "duration": 0.45
+        },
+        {
+          "text": "YOU",
+          "time": 62.81,
+          "endTime": 63.08,
+          "duration": 0.27
+        },
+        {
+          "text": "WERE",
+          "time": 63.08,
+          "endTime": 63.36,
+          "duration": 0.28
+        },
+        {
+          "text": "MADE",
+          "time": 63.36,
+          "endTime": 63.65,
+          "duration": 0.29
+        },
+        {
+          "text": "FOR",
+          "time": 63.65,
+          "endTime": 63.94,
+          "duration": 0.29
+        },
+        {
+          "text": "ME",
+          "time": 63.94,
+          "endTime": 64.94,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "time": 64.21,
+      "endTime": 72.23,
+      "duration": 8.02,
+      "text": "I TRY TO LIVE IN BLACK AND WHITE, BUT I'M SO BLUE",
+      "words": [
+        {
+          "text": "I",
+          "time": 64.21,
+          "endTime": 66.52,
+          "duration": 2.31
+        },
+        {
+          "text": "TRY",
+          "time": 66.52,
+          "endTime": 68.57,
+          "duration": 2.05
+        },
+        {
+          "text": "TO",
+          "time": 68.57,
+          "endTime": 68.82,
+          "duration": 0.25
+        },
+        {
+          "text": "LIVE",
+          "time": 68.82,
+          "endTime": 69.14,
+          "duration": 0.32
+        },
+        {
+          "text": "IN",
+          "time": 69.14,
+          "endTime": 69.28,
+          "duration": 0.14
+        },
+        {
+          "text": "BLACK",
+          "time": 69.28,
+          "endTime": 69.67,
+          "duration": 0.39
+        },
+        {
+          "text": "AND",
+          "time": 69.67,
+          "endTime": 69.86,
+          "duration": 0.19
+        },
+        {
+          "text": "WHITE,",
+          "time": 69.86,
+          "endTime": 70.2,
+          "duration": 0.34
+        },
+        {
+          "text": "BUT",
+          "time": 70.2,
+          "endTime": 70.48,
+          "duration": 0.28
+        },
+        {
+          "text": "I'M",
+          "time": 70.48,
+          "endTime": 70.75,
+          "duration": 0.27
+        },
+        {
+          "text": "SO",
+          "time": 70.75,
+          "endTime": 71.07,
+          "duration": 0.32
+        },
+        {
+          "text": "BLUE",
+          "time": 71.07,
+          "endTime": 72.23,
+          "duration": 1.16
+        }
+      ]
+    },
+    {
+      "time": 71.98,
+      "endTime": 73.98,
+      "duration": 2,
+      "text": "BUT I'M NOT WHAT YOU NEED",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 71.98,
+          "endTime": 72.12,
+          "duration": 0.14
+        },
+        {
+          "text": "I'M",
+          "time": 72.12,
+          "endTime": 72.33,
+          "duration": 0.21
+        },
+        {
+          "text": "NOT",
+          "time": 72.33,
+          "endTime": 72.6,
+          "duration": 0.27
+        },
+        {
+          "text": "WHAT",
+          "time": 72.6,
+          "endTime": 72.86,
+          "duration": 0.26
+        },
+        {
+          "text": "YOU",
+          "time": 72.86,
+          "endTime": 73.11,
+          "duration": 0.25
+        },
+        {
+          "text": "NEED",
+          "time": 73.11,
+          "endTime": 73.98,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 73.4,
+      "endTime": 81.22,
+      "duration": 7.82,
+      "text": "I'D LIKE TO MEAN IT WHEN I SAY I'M OVER YOU",
+      "words": [
+        {
+          "text": "I'D",
+          "time": 73.4,
+          "endTime": 75.66,
+          "duration": 2.26
+        },
+        {
+          "text": "LIKE",
+          "time": 75.66,
+          "endTime": 77.64,
+          "duration": 1.98
+        },
+        {
+          "text": "TO",
+          "time": 77.64,
+          "endTime": 77.89,
+          "duration": 0.25
+        },
+        {
+          "text": "MEAN",
+          "time": 77.89,
+          "endTime": 78.27,
+          "duration": 0.38
+        },
+        {
+          "text": "IT",
+          "time": 78.27,
+          "endTime": 78.43,
+          "duration": 0.16
+        },
+        {
+          "text": "WHEN",
+          "time": 78.43,
+          "endTime": 78.82,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "time": 78.82,
+          "endTime": 78.95,
+          "duration": 0.13
+        },
+        {
+          "text": "SAY",
+          "time": 78.95,
+          "endTime": 79.3,
+          "duration": 0.35
+        },
+        {
+          "text": "I'M",
+          "time": 79.3,
+          "endTime": 79.56,
+          "duration": 0.26
+        },
+        {
+          "text": "OVER",
+          "time": 79.56,
+          "endTime": 80.21,
+          "duration": 0.65
+        },
+        {
+          "text": "YOU",
+          "time": 80.21,
+          "endTime": 81.22,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 81.58,
+      "endTime": 85.43,
+      "duration": 3.85,
+      "text": "BUT THAT'S STILL NOT TRUE, TRUE",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 81.58,
+          "endTime": 81.75,
+          "duration": 0.17
+        },
+        {
+          "text": "THAT'S",
+          "time": 81.75,
+          "endTime": 82,
+          "duration": 0.25
+        },
+        {
+          "text": "STILL",
+          "time": 82,
+          "endTime": 82.3,
+          "duration": 0.3
+        },
+        {
+          "text": "NOT",
+          "time": 82.3,
+          "endTime": 82.56,
+          "duration": 0.26
+        },
+        {
+          "text": "TRUE,",
+          "time": 82.56,
+          "endTime": 83.26,
+          "duration": 0.7
+        },
+        {
+          "text": "TRUE",
+          "time": 84.25,
+          "endTime": 85.43,
+          "duration": 1.18
+        }
+      ]
+    },
+    {
+      "time": 86.17,
+      "endTime": 87.94,
+      "duration": 1.77,
+      "text": "AND I'M STILL SO BLUE",
+      "words": [
+        {
+          "text": "AND",
+          "time": 86.17,
+          "endTime": 86.36,
+          "duration": 0.19
+        },
+        {
+          "text": "I'M",
+          "time": 86.36,
+          "endTime": 86.56,
+          "duration": 0.2
+        },
+        {
+          "text": "STILL",
+          "time": 86.56,
+          "endTime": 86.81,
+          "duration": 0.25
+        },
+        {
+          "text": "SO",
+          "time": 86.81,
+          "endTime": 87.07,
+          "duration": 0.26
+        },
+        {
+          "text": "BLUE",
+          "time": 87.07,
+          "endTime": 87.94,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 91.05,
+      "endTime": 94.75,
+      "duration": 3.7,
+      "text": "TRUE BLUE, TRUE BLUE",
+      "words": [
+        {
+          "text": "TRUE",
+          "time": 91.05,
+          "endTime": 91.69,
+          "duration": 0.64
+        },
+        {
+          "text": "BLUE,",
+          "time": 91.69,
+          "endTime": 92.28,
+          "duration": 0.59
+        },
+        {
+          "text": "TRUE",
+          "time": 92.28,
+          "endTime": 92.85,
+          "duration": 0.57
+        },
+        {
+          "text": "BLUE",
+          "time": 92.85,
+          "endTime": 94.75,
+          "duration": 1.9
+        }
+      ]
+    },
+    {
+      "time": 95.47,
+      "endTime": 100.38,
+      "duration": 4.91,
+      "text": "I'M TRUE BLUE",
+      "words": [
+        {
+          "text": "I'M",
+          "time": 95.47,
+          "endTime": 95.72,
+          "duration": 0.25
+        },
+        {
+          "text": "TRUE",
+          "time": 95.72,
+          "endTime": 96.28,
+          "duration": 0.56
+        },
+        {
+          "text": "BLUE",
+          "time": 96.28,
+          "endTime": 100.38,
+          "duration": 4.1
+        }
+      ]
+    },
+    {
+      "time": 125.71,
+      "endTime": 130.19,
+      "duration": 4.48,
+      "text": "YOU WERE BORN BLUER THAN A BUTTERFLY",
+      "words": [
+        {
+          "text": "YOU",
+          "time": 125.71,
+          "endTime": 126,
+          "duration": 0.29
+        },
+        {
+          "text": "WERE",
+          "time": 126,
+          "endTime": 126.38,
+          "duration": 0.38
+        },
+        {
+          "text": "BORN",
+          "time": 126.38,
+          "endTime": 127.26,
+          "duration": 0.88
+        },
+        {
+          "text": "BLUER",
+          "time": 127.26,
+          "endTime": 128.06,
+          "duration": 0.8
+        },
+        {
+          "text": "THAN",
+          "time": 128.06,
+          "endTime": 128.71,
+          "duration": 0.65
+        },
+        {
+          "text": "A",
+          "time": 128.71,
+          "endTime": 128.9,
+          "duration": 0.19
+        },
+        {
+          "text": "BUTTERFLY",
+          "time": 128.9,
+          "endTime": 130.19,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 130.72,
+      "endTime": 137.33,
+      "duration": 6.61,
+      "text": "BEAUTIFUL AND SO DEPRIVED OF OXYGEN",
+      "words": [
+        {
+          "text": "BEAUTIFUL",
+          "time": 130.72,
+          "endTime": 132.14,
+          "duration": 1.42
+        },
+        {
+          "text": "AND",
+          "time": 132.14,
+          "endTime": 132.53,
+          "duration": 0.39
+        },
+        {
+          "text": "SO",
+          "time": 132.53,
+          "endTime": 132.81,
+          "duration": 0.28
+        },
+        {
+          "text": "DEPRIVED",
+          "time": 132.81,
+          "endTime": 133.96,
+          "duration": 1.15
+        },
+        {
+          "text": "OF",
+          "time": 133.96,
+          "endTime": 134.18,
+          "duration": 0.22
+        },
+        {
+          "text": "OXYGEN",
+          "time": 134.18,
+          "endTime": 137.33,
+          "duration": 3.15
+        }
+      ]
+    },
+    {
+      "time": 140.73,
+      "endTime": 143.85,
+      "duration": 3.12,
+      "text": "COLDER THAN YOUR FATHER'S EYES",
+      "words": [
+        {
+          "text": "COLDER",
+          "time": 140.73,
+          "endTime": 141.46,
+          "duration": 0.73
+        },
+        {
+          "text": "THAN",
+          "time": 141.46,
+          "endTime": 142.09,
+          "duration": 0.63
+        },
+        {
+          "text": "YOUR",
+          "time": 142.09,
+          "endTime": 142.45,
+          "duration": 0.36
+        },
+        {
+          "text": "FATHER'S",
+          "time": 142.45,
+          "endTime": 143.06,
+          "duration": 0.61
+        },
+        {
+          "text": "EYES",
+          "time": 143.06,
+          "endTime": 143.85,
+          "duration": 0.79
+        }
+      ]
+    },
+    {
+      "time": 144,
+      "endTime": 149.07,
+      "duration": 5.07,
+      "text": "HE NEVER LEARNED TO SYMPATHIZE WITH ANYONE",
+      "words": [
+        {
+          "text": "HE",
+          "time": 144,
+          "endTime": 144.22,
+          "duration": 0.22
+        },
+        {
+          "text": "NEVER",
+          "time": 144.22,
+          "endTime": 144.72,
+          "duration": 0.5
+        },
+        {
+          "text": "LEARNED",
+          "time": 144.72,
+          "endTime": 145.54,
+          "duration": 0.82
+        },
+        {
+          "text": "TO",
+          "time": 145.54,
+          "endTime": 145.77,
+          "duration": 0.23
+        },
+        {
+          "text": "SYMPATHIZE",
+          "time": 145.77,
+          "endTime": 147.19,
+          "duration": 1.42
+        },
+        {
+          "text": "WITH",
+          "time": 147.38,
+          "endTime": 147.76,
+          "duration": 0.38
+        },
+        {
+          "text": "ANYONE",
+          "time": 147.76,
+          "endTime": 149.07,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 153.23,
+      "endTime": 157.61,
+      "duration": 4.38,
+      "text": "I DON'T BLAME YOU",
+      "words": [
+        {
+          "text": "I",
+          "time": 153.23,
+          "endTime": 153.53,
+          "duration": 0.3
+        },
+        {
+          "text": "DON'T",
+          "time": 153.53,
+          "endTime": 154.4,
+          "duration": 0.87
+        },
+        {
+          "text": "BLAME",
+          "time": 154.4,
+          "endTime": 155.79,
+          "duration": 1.39
+        },
+        {
+          "text": "YOU",
+          "time": 155.79,
+          "endTime": 157.61,
+          "duration": 1.82
+        }
+      ]
+    },
+    {
+      "time": 159.41,
+      "endTime": 164.14,
+      "duration": 4.73,
+      "text": "BUT I CAN'T CHANGE YOU",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 159.41,
+          "endTime": 159.95,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "time": 159.95,
+          "endTime": 160.23,
+          "duration": 0.28
+        },
+        {
+          "text": "CAN'T",
+          "time": 160.23,
+          "endTime": 161.14,
+          "duration": 0.91
+        },
+        {
+          "text": "CHANGE",
+          "time": 161.14,
+          "endTime": 162.61,
+          "duration": 1.47
+        },
+        {
+          "text": "YOU",
+          "time": 162.61,
+          "endTime": 164.14,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 166.98,
+      "endTime": 171.56,
+      "duration": 4.58,
+      "text": "DON'T HATE YOU",
+      "words": [
+        {
+          "text": "DON'T",
+          "time": 166.98,
+          "endTime": 167.95,
+          "duration": 0.97
+        },
+        {
+          "text": "HATE",
+          "time": 167.95,
+          "endTime": 169.43,
+          "duration": 1.48
+        },
+        {
+          "text": "YOU",
+          "time": 169.43,
+          "endTime": 171.56,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 172.98,
+      "endTime": 177.93,
+      "duration": 4.95,
+      "text": "BUT WE CAN'T SAVE YOU",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 172.98,
+          "endTime": 173.37,
+          "duration": 0.39
+        },
+        {
+          "text": "WE",
+          "time": 173.37,
+          "endTime": 173.83,
+          "duration": 0.46
+        },
+        {
+          "text": "CAN'T",
+          "time": 173.83,
+          "endTime": 174.64,
+          "duration": 0.81
+        },
+        {
+          "text": "SAVE",
+          "time": 174.64,
+          "endTime": 176.13,
+          "duration": 1.49
+        },
+        {
+          "text": "YOU",
+          "time": 176.13,
+          "endTime": 177.93,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 179.66,
+      "endTime": 184.35,
+      "duration": 4.69,
+      "text": "YOU WERE BORN REACHIN' FOR YOUR MOTHER'S HANDS",
+      "words": [
+        {
+          "text": "YOU",
+          "time": 179.66,
+          "endTime": 180.08,
+          "duration": 0.42
+        },
+        {
+          "text": "WERE",
+          "time": 180.08,
+          "endTime": 180.51,
+          "duration": 0.43
+        },
+        {
+          "text": "BORN",
+          "time": 180.51,
+          "endTime": 181.44,
+          "duration": 0.93
+        },
+        {
+          "text": "REACHIN'",
+          "time": 181.44,
+          "endTime": 182.07,
+          "duration": 0.63
+        },
+        {
+          "text": "FOR",
+          "time": 182.07,
+          "endTime": 182.74,
+          "duration": 0.67
+        },
+        {
+          "text": "YOUR",
+          "time": 182.74,
+          "endTime": 183.01,
+          "duration": 0.27
+        },
+        {
+          "text": "MOTHER'S",
+          "time": 183.01,
+          "endTime": 183.47,
+          "duration": 0.46
+        },
+        {
+          "text": "HANDS",
+          "time": 183.47,
+          "endTime": 184.35,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 184.83,
+      "endTime": 190.62,
+      "duration": 5.79,
+      "text": "VICTIM OF YOUR FATHER'S PLANS TO RULE THE WORLD",
+      "words": [
+        {
+          "text": "VICTIM",
+          "time": 184.83,
+          "endTime": 185.55,
+          "duration": 0.72
+        },
+        {
+          "text": "OF",
+          "time": 185.55,
+          "endTime": 185.9,
+          "duration": 0.35
+        },
+        {
+          "text": "YOUR",
+          "time": 185.9,
+          "endTime": 186.48,
+          "duration": 0.58
+        },
+        {
+          "text": "FATHER'S",
+          "time": 186.56,
+          "endTime": 187.13,
+          "duration": 0.57
+        },
+        {
+          "text": "PLANS",
+          "time": 187.13,
+          "endTime": 187.78,
+          "duration": 0.65
+        },
+        {
+          "text": "TO",
+          "time": 188,
+          "endTime": 188.21,
+          "duration": 0.21
+        },
+        {
+          "text": "RULE",
+          "time": 188.21,
+          "endTime": 188.66,
+          "duration": 0.45
+        },
+        {
+          "text": "THE",
+          "time": 188.66,
+          "endTime": 188.87,
+          "duration": 0.21
+        },
+        {
+          "text": "WORLD",
+          "time": 188.87,
+          "endTime": 190.62,
+          "duration": 1.75
+        }
+      ]
+    },
+    {
+      "time": 194.87,
+      "endTime": 197.83,
+      "duration": 2.96,
+      "text": "TOO AFRAID TO STEP OUTSIDE",
+      "words": [
+        {
+          "text": "TOO",
+          "time": 194.87,
+          "endTime": 195.28,
+          "duration": 0.41
+        },
+        {
+          "text": "AFRAID",
+          "time": 195.28,
+          "endTime": 196.15,
+          "duration": 0.87
+        },
+        {
+          "text": "TO",
+          "time": 196.15,
+          "endTime": 196.41,
+          "duration": 0.26
+        },
+        {
+          "text": "STEP",
+          "time": 196.41,
+          "endTime": 196.73,
+          "duration": 0.32
+        },
+        {
+          "text": "OUTSIDE",
+          "time": 196.73,
+          "endTime": 197.83,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "time": 198.29,
+      "endTime": 206.5,
+      "duration": 8.21,
+      "text": "PARANOID AND PETRIFIED OF WHAT YOU'VE HEARD",
+      "words": [
+        {
+          "text": "PARANOID",
+          "time": 198.29,
+          "endTime": 199.45,
+          "duration": 1.16
+        },
+        {
+          "text": "AND",
+          "time": 199.45,
+          "endTime": 199.96,
+          "duration": 0.51
+        },
+        {
+          "text": "PETRIFIED",
+          "time": 199.96,
+          "endTime": 201.41,
+          "duration": 1.45
+        },
+        {
+          "text": "OF",
+          "time": 201.53,
+          "endTime": 201.8,
+          "duration": 0.27
+        },
+        {
+          "text": "WHAT",
+          "time": 201.8,
+          "endTime": 202.19,
+          "duration": 0.39
+        },
+        {
+          "text": "YOU'VE",
+          "time": 202.19,
+          "endTime": 203.06,
+          "duration": 0.87
+        },
+        {
+          "text": "HEARD",
+          "time": 203.06,
+          "endTime": 206.5,
+          "duration": 3.44
+        }
+      ]
+    },
+    {
+      "time": 207.42,
+      "endTime": 209.78,
+      "duration": 2.36,
+      "text": "BUT THEY COULD SAY THE SAME 'BOUT ME",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 207.42,
+          "endTime": 207.64,
+          "duration": 0.22
+        },
+        {
+          "text": "THEY",
+          "time": 207.64,
+          "endTime": 207.85,
+          "duration": 0.21
+        },
+        {
+          "text": "COULD",
+          "time": 207.85,
+          "endTime": 208.06,
+          "duration": 0.21
+        },
+        {
+          "text": "SAY",
+          "time": 208.06,
+          "endTime": 208.26,
+          "duration": 0.2
+        },
+        {
+          "text": "THE",
+          "time": 208.26,
+          "endTime": 208.46,
+          "duration": 0.2
+        },
+        {
+          "text": "SAME",
+          "time": 208.46,
+          "endTime": 208.86,
+          "duration": 0.4
+        },
+        {
+          "text": "'BOUT",
+          "time": 208.86,
+          "endTime": 209.31,
+          "duration": 0.45
+        },
+        {
+          "text": "ME",
+          "time": 209.31,
+          "endTime": 209.78,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 209.78,
+      "endTime": 212.65,
+      "duration": 2.87,
+      "text": "I SLEEP 'BOUT THREE HOURS EACH NIGHT",
+      "words": [
+        {
+          "text": "I",
+          "time": 209.78,
+          "endTime": 210.13,
+          "duration": 0.35
+        },
+        {
+          "text": "SLEEP",
+          "time": 210.13,
+          "endTime": 210.53,
+          "duration": 0.4
+        },
+        {
+          "text": "'BOUT",
+          "time": 210.62,
+          "endTime": 210.91,
+          "duration": 0.29
+        },
+        {
+          "text": "THREE",
+          "time": 210.99,
+          "endTime": 211.41,
+          "duration": 0.42
+        },
+        {
+          "text": "HOURS",
+          "time": 211.48,
+          "endTime": 211.88,
+          "duration": 0.4
+        },
+        {
+          "text": "EACH",
+          "time": 211.88,
+          "endTime": 212.3,
+          "duration": 0.42
+        },
+        {
+          "text": "NIGHT",
+          "time": 212.3,
+          "endTime": 212.65,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 212.77,
+      "endTime": 215.23,
+      "duration": 2.46,
+      "text": "MEANS ONLY TWENTY- ONE A WEEK NOW",
+      "words": [
+        {
+          "text": "MEANS",
+          "time": 212.77,
+          "endTime": 213.15,
+          "duration": 0.38
+        },
+        {
+          "text": "ONLY",
+          "time": 213.22,
+          "endTime": 213.48,
+          "duration": 0.26
+        },
+        {
+          "text": "TWENTY-",
+          "time": 213.55,
+          "endTime": 213.92,
+          "duration": 0.37
+        },
+        {
+          "text": "ONE",
+          "time": 214.02,
+          "endTime": 214.28,
+          "duration": 0.26
+        },
+        {
+          "text": "A",
+          "time": 214.28,
+          "endTime": 214.47,
+          "duration": 0.19
+        },
+        {
+          "text": "WEEK",
+          "time": 214.47,
+          "endTime": 214.84,
+          "duration": 0.37
+        },
+        {
+          "text": "NOW",
+          "time": 214.84,
+          "endTime": 215.23,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 216.88,
+      "endTime": 219.42,
+      "duration": 2.54,
+      "text": "NOW",
+      "words": [
+        {
+          "text": "NOW",
+          "time": 216.88,
+          "endTime": 219.42,
+          "duration": 2.54
+        }
+      ]
+    },
+    {
+      "time": 220.96,
+      "endTime": 223.3,
+      "duration": 2.34,
+      "text": "AND I COULD SAY THE SAME 'BOUT YOU",
+      "words": [
+        {
+          "text": "AND",
+          "time": 220.96,
+          "endTime": 221.27,
+          "duration": 0.31
+        },
+        {
+          "text": "I",
+          "time": 221.27,
+          "endTime": 221.37,
+          "duration": 0.1
+        },
+        {
+          "text": "COULD",
+          "time": 221.37,
+          "endTime": 221.65,
+          "duration": 0.28
+        },
+        {
+          "text": "SAY",
+          "time": 221.65,
+          "endTime": 221.87,
+          "duration": 0.22
+        },
+        {
+          "text": "THE",
+          "time": 221.87,
+          "endTime": 222.05,
+          "duration": 0.18
+        },
+        {
+          "text": "SAME",
+          "time": 222.05,
+          "endTime": 222.44,
+          "duration": 0.39
+        },
+        {
+          "text": "'BOUT",
+          "time": 222.44,
+          "endTime": 222.83,
+          "duration": 0.39
+        },
+        {
+          "text": "YOU",
+          "time": 222.83,
+          "endTime": 223.3,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 223.3,
+      "endTime": 226.67,
+      "duration": 3.37,
+      "text": "BORN BLAMELESS, GREW UP FAMOUS TOO",
+      "words": [
+        {
+          "text": "BORN",
+          "time": 223.3,
+          "endTime": 223.71,
+          "duration": 0.41
+        },
+        {
+          "text": "BLAMELESS,",
+          "time": 223.71,
+          "endTime": 224.61,
+          "duration": 0.9
+        },
+        {
+          "text": "GREW",
+          "time": 224.61,
+          "endTime": 224.96,
+          "duration": 0.35
+        },
+        {
+          "text": "UP",
+          "time": 225.02,
+          "endTime": 225.37,
+          "duration": 0.35
+        },
+        {
+          "text": "FAMOUS",
+          "time": 225.43,
+          "endTime": 226.26,
+          "duration": 0.83
+        },
+        {
+          "text": "TOO",
+          "time": 226.26,
+          "endTime": 226.67,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 226.67,
+      "endTime": 229.69,
+      "duration": 3.02,
+      "text": "JUST A BABY BORN BLUE NOW",
+      "words": [
+        {
+          "text": "JUST",
+          "time": 226.67,
+          "endTime": 226.96,
+          "duration": 0.29
+        },
+        {
+          "text": "A",
+          "time": 226.96,
+          "endTime": 227.06,
+          "duration": 0.1
+        },
+        {
+          "text": "BABY",
+          "time": 227.06,
+          "endTime": 227.56,
+          "duration": 0.5
+        },
+        {
+          "text": "BORN",
+          "time": 227.56,
+          "endTime": 227.94,
+          "duration": 0.38
+        },
+        {
+          "text": "BLUE",
+          "time": 227.94,
+          "endTime": 228.36,
+          "duration": 0.42
+        },
+        {
+          "text": "NOW",
+          "time": 228.5,
+          "endTime": 229.69,
+          "duration": 1.19
+        }
+      ]
+    },
+    {
+      "time": 231.55,
+      "endTime": 234.18,
+      "duration": 2.63,
+      "text": "NOW",
+      "words": [
+        {
+          "text": "NOW",
+          "time": 231.55,
+          "endTime": 234.18,
+          "duration": 2.63
+        }
+      ]
+    },
+    {
+      "time": 234.36,
+      "endTime": 239.95,
+      "duration": 5.59,
+      "text": "I DON'T BLAME YOU",
+      "words": [
+        {
+          "text": "I",
+          "time": 234.36,
+          "endTime": 234.73,
+          "duration": 0.37
+        },
+        {
+          "text": "DON'T",
+          "time": 234.73,
+          "endTime": 235.51,
+          "duration": 0.78
+        },
+        {
+          "text": "BLAME",
+          "time": 235.51,
+          "endTime": 236.82,
+          "duration": 1.31
+        },
+        {
+          "text": "YOU",
+          "time": 236.82,
+          "endTime": 239.95,
+          "duration": 3.13
+        }
+      ]
+    },
+    {
+      "time": 240.67,
+      "endTime": 245.63,
+      "duration": 4.96,
+      "text": "BUT I CAN'T CHANGE YOU",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 240.67,
+          "endTime": 241.08,
+          "duration": 0.41
+        },
+        {
+          "text": "I",
+          "time": 241.08,
+          "endTime": 241.42,
+          "duration": 0.34
+        },
+        {
+          "text": "CAN'T",
+          "time": 241.42,
+          "endTime": 242.23,
+          "duration": 0.81
+        },
+        {
+          "text": "CHANGE",
+          "time": 242.23,
+          "endTime": 243.52,
+          "duration": 1.29
+        },
+        {
+          "text": "YOU",
+          "time": 243.52,
+          "endTime": 245.63,
+          "duration": 2.11
+        }
+      ]
+    },
+    {
+      "time": 248.18,
+      "endTime": 254.04,
+      "duration": 5.86,
+      "text": "DON'T HATE YOU",
+      "words": [
+        {
+          "text": "DON'T",
+          "time": 248.18,
+          "endTime": 249.06,
+          "duration": 0.88
+        },
+        {
+          "text": "HATE",
+          "time": 249.06,
+          "endTime": 250.34,
+          "duration": 1.28
+        },
+        {
+          "text": "YOU",
+          "time": 250.34,
+          "endTime": 254.04,
+          "duration": 3.7
+        }
+      ]
+    },
+    {
+      "time": 254.23,
+      "endTime": 260.03,
+      "duration": 5.8,
+      "text": "BUT WE CAN'T SAVE YOU",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 254.23,
+          "endTime": 254.56,
+          "duration": 0.33
+        },
+        {
+          "text": "WE",
+          "time": 254.56,
+          "endTime": 254.9,
+          "duration": 0.34
+        },
+        {
+          "text": "CAN'T",
+          "time": 254.9,
+          "endTime": 255.78,
+          "duration": 0.88
+        },
+        {
+          "text": "SAVE",
+          "time": 255.78,
+          "endTime": 257.02,
+          "duration": 1.24
+        },
+        {
+          "text": "YOU",
+          "time": 257.02,
+          "endTime": 260.03,
+          "duration": 3.01
+        }
+      ]
+    },
+    {
+      "time": 341.38,
+      "endTime": 342.7,
+      "duration": 1.32,
+      "text": "BUT WHEN CAN I HEAR THE NEXT ONE?",
+      "words": [
+        {
+          "text": "BUT",
+          "time": 341.38,
+          "endTime": 341.53,
+          "duration": 0.15
+        },
+        {
+          "text": "WHEN",
+          "time": 341.53,
+          "endTime": 341.66,
+          "duration": 0.13
+        },
+        {
+          "text": "CAN",
+          "time": 341.66,
+          "endTime": 341.78,
+          "duration": 0.12
+        },
+        {
+          "text": "I",
+          "time": 341.78,
+          "endTime": 341.88,
+          "duration": 0.1
+        },
+        {
+          "text": "HEAR",
+          "time": 341.88,
+          "endTime": 341.99,
+          "duration": 0.11
+        },
+        {
+          "text": "THE",
+          "time": 341.99,
+          "endTime": 342.09,
+          "duration": 0.1
+        },
+        {
+          "text": "NEXT",
+          "time": 342.09,
+          "endTime": 342.33,
+          "duration": 0.24
+        },
+        {
+          "text": "ONE?",
+          "time": 342.33,
+          "endTime": 342.7,
+          "duration": 0.37
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI TRY TO LIVE IN BLACK AND WHITE, BUT I'M SO BLUE\nI'D LIKE TO MEAN IT WHEN I SAY I'M OVER YOU\nBUT THAT'S STILL NOT TRUE\nAND I'M STILL SO BLUE\nI THOUGHT WE WERE THE SAME\nBIRDS OF A FEATHER, NOW I'M ASHAMED\nI TOLD YOU A LIE, DÉSOLÉE, MON AMOUR\nI'M TRYING MY BEST, DON'T KNOW WHAT'S IN STORE\nOPEN UP THE DOOR\nIN THE BACK OF MY MIND, I'M STILL OVERSEAS\nA BIRD IN A CAGE, THOUGHT YOU WERE MADE FOR ME\nI TRY TO LIVE IN BLACK AND WHITE, BUT I'M SO BLUE\nBUT I'M NOT WHAT YOU NEED\nI'D LIKE TO MEAN IT WHEN I SAY I'M OVER YOU\nBUT THAT'S STILL NOT TRUE, TRUE\nAND I'M STILL SO BLUE\nTRUE BLUE, TRUE BLUE\nI'M TRUE BLUE\nYOU WERE BORN BLUER THAN A BUTTERFLY\nBEAUTIFUL AND SO DEPRIVED OF OXYGEN\nCOLDER THAN YOUR FATHER'S EYES\nHE NEVER LEARNED TO SYMPATHIZE WITH ANYONE\nI DON'T BLAME YOU\nBUT I CAN'T CHANGE YOU\nDON'T HATE YOU\nBUT WE CAN'T SAVE YOU\nYOU WERE BORN REACHIN' FOR YOUR MOTHER'S HANDS\nVICTIM OF YOUR FATHER'S PLANS TO RULE THE WORLD\nTOO AFRAID TO STEP OUTSIDE\nPARANOID AND PETRIFIED OF WHAT YOU'VE HEARD\nBUT THEY COULD SAY THE SAME 'BOUT ME\nI SLEEP 'BOUT THREE HOURS EACH NIGHT\nMEANS ONLY TWENTY- ONE A WEEK NOW\nNOW\nAND I COULD SAY THE SAME 'BOUT YOU\nBORN BLAMELESS, GREW UP FAMOUS TOO\nJUST A BABY BORN BLUE NOW\nNOW\nI DON'T BLAME YOU\nBUT I CAN'T CHANGE YOU\nDON'T HATE YOU\nBUT WE CAN'T SAVE YOU\nBUT WHEN CAN I HEAR THE NEXT ONE?"
+}

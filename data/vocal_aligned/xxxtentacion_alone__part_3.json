@@ -1,0 +1,1200 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.07,
+      "duration": 14.07,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 14.37,
+      "endTime": 20.49,
+      "duration": 6.12,
+      "text": "I can't seem to find someone's shoulder",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 14.37,
+          "endTime": 14.94,
+          "duration": 0.57
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 14.94,
+          "endTime": 15.69,
+          "duration": 0.75
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 15.69,
+          "endTime": 16.56,
+          "duration": 0.87
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 16.56,
+          "endTime": 16.65,
+          "duration": 0.09
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 16.65,
+          "endTime": 17.61,
+          "duration": 0.96
+        },
+        {
+          "text": "someone's",
+          "hasTrailingSpace": true,
+          "time": 17.61,
+          "endTime": 18.51,
+          "duration": 0.9
+        },
+        {
+          "text": "shoulder",
+          "hasTrailingSpace": false,
+          "time": 18.51,
+          "endTime": 20.49,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 22.59,
+      "endTime": 30.06,
+      "duration": 7.47,
+      "text": "Who will I rely on when it's over?",
+      "words": [
+        {
+          "text": "Who",
+          "hasTrailingSpace": true,
+          "time": 22.59,
+          "endTime": 23.07,
+          "duration": 0.48
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 23.07,
+          "endTime": 23.46,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 23.46,
+          "endTime": 24.03,
+          "duration": 0.57
+        },
+        {
+          "text": "rely",
+          "hasTrailingSpace": true,
+          "time": 24.03,
+          "endTime": 24.87,
+          "duration": 0.84
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 24.87,
+          "endTime": 25.35,
+          "duration": 0.48
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 25.35,
+          "endTime": 25.77,
+          "duration": 0.42
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 25.77,
+          "endTime": 26.25,
+          "duration": 0.48
+        },
+        {
+          "text": "over?",
+          "hasTrailingSpace": false,
+          "time": 26.25,
+          "endTime": 30.06,
+          "duration": 3.81
+        }
+      ]
+    },
+    {
+      "time": 30.06,
+      "endTime": 35.46,
+      "duration": 5.4,
+      "text": "Took a chance with you, it made me colder",
+      "words": [
+        {
+          "text": "Took",
+          "hasTrailingSpace": true,
+          "time": 30.06,
+          "endTime": 30.75,
+          "duration": 0.69
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 30.75,
+          "endTime": 30.78,
+          "duration": 0.03
+        },
+        {
+          "text": "chance",
+          "hasTrailingSpace": true,
+          "time": 30.78,
+          "endTime": 31.65,
+          "duration": 0.87
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 31.65,
+          "endTime": 31.92,
+          "duration": 0.27
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 31.92,
+          "endTime": 32.7,
+          "duration": 0.78
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 32.7,
+          "endTime": 32.76,
+          "duration": 0.06
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 32.76,
+          "endTime": 33.24,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 33.24,
+          "endTime": 33.6,
+          "duration": 0.36
+        },
+        {
+          "text": "colder",
+          "hasTrailingSpace": false,
+          "time": 33.6,
+          "endTime": 35.46,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 37.68,
+      "endTime": 43.44,
+      "duration": 5.76,
+      "text": "Better on my own when it's all over",
+      "words": [
+        {
+          "text": "Better",
+          "hasTrailingSpace": true,
+          "time": 37.68,
+          "endTime": 38.46,
+          "duration": 0.78
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 38.46,
+          "endTime": 38.88,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 38.88,
+          "endTime": 39.36,
+          "duration": 0.48
+        },
+        {
+          "text": "own",
+          "hasTrailingSpace": true,
+          "time": 39.36,
+          "endTime": 39.75,
+          "duration": 0.39
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 39.75,
+          "endTime": 40.44,
+          "duration": 0.69
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 40.44,
+          "endTime": 40.92,
+          "duration": 0.48
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 40.92,
+          "endTime": 41.37,
+          "duration": 0.45
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": false,
+          "time": 41.37,
+          "endTime": 43.44,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 43.92,
+      "endTime": 47.88,
+      "duration": 3.96,
+      "text": "So when I'm weak, who do I call?",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 43.92,
+          "endTime": 44.31,
+          "duration": 0.39
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 44.31,
+          "endTime": 44.73,
+          "duration": 0.42
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 44.73,
+          "endTime": 45.06,
+          "duration": 0.33
+        },
+        {
+          "text": "weak,",
+          "hasTrailingSpace": false,
+          "time": 45.06,
+          "endTime": 45.87,
+          "duration": 0.81
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 45.87,
+          "endTime": 46.02,
+          "duration": 0.15
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 46.02,
+          "endTime": 46.5,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 46.5,
+          "endTime": 46.8,
+          "duration": 0.3
+        },
+        {
+          "text": "call?",
+          "hasTrailingSpace": false,
+          "time": 46.8,
+          "endTime": 47.88,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 47.88,
+      "endTime": 51.69,
+      "duration": 3.81,
+      "text": "My God, it hurts, I can't be calm",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 47.88,
+          "endTime": 48.09,
+          "duration": 0.21
+        },
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 48.09,
+          "endTime": 48.63,
+          "duration": 0.54
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 48.63,
+          "endTime": 48.84,
+          "duration": 0.21
+        },
+        {
+          "text": "hurts,",
+          "hasTrailingSpace": false,
+          "time": 48.84,
+          "endTime": 49.65,
+          "duration": 0.81
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 49.65,
+          "endTime": 49.74,
+          "duration": 0.09
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 49.74,
+          "endTime": 50.28,
+          "duration": 0.54
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 50.28,
+          "endTime": 50.58,
+          "duration": 0.3
+        },
+        {
+          "text": "calm",
+          "hasTrailingSpace": false,
+          "time": 50.58,
+          "endTime": 51.69,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 51.72,
+      "endTime": 53.49,
+      "duration": 1.77,
+      "text": "What do I do?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 51.72,
+          "endTime": 51.93,
+          "duration": 0.21
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 51.93,
+          "endTime": 52.35,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 52.35,
+          "endTime": 52.59,
+          "duration": 0.24
+        },
+        {
+          "text": "do?",
+          "hasTrailingSpace": false,
+          "time": 52.59,
+          "endTime": 53.49,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 53.49,
+      "endTime": 55.44,
+      "duration": 1.95,
+      "text": "Where do I run?",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 53.49,
+          "endTime": 53.58,
+          "duration": 0.09
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 53.58,
+          "endTime": 54.09,
+          "duration": 0.51
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 54.09,
+          "endTime": 54.84,
+          "duration": 0.75
+        },
+        {
+          "text": "run?",
+          "hasTrailingSpace": false,
+          "time": 54.84,
+          "endTime": 55.44,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 55.44,
+      "endTime": 59.13,
+      "duration": 3.69,
+      "text": "I'm tired of hate, I'm tired of love",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 55.44,
+          "endTime": 55.62,
+          "duration": 0.18
+        },
+        {
+          "text": "tired",
+          "hasTrailingSpace": true,
+          "time": 55.62,
+          "endTime": 56.25,
+          "duration": 0.63
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 56.25,
+          "endTime": 56.37,
+          "duration": 0.12
+        },
+        {
+          "text": "hate,",
+          "hasTrailingSpace": false,
+          "time": 56.37,
+          "endTime": 57.24,
+          "duration": 0.87
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 57.24,
+          "endTime": 57.3,
+          "duration": 0.06
+        },
+        {
+          "text": "tired",
+          "hasTrailingSpace": true,
+          "time": 57.3,
+          "endTime": 58.14,
+          "duration": 0.84
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 58.14,
+          "endTime": 58.29,
+          "duration": 0.15
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 58.29,
+          "endTime": 59.13,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 59.19,
+      "endTime": 62.79,
+      "duration": 3.6,
+      "text": "I dug my nails into my arms",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 59.19,
+          "endTime": 59.37,
+          "duration": 0.18
+        },
+        {
+          "text": "dug",
+          "hasTrailingSpace": true,
+          "time": 59.37,
+          "endTime": 59.76,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 59.76,
+          "endTime": 60.03,
+          "duration": 0.27
+        },
+        {
+          "text": "nails",
+          "hasTrailingSpace": true,
+          "time": 60.03,
+          "endTime": 61.08,
+          "duration": 1.05
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 61.08,
+          "endTime": 61.5,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 61.5,
+          "endTime": 62.04,
+          "duration": 0.54
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 62.04,
+          "endTime": 62.79,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 62.91,
+      "endTime": 66.81,
+      "duration": 3.9,
+      "text": "She turned and laughed at all my scars",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 62.91,
+          "endTime": 63.15,
+          "duration": 0.24
+        },
+        {
+          "text": "turned",
+          "hasTrailingSpace": true,
+          "time": 63.15,
+          "endTime": 63.81,
+          "duration": 0.66
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 63.81,
+          "endTime": 63.93,
+          "duration": 0.12
+        },
+        {
+          "text": "laughed",
+          "hasTrailingSpace": true,
+          "time": 63.93,
+          "endTime": 64.77,
+          "duration": 0.84
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 64.77,
+          "endTime": 65.01,
+          "duration": 0.24
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 65.01,
+          "endTime": 65.37,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 65.37,
+          "endTime": 65.67,
+          "duration": 0.3
+        },
+        {
+          "text": "scars",
+          "hasTrailingSpace": false,
+          "time": 65.67,
+          "endTime": 66.81,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 66.84,
+      "endTime": 68.88,
+      "duration": 2.04,
+      "text": "What is my worth?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 66.84,
+          "endTime": 67.14,
+          "duration": 0.3
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 67.14,
+          "endTime": 67.35,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 67.35,
+          "endTime": 67.68,
+          "duration": 0.33
+        },
+        {
+          "text": "worth?",
+          "hasTrailingSpace": false,
+          "time": 67.68,
+          "endTime": 68.88,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 68.88,
+      "endTime": 75.57,
+      "duration": 6.69,
+      "text": "What is my worth?",
+      "words": [
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 68.88,
+          "endTime": 70.77,
+          "duration": 1.89
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 70.77,
+          "endTime": 71.04,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 71.04,
+          "endTime": 71.4,
+          "duration": 0.36
+        },
+        {
+          "text": "worth?",
+          "hasTrailingSpace": false,
+          "time": 71.4,
+          "endTime": 75.57,
+          "duration": 4.17
+        }
+      ]
+    },
+    {
+      "time": 75.57,
+      "endTime": 78.87,
+      "duration": 3.3,
+      "text": "Gave my love a piece of me",
+      "words": [
+        {
+          "text": "Gave",
+          "hasTrailingSpace": true,
+          "time": 75.57,
+          "endTime": 75.93,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 75.93,
+          "endTime": 76.23,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 76.23,
+          "endTime": 77.04,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 77.04,
+          "endTime": 77.16,
+          "duration": 0.12
+        },
+        {
+          "text": "piece",
+          "hasTrailingSpace": true,
+          "time": 77.16,
+          "endTime": 77.76,
+          "duration": 0.6
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 77.76,
+          "endTime": 78.09,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 78.09,
+          "endTime": 78.87,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 78.99,
+      "endTime": 82.56,
+      "duration": 3.57,
+      "text": "She put my heart beneath her feet",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 78.99,
+          "endTime": 79.23,
+          "duration": 0.24
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 79.23,
+          "endTime": 79.83,
+          "duration": 0.6
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 79.83,
+          "endTime": 80.01,
+          "duration": 0.18
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 80.01,
+          "endTime": 80.82,
+          "duration": 0.81
+        },
+        {
+          "text": "beneath",
+          "hasTrailingSpace": true,
+          "time": 80.82,
+          "endTime": 81.48,
+          "duration": 0.66
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 81.48,
+          "endTime": 81.84,
+          "duration": 0.36
+        },
+        {
+          "text": "feet",
+          "hasTrailingSpace": false,
+          "time": 81.84,
+          "endTime": 82.56,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 82.77,
+      "endTime": 87.45,
+      "duration": 4.68,
+      "text": "She turned and left the question, \" What's my worth? \"",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 82.77,
+          "endTime": 83.04,
+          "duration": 0.27
+        },
+        {
+          "text": "turned",
+          "hasTrailingSpace": true,
+          "time": 83.04,
+          "endTime": 83.61,
+          "duration": 0.57
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 83.61,
+          "endTime": 83.85,
+          "duration": 0.24
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 83.85,
+          "endTime": 84.51,
+          "duration": 0.66
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 84.51,
+          "endTime": 84.66,
+          "duration": 0.15
+        },
+        {
+          "text": "question,",
+          "hasTrailingSpace": false,
+          "time": 84.66,
+          "endTime": 85.65,
+          "duration": 0.99
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 85.65,
+          "endTime": 85.68,
+          "duration": 0.03
+        },
+        {
+          "text": "What's",
+          "hasTrailingSpace": true,
+          "time": 85.68,
+          "endTime": 86.19,
+          "duration": 0.51
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 86.19,
+          "endTime": 86.46,
+          "duration": 0.27
+        },
+        {
+          "text": "worth?",
+          "hasTrailingSpace": false,
+          "time": 86.46,
+          "endTime": 87.15,
+          "duration": 0.69
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 87.15,
+          "endTime": 87.45,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 90.6,
+      "endTime": 94.05,
+      "duration": 3.45,
+      "text": "Gave my love a piece of me",
+      "words": [
+        {
+          "text": "Gave",
+          "hasTrailingSpace": true,
+          "time": 90.6,
+          "endTime": 90.99,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 90.99,
+          "endTime": 91.38,
+          "duration": 0.39
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 91.38,
+          "endTime": 92.13,
+          "duration": 0.75
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 92.13,
+          "endTime": 92.25,
+          "duration": 0.12
+        },
+        {
+          "text": "piece",
+          "hasTrailingSpace": true,
+          "time": 92.25,
+          "endTime": 92.85,
+          "duration": 0.6
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 92.85,
+          "endTime": 93.15,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 93.15,
+          "endTime": 94.05,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 94.08,
+      "endTime": 97.77,
+      "duration": 3.69,
+      "text": "She put my heart beneath her feet",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 94.08,
+          "endTime": 94.38,
+          "duration": 0.3
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 94.38,
+          "endTime": 94.77,
+          "duration": 0.39
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 94.77,
+          "endTime": 95.07,
+          "duration": 0.3
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 95.07,
+          "endTime": 95.85,
+          "duration": 0.78
+        },
+        {
+          "text": "beneath",
+          "hasTrailingSpace": true,
+          "time": 95.85,
+          "endTime": 96.6,
+          "duration": 0.75
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 96.6,
+          "endTime": 96.96,
+          "duration": 0.36
+        },
+        {
+          "text": "feet",
+          "hasTrailingSpace": false,
+          "time": 96.96,
+          "endTime": 97.77,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 97.95,
+      "endTime": 102.63,
+      "duration": 4.68,
+      "text": "She turned and left the question, \" What's my worth? \"",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 97.95,
+          "endTime": 98.19,
+          "duration": 0.24
+        },
+        {
+          "text": "turned",
+          "hasTrailingSpace": true,
+          "time": 98.19,
+          "endTime": 98.82,
+          "duration": 0.63
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 98.82,
+          "endTime": 98.97,
+          "duration": 0.15
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 98.97,
+          "endTime": 99.75,
+          "duration": 0.78
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 99.75,
+          "endTime": 99.84,
+          "duration": 0.09
+        },
+        {
+          "text": "question,",
+          "hasTrailingSpace": false,
+          "time": 99.84,
+          "endTime": 100.77,
+          "duration": 0.93
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 100.77,
+          "endTime": 100.8,
+          "duration": 0.03
+        },
+        {
+          "text": "What's",
+          "hasTrailingSpace": true,
+          "time": 100.8,
+          "endTime": 101.31,
+          "duration": 0.51
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 101.31,
+          "endTime": 101.76,
+          "duration": 0.45
+        },
+        {
+          "text": "worth?",
+          "hasTrailingSpace": false,
+          "time": 101.76,
+          "endTime": 102.6,
+          "duration": 0.84
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 102.6,
+          "endTime": 102.63,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 103.23,
+      "endTime": 105.12,
+      "duration": 1.89,
+      "text": "My worth,",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 103.23,
+          "endTime": 103.47,
+          "duration": 0.24
+        },
+        {
+          "text": "worth,",
+          "hasTrailingSpace": false,
+          "time": 103.47,
+          "endTime": 105.12,
+          "duration": 1.65
+        }
+      ]
+    },
+    {
+      "time": 105.12,
+      "endTime": 105.6,
+      "duration": 0.48,
+      "text": "My worth",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 105.12,
+          "endTime": 105.21,
+          "duration": 0.09
+        },
+        {
+          "text": "worth",
+          "hasTrailingSpace": false,
+          "time": 105.21,
+          "endTime": 105.6,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 105.6,
+      "endTime": 109.98,
+      "duration": 4.38,
+      "text": "(My worth)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 105.6,
+          "endTime": 105.6,
+          "duration": 0
+        },
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 105.6,
+          "endTime": 105.66,
+          "duration": 0.06
+        },
+        {
+          "text": "worth)",
+          "hasTrailingSpace": false,
+          "time": 105.66,
+          "endTime": 109.98,
+          "duration": 4.32
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI can't seem to find someone's shoulder\nWho will I rely on when it's over?\nTook a chance with you, it made me colder\nBetter on my own when it's all over\nSo when I'm weak, who do I call?\nMy God, it hurts, I can't be calm\nWhat do I do?\nWhere do I run?\nI'm tired of hate, I'm tired of love\nI dug my nails into my arms\nShe turned and laughed at all my scars\nWhat is my worth?\nWhat is my worth?\nGave my love a piece of me\nShe put my heart beneath her feet\nShe turned and left the question, \" What's my worth? \"\nGave my love a piece of me\nShe put my heart beneath her feet\nShe turned and left the question, \" What's my worth? \"\nMy worth,\nMy worth\n(My worth)"
+}

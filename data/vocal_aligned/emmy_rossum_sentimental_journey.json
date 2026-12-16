@@ -1,0 +1,1253 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 13.74,
+      "duration": 13.74,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 14.04,
+      "endTime": 20.64,
+      "duration": 6.6,
+      "text": "Gonna take a sentimental journey",
+      "words": [
+        {
+          "text": "Gonna",
+          "hasTrailingSpace": true,
+          "time": 14.04,
+          "endTime": 15.27,
+          "duration": 1.23
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 15.27,
+          "endTime": 16.86,
+          "duration": 1.59
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 16.86,
+          "endTime": 17.07,
+          "duration": 0.21
+        },
+        {
+          "text": "sentimental",
+          "hasTrailingSpace": true,
+          "time": 17.07,
+          "endTime": 18.84,
+          "duration": 1.77
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": false,
+          "time": 18.84,
+          "endTime": 20.64,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 21.12,
+      "endTime": 27.57,
+      "duration": 6.45,
+      "text": "Gonna set my heart at ease",
+      "words": [
+        {
+          "text": "Gonna",
+          "hasTrailingSpace": true,
+          "time": 21.12,
+          "endTime": 22.26,
+          "duration": 1.14
+        },
+        {
+          "text": "set",
+          "hasTrailingSpace": true,
+          "time": 22.26,
+          "endTime": 23.67,
+          "duration": 1.41
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 23.67,
+          "endTime": 24.06,
+          "duration": 0.39
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 24.06,
+          "endTime": 25.02,
+          "duration": 0.96
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 25.02,
+          "endTime": 25.56,
+          "duration": 0.54
+        },
+        {
+          "text": "ease",
+          "hasTrailingSpace": false,
+          "time": 25.56,
+          "endTime": 27.57,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 28.08,
+      "endTime": 34.83,
+      "duration": 6.75,
+      "text": "Gonna make a sentimental journey",
+      "words": [
+        {
+          "text": "Gonna",
+          "hasTrailingSpace": true,
+          "time": 28.08,
+          "endTime": 29.19,
+          "duration": 1.11
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 29.19,
+          "endTime": 30.81,
+          "duration": 1.62
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 30.81,
+          "endTime": 31.02,
+          "duration": 0.21
+        },
+        {
+          "text": "sentimental",
+          "hasTrailingSpace": true,
+          "time": 31.02,
+          "endTime": 32.85,
+          "duration": 1.83
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": false,
+          "time": 32.85,
+          "endTime": 34.83,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 35.16,
+      "endTime": 41.19,
+      "duration": 6.03,
+      "text": "To renew old memories",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 35.16,
+          "endTime": 36.09,
+          "duration": 0.93
+        },
+        {
+          "text": "renew",
+          "hasTrailingSpace": true,
+          "time": 36.09,
+          "endTime": 37.23,
+          "duration": 1.14
+        },
+        {
+          "text": "old",
+          "hasTrailingSpace": true,
+          "time": 37.23,
+          "endTime": 38.04,
+          "duration": 0.81
+        },
+        {
+          "text": "memories",
+          "hasTrailingSpace": false,
+          "time": 38.04,
+          "endTime": 41.19,
+          "duration": 3.15
+        }
+      ]
+    },
+    {
+      "time": 42,
+      "endTime": 48.57,
+      "duration": 6.57,
+      "text": "Got my bag, I got my reservation",
+      "words": [
+        {
+          "text": "Got",
+          "hasTrailingSpace": true,
+          "time": 42,
+          "endTime": 43.02,
+          "duration": 1.02
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 43.02,
+          "endTime": 43.29,
+          "duration": 0.27
+        },
+        {
+          "text": "bag,",
+          "hasTrailingSpace": false,
+          "time": 43.29,
+          "endTime": 45.06,
+          "duration": 1.77
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 45.06,
+          "endTime": 45.09,
+          "duration": 0.03
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 45.09,
+          "endTime": 45.69,
+          "duration": 0.6
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 45.69,
+          "endTime": 45.99,
+          "duration": 0.3
+        },
+        {
+          "text": "reservation",
+          "hasTrailingSpace": false,
+          "time": 45.99,
+          "endTime": 48.57,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 48.84,
+      "endTime": 54.9,
+      "duration": 6.06,
+      "text": "Spent each dime I could afford",
+      "words": [
+        {
+          "text": "Spent",
+          "hasTrailingSpace": true,
+          "time": 48.84,
+          "endTime": 49.71,
+          "duration": 0.87
+        },
+        {
+          "text": "each",
+          "hasTrailingSpace": true,
+          "time": 49.71,
+          "endTime": 50.19,
+          "duration": 0.48
+        },
+        {
+          "text": "dime",
+          "hasTrailingSpace": true,
+          "time": 50.19,
+          "endTime": 52.35,
+          "duration": 2.16
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 52.35,
+          "endTime": 52.71,
+          "duration": 0.36
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 52.71,
+          "endTime": 53.01,
+          "duration": 0.3
+        },
+        {
+          "text": "afford",
+          "hasTrailingSpace": false,
+          "time": 53.01,
+          "endTime": 54.9,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 55.83,
+      "endTime": 62.25,
+      "duration": 6.42,
+      "text": "I'm like a child in wild anticipation",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 55.83,
+          "endTime": 56.43,
+          "duration": 0.6
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 56.43,
+          "endTime": 56.82,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 56.82,
+          "endTime": 56.91,
+          "duration": 0.09
+        },
+        {
+          "text": "child",
+          "hasTrailingSpace": true,
+          "time": 56.91,
+          "endTime": 58.44,
+          "duration": 1.53
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 58.44,
+          "endTime": 58.77,
+          "duration": 0.33
+        },
+        {
+          "text": "wild",
+          "hasTrailingSpace": true,
+          "time": 58.77,
+          "endTime": 59.67,
+          "duration": 0.9
+        },
+        {
+          "text": "anticipation",
+          "hasTrailingSpace": false,
+          "time": 59.67,
+          "endTime": 62.25,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 62.73,
+      "endTime": 68.37,
+      "duration": 5.64,
+      "text": "I long to hear that \" All aboard! \"",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 62.73,
+          "endTime": 63.03,
+          "duration": 0.3
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 63.03,
+          "endTime": 63.6,
+          "duration": 0.57
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 63.6,
+          "endTime": 63.87,
+          "duration": 0.27
+        },
+        {
+          "text": "hear",
+          "hasTrailingSpace": true,
+          "time": 63.87,
+          "endTime": 64.68,
+          "duration": 0.81
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 64.68,
+          "endTime": 65.52,
+          "duration": 0.84
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 65.52,
+          "endTime": 65.58,
+          "duration": 0.06
+        },
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 65.58,
+          "endTime": 66.6,
+          "duration": 1.02
+        },
+        {
+          "text": "aboard!",
+          "hasTrailingSpace": false,
+          "time": 66.6,
+          "endTime": 68.34,
+          "duration": 1.74
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 68.34,
+          "endTime": 68.37,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 68.73,
+      "endTime": 78.51,
+      "duration": 9.78,
+      "text": "Seven, that's the time we leave at-seven",
+      "words": [
+        {
+          "text": "Seven,",
+          "hasTrailingSpace": false,
+          "time": 68.73,
+          "endTime": 72.3,
+          "duration": 3.57
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 72.3,
+          "endTime": 72.93,
+          "duration": 0.63
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 72.93,
+          "endTime": 73.23,
+          "duration": 0.3
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 73.23,
+          "endTime": 73.8,
+          "duration": 0.57
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 73.8,
+          "endTime": 74.04,
+          "duration": 0.24
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 74.04,
+          "endTime": 75.54,
+          "duration": 1.5
+        },
+        {
+          "text": "at-seven",
+          "hasTrailingSpace": true,
+          "time": 75.54,
+          "endTime": 78.51,
+          "duration": 2.97
+        }
+      ]
+    },
+    {
+      "time": 79.08,
+      "endTime": 83.19,
+      "duration": 4.11,
+      "text": "I'll be waiting up for heaven",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 79.08,
+          "endTime": 79.68,
+          "duration": 0.6
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 79.68,
+          "endTime": 79.92,
+          "duration": 0.24
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 79.92,
+          "endTime": 80.55,
+          "duration": 0.63
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 80.55,
+          "endTime": 82.08,
+          "duration": 1.53
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 82.08,
+          "endTime": 82.47,
+          "duration": 0.39
+        },
+        {
+          "text": "heaven",
+          "hasTrailingSpace": false,
+          "time": 82.47,
+          "endTime": 83.19,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 85.92,
+      "endTime": 92.07,
+      "duration": 6.15,
+      "text": "Counting every mile of railroad track",
+      "words": [
+        {
+          "text": "Counting",
+          "hasTrailingSpace": true,
+          "time": 85.92,
+          "endTime": 86.85,
+          "duration": 0.93
+        },
+        {
+          "text": "every",
+          "hasTrailingSpace": true,
+          "time": 86.85,
+          "endTime": 87.27,
+          "duration": 0.42
+        },
+        {
+          "text": "mile",
+          "hasTrailingSpace": true,
+          "time": 87.27,
+          "endTime": 89.07,
+          "duration": 1.8
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 89.07,
+          "endTime": 89.31,
+          "duration": 0.24
+        },
+        {
+          "text": "railroad",
+          "hasTrailingSpace": true,
+          "time": 89.31,
+          "endTime": 90.84,
+          "duration": 1.53
+        },
+        {
+          "text": "track",
+          "hasTrailingSpace": false,
+          "time": 90.84,
+          "endTime": 92.07,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 92.43,
+      "endTime": 95.7,
+      "duration": 3.27,
+      "text": "That takes me back",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 92.43,
+          "endTime": 92.76,
+          "duration": 0.33
+        },
+        {
+          "text": "takes",
+          "hasTrailingSpace": true,
+          "time": 92.76,
+          "endTime": 93.54,
+          "duration": 0.78
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 93.54,
+          "endTime": 94.02,
+          "duration": 0.48
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": false,
+          "time": 94.02,
+          "endTime": 95.7,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 96.72,
+      "endTime": 103.47,
+      "duration": 6.75,
+      "text": "I never thought my heart could be so yearny",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 96.72,
+          "endTime": 97.11,
+          "duration": 0.39
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 97.11,
+          "endTime": 97.86,
+          "duration": 0.75
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 97.86,
+          "endTime": 99.24,
+          "duration": 1.38
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 99.24,
+          "endTime": 99.57,
+          "duration": 0.33
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 99.57,
+          "endTime": 100.2,
+          "duration": 0.63
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 100.2,
+          "endTime": 100.47,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 100.47,
+          "endTime": 100.89,
+          "duration": 0.42
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 100.89,
+          "endTime": 101.55,
+          "duration": 0.66
+        },
+        {
+          "text": "yearny",
+          "hasTrailingSpace": false,
+          "time": 101.55,
+          "endTime": 103.47,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 103.47,
+      "endTime": 110.43,
+      "duration": 6.96,
+      "text": "Now why did I decide to roam?",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 103.47,
+          "endTime": 104.1,
+          "duration": 0.63
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 104.1,
+          "endTime": 104.55,
+          "duration": 0.45
+        },
+        {
+          "text": "did",
+          "hasTrailingSpace": true,
+          "time": 104.55,
+          "endTime": 104.82,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 104.82,
+          "endTime": 105.99,
+          "duration": 1.17
+        },
+        {
+          "text": "decide",
+          "hasTrailingSpace": true,
+          "time": 105.99,
+          "endTime": 107.37,
+          "duration": 1.38
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 107.37,
+          "endTime": 107.85,
+          "duration": 0.48
+        },
+        {
+          "text": "roam?",
+          "hasTrailingSpace": false,
+          "time": 107.85,
+          "endTime": 110.43,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 110.43,
+      "endTime": 116.76,
+      "duration": 6.33,
+      "text": "I'm gonna take this sentimental journey",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 110.43,
+          "endTime": 111.09,
+          "duration": 0.66
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 111.09,
+          "endTime": 111.6,
+          "duration": 0.51
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 111.6,
+          "endTime": 112.92,
+          "duration": 1.32
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 112.92,
+          "endTime": 113.64,
+          "duration": 0.72
+        },
+        {
+          "text": "sentimental",
+          "hasTrailingSpace": true,
+          "time": 113.64,
+          "endTime": 115.14,
+          "duration": 1.5
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": false,
+          "time": 115.14,
+          "endTime": 116.76,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 117.15,
+      "endTime": 123.09,
+      "duration": 5.94,
+      "text": "Sentimental journey home",
+      "words": [
+        {
+          "text": "Sentimental",
+          "hasTrailingSpace": true,
+          "time": 117.15,
+          "endTime": 120.12,
+          "duration": 2.97
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": true,
+          "time": 120.12,
+          "endTime": 121.47,
+          "duration": 1.35
+        },
+        {
+          "text": "home",
+          "hasTrailingSpace": false,
+          "time": 121.47,
+          "endTime": 123.09,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 149.76,
+      "endTime": 159.21,
+      "duration": 9.45,
+      "text": "Seven, that's the time we leave at-seven",
+      "words": [
+        {
+          "text": "Seven,",
+          "hasTrailingSpace": false,
+          "time": 149.76,
+          "endTime": 153.15,
+          "duration": 3.39
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 153.15,
+          "endTime": 153.78,
+          "duration": 0.63
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 153.78,
+          "endTime": 154.08,
+          "duration": 0.3
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 154.08,
+          "endTime": 154.62,
+          "duration": 0.54
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 154.62,
+          "endTime": 154.86,
+          "duration": 0.24
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 154.86,
+          "endTime": 156.36,
+          "duration": 1.5
+        },
+        {
+          "text": "at-seven",
+          "hasTrailingSpace": true,
+          "time": 156.36,
+          "endTime": 159.21,
+          "duration": 2.85
+        }
+      ]
+    },
+    {
+      "time": 159.81,
+      "endTime": 163.65,
+      "duration": 3.84,
+      "text": "I'll be waiting up for heaven",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 159.81,
+          "endTime": 160.32,
+          "duration": 0.51
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 160.32,
+          "endTime": 160.56,
+          "duration": 0.24
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 160.56,
+          "endTime": 161.13,
+          "duration": 0.57
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 161.13,
+          "endTime": 162.6,
+          "duration": 1.47
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 162.6,
+          "endTime": 162.93,
+          "duration": 0.33
+        },
+        {
+          "text": "heaven",
+          "hasTrailingSpace": false,
+          "time": 162.93,
+          "endTime": 163.65,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 165.87,
+      "endTime": 171.96,
+      "duration": 6.09,
+      "text": "Counting every mile of railroad track",
+      "words": [
+        {
+          "text": "Counting",
+          "hasTrailingSpace": true,
+          "time": 165.87,
+          "endTime": 167.13,
+          "duration": 1.26
+        },
+        {
+          "text": "every",
+          "hasTrailingSpace": true,
+          "time": 167.13,
+          "endTime": 167.58,
+          "duration": 0.45
+        },
+        {
+          "text": "mile",
+          "hasTrailingSpace": true,
+          "time": 167.58,
+          "endTime": 169.23,
+          "duration": 1.65
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 169.23,
+          "endTime": 169.5,
+          "duration": 0.27
+        },
+        {
+          "text": "railroad",
+          "hasTrailingSpace": true,
+          "time": 169.5,
+          "endTime": 171.03,
+          "duration": 1.53
+        },
+        {
+          "text": "track",
+          "hasTrailingSpace": false,
+          "time": 171.03,
+          "endTime": 171.96,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 172.41,
+      "endTime": 175.65,
+      "duration": 3.24,
+      "text": "That takes me back",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 172.41,
+          "endTime": 172.74,
+          "duration": 0.33
+        },
+        {
+          "text": "takes",
+          "hasTrailingSpace": true,
+          "time": 172.74,
+          "endTime": 173.37,
+          "duration": 0.63
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 173.37,
+          "endTime": 173.97,
+          "duration": 0.6
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": false,
+          "time": 173.97,
+          "endTime": 175.65,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 176.64,
+      "endTime": 183.36,
+      "duration": 6.72,
+      "text": "I never thought my heart could be so yearny",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 176.64,
+          "endTime": 176.97,
+          "duration": 0.33
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 176.97,
+          "endTime": 177.72,
+          "duration": 0.75
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 177.72,
+          "endTime": 179.16,
+          "duration": 1.44
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 179.16,
+          "endTime": 179.46,
+          "duration": 0.3
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 179.46,
+          "endTime": 180.03,
+          "duration": 0.57
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 180.03,
+          "endTime": 180.3,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 180.3,
+          "endTime": 180.66,
+          "duration": 0.36
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 180.66,
+          "endTime": 181.38,
+          "duration": 0.72
+        },
+        {
+          "text": "yearny",
+          "hasTrailingSpace": false,
+          "time": 181.38,
+          "endTime": 183.36,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 183.36,
+      "endTime": 189.96,
+      "duration": 6.6,
+      "text": "Now, why did I decide to roam?",
+      "words": [
+        {
+          "text": "Now,",
+          "hasTrailingSpace": false,
+          "time": 183.36,
+          "endTime": 183.93,
+          "duration": 0.57
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 183.93,
+          "endTime": 184.38,
+          "duration": 0.45
+        },
+        {
+          "text": "did",
+          "hasTrailingSpace": true,
+          "time": 184.38,
+          "endTime": 184.68,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 184.68,
+          "endTime": 185.88,
+          "duration": 1.2
+        },
+        {
+          "text": "decide",
+          "hasTrailingSpace": true,
+          "time": 185.88,
+          "endTime": 187.11,
+          "duration": 1.23
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 187.11,
+          "endTime": 187.56,
+          "duration": 0.45
+        },
+        {
+          "text": "roam?",
+          "hasTrailingSpace": false,
+          "time": 187.56,
+          "endTime": 189.96,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 189.96,
+      "endTime": 196.29,
+      "duration": 6.33,
+      "text": "I gotta take this sentimental journey",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 189.96,
+          "endTime": 190.68,
+          "duration": 0.72
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 190.68,
+          "endTime": 191.16,
+          "duration": 0.48
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 191.16,
+          "endTime": 192.45,
+          "duration": 1.29
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 192.45,
+          "endTime": 193.14,
+          "duration": 0.69
+        },
+        {
+          "text": "sentimental",
+          "hasTrailingSpace": true,
+          "time": 193.14,
+          "endTime": 194.61,
+          "duration": 1.47
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": false,
+          "time": 194.61,
+          "endTime": 196.29,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 196.68,
+      "endTime": 203.31,
+      "duration": 6.63,
+      "text": "Sentimental journey home",
+      "words": [
+        {
+          "text": "Sentimental",
+          "hasTrailingSpace": true,
+          "time": 196.68,
+          "endTime": 199.68,
+          "duration": 3
+        },
+        {
+          "text": "journey",
+          "hasTrailingSpace": true,
+          "time": 199.68,
+          "endTime": 200.94,
+          "duration": 1.26
+        },
+        {
+          "text": "home",
+          "hasTrailingSpace": false,
+          "time": 200.94,
+          "endTime": 203.31,
+          "duration": 2.37
+        }
+      ]
+    },
+    {
+      "time": 204.3,
+      "endTime": 207,
+      "duration": 2.7,
+      "text": "Sentimental",
+      "words": [
+        {
+          "text": "Sentimental",
+          "hasTrailingSpace": false,
+          "time": 204.3,
+          "endTime": 207,
+          "duration": 2.7
+        }
+      ]
+    },
+    {
+      "time": 207.21,
+      "endTime": 212.94,
+      "duration": 5.73,
+      "text": "Journey",
+      "words": [
+        {
+          "text": "Journey",
+          "hasTrailingSpace": false,
+          "time": 207.21,
+          "endTime": 212.94,
+          "duration": 5.73
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nGonna take a sentimental journey\nGonna set my heart at ease\nGonna make a sentimental journey\nTo renew old memories\nGot my bag, I got my reservation\nSpent each dime I could afford\nI'm like a child in wild anticipation\nI long to hear that \" All aboard! \"\nSeven, that's the time we leave at-seven\nI'll be waiting up for heaven\nCounting every mile of railroad track\nThat takes me back\nI never thought my heart could be so yearny\nNow why did I decide to roam?\nI'm gonna take this sentimental journey\nSentimental journey home\nSeven, that's the time we leave at-seven\nI'll be waiting up for heaven\nCounting every mile of railroad track\nThat takes me back\nI never thought my heart could be so yearny\nNow, why did I decide to roam?\nI gotta take this sentimental journey\nSentimental journey home\nSentimental\nJourney"
+}

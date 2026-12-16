@@ -1,0 +1,1504 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 18.25,
+      "duration": 18.25,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 18.55,
+      "endTime": 21.97,
+      "duration": 3.42,
+      "text": "In sleep he sang to me",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 18.55,
+          "endTime": 18.94,
+          "duration": 0.39
+        },
+        {
+          "text": "sleep",
+          "hasTrailingSpace": true,
+          "time": 18.94,
+          "endTime": 19.51,
+          "duration": 0.57
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 19.51,
+          "endTime": 19.9,
+          "duration": 0.39
+        },
+        {
+          "text": "sang",
+          "hasTrailingSpace": true,
+          "time": 19.9,
+          "endTime": 20.8,
+          "duration": 0.9
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 20.8,
+          "endTime": 21.01,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 21.01,
+          "endTime": 21.97,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 22.54,
+      "endTime": 26.62,
+      "duration": 4.08,
+      "text": "In dreams he came",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 22.54,
+          "endTime": 23.05,
+          "duration": 0.51
+        },
+        {
+          "text": "dreams",
+          "hasTrailingSpace": true,
+          "time": 23.05,
+          "endTime": 23.8,
+          "duration": 0.75
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 23.8,
+          "endTime": 24.22,
+          "duration": 0.42
+        },
+        {
+          "text": "came",
+          "hasTrailingSpace": false,
+          "time": 24.22,
+          "endTime": 26.62,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 26.62,
+      "endTime": 30.16,
+      "duration": 3.54,
+      "text": "That voice which calls to me",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 26.62,
+          "endTime": 27.04,
+          "duration": 0.42
+        },
+        {
+          "text": "voice",
+          "hasTrailingSpace": true,
+          "time": 27.04,
+          "endTime": 27.61,
+          "duration": 0.57
+        },
+        {
+          "text": "which",
+          "hasTrailingSpace": true,
+          "time": 27.61,
+          "endTime": 28.03,
+          "duration": 0.42
+        },
+        {
+          "text": "calls",
+          "hasTrailingSpace": true,
+          "time": 28.03,
+          "endTime": 28.9,
+          "duration": 0.87
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 28.9,
+          "endTime": 29.14,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 29.14,
+          "endTime": 30.16,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 30.58,
+      "endTime": 33.94,
+      "duration": 3.36,
+      "text": "And speaks my name",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 30.58,
+          "endTime": 31.03,
+          "duration": 0.45
+        },
+        {
+          "text": "speaks",
+          "hasTrailingSpace": true,
+          "time": 31.03,
+          "endTime": 31.81,
+          "duration": 0.78
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 31.81,
+          "endTime": 32.23,
+          "duration": 0.42
+        },
+        {
+          "text": "name",
+          "hasTrailingSpace": false,
+          "time": 32.23,
+          "endTime": 33.94,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 34.6,
+      "endTime": 38.5,
+      "duration": 3.9,
+      "text": "And do I dream again",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 34.6,
+          "endTime": 35.11,
+          "duration": 0.51
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 35.11,
+          "endTime": 35.71,
+          "duration": 0.6
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 35.71,
+          "endTime": 36.04,
+          "duration": 0.33
+        },
+        {
+          "text": "dream",
+          "hasTrailingSpace": true,
+          "time": 36.04,
+          "endTime": 36.97,
+          "duration": 0.93
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 36.97,
+          "endTime": 38.5,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 38.56,
+      "endTime": 43.57,
+      "duration": 5.01,
+      "text": "For now I find",
+      "words": [
+        {
+          "text": "For",
+          "hasTrailingSpace": true,
+          "time": 38.56,
+          "endTime": 39.1,
+          "duration": 0.54
+        },
+        {
+          "text": "now",
+          "hasTrailingSpace": true,
+          "time": 39.1,
+          "endTime": 39.91,
+          "duration": 0.81
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 39.91,
+          "endTime": 40.36,
+          "duration": 0.45
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": false,
+          "time": 40.36,
+          "endTime": 43.57,
+          "duration": 3.21
+        }
+      ]
+    },
+    {
+      "time": 43.63,
+      "endTime": 50.23,
+      "duration": 6.6,
+      "text": "The phantom of the opera is there",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 43.63,
+          "endTime": 44.11,
+          "duration": 0.48
+        },
+        {
+          "text": "phantom",
+          "hasTrailingSpace": true,
+          "time": 44.11,
+          "endTime": 46.69,
+          "duration": 2.58
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 46.69,
+          "endTime": 46.9,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 46.9,
+          "endTime": 47.17,
+          "duration": 0.27
+        },
+        {
+          "text": "opera",
+          "hasTrailingSpace": true,
+          "time": 47.17,
+          "endTime": 47.92,
+          "duration": 0.75
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 47.92,
+          "endTime": 48.4,
+          "duration": 0.48
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": false,
+          "time": 48.4,
+          "endTime": 50.23,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 50.59,
+      "endTime": 53.77,
+      "duration": 3.18,
+      "text": "Inside my mind",
+      "words": [
+        {
+          "text": "Inside",
+          "hasTrailingSpace": true,
+          "time": 50.59,
+          "endTime": 51.85,
+          "duration": 1.26
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 51.85,
+          "endTime": 52.18,
+          "duration": 0.33
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 52.18,
+          "endTime": 53.77,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 62.44,
+      "endTime": 66.55,
+      "duration": 4.11,
+      "text": "Sing once again with me",
+      "words": [
+        {
+          "text": "Sing",
+          "hasTrailingSpace": true,
+          "time": 62.44,
+          "endTime": 63.16,
+          "duration": 0.72
+        },
+        {
+          "text": "once",
+          "hasTrailingSpace": true,
+          "time": 63.16,
+          "endTime": 64,
+          "duration": 0.84
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 64,
+          "endTime": 64.93,
+          "duration": 0.93
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 64.93,
+          "endTime": 65.2,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 65.2,
+          "endTime": 66.55,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 66.64,
+      "endTime": 70.51,
+      "duration": 3.87,
+      "text": "Our strange duet",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 66.64,
+          "endTime": 66.97,
+          "duration": 0.33
+        },
+        {
+          "text": "strange",
+          "hasTrailingSpace": true,
+          "time": 66.97,
+          "endTime": 67.99,
+          "duration": 1.02
+        },
+        {
+          "text": "duet",
+          "hasTrailingSpace": false,
+          "time": 67.99,
+          "endTime": 70.51,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 70.54,
+      "endTime": 74.47,
+      "duration": 3.93,
+      "text": "My power over you",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 70.54,
+          "endTime": 71.08,
+          "duration": 0.54
+        },
+        {
+          "text": "power",
+          "hasTrailingSpace": true,
+          "time": 71.08,
+          "endTime": 72.1,
+          "duration": 1.02
+        },
+        {
+          "text": "over",
+          "hasTrailingSpace": true,
+          "time": 72.1,
+          "endTime": 73.09,
+          "duration": 0.99
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 73.09,
+          "endTime": 74.47,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 74.5,
+      "endTime": 78.64,
+      "duration": 4.14,
+      "text": "Grows stronger yet",
+      "words": [
+        {
+          "text": "Grows",
+          "hasTrailingSpace": true,
+          "time": 74.5,
+          "endTime": 75.04,
+          "duration": 0.54
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": true,
+          "time": 75.04,
+          "endTime": 76.18,
+          "duration": 1.14
+        },
+        {
+          "text": "yet",
+          "hasTrailingSpace": false,
+          "time": 76.18,
+          "endTime": 78.64,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 78.73,
+      "endTime": 82.57,
+      "duration": 3.84,
+      "text": "And though you turn from me",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 78.73,
+          "endTime": 79.21,
+          "duration": 0.48
+        },
+        {
+          "text": "though",
+          "hasTrailingSpace": true,
+          "time": 79.21,
+          "endTime": 79.66,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 79.66,
+          "endTime": 80.08,
+          "duration": 0.42
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 80.08,
+          "endTime": 81.01,
+          "duration": 0.93
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 81.01,
+          "endTime": 81.37,
+          "duration": 0.36
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 81.37,
+          "endTime": 82.57,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 82.6,
+      "endTime": 87.31,
+      "duration": 4.71,
+      "text": "To glance behind",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 82.6,
+          "endTime": 83.08,
+          "duration": 0.48
+        },
+        {
+          "text": "glance",
+          "hasTrailingSpace": true,
+          "time": 83.08,
+          "endTime": 83.98,
+          "duration": 0.9
+        },
+        {
+          "text": "behind",
+          "hasTrailingSpace": false,
+          "time": 83.98,
+          "endTime": 87.31,
+          "duration": 3.33
+        }
+      ]
+    },
+    {
+      "time": 87.67,
+      "endTime": 94.09,
+      "duration": 6.42,
+      "text": "The phantom of the opera is there",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 87.67,
+          "endTime": 88.24,
+          "duration": 0.57
+        },
+        {
+          "text": "phantom",
+          "hasTrailingSpace": true,
+          "time": 88.24,
+          "endTime": 90.82,
+          "duration": 2.58
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 90.82,
+          "endTime": 91.03,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 91.03,
+          "endTime": 91.24,
+          "duration": 0.21
+        },
+        {
+          "text": "opera",
+          "hasTrailingSpace": true,
+          "time": 91.24,
+          "endTime": 92.02,
+          "duration": 0.78
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 92.02,
+          "endTime": 92.32,
+          "duration": 0.3
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": false,
+          "time": 92.32,
+          "endTime": 94.09,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 94.69,
+      "endTime": 99.07,
+      "duration": 4.38,
+      "text": "Inside your mind",
+      "words": [
+        {
+          "text": "Inside",
+          "hasTrailingSpace": true,
+          "time": 94.69,
+          "endTime": 95.98,
+          "duration": 1.29
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 95.98,
+          "endTime": 96.31,
+          "duration": 0.33
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 96.31,
+          "endTime": 99.07,
+          "duration": 2.76
+        }
+      ]
+    },
+    {
+      "time": 106.75,
+      "endTime": 110.32,
+      "duration": 3.57,
+      "text": "Those who have seen your face",
+      "words": [
+        {
+          "text": "Those",
+          "hasTrailingSpace": true,
+          "time": 106.75,
+          "endTime": 107.26,
+          "duration": 0.51
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 107.26,
+          "endTime": 107.62,
+          "duration": 0.36
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": true,
+          "time": 107.62,
+          "endTime": 108.13,
+          "duration": 0.51
+        },
+        {
+          "text": "seen",
+          "hasTrailingSpace": true,
+          "time": 108.13,
+          "endTime": 109,
+          "duration": 0.87
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 109,
+          "endTime": 109.27,
+          "duration": 0.27
+        },
+        {
+          "text": "face",
+          "hasTrailingSpace": false,
+          "time": 109.27,
+          "endTime": 110.32,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 110.68,
+      "endTime": 114.31,
+      "duration": 3.63,
+      "text": "Draw back in fear",
+      "words": [
+        {
+          "text": "Draw",
+          "hasTrailingSpace": true,
+          "time": 110.68,
+          "endTime": 111.19,
+          "duration": 0.51
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": true,
+          "time": 111.19,
+          "endTime": 112.03,
+          "duration": 0.84
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 112.03,
+          "endTime": 112.3,
+          "duration": 0.27
+        },
+        {
+          "text": "fear",
+          "hasTrailingSpace": false,
+          "time": 112.3,
+          "endTime": 114.31,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 114.76,
+      "endTime": 118.69,
+      "duration": 3.93,
+      "text": "I am the mask you wear",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 114.76,
+          "endTime": 115.24,
+          "duration": 0.48
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 115.24,
+          "endTime": 115.81,
+          "duration": 0.57
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 115.81,
+          "endTime": 116.23,
+          "duration": 0.42
+        },
+        {
+          "text": "mask",
+          "hasTrailingSpace": true,
+          "time": 116.23,
+          "endTime": 117.07,
+          "duration": 0.84
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 117.07,
+          "endTime": 117.31,
+          "duration": 0.24
+        },
+        {
+          "text": "wear",
+          "hasTrailingSpace": false,
+          "time": 117.31,
+          "endTime": 118.69,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 118.78,
+      "endTime": 122.65,
+      "duration": 3.87,
+      "text": "It's me they hear",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 118.78,
+          "endTime": 119.26,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 119.26,
+          "endTime": 120.01,
+          "duration": 0.75
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 120.01,
+          "endTime": 120.4,
+          "duration": 0.39
+        },
+        {
+          "text": "hear",
+          "hasTrailingSpace": false,
+          "time": 120.4,
+          "endTime": 122.65,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 122.71,
+      "endTime": 131.38,
+      "duration": 8.67,
+      "text": "My spirit and your voice in one combined",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 122.71,
+          "endTime": 123.1,
+          "duration": 0.39
+        },
+        {
+          "text": "spirit",
+          "hasTrailingSpace": true,
+          "time": 123.1,
+          "endTime": 124.24,
+          "duration": 1.14
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 124.24,
+          "endTime": 124.33,
+          "duration": 0.09
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 124.33,
+          "endTime": 125.02,
+          "duration": 0.69
+        },
+        {
+          "text": "voice",
+          "hasTrailingSpace": true,
+          "time": 125.02,
+          "endTime": 126.79,
+          "duration": 1.77
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 126.79,
+          "endTime": 127.27,
+          "duration": 0.48
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 127.27,
+          "endTime": 128.02,
+          "duration": 0.75
+        },
+        {
+          "text": "combined",
+          "hasTrailingSpace": false,
+          "time": 128.02,
+          "endTime": 131.38,
+          "duration": 3.36
+        }
+      ]
+    },
+    {
+      "time": 131.74,
+      "endTime": 138.4,
+      "duration": 6.66,
+      "text": "The phantom of the opera is there",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 131.74,
+          "endTime": 132.25,
+          "duration": 0.51
+        },
+        {
+          "text": "phantom",
+          "hasTrailingSpace": true,
+          "time": 132.25,
+          "endTime": 134.86,
+          "duration": 2.61
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 134.86,
+          "endTime": 135.1,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 135.1,
+          "endTime": 135.37,
+          "duration": 0.27
+        },
+        {
+          "text": "opera",
+          "hasTrailingSpace": true,
+          "time": 135.37,
+          "endTime": 136.15,
+          "duration": 0.78
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 136.15,
+          "endTime": 136.48,
+          "duration": 0.33
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": false,
+          "time": 136.48,
+          "endTime": 138.4,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 138.64,
+      "endTime": 142.21,
+      "duration": 3.57,
+      "text": "Inside your mind",
+      "words": [
+        {
+          "text": "Inside",
+          "hasTrailingSpace": true,
+          "time": 138.64,
+          "endTime": 141.7,
+          "duration": 3.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 141.7,
+          "endTime": 141.88,
+          "duration": 0.18
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 141.88,
+          "endTime": 142.21,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 158.83,
+      "endTime": 162.73,
+      "duration": 3.9,
+      "text": "In all your fantasy",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 158.83,
+          "endTime": 159.34,
+          "duration": 0.51
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 159.34,
+          "endTime": 159.88,
+          "duration": 0.54
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 159.88,
+          "endTime": 160.3,
+          "duration": 0.42
+        },
+        {
+          "text": "fantasy",
+          "hasTrailingSpace": false,
+          "time": 160.3,
+          "endTime": 162.73,
+          "duration": 2.43
+        }
+      ]
+    },
+    {
+      "time": 162.76,
+      "endTime": 166.84,
+      "duration": 4.08,
+      "text": "You always knew",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 162.76,
+          "endTime": 163.36,
+          "duration": 0.6
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 163.36,
+          "endTime": 164.38,
+          "duration": 1.02
+        },
+        {
+          "text": "knew",
+          "hasTrailingSpace": false,
+          "time": 164.38,
+          "endTime": 166.84,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 166.87,
+      "endTime": 170.74,
+      "duration": 3.87,
+      "text": "That man and mystery",
+      "words": [
+        {
+          "text": "That",
+          "hasTrailingSpace": true,
+          "time": 166.87,
+          "endTime": 167.44,
+          "duration": 0.57
+        },
+        {
+          "text": "man",
+          "hasTrailingSpace": true,
+          "time": 167.44,
+          "endTime": 168.04,
+          "duration": 0.6
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 168.04,
+          "endTime": 168.43,
+          "duration": 0.39
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 168.43,
+          "endTime": 170.74,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 170.77,
+      "endTime": 174.28,
+      "duration": 3.51,
+      "text": "Were both in you",
+      "words": [
+        {
+          "text": "Were",
+          "hasTrailingSpace": true,
+          "time": 170.77,
+          "endTime": 171.37,
+          "duration": 0.6
+        },
+        {
+          "text": "both",
+          "hasTrailingSpace": true,
+          "time": 171.37,
+          "endTime": 172.24,
+          "duration": 0.87
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 172.24,
+          "endTime": 172.69,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 172.69,
+          "endTime": 174.28,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 174.88,
+      "endTime": 178.54,
+      "duration": 3.66,
+      "text": "And in this labyrinth",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 174.88,
+          "endTime": 175.54,
+          "duration": 0.66
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 175.54,
+          "endTime": 175.93,
+          "duration": 0.39
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 175.93,
+          "endTime": 176.41,
+          "duration": 0.48
+        },
+        {
+          "text": "labyrinth",
+          "hasTrailingSpace": false,
+          "time": 176.41,
+          "endTime": 178.54,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 178.81,
+      "endTime": 183.79,
+      "duration": 4.98,
+      "text": "Where night is blind",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 178.81,
+          "endTime": 179.41,
+          "duration": 0.6
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 179.41,
+          "endTime": 180.31,
+          "duration": 0.9
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 180.31,
+          "endTime": 180.61,
+          "duration": 0.3
+        },
+        {
+          "text": "blind",
+          "hasTrailingSpace": false,
+          "time": 180.61,
+          "endTime": 183.79,
+          "duration": 3.18
+        }
+      ]
+    },
+    {
+      "time": 183.82,
+      "endTime": 188.8,
+      "duration": 4.98,
+      "text": "The phantom of the opera is",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 183.82,
+          "endTime": 184.39,
+          "duration": 0.57
+        },
+        {
+          "text": "phantom",
+          "hasTrailingSpace": true,
+          "time": 184.39,
+          "endTime": 187.03,
+          "duration": 2.64
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 187.03,
+          "endTime": 187.24,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 187.24,
+          "endTime": 187.48,
+          "duration": 0.24
+        },
+        {
+          "text": "opera",
+          "hasTrailingSpace": true,
+          "time": 187.48,
+          "endTime": 188.32,
+          "duration": 0.84
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": false,
+          "time": 188.32,
+          "endTime": 188.8,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 188.8,
+      "endTime": 190.6,
+      "duration": 1.8,
+      "text": "There",
+      "words": [
+        {
+          "text": "There",
+          "hasTrailingSpace": false,
+          "time": 188.8,
+          "endTime": 190.6,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 190.93,
+      "endTime": 194.08,
+      "duration": 3.15,
+      "text": "Inside my mind",
+      "words": [
+        {
+          "text": "Inside",
+          "hasTrailingSpace": true,
+          "time": 190.93,
+          "endTime": 192.19,
+          "duration": 1.26
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 192.19,
+          "endTime": 192.58,
+          "duration": 0.39
+        },
+        {
+          "text": "mind",
+          "hasTrailingSpace": false,
+          "time": 192.58,
+          "endTime": 194.08,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 194.92,
+      "endTime": 198.85,
+      "duration": 3.93,
+      "text": "Sing! My angel of music",
+      "words": [
+        {
+          "text": "Sing!",
+          "hasTrailingSpace": false,
+          "time": 194.92,
+          "endTime": 196.12,
+          "duration": 1.2
+        },
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 196.12,
+          "endTime": 196.66,
+          "duration": 0.54
+        },
+        {
+          "text": "angel",
+          "hasTrailingSpace": true,
+          "time": 196.66,
+          "endTime": 197.41,
+          "duration": 0.75
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 197.41,
+          "endTime": 197.62,
+          "duration": 0.21
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": false,
+          "time": 197.62,
+          "endTime": 198.85,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 199.96,
+      "endTime": 201.94,
+      "duration": 1.98,
+      "text": "He's there",
+      "words": [
+        {
+          "text": "He's",
+          "hasTrailingSpace": true,
+          "time": 199.96,
+          "endTime": 200.5,
+          "duration": 0.54
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": false,
+          "time": 200.5,
+          "endTime": 201.94,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 201.97,
+      "endTime": 216.31,
+      "duration": 14.34,
+      "text": "The phantom of the opera",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 201.97,
+          "endTime": 202.45,
+          "duration": 0.48
+        },
+        {
+          "text": "phantom",
+          "hasTrailingSpace": true,
+          "time": 202.45,
+          "endTime": 203.59,
+          "duration": 1.14
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 203.59,
+          "endTime": 204.31,
+          "duration": 0.72
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 204.31,
+          "endTime": 204.61,
+          "duration": 0.3
+        },
+        {
+          "text": "opera",
+          "hasTrailingSpace": false,
+          "time": 204.61,
+          "endTime": 216.31,
+          "duration": 11.7
+        }
+      ]
+    },
+    {
+      "time": 216.34,
+      "endTime": 224.92,
+      "duration": 8.58,
+      "text": "Sing...",
+      "words": [
+        {
+          "text": "Sing...",
+          "hasTrailingSpace": false,
+          "time": 216.34,
+          "endTime": 224.92,
+          "duration": 8.58
+        }
+      ]
+    },
+    {
+      "time": 224.92,
+      "endTime": 233.71,
+      "duration": 8.79,
+      "text": "Sing for me...",
+      "words": [
+        {
+          "text": "Sing",
+          "hasTrailingSpace": true,
+          "time": 224.92,
+          "endTime": 225.82,
+          "duration": 0.9
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 225.82,
+          "endTime": 233.59,
+          "duration": 7.77
+        },
+        {
+          "text": "me...",
+          "hasTrailingSpace": false,
+          "time": 233.59,
+          "endTime": 233.71,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 233.71,
+      "endTime": 292.39,
+      "duration": 58.68,
+      "text": "Sing, my angel of music!",
+      "words": [
+        {
+          "text": "Sing,",
+          "hasTrailingSpace": true,
+          "time": 233.71,
+          "endTime": 234.76,
+          "duration": 1.05
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 234.76,
+          "endTime": 235.03,
+          "duration": 0.27
+        },
+        {
+          "text": "angel",
+          "hasTrailingSpace": true,
+          "time": 235.03,
+          "endTime": 262.66,
+          "duration": 27.63
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 262.66,
+          "endTime": 272.47,
+          "duration": 9.81
+        },
+        {
+          "text": "music!",
+          "hasTrailingSpace": false,
+          "time": 272.47,
+          "endTime": 292.39,
+          "duration": 19.92
+        }
+      ]
+    },
+    {
+      "time": 292.39,
+      "endTime": 302.86,
+      "duration": 10.47,
+      "text": "Sing for me!",
+      "words": [
+        {
+          "text": "Sing",
+          "hasTrailingSpace": true,
+          "time": 292.39,
+          "endTime": 293.56,
+          "duration": 1.17
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 293.56,
+          "endTime": 297.52,
+          "duration": 3.96
+        },
+        {
+          "text": "me!",
+          "hasTrailingSpace": false,
+          "time": 297.52,
+          "endTime": 302.86,
+          "duration": 5.34
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nIn sleep he sang to me\nIn dreams he came\nThat voice which calls to me\nAnd speaks my name\nAnd do I dream again\nFor now I find\nThe phantom of the opera is there\nInside my mind\nSing once again with me\nOur strange duet\nMy power over you\nGrows stronger yet\nAnd though you turn from me\nTo glance behind\nThe phantom of the opera is there\nInside your mind\nThose who have seen your face\nDraw back in fear\nI am the mask you wear\nIt's me they hear\nMy spirit and your voice in one combined\nThe phantom of the opera is there\nInside your mind\nIn all your fantasy\nYou always knew\nThat man and mystery\nWere both in you\nAnd in this labyrinth\nWhere night is blind\nThe phantom of the opera is\nThere\nInside my mind\nSing! My angel of music\nHe's there\nThe phantom of the opera\nSing...\nSing for me...\nSing, my angel of music!\nSing for me!"
+}

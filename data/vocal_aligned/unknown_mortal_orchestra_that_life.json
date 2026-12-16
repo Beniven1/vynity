@@ -1,0 +1,1900 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 19.32,
+      "duration": 19.32,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 19.62,
+      "endTime": 23.42,
+      "duration": 3.8,
+      "text": "Girl in the bathroom Florida key",
+      "words": [
+        {
+          "text": "Girl",
+          "time": 19.62,
+          "endTime": 19.86,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "time": 19.86,
+          "endTime": 20.09,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 20.09,
+          "endTime": 20.34,
+          "duration": 0.25
+        },
+        {
+          "text": "bathroom",
+          "time": 20.34,
+          "endTime": 21.54,
+          "duration": 1.2
+        },
+        {
+          "text": "Florida",
+          "time": 21.54,
+          "endTime": 22.25,
+          "duration": 0.71
+        },
+        {
+          "text": "key",
+          "time": 22.25,
+          "endTime": 23.42,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 23.42,
+      "endTime": 27.59,
+      "duration": 4.17,
+      "text": "Certainties all away",
+      "words": [
+        {
+          "text": "Certainties",
+          "time": 23.42,
+          "endTime": 24.34,
+          "duration": 0.92
+        },
+        {
+          "text": "all",
+          "time": 24.34,
+          "endTime": 24.78,
+          "duration": 0.44
+        },
+        {
+          "text": "away",
+          "time": 24.78,
+          "endTime": 27.59,
+          "duration": 2.81
+        }
+      ]
+    },
+    {
+      "time": 31.29,
+      "endTime": 35.3,
+      "duration": 4.01,
+      "text": "End of the world today",
+      "words": [
+        {
+          "text": "End",
+          "time": 31.29,
+          "endTime": 31.52,
+          "duration": 0.23
+        },
+        {
+          "text": "of",
+          "time": 31.52,
+          "endTime": 31.76,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 31.76,
+          "endTime": 32.03,
+          "duration": 0.27
+        },
+        {
+          "text": "world",
+          "time": 32.03,
+          "endTime": 32.46,
+          "duration": 0.43
+        },
+        {
+          "text": "today",
+          "time": 32.46,
+          "endTime": 35.3,
+          "duration": 2.84
+        }
+      ]
+    },
+    {
+      "time": 35.3,
+      "endTime": 39,
+      "duration": 3.7,
+      "text": "How do the clouds get as pink as a peach",
+      "words": [
+        {
+          "text": "How",
+          "time": 35.3,
+          "endTime": 35.49,
+          "duration": 0.19
+        },
+        {
+          "text": "do",
+          "time": 35.49,
+          "endTime": 35.7,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "time": 35.7,
+          "endTime": 35.96,
+          "duration": 0.26
+        },
+        {
+          "text": "clouds",
+          "time": 35.96,
+          "endTime": 36.36,
+          "duration": 0.4
+        },
+        {
+          "text": "get",
+          "time": 36.36,
+          "endTime": 36.97,
+          "duration": 0.61
+        },
+        {
+          "text": "as",
+          "time": 36.97,
+          "endTime": 37.21,
+          "duration": 0.24
+        },
+        {
+          "text": "pink",
+          "time": 37.21,
+          "endTime": 37.42,
+          "duration": 0.21
+        },
+        {
+          "text": "as",
+          "time": 37.42,
+          "endTime": 37.66,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 37.66,
+          "endTime": 37.9,
+          "duration": 0.24
+        },
+        {
+          "text": "peach",
+          "time": 37.9,
+          "endTime": 39,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "time": 39,
+      "endTime": 42.95,
+      "duration": 3.95,
+      "text": "Strike up the contraband",
+      "words": [
+        {
+          "text": "Strike",
+          "time": 39,
+          "endTime": 39.27,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "time": 39.27,
+          "endTime": 39.54,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 39.54,
+          "endTime": 39.82,
+          "duration": 0.28
+        },
+        {
+          "text": "contraband",
+          "time": 39.82,
+          "endTime": 42.95,
+          "duration": 3.13
+        }
+      ]
+    },
+    {
+      "time": 42.95,
+      "endTime": 46.9,
+      "duration": 3.95,
+      "text": "Get introduced to God in the negative",
+      "words": [
+        {
+          "text": "Get",
+          "time": 42.95,
+          "endTime": 43.22,
+          "duration": 0.27
+        },
+        {
+          "text": "introduced",
+          "time": 43.22,
+          "endTime": 44.14,
+          "duration": 0.92
+        },
+        {
+          "text": "to",
+          "time": 44.14,
+          "endTime": 44.83,
+          "duration": 0.69
+        },
+        {
+          "text": "God",
+          "time": 44.83,
+          "endTime": 45.1,
+          "duration": 0.27
+        },
+        {
+          "text": "in",
+          "time": 45.1,
+          "endTime": 45.38,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "time": 45.38,
+          "endTime": 45.65,
+          "duration": 0.27
+        },
+        {
+          "text": "negative",
+          "time": 45.65,
+          "endTime": 46.9,
+          "duration": 1.25
+        }
+      ]
+    },
+    {
+      "time": 46.9,
+      "endTime": 50.92,
+      "duration": 4.02,
+      "text": "Both supply and demand",
+      "words": [
+        {
+          "text": "Both",
+          "time": 46.9,
+          "endTime": 47.18,
+          "duration": 0.28
+        },
+        {
+          "text": "supply",
+          "time": 47.18,
+          "endTime": 47.54,
+          "duration": 0.36
+        },
+        {
+          "text": "and",
+          "time": 47.54,
+          "endTime": 48,
+          "duration": 0.46
+        },
+        {
+          "text": "demand",
+          "time": 48,
+          "endTime": 50.92,
+          "duration": 2.92
+        }
+      ]
+    },
+    {
+      "time": 50.92,
+      "endTime": 54.58,
+      "duration": 3.66,
+      "text": "All day swimming under the palm trees",
+      "words": [
+        {
+          "text": "All",
+          "time": 50.92,
+          "endTime": 51.22,
+          "duration": 0.3
+        },
+        {
+          "text": "day",
+          "time": 51.22,
+          "endTime": 51.6,
+          "duration": 0.38
+        },
+        {
+          "text": "swimming",
+          "time": 51.6,
+          "endTime": 52.62,
+          "duration": 1.02
+        },
+        {
+          "text": "under",
+          "time": 52.62,
+          "endTime": 53.03,
+          "duration": 0.41
+        },
+        {
+          "text": "the",
+          "time": 53.03,
+          "endTime": 53.33,
+          "duration": 0.3
+        },
+        {
+          "text": "palm",
+          "time": 53.33,
+          "endTime": 53.85,
+          "duration": 0.52
+        },
+        {
+          "text": "trees",
+          "time": 53.85,
+          "endTime": 54.58,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 54.58,
+      "endTime": 58.46,
+      "duration": 3.88,
+      "text": "Look how they gracefully sway",
+      "words": [
+        {
+          "text": "Look",
+          "time": 54.58,
+          "endTime": 54.85,
+          "duration": 0.27
+        },
+        {
+          "text": "how",
+          "time": 54.85,
+          "endTime": 55.1,
+          "duration": 0.25
+        },
+        {
+          "text": "they",
+          "time": 55.1,
+          "endTime": 55.4,
+          "duration": 0.3
+        },
+        {
+          "text": "gracefully",
+          "time": 55.4,
+          "endTime": 56.33,
+          "duration": 0.93
+        },
+        {
+          "text": "sway",
+          "time": 56.33,
+          "endTime": 58.46,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 58.46,
+      "endTime": 62.31,
+      "duration": 3.85,
+      "text": "Some kinda gin drink some kinda jewelry",
+      "words": [
+        {
+          "text": "Some",
+          "time": 58.46,
+          "endTime": 58.77,
+          "duration": 0.31
+        },
+        {
+          "text": "kinda",
+          "time": 58.77,
+          "endTime": 59.18,
+          "duration": 0.41
+        },
+        {
+          "text": "gin",
+          "time": 59.18,
+          "endTime": 59.71,
+          "duration": 0.53
+        },
+        {
+          "text": "drink",
+          "time": 59.71,
+          "endTime": 60.4,
+          "duration": 0.69
+        },
+        {
+          "text": "some",
+          "time": 60.4,
+          "endTime": 60.68,
+          "duration": 0.28
+        },
+        {
+          "text": "kinda",
+          "time": 60.68,
+          "endTime": 61.13,
+          "duration": 0.45
+        },
+        {
+          "text": "jewelry",
+          "time": 61.13,
+          "endTime": 62.31,
+          "duration": 1.18
+        }
+      ]
+    },
+    {
+      "time": 62.31,
+      "endTime": 66.3,
+      "duration": 3.99,
+      "text": "Some kinda fancy machine",
+      "words": [
+        {
+          "text": "Some",
+          "time": 62.31,
+          "endTime": 62.61,
+          "duration": 0.3
+        },
+        {
+          "text": "kinda",
+          "time": 62.61,
+          "endTime": 63.06,
+          "duration": 0.45
+        },
+        {
+          "text": "fancy",
+          "time": 63.06,
+          "endTime": 63.94,
+          "duration": 0.88
+        },
+        {
+          "text": "machine",
+          "time": 63.94,
+          "endTime": 66.3,
+          "duration": 2.36
+        }
+      ]
+    },
+    {
+      "time": 66.3,
+      "endTime": 70.11,
+      "duration": 3.81,
+      "text": "Why is there always crying and quarreling",
+      "words": [
+        {
+          "text": "Why",
+          "time": 66.3,
+          "endTime": 66.53,
+          "duration": 0.23
+        },
+        {
+          "text": "is",
+          "time": 66.53,
+          "endTime": 66.79,
+          "duration": 0.26
+        },
+        {
+          "text": "there",
+          "time": 66.79,
+          "endTime": 67.05,
+          "duration": 0.26
+        },
+        {
+          "text": "always",
+          "time": 67.05,
+          "endTime": 68.15,
+          "duration": 1.1
+        },
+        {
+          "text": "crying",
+          "time": 68.15,
+          "endTime": 68.67,
+          "duration": 0.52
+        },
+        {
+          "text": "and",
+          "time": 68.67,
+          "endTime": 68.96,
+          "duration": 0.29
+        },
+        {
+          "text": "quarreling",
+          "time": 68.96,
+          "endTime": 70.11,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 70.11,
+      "endTime": 74.01,
+      "duration": 3.9,
+      "text": "Filtering through the malaise",
+      "words": [
+        {
+          "text": "Filtering",
+          "time": 70.11,
+          "endTime": 70.85,
+          "duration": 0.74
+        },
+        {
+          "text": "through",
+          "time": 70.85,
+          "endTime": 71.39,
+          "duration": 0.54
+        },
+        {
+          "text": "the",
+          "time": 71.39,
+          "endTime": 71.77,
+          "duration": 0.38
+        },
+        {
+          "text": "malaise",
+          "time": 71.77,
+          "endTime": 74.01,
+          "duration": 2.24
+        }
+      ]
+    },
+    {
+      "time": 74.01,
+      "endTime": 77.77,
+      "duration": 3.76,
+      "text": "I can hear someone runnin' their mouth and",
+      "words": [
+        {
+          "text": "I",
+          "time": 74.01,
+          "endTime": 74.28,
+          "duration": 0.27
+        },
+        {
+          "text": "can",
+          "time": 74.28,
+          "endTime": 74.53,
+          "duration": 0.25
+        },
+        {
+          "text": "hear",
+          "time": 74.53,
+          "endTime": 74.83,
+          "duration": 0.3
+        },
+        {
+          "text": "someone",
+          "time": 74.83,
+          "endTime": 75.97,
+          "duration": 1.14
+        },
+        {
+          "text": "runnin'",
+          "time": 75.97,
+          "endTime": 76.43,
+          "duration": 0.46
+        },
+        {
+          "text": "their",
+          "time": 76.43,
+          "endTime": 76.74,
+          "duration": 0.31
+        },
+        {
+          "text": "mouth",
+          "time": 76.74,
+          "endTime": 77.17,
+          "duration": 0.43
+        },
+        {
+          "text": "and",
+          "time": 77.17,
+          "endTime": 77.77,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 77.77,
+      "endTime": 80.88,
+      "duration": 3.11,
+      "text": "The neighbors will call the police",
+      "words": [
+        {
+          "text": "The",
+          "time": 77.77,
+          "endTime": 78.01,
+          "duration": 0.24
+        },
+        {
+          "text": "neighbors",
+          "time": 78.01,
+          "endTime": 78.58,
+          "duration": 0.57
+        },
+        {
+          "text": "will",
+          "time": 78.58,
+          "endTime": 78.82,
+          "duration": 0.24
+        },
+        {
+          "text": "call",
+          "time": 78.82,
+          "endTime": 79.18,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 79.18,
+          "endTime": 79.51,
+          "duration": 0.33
+        },
+        {
+          "text": "police",
+          "time": 79.51,
+          "endTime": 80.88,
+          "duration": 1.37
+        }
+      ]
+    },
+    {
+      "time": 80.88,
+      "endTime": 85.16,
+      "duration": 4.28,
+      "text": "And here we go oh oh oh",
+      "words": [
+        {
+          "text": "And",
+          "time": 80.88,
+          "endTime": 81.07,
+          "duration": 0.19
+        },
+        {
+          "text": "here",
+          "time": 81.07,
+          "endTime": 81.36,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 81.36,
+          "endTime": 81.77,
+          "duration": 0.41
+        },
+        {
+          "text": "go",
+          "time": 81.77,
+          "endTime": 82.59,
+          "duration": 0.82
+        },
+        {
+          "text": "oh",
+          "time": 82.59,
+          "endTime": 83.63,
+          "duration": 1.04
+        },
+        {
+          "text": "oh",
+          "time": 83.63,
+          "endTime": 84.57,
+          "duration": 0.94
+        },
+        {
+          "text": "oh",
+          "time": 84.57,
+          "endTime": 85.16,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 85.16,
+      "endTime": 89,
+      "duration": 3.84,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 85.16,
+          "endTime": 85.54,
+          "duration": 0.38
+        },
+        {
+          "text": "life",
+          "time": 85.54,
+          "endTime": 89,
+          "duration": 3.46
+        }
+      ]
+    },
+    {
+      "time": 89,
+      "endTime": 92.93,
+      "duration": 3.93,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 89,
+          "endTime": 89.45,
+          "duration": 0.45
+        },
+        {
+          "text": "life",
+          "time": 89.45,
+          "endTime": 92.93,
+          "duration": 3.48
+        }
+      ]
+    },
+    {
+      "time": 92.93,
+      "endTime": 96.78,
+      "duration": 3.85,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 92.93,
+          "endTime": 93.35,
+          "duration": 0.42
+        },
+        {
+          "text": "life",
+          "time": 93.35,
+          "endTime": 96.78,
+          "duration": 3.43
+        }
+      ]
+    },
+    {
+      "time": 96.78,
+      "endTime": 99.46,
+      "duration": 2.68,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 96.78,
+          "endTime": 97.21,
+          "duration": 0.43
+        },
+        {
+          "text": "life",
+          "time": 97.21,
+          "endTime": 99.46,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 99.46,
+      "endTime": 104.37,
+      "duration": 4.91,
+      "text": "You're always gonna be about",
+      "words": [
+        {
+          "text": "You're",
+          "time": 99.46,
+          "endTime": 99.71,
+          "duration": 0.25
+        },
+        {
+          "text": "always",
+          "time": 99.71,
+          "endTime": 99.99,
+          "duration": 0.28
+        },
+        {
+          "text": "gonna",
+          "time": 99.99,
+          "endTime": 100.38,
+          "duration": 0.39
+        },
+        {
+          "text": "be",
+          "time": 100.38,
+          "endTime": 100.83,
+          "duration": 0.45
+        },
+        {
+          "text": "about",
+          "time": 100.83,
+          "endTime": 104.37,
+          "duration": 3.54
+        }
+      ]
+    },
+    {
+      "time": 104.37,
+      "endTime": 108.22,
+      "duration": 3.85,
+      "text": "Mm that life",
+      "words": [
+        {
+          "text": "Mm",
+          "time": 104.37,
+          "endTime": 104.66,
+          "duration": 0.29
+        },
+        {
+          "text": "that",
+          "time": 104.66,
+          "endTime": 105.06,
+          "duration": 0.4
+        },
+        {
+          "text": "life",
+          "time": 105.06,
+          "endTime": 108.22,
+          "duration": 3.16
+        }
+      ]
+    },
+    {
+      "time": 108.22,
+      "endTime": 111.9,
+      "duration": 3.68,
+      "text": "Oh that life",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 108.22,
+          "endTime": 108.55,
+          "duration": 0.33
+        },
+        {
+          "text": "that",
+          "time": 108.55,
+          "endTime": 108.95,
+          "duration": 0.4
+        },
+        {
+          "text": "life",
+          "time": 108.95,
+          "endTime": 111.9,
+          "duration": 2.95
+        }
+      ]
+    },
+    {
+      "time": 111.9,
+      "endTime": 114.68,
+      "duration": 2.78,
+      "text": "Yeah that life",
+      "words": [
+        {
+          "text": "Yeah",
+          "time": 111.9,
+          "endTime": 112.37,
+          "duration": 0.47
+        },
+        {
+          "text": "that",
+          "time": 112.37,
+          "endTime": 112.78,
+          "duration": 0.41
+        },
+        {
+          "text": "life",
+          "time": 112.78,
+          "endTime": 114.68,
+          "duration": 1.9
+        }
+      ]
+    },
+    {
+      "time": 114.68,
+      "endTime": 116.96,
+      "duration": 2.28,
+      "text": "You're always gonna be about",
+      "words": [
+        {
+          "text": "You're",
+          "time": 114.68,
+          "endTime": 114.97,
+          "duration": 0.29
+        },
+        {
+          "text": "always",
+          "time": 114.97,
+          "endTime": 115.43,
+          "duration": 0.46
+        },
+        {
+          "text": "gonna",
+          "time": 115.43,
+          "endTime": 115.87,
+          "duration": 0.44
+        },
+        {
+          "text": "be",
+          "time": 115.87,
+          "endTime": 116.25,
+          "duration": 0.38
+        },
+        {
+          "text": "about",
+          "time": 116.25,
+          "endTime": 116.96,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 116.96,
+      "endTime": 120.47,
+      "duration": 3.51,
+      "text": "Morbid beauty the skull of the school",
+      "words": [
+        {
+          "text": "Morbid",
+          "time": 116.96,
+          "endTime": 117.58,
+          "duration": 0.62
+        },
+        {
+          "text": "beauty",
+          "time": 117.58,
+          "endTime": 118.48,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "time": 118.48,
+          "endTime": 118.76,
+          "duration": 0.28
+        },
+        {
+          "text": "skull",
+          "time": 118.76,
+          "endTime": 119.02,
+          "duration": 0.26
+        },
+        {
+          "text": "of",
+          "time": 119.02,
+          "endTime": 119.28,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 119.28,
+          "endTime": 119.54,
+          "duration": 0.26
+        },
+        {
+          "text": "school",
+          "time": 119.54,
+          "endTime": 120.47,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 120.47,
+      "endTime": 124.43,
+      "duration": 3.96,
+      "text": "The apple of daddy's eye",
+      "words": [
+        {
+          "text": "The",
+          "time": 120.47,
+          "endTime": 120.72,
+          "duration": 0.25
+        },
+        {
+          "text": "apple",
+          "time": 120.72,
+          "endTime": 121.16,
+          "duration": 0.44
+        },
+        {
+          "text": "of",
+          "time": 121.16,
+          "endTime": 121.45,
+          "duration": 0.29
+        },
+        {
+          "text": "daddy's",
+          "time": 121.45,
+          "endTime": 122.47,
+          "duration": 1.02
+        },
+        {
+          "text": "eye",
+          "time": 122.47,
+          "endTime": 124.43,
+          "duration": 1.96
+        }
+      ]
+    },
+    {
+      "time": 124.43,
+      "endTime": 128.51,
+      "duration": 4.08,
+      "text": "Possibly not so hydrodynamic",
+      "words": [
+        {
+          "text": "Possibly",
+          "time": 124.43,
+          "endTime": 125.38,
+          "duration": 0.95
+        },
+        {
+          "text": "not",
+          "time": 125.38,
+          "endTime": 125.77,
+          "duration": 0.39
+        },
+        {
+          "text": "so",
+          "time": 125.77,
+          "endTime": 126.53,
+          "duration": 0.76
+        },
+        {
+          "text": "hydrodynamic",
+          "time": 126.53,
+          "endTime": 128.51,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 128.51,
+      "endTime": 132.41,
+      "duration": 3.9,
+      "text": "Need some electrolyte",
+      "words": [
+        {
+          "text": "Need",
+          "time": 128.51,
+          "endTime": 128.77,
+          "duration": 0.26
+        },
+        {
+          "text": "some",
+          "time": 128.77,
+          "endTime": 129.05,
+          "duration": 0.28
+        },
+        {
+          "text": "electrolyte",
+          "time": 129.05,
+          "endTime": 132.41,
+          "duration": 3.36
+        }
+      ]
+    },
+    {
+      "time": 132.41,
+      "endTime": 136.08,
+      "duration": 3.67,
+      "text": "Boiling tarmac a hole in the hull",
+      "words": [
+        {
+          "text": "Boiling",
+          "time": 132.41,
+          "endTime": 133.12,
+          "duration": 0.71
+        },
+        {
+          "text": "tarmac",
+          "time": 133.12,
+          "endTime": 134.16,
+          "duration": 1.04
+        },
+        {
+          "text": "a",
+          "time": 134.16,
+          "endTime": 134.39,
+          "duration": 0.23
+        },
+        {
+          "text": "hole",
+          "time": 134.39,
+          "endTime": 134.83,
+          "duration": 0.44
+        },
+        {
+          "text": "in",
+          "time": 134.83,
+          "endTime": 135.07,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 135.07,
+          "endTime": 135.28,
+          "duration": 0.21
+        },
+        {
+          "text": "hull",
+          "time": 135.28,
+          "endTime": 136.08,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 136.08,
+      "endTime": 140.19,
+      "duration": 4.11,
+      "text": "The cherry chill of dawn",
+      "words": [
+        {
+          "text": "The",
+          "time": 136.08,
+          "endTime": 136.35,
+          "duration": 0.27
+        },
+        {
+          "text": "cherry",
+          "time": 136.35,
+          "endTime": 137.04,
+          "duration": 0.69
+        },
+        {
+          "text": "chill",
+          "time": 137.04,
+          "endTime": 137.51,
+          "duration": 0.47
+        },
+        {
+          "text": "of",
+          "time": 137.51,
+          "endTime": 137.96,
+          "duration": 0.45
+        },
+        {
+          "text": "dawn",
+          "time": 137.96,
+          "endTime": 140.19,
+          "duration": 2.23
+        }
+      ]
+    },
+    {
+      "time": 140.19,
+      "endTime": 144.15,
+      "duration": 3.96,
+      "text": "So far away from the nearest jaguar",
+      "words": [
+        {
+          "text": "So",
+          "time": 140.19,
+          "endTime": 140.44,
+          "duration": 0.25
+        },
+        {
+          "text": "far",
+          "time": 140.44,
+          "endTime": 140.71,
+          "duration": 0.27
+        },
+        {
+          "text": "away",
+          "time": 140.71,
+          "endTime": 141.39,
+          "duration": 0.68
+        },
+        {
+          "text": "from",
+          "time": 141.39,
+          "endTime": 141.9,
+          "duration": 0.51
+        },
+        {
+          "text": "the",
+          "time": 141.9,
+          "endTime": 142.16,
+          "duration": 0.26
+        },
+        {
+          "text": "nearest",
+          "time": 142.16,
+          "endTime": 142.91,
+          "duration": 0.75
+        },
+        {
+          "text": "jaguar",
+          "time": 142.91,
+          "endTime": 144.15,
+          "duration": 1.24
+        }
+      ]
+    },
+    {
+      "time": 144.15,
+      "endTime": 148.05,
+      "duration": 3.9,
+      "text": "Who's gonna eat them all",
+      "words": [
+        {
+          "text": "Who's",
+          "time": 144.15,
+          "endTime": 144.38,
+          "duration": 0.23
+        },
+        {
+          "text": "gonna",
+          "time": 144.38,
+          "endTime": 144.8,
+          "duration": 0.42
+        },
+        {
+          "text": "eat",
+          "time": 144.8,
+          "endTime": 145.24,
+          "duration": 0.44
+        },
+        {
+          "text": "them",
+          "time": 145.24,
+          "endTime": 145.84,
+          "duration": 0.6
+        },
+        {
+          "text": "all",
+          "time": 145.84,
+          "endTime": 148.05,
+          "duration": 2.21
+        }
+      ]
+    },
+    {
+      "time": 148.05,
+      "endTime": 151.88,
+      "duration": 3.83,
+      "text": "All day swimming under the palm trees",
+      "words": [
+        {
+          "text": "All",
+          "time": 148.05,
+          "endTime": 148.53,
+          "duration": 0.48
+        },
+        {
+          "text": "day",
+          "time": 148.53,
+          "endTime": 148.84,
+          "duration": 0.31
+        },
+        {
+          "text": "swimming",
+          "time": 148.84,
+          "endTime": 149.9,
+          "duration": 1.06
+        },
+        {
+          "text": "under",
+          "time": 149.9,
+          "endTime": 150.36,
+          "duration": 0.46
+        },
+        {
+          "text": "the",
+          "time": 150.36,
+          "endTime": 150.68,
+          "duration": 0.32
+        },
+        {
+          "text": "palm",
+          "time": 150.68,
+          "endTime": 151.11,
+          "duration": 0.43
+        },
+        {
+          "text": "trees",
+          "time": 151.11,
+          "endTime": 151.88,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 151.88,
+      "endTime": 155.77,
+      "duration": 3.89,
+      "text": "Look how they gracefully sway",
+      "words": [
+        {
+          "text": "Look",
+          "time": 151.88,
+          "endTime": 152.14,
+          "duration": 0.26
+        },
+        {
+          "text": "how",
+          "time": 152.14,
+          "endTime": 152.38,
+          "duration": 0.24
+        },
+        {
+          "text": "they",
+          "time": 152.38,
+          "endTime": 152.63,
+          "duration": 0.25
+        },
+        {
+          "text": "gracefully",
+          "time": 152.63,
+          "endTime": 153.65,
+          "duration": 1.02
+        },
+        {
+          "text": "sway",
+          "time": 153.65,
+          "endTime": 155.77,
+          "duration": 2.12
+        }
+      ]
+    },
+    {
+      "time": 155.77,
+      "endTime": 159.67,
+      "duration": 3.9,
+      "text": "Some kinda gin drink some kinda jewelry",
+      "words": [
+        {
+          "text": "Some",
+          "time": 155.77,
+          "endTime": 156.03,
+          "duration": 0.26
+        },
+        {
+          "text": "kinda",
+          "time": 156.03,
+          "endTime": 156.49,
+          "duration": 0.46
+        },
+        {
+          "text": "gin",
+          "time": 156.49,
+          "endTime": 156.93,
+          "duration": 0.44
+        },
+        {
+          "text": "drink",
+          "time": 156.93,
+          "endTime": 157.68,
+          "duration": 0.75
+        },
+        {
+          "text": "some",
+          "time": 157.68,
+          "endTime": 157.96,
+          "duration": 0.28
+        },
+        {
+          "text": "kinda",
+          "time": 157.96,
+          "endTime": 158.39,
+          "duration": 0.43
+        },
+        {
+          "text": "jewelry",
+          "time": 158.39,
+          "endTime": 159.67,
+          "duration": 1.28
+        }
+      ]
+    },
+    {
+      "time": 159.67,
+      "endTime": 163.56,
+      "duration": 3.89,
+      "text": "Some kinda fancy machine",
+      "words": [
+        {
+          "text": "Some",
+          "time": 159.67,
+          "endTime": 159.92,
+          "duration": 0.25
+        },
+        {
+          "text": "kinda",
+          "time": 159.92,
+          "endTime": 160.32,
+          "duration": 0.4
+        },
+        {
+          "text": "fancy",
+          "time": 160.32,
+          "endTime": 161.27,
+          "duration": 0.95
+        },
+        {
+          "text": "machine",
+          "time": 161.27,
+          "endTime": 163.56,
+          "duration": 2.29
+        }
+      ]
+    },
+    {
+      "time": 163.56,
+      "endTime": 167.44,
+      "duration": 3.88,
+      "text": "Why is there always crying and quarreling",
+      "words": [
+        {
+          "text": "Why",
+          "time": 163.56,
+          "endTime": 163.81,
+          "duration": 0.25
+        },
+        {
+          "text": "is",
+          "time": 163.81,
+          "endTime": 164.08,
+          "duration": 0.27
+        },
+        {
+          "text": "there",
+          "time": 164.08,
+          "endTime": 164.34,
+          "duration": 0.26
+        },
+        {
+          "text": "always",
+          "time": 164.34,
+          "endTime": 165.49,
+          "duration": 1.15
+        },
+        {
+          "text": "crying",
+          "time": 165.49,
+          "endTime": 165.96,
+          "duration": 0.47
+        },
+        {
+          "text": "and",
+          "time": 165.96,
+          "endTime": 166.27,
+          "duration": 0.31
+        },
+        {
+          "text": "quarreling",
+          "time": 166.27,
+          "endTime": 167.44,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 167.44,
+      "endTime": 171.3,
+      "duration": 3.86,
+      "text": "Filtering through the malaise",
+      "words": [
+        {
+          "text": "Filtering",
+          "time": 167.44,
+          "endTime": 168.17,
+          "duration": 0.73
+        },
+        {
+          "text": "through",
+          "time": 168.17,
+          "endTime": 168.64,
+          "duration": 0.47
+        },
+        {
+          "text": "the",
+          "time": 168.64,
+          "endTime": 168.99,
+          "duration": 0.35
+        },
+        {
+          "text": "malaise",
+          "time": 168.99,
+          "endTime": 171.3,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 171.3,
+      "endTime": 175.16,
+      "duration": 3.86,
+      "text": "I can hear someone runnin' their mouth and",
+      "words": [
+        {
+          "text": "I",
+          "time": 171.3,
+          "endTime": 171.56,
+          "duration": 0.26
+        },
+        {
+          "text": "can",
+          "time": 171.56,
+          "endTime": 171.82,
+          "duration": 0.26
+        },
+        {
+          "text": "hear",
+          "time": 171.82,
+          "endTime": 172.11,
+          "duration": 0.29
+        },
+        {
+          "text": "someone",
+          "time": 172.11,
+          "endTime": 173.22,
+          "duration": 1.11
+        },
+        {
+          "text": "runnin'",
+          "time": 173.22,
+          "endTime": 173.7,
+          "duration": 0.48
+        },
+        {
+          "text": "their",
+          "time": 173.7,
+          "endTime": 174,
+          "duration": 0.3
+        },
+        {
+          "text": "mouth",
+          "time": 174,
+          "endTime": 174.43,
+          "duration": 0.43
+        },
+        {
+          "text": "and",
+          "time": 174.43,
+          "endTime": 175.16,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 175.16,
+      "endTime": 177.92,
+      "duration": 2.76,
+      "text": "The neighbors will call the police",
+      "words": [
+        {
+          "text": "The",
+          "time": 175.16,
+          "endTime": 175.38,
+          "duration": 0.22
+        },
+        {
+          "text": "neighbors",
+          "time": 175.38,
+          "endTime": 175.82,
+          "duration": 0.44
+        },
+        {
+          "text": "will",
+          "time": 175.82,
+          "endTime": 176.05,
+          "duration": 0.23
+        },
+        {
+          "text": "call",
+          "time": 176.05,
+          "endTime": 176.42,
+          "duration": 0.37
+        },
+        {
+          "text": "the",
+          "time": 176.42,
+          "endTime": 176.77,
+          "duration": 0.35
+        },
+        {
+          "text": "police",
+          "time": 176.77,
+          "endTime": 177.92,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 177.92,
+      "endTime": 182.52,
+      "duration": 4.6,
+      "text": "And here we go oh oh oh",
+      "words": [
+        {
+          "text": "And",
+          "time": 177.92,
+          "endTime": 178.27,
+          "duration": 0.35
+        },
+        {
+          "text": "here",
+          "time": 178.27,
+          "endTime": 178.67,
+          "duration": 0.4
+        },
+        {
+          "text": "we",
+          "time": 178.67,
+          "endTime": 179.05,
+          "duration": 0.38
+        },
+        {
+          "text": "go",
+          "time": 179.05,
+          "endTime": 179.86,
+          "duration": 0.81
+        },
+        {
+          "text": "oh",
+          "time": 179.86,
+          "endTime": 180.87,
+          "duration": 1.01
+        },
+        {
+          "text": "oh",
+          "time": 180.87,
+          "endTime": 181.82,
+          "duration": 0.95
+        },
+        {
+          "text": "oh",
+          "time": 181.82,
+          "endTime": 182.52,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 182.52,
+      "endTime": 186.27,
+      "duration": 3.75,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 182.52,
+          "endTime": 182.89,
+          "duration": 0.37
+        },
+        {
+          "text": "life",
+          "time": 182.89,
+          "endTime": 186.27,
+          "duration": 3.38
+        }
+      ]
+    },
+    {
+      "time": 186.27,
+      "endTime": 190.14,
+      "duration": 3.87,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 186.27,
+          "endTime": 186.7,
+          "duration": 0.43
+        },
+        {
+          "text": "life",
+          "time": 186.7,
+          "endTime": 190.14,
+          "duration": 3.44
+        }
+      ]
+    },
+    {
+      "time": 190.14,
+      "endTime": 193.97,
+      "duration": 3.83,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 190.14,
+          "endTime": 190.56,
+          "duration": 0.42
+        },
+        {
+          "text": "life",
+          "time": 190.56,
+          "endTime": 193.97,
+          "duration": 3.41
+        }
+      ]
+    },
+    {
+      "time": 193.97,
+      "endTime": 196.69,
+      "duration": 2.72,
+      "text": "That life",
+      "words": [
+        {
+          "text": "That",
+          "time": 193.97,
+          "endTime": 194.43,
+          "duration": 0.46
+        },
+        {
+          "text": "life",
+          "time": 194.43,
+          "endTime": 196.69,
+          "duration": 2.26
+        }
+      ]
+    },
+    {
+      "time": 196.69,
+      "endTime": 201.63,
+      "duration": 4.94,
+      "text": "You're always gonna be about",
+      "words": [
+        {
+          "text": "You're",
+          "time": 196.69,
+          "endTime": 196.89,
+          "duration": 0.2
+        },
+        {
+          "text": "always",
+          "time": 196.89,
+          "endTime": 197.21,
+          "duration": 0.32
+        },
+        {
+          "text": "gonna",
+          "time": 197.21,
+          "endTime": 197.61,
+          "duration": 0.4
+        },
+        {
+          "text": "be",
+          "time": 197.61,
+          "endTime": 198.11,
+          "duration": 0.5
+        },
+        {
+          "text": "about",
+          "time": 198.11,
+          "endTime": 201.63,
+          "duration": 3.52
+        }
+      ]
+    },
+    {
+      "time": 201.63,
+      "endTime": 205.2,
+      "duration": 3.57,
+      "text": "Mm that life",
+      "words": [
+        {
+          "text": "Mm",
+          "time": 201.63,
+          "endTime": 201.93,
+          "duration": 0.3
+        },
+        {
+          "text": "that",
+          "time": 201.93,
+          "endTime": 202.29,
+          "duration": 0.36
+        },
+        {
+          "text": "life",
+          "time": 202.29,
+          "endTime": 205.2,
+          "duration": 2.91
+        }
+      ]
+    },
+    {
+      "time": 205.2,
+      "endTime": 209.13,
+      "duration": 3.93,
+      "text": "Oh that life",
+      "words": [
+        {
+          "text": "Oh",
+          "time": 205.2,
+          "endTime": 205.71,
+          "duration": 0.51
+        },
+        {
+          "text": "that",
+          "time": 205.71,
+          "endTime": 206.13,
+          "duration": 0.42
+        },
+        {
+          "text": "life",
+          "time": 206.13,
+          "endTime": 209.13,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "time": 209.13,
+      "endTime": 212.04,
+      "duration": 2.91,
+      "text": "Yeah that life",
+      "words": [
+        {
+          "text": "Yeah",
+          "time": 209.13,
+          "endTime": 209.63,
+          "duration": 0.5
+        },
+        {
+          "text": "that",
+          "time": 209.63,
+          "endTime": 210.14,
+          "duration": 0.51
+        },
+        {
+          "text": "life",
+          "time": 210.14,
+          "endTime": 212.04,
+          "duration": 1.9
+        }
+      ]
+    },
+    {
+      "time": 212.04,
+      "endTime": 216.64,
+      "duration": 4.6,
+      "text": "You're always gonna be about",
+      "words": [
+        {
+          "text": "You're",
+          "time": 212.04,
+          "endTime": 212.34,
+          "duration": 0.3
+        },
+        {
+          "text": "always",
+          "time": 212.34,
+          "endTime": 212.72,
+          "duration": 0.38
+        },
+        {
+          "text": "gonna",
+          "time": 212.72,
+          "endTime": 213.15,
+          "duration": 0.43
+        },
+        {
+          "text": "be",
+          "time": 213.15,
+          "endTime": 213.64,
+          "duration": 0.49
+        },
+        {
+          "text": "about",
+          "time": 213.64,
+          "endTime": 216.64,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nGirl in the bathroom Florida key\nCertainties all away\nEnd of the world today\nHow do the clouds get as pink as a peach\nStrike up the contraband\nGet introduced to God in the negative\nBoth supply and demand\nAll day swimming under the palm trees\nLook how they gracefully sway\nSome kinda gin drink some kinda jewelry\nSome kinda fancy machine\nWhy is there always crying and quarreling\nFiltering through the malaise\nI can hear someone runnin' their mouth and\nThe neighbors will call the police\nAnd here we go oh oh oh\nThat life\nThat life\nThat life\nThat life\nYou're always gonna be about\nMm that life\nOh that life\nYeah that life\nYou're always gonna be about\nMorbid beauty the skull of the school\nThe apple of daddy's eye\nPossibly not so hydrodynamic\nNeed some electrolyte\nBoiling tarmac a hole in the hull\nThe cherry chill of dawn\nSo far away from the nearest jaguar\nWho's gonna eat them all\nAll day swimming under the palm trees\nLook how they gracefully sway\nSome kinda gin drink some kinda jewelry\nSome kinda fancy machine\nWhy is there always crying and quarreling\nFiltering through the malaise\nI can hear someone runnin' their mouth and\nThe neighbors will call the police\nAnd here we go oh oh oh\nThat life\nThat life\nThat life\nThat life\nYou're always gonna be about\nMm that life\nOh that life\nYeah that life\nYou're always gonna be about"
+}

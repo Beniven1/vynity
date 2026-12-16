@@ -1,0 +1,3742 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 4.66,
+      "duration": 4.66,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 4.96,
+      "endTime": 8.34,
+      "duration": 3.38,
+      "text": "i met a guy in the summer and i left him in the spring",
+      "words": [
+        {
+          "text": "i",
+          "time": 4.96,
+          "endTime": 5.16,
+          "duration": 0.2
+        },
+        {
+          "text": "met",
+          "time": 5.16,
+          "endTime": 5.36,
+          "duration": 0.2
+        },
+        {
+          "text": "a",
+          "time": 5.36,
+          "endTime": 5.56,
+          "duration": 0.2
+        },
+        {
+          "text": "guy",
+          "time": 5.56,
+          "endTime": 5.92,
+          "duration": 0.36
+        },
+        {
+          "text": "in",
+          "time": 5.92,
+          "endTime": 6.12,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 6.12,
+          "endTime": 6.34,
+          "duration": 0.22
+        },
+        {
+          "text": "summer",
+          "time": 6.34,
+          "endTime": 6.72,
+          "duration": 0.38
+        },
+        {
+          "text": "and",
+          "time": 6.72,
+          "endTime": 6.91,
+          "duration": 0.19
+        },
+        {
+          "text": "i",
+          "time": 6.91,
+          "endTime": 7.11,
+          "duration": 0.2
+        },
+        {
+          "text": "left",
+          "time": 7.11,
+          "endTime": 7.31,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 7.31,
+          "endTime": 7.48,
+          "duration": 0.17
+        },
+        {
+          "text": "in",
+          "time": 7.48,
+          "endTime": 7.58,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 7.58,
+          "endTime": 7.75,
+          "duration": 0.17
+        },
+        {
+          "text": "spring",
+          "time": 7.75,
+          "endTime": 8.34,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 8.34,
+      "endTime": 10.94,
+      "duration": 2.6,
+      "text": "he argued with me about everything",
+      "words": [
+        {
+          "text": "he",
+          "time": 8.34,
+          "endTime": 8.54,
+          "duration": 0.2
+        },
+        {
+          "text": "argued",
+          "time": 8.54,
+          "endTime": 8.92,
+          "duration": 0.38
+        },
+        {
+          "text": "with",
+          "time": 8.92,
+          "endTime": 9.14,
+          "duration": 0.22
+        },
+        {
+          "text": "me",
+          "time": 9.14,
+          "endTime": 9.58,
+          "duration": 0.44
+        },
+        {
+          "text": "about",
+          "time": 9.58,
+          "endTime": 9.98,
+          "duration": 0.4
+        },
+        {
+          "text": "everything",
+          "time": 9.98,
+          "endTime": 10.94,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 11.01,
+      "endTime": 13.95,
+      "duration": 2.94,
+      "text": "he had an ego and a temper and a wandering eye",
+      "words": [
+        {
+          "text": "he",
+          "time": 11.01,
+          "endTime": 11.15,
+          "duration": 0.14
+        },
+        {
+          "text": "had",
+          "time": 11.15,
+          "endTime": 11.34,
+          "duration": 0.19
+        },
+        {
+          "text": "an",
+          "time": 11.34,
+          "endTime": 11.54,
+          "duration": 0.2
+        },
+        {
+          "text": "ego",
+          "time": 11.54,
+          "endTime": 11.83,
+          "duration": 0.29
+        },
+        {
+          "text": "and",
+          "time": 11.83,
+          "endTime": 12.03,
+          "duration": 0.2
+        },
+        {
+          "text": "a",
+          "time": 12.03,
+          "endTime": 12.2,
+          "duration": 0.17
+        },
+        {
+          "text": "temper",
+          "time": 12.2,
+          "endTime": 12.61,
+          "duration": 0.41
+        },
+        {
+          "text": "and",
+          "time": 12.61,
+          "endTime": 12.78,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 12.78,
+          "endTime": 12.94,
+          "duration": 0.16
+        },
+        {
+          "text": "wandering",
+          "time": 12.94,
+          "endTime": 13.43,
+          "duration": 0.49
+        },
+        {
+          "text": "eye",
+          "time": 13.43,
+          "endTime": 13.95,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 13.95,
+      "endTime": 17.3,
+      "duration": 3.35,
+      "text": "he said he's six foot two, and i'm like, \"dude, nice try\"",
+      "words": [
+        {
+          "text": "he",
+          "time": 13.95,
+          "endTime": 14.17,
+          "duration": 0.22
+        },
+        {
+          "text": "said",
+          "time": 14.17,
+          "endTime": 14.37,
+          "duration": 0.2
+        },
+        {
+          "text": "he's",
+          "time": 14.37,
+          "endTime": 14.55,
+          "duration": 0.18
+        },
+        {
+          "text": "six",
+          "time": 14.55,
+          "endTime": 14.79,
+          "duration": 0.24
+        },
+        {
+          "text": "foot",
+          "time": 14.79,
+          "endTime": 15.07,
+          "duration": 0.28
+        },
+        {
+          "text": "two,",
+          "time": 15.07,
+          "endTime": 15.39,
+          "duration": 0.32
+        },
+        {
+          "text": "and",
+          "time": 15.39,
+          "endTime": 15.59,
+          "duration": 0.2
+        },
+        {
+          "text": "i'm",
+          "time": 15.59,
+          "endTime": 15.79,
+          "duration": 0.2
+        },
+        {
+          "text": "like,",
+          "time": 15.79,
+          "endTime": 15.98,
+          "duration": 0.19
+        },
+        {
+          "text": "\"dude,",
+          "time": 15.98,
+          "endTime": 16.27,
+          "duration": 0.29
+        },
+        {
+          "text": "nice",
+          "time": 16.27,
+          "endTime": 16.64,
+          "duration": 0.37
+        },
+        {
+          "text": "try\"",
+          "time": 16.64,
+          "endTime": 17.3,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 16.88,
+      "endTime": 19.77,
+      "duration": 2.89,
+      "text": "but he was so much fun, and he had such weird friends",
+      "words": [
+        {
+          "text": "but",
+          "time": 16.88,
+          "endTime": 17.01,
+          "duration": 0.13
+        },
+        {
+          "text": "he",
+          "time": 17.01,
+          "endTime": 17.21,
+          "duration": 0.2
+        },
+        {
+          "text": "was",
+          "time": 17.21,
+          "endTime": 17.44,
+          "duration": 0.23
+        },
+        {
+          "text": "so",
+          "time": 17.44,
+          "endTime": 17.64,
+          "duration": 0.2
+        },
+        {
+          "text": "much",
+          "time": 17.64,
+          "endTime": 17.96,
+          "duration": 0.32
+        },
+        {
+          "text": "fun,",
+          "time": 17.96,
+          "endTime": 18.36,
+          "duration": 0.4
+        },
+        {
+          "text": "and",
+          "time": 18.37,
+          "endTime": 18.57,
+          "duration": 0.2
+        },
+        {
+          "text": "he",
+          "time": 18.57,
+          "endTime": 18.76,
+          "duration": 0.19
+        },
+        {
+          "text": "had",
+          "time": 18.76,
+          "endTime": 18.94,
+          "duration": 0.18
+        },
+        {
+          "text": "such",
+          "time": 18.94,
+          "endTime": 19.17,
+          "duration": 0.23
+        },
+        {
+          "text": "weird",
+          "time": 19.17,
+          "endTime": 19.49,
+          "duration": 0.32
+        },
+        {
+          "text": "friends",
+          "time": 19.49,
+          "endTime": 19.77,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 19.89,
+      "endTime": 22.82,
+      "duration": 2.93,
+      "text": "and he would take us out to parties, and the night would never end",
+      "words": [
+        {
+          "text": "and",
+          "time": 19.89,
+          "endTime": 19.99,
+          "duration": 0.1
+        },
+        {
+          "text": "he",
+          "time": 19.99,
+          "endTime": 20.22,
+          "duration": 0.23
+        },
+        {
+          "text": "would",
+          "time": 20.22,
+          "endTime": 20.42,
+          "duration": 0.2
+        },
+        {
+          "text": "take",
+          "time": 20.42,
+          "endTime": 20.6,
+          "duration": 0.18
+        },
+        {
+          "text": "us",
+          "time": 20.6,
+          "endTime": 20.79,
+          "duration": 0.19
+        },
+        {
+          "text": "out",
+          "time": 20.79,
+          "endTime": 20.98,
+          "duration": 0.19
+        },
+        {
+          "text": "to",
+          "time": 20.98,
+          "endTime": 21.14,
+          "duration": 0.16
+        },
+        {
+          "text": "parties,",
+          "time": 21.14,
+          "endTime": 21.58,
+          "duration": 0.44
+        },
+        {
+          "text": "and",
+          "time": 21.58,
+          "endTime": 21.68,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 21.68,
+          "endTime": 21.83,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "time": 21.83,
+          "endTime": 22,
+          "duration": 0.17
+        },
+        {
+          "text": "would",
+          "time": 22,
+          "endTime": 22.17,
+          "duration": 0.17
+        },
+        {
+          "text": "never",
+          "time": 22.17,
+          "endTime": 22.5,
+          "duration": 0.33
+        },
+        {
+          "text": "end",
+          "time": 22.5,
+          "endTime": 22.82,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 22.82,
+      "endTime": 25.86,
+      "duration": 3.04,
+      "text": "another song, another club, another bar, another dance",
+      "words": [
+        {
+          "text": "another",
+          "time": 22.82,
+          "endTime": 23.29,
+          "duration": 0.47
+        },
+        {
+          "text": "song,",
+          "time": 23.29,
+          "endTime": 23.66,
+          "duration": 0.37
+        },
+        {
+          "text": "another",
+          "time": 23.66,
+          "endTime": 24.04,
+          "duration": 0.38
+        },
+        {
+          "text": "club,",
+          "time": 24.04,
+          "endTime": 24.36,
+          "duration": 0.32
+        },
+        {
+          "text": "another",
+          "time": 24.36,
+          "endTime": 24.76,
+          "duration": 0.4
+        },
+        {
+          "text": "bar,",
+          "time": 24.76,
+          "endTime": 25.08,
+          "duration": 0.32
+        },
+        {
+          "text": "another",
+          "time": 25.08,
+          "endTime": 25.48,
+          "duration": 0.4
+        },
+        {
+          "text": "dance",
+          "time": 25.48,
+          "endTime": 25.86,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 25.93,
+      "endTime": 28.92,
+      "duration": 2.99,
+      "text": "and when he said something wrong, he'd just fly me to france",
+      "words": [
+        {
+          "text": "and",
+          "time": 25.93,
+          "endTime": 26.07,
+          "duration": 0.14
+        },
+        {
+          "text": "when",
+          "time": 26.07,
+          "endTime": 26.3,
+          "duration": 0.23
+        },
+        {
+          "text": "he",
+          "time": 26.3,
+          "endTime": 26.52,
+          "duration": 0.22
+        },
+        {
+          "text": "said",
+          "time": 26.52,
+          "endTime": 26.66,
+          "duration": 0.14
+        },
+        {
+          "text": "something",
+          "time": 26.66,
+          "endTime": 27.02,
+          "duration": 0.36
+        },
+        {
+          "text": "wrong,",
+          "time": 27.02,
+          "endTime": 27.39,
+          "duration": 0.37
+        },
+        {
+          "text": "he'd",
+          "time": 27.39,
+          "endTime": 27.59,
+          "duration": 0.2
+        },
+        {
+          "text": "just",
+          "time": 27.59,
+          "endTime": 27.82,
+          "duration": 0.23
+        },
+        {
+          "text": "fly",
+          "time": 27.82,
+          "endTime": 28.01,
+          "duration": 0.19
+        },
+        {
+          "text": "me",
+          "time": 28.01,
+          "endTime": 28.19,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "time": 28.19,
+          "endTime": 28.35,
+          "duration": 0.16
+        },
+        {
+          "text": "france",
+          "time": 28.35,
+          "endTime": 28.92,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 28.92,
+      "endTime": 31.68,
+      "duration": 2.76,
+      "text": "so i miss him some nights when i'm feeling depressed",
+      "words": [
+        {
+          "text": "so",
+          "time": 28.92,
+          "endTime": 29.11,
+          "duration": 0.19
+        },
+        {
+          "text": "i",
+          "time": 29.11,
+          "endTime": 29.33,
+          "duration": 0.22
+        },
+        {
+          "text": "miss",
+          "time": 29.33,
+          "endTime": 29.51,
+          "duration": 0.18
+        },
+        {
+          "text": "him",
+          "time": 29.51,
+          "endTime": 29.69,
+          "duration": 0.18
+        },
+        {
+          "text": "some",
+          "time": 29.69,
+          "endTime": 29.99,
+          "duration": 0.3
+        },
+        {
+          "text": "nights",
+          "time": 29.99,
+          "endTime": 30.37,
+          "duration": 0.38
+        },
+        {
+          "text": "when",
+          "time": 30.37,
+          "endTime": 30.56,
+          "duration": 0.19
+        },
+        {
+          "text": "i'm",
+          "time": 30.56,
+          "endTime": 30.73,
+          "duration": 0.17
+        },
+        {
+          "text": "feeling",
+          "time": 30.73,
+          "endTime": 31.14,
+          "duration": 0.41
+        },
+        {
+          "text": "depressed",
+          "time": 31.14,
+          "endTime": 31.68,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 31.68,
+      "endTime": 34.82,
+      "duration": 3.14,
+      "text": "till i remember every time he made a pass on my friend",
+      "words": [
+        {
+          "text": "till",
+          "time": 31.68,
+          "endTime": 31.88,
+          "duration": 0.2
+        },
+        {
+          "text": "i",
+          "time": 31.88,
+          "endTime": 32.13,
+          "duration": 0.25
+        },
+        {
+          "text": "remember",
+          "time": 32.13,
+          "endTime": 32.51,
+          "duration": 0.38
+        },
+        {
+          "text": "every",
+          "time": 32.51,
+          "endTime": 32.85,
+          "duration": 0.34
+        },
+        {
+          "text": "time",
+          "time": 32.85,
+          "endTime": 33.13,
+          "duration": 0.28
+        },
+        {
+          "text": "he",
+          "time": 33.13,
+          "endTime": 33.36,
+          "duration": 0.23
+        },
+        {
+          "text": "made",
+          "time": 33.36,
+          "endTime": 33.55,
+          "duration": 0.19
+        },
+        {
+          "text": "a",
+          "time": 33.55,
+          "endTime": 33.75,
+          "duration": 0.2
+        },
+        {
+          "text": "pass",
+          "time": 33.75,
+          "endTime": 33.98,
+          "duration": 0.23
+        },
+        {
+          "text": "on",
+          "time": 33.98,
+          "endTime": 34.15,
+          "duration": 0.17
+        },
+        {
+          "text": "my",
+          "time": 34.15,
+          "endTime": 34.33,
+          "duration": 0.18
+        },
+        {
+          "text": "friend",
+          "time": 34.33,
+          "endTime": 34.82,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 34.82,
+      "endTime": 37.8,
+      "duration": 2.98,
+      "text": "do i love him? do i hate him? i guess it's up and down",
+      "words": [
+        {
+          "text": "do",
+          "time": 34.82,
+          "endTime": 34.99,
+          "duration": 0.17
+        },
+        {
+          "text": "i",
+          "time": 34.99,
+          "endTime": 35.21,
+          "duration": 0.22
+        },
+        {
+          "text": "love",
+          "time": 35.21,
+          "endTime": 35.41,
+          "duration": 0.2
+        },
+        {
+          "text": "him?",
+          "time": 35.41,
+          "endTime": 35.6,
+          "duration": 0.19
+        },
+        {
+          "text": "do",
+          "time": 35.6,
+          "endTime": 35.79,
+          "duration": 0.19
+        },
+        {
+          "text": "i",
+          "time": 35.79,
+          "endTime": 35.96,
+          "duration": 0.17
+        },
+        {
+          "text": "hate",
+          "time": 35.96,
+          "endTime": 36.16,
+          "duration": 0.2
+        },
+        {
+          "text": "him?",
+          "time": 36.16,
+          "endTime": 36.51,
+          "duration": 0.35
+        },
+        {
+          "text": "i",
+          "time": 36.51,
+          "endTime": 36.64,
+          "duration": 0.13
+        },
+        {
+          "text": "guess",
+          "time": 36.64,
+          "endTime": 36.86,
+          "duration": 0.22
+        },
+        {
+          "text": "it's",
+          "time": 36.86,
+          "endTime": 37.04,
+          "duration": 0.18
+        },
+        {
+          "text": "up",
+          "time": 37.04,
+          "endTime": 37.23,
+          "duration": 0.19
+        },
+        {
+          "text": "and",
+          "time": 37.23,
+          "endTime": 37.41,
+          "duration": 0.18
+        },
+        {
+          "text": "down",
+          "time": 37.41,
+          "endTime": 37.8,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 37.8,
+      "endTime": 40.89,
+      "duration": 3.09,
+      "text": "if i had to choose, i would say right now",
+      "words": [
+        {
+          "text": "if",
+          "time": 37.8,
+          "endTime": 38.02,
+          "duration": 0.22
+        },
+        {
+          "text": "i",
+          "time": 38.02,
+          "endTime": 38.23,
+          "duration": 0.21
+        },
+        {
+          "text": "had",
+          "time": 38.23,
+          "endTime": 38.55,
+          "duration": 0.32
+        },
+        {
+          "text": "to",
+          "time": 38.55,
+          "endTime": 38.73,
+          "duration": 0.18
+        },
+        {
+          "text": "choose,",
+          "time": 38.73,
+          "endTime": 39.13,
+          "duration": 0.4
+        },
+        {
+          "text": "i",
+          "time": 39.13,
+          "endTime": 39.42,
+          "duration": 0.29
+        },
+        {
+          "text": "would",
+          "time": 39.42,
+          "endTime": 39.63,
+          "duration": 0.21
+        },
+        {
+          "text": "say",
+          "time": 39.63,
+          "endTime": 39.97,
+          "duration": 0.34
+        },
+        {
+          "text": "right",
+          "time": 39.97,
+          "endTime": 40.33,
+          "duration": 0.36
+        },
+        {
+          "text": "now",
+          "time": 40.33,
+          "endTime": 40.89,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 41.21,
+      "endTime": 43.53,
+      "duration": 2.32,
+      "text": "i wanna get him back",
+      "words": [
+        {
+          "text": "i",
+          "time": 41.21,
+          "endTime": 41.83,
+          "duration": 0.62
+        },
+        {
+          "text": "wanna",
+          "time": 41.83,
+          "endTime": 42.6,
+          "duration": 0.77
+        },
+        {
+          "text": "get",
+          "time": 42.6,
+          "endTime": 42.8,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 42.8,
+          "endTime": 43.11,
+          "duration": 0.31
+        },
+        {
+          "text": "back",
+          "time": 43.11,
+          "endTime": 43.53,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 43.53,
+      "endTime": 46.76,
+      "duration": 3.23,
+      "text": "i wanna make him really jealous, wanna make him feel bad",
+      "words": [
+        {
+          "text": "i",
+          "time": 43.53,
+          "endTime": 43.75,
+          "duration": 0.22
+        },
+        {
+          "text": "wanna",
+          "time": 43.75,
+          "endTime": 44.14,
+          "duration": 0.39
+        },
+        {
+          "text": "make",
+          "time": 44.14,
+          "endTime": 44.33,
+          "duration": 0.19
+        },
+        {
+          "text": "him",
+          "time": 44.33,
+          "endTime": 44.48,
+          "duration": 0.15
+        },
+        {
+          "text": "really",
+          "time": 44.48,
+          "endTime": 44.83,
+          "duration": 0.35
+        },
+        {
+          "text": "jealous,",
+          "time": 44.83,
+          "endTime": 45.18,
+          "duration": 0.35
+        },
+        {
+          "text": "wanna",
+          "time": 45.18,
+          "endTime": 45.56,
+          "duration": 0.38
+        },
+        {
+          "text": "make",
+          "time": 45.56,
+          "endTime": 45.73,
+          "duration": 0.17
+        },
+        {
+          "text": "him",
+          "time": 45.73,
+          "endTime": 45.91,
+          "duration": 0.18
+        },
+        {
+          "text": "feel",
+          "time": 45.91,
+          "endTime": 46.26,
+          "duration": 0.35
+        },
+        {
+          "text": "bad",
+          "time": 46.26,
+          "endTime": 46.76,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 46.76,
+      "endTime": 49.44,
+      "duration": 2.68,
+      "text": "oh, i wanna get him back",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 46.76,
+          "endTime": 47.03,
+          "duration": 0.27
+        },
+        {
+          "text": "i",
+          "time": 47.03,
+          "endTime": 47.78,
+          "duration": 0.75
+        },
+        {
+          "text": "wanna",
+          "time": 47.78,
+          "endTime": 48.5,
+          "duration": 0.72
+        },
+        {
+          "text": "get",
+          "time": 48.5,
+          "endTime": 48.67,
+          "duration": 0.17
+        },
+        {
+          "text": "him",
+          "time": 48.67,
+          "endTime": 49.05,
+          "duration": 0.38
+        },
+        {
+          "text": "back",
+          "time": 49.05,
+          "endTime": 49.44,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 49.44,
+      "endTime": 52.64,
+      "duration": 3.2,
+      "text": "'cause, then again, i really miss him and it makes me real sad",
+      "words": [
+        {
+          "text": "'cause,",
+          "time": 49.44,
+          "endTime": 49.64,
+          "duration": 0.2
+        },
+        {
+          "text": "then",
+          "time": 49.64,
+          "endTime": 49.84,
+          "duration": 0.2
+        },
+        {
+          "text": "again,",
+          "time": 49.84,
+          "endTime": 50.15,
+          "duration": 0.31
+        },
+        {
+          "text": "i",
+          "time": 50.15,
+          "endTime": 50.42,
+          "duration": 0.27
+        },
+        {
+          "text": "really",
+          "time": 50.42,
+          "endTime": 50.67,
+          "duration": 0.25
+        },
+        {
+          "text": "miss",
+          "time": 50.67,
+          "endTime": 50.95,
+          "duration": 0.28
+        },
+        {
+          "text": "him",
+          "time": 50.95,
+          "endTime": 51.11,
+          "duration": 0.16
+        },
+        {
+          "text": "and",
+          "time": 51.11,
+          "endTime": 51.3,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "time": 51.3,
+          "endTime": 51.5,
+          "duration": 0.2
+        },
+        {
+          "text": "makes",
+          "time": 51.5,
+          "endTime": 51.68,
+          "duration": 0.18
+        },
+        {
+          "text": "me",
+          "time": 51.68,
+          "endTime": 51.87,
+          "duration": 0.19
+        },
+        {
+          "text": "real",
+          "time": 51.87,
+          "endTime": 52.22,
+          "duration": 0.35
+        },
+        {
+          "text": "sad",
+          "time": 52.22,
+          "endTime": 52.64,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 52.64,
+      "endTime": 55.7,
+      "duration": 3.06,
+      "text": "oh, i want sweet revenge",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 52.64,
+          "endTime": 53.02,
+          "duration": 0.38
+        },
+        {
+          "text": "i",
+          "time": 53.35,
+          "endTime": 53.7,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 53.7,
+          "endTime": 54.2,
+          "duration": 0.5
+        },
+        {
+          "text": "sweet",
+          "time": 54.43,
+          "endTime": 54.82,
+          "duration": 0.39
+        },
+        {
+          "text": "revenge",
+          "time": 54.82,
+          "endTime": 55.7,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 55.7,
+      "endTime": 59.09,
+      "duration": 3.39,
+      "text": "and i want him again",
+      "words": [
+        {
+          "text": "and",
+          "time": 55.7,
+          "endTime": 56.09,
+          "duration": 0.39
+        },
+        {
+          "text": "i",
+          "time": 56.31,
+          "endTime": 56.68,
+          "duration": 0.37
+        },
+        {
+          "text": "want",
+          "time": 56.68,
+          "endTime": 57.16,
+          "duration": 0.48
+        },
+        {
+          "text": "him",
+          "time": 57.36,
+          "endTime": 57.79,
+          "duration": 0.43
+        },
+        {
+          "text": "again",
+          "time": 57.79,
+          "endTime": 59.09,
+          "duration": 1.3
+        }
+      ]
+    },
+    {
+      "time": 59.3,
+      "endTime": 64.02,
+      "duration": 4.72,
+      "text": "i want to get him back, back, back",
+      "words": [
+        {
+          "text": "i",
+          "time": 59.3,
+          "endTime": 59.66,
+          "duration": 0.36
+        },
+        {
+          "text": "want",
+          "time": 59.66,
+          "endTime": 60.29,
+          "duration": 0.63
+        },
+        {
+          "text": "to",
+          "time": 60.95,
+          "endTime": 61.12,
+          "duration": 0.17
+        },
+        {
+          "text": "get",
+          "time": 61.12,
+          "endTime": 61.33,
+          "duration": 0.21
+        },
+        {
+          "text": "him",
+          "time": 61.33,
+          "endTime": 61.72,
+          "duration": 0.39
+        },
+        {
+          "text": "back,",
+          "time": 61.72,
+          "endTime": 62.4,
+          "duration": 0.68
+        },
+        {
+          "text": "back,",
+          "time": 62.4,
+          "endTime": 63.2,
+          "duration": 0.8
+        },
+        {
+          "text": "back",
+          "time": 63.2,
+          "endTime": 64.02,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 64.44,
+      "endTime": 67.42,
+      "duration": 2.98,
+      "text": "so i write him all these letters, then I throw them in the trash",
+      "words": [
+        {
+          "text": "so",
+          "time": 64.44,
+          "endTime": 64.66,
+          "duration": 0.22
+        },
+        {
+          "text": "i",
+          "time": 64.66,
+          "endTime": 64.85,
+          "duration": 0.19
+        },
+        {
+          "text": "write",
+          "time": 64.85,
+          "endTime": 65.06,
+          "duration": 0.21
+        },
+        {
+          "text": "him",
+          "time": 65.06,
+          "endTime": 65.25,
+          "duration": 0.19
+        },
+        {
+          "text": "all",
+          "time": 65.25,
+          "endTime": 65.43,
+          "duration": 0.18
+        },
+        {
+          "text": "these",
+          "time": 65.43,
+          "endTime": 65.6,
+          "duration": 0.17
+        },
+        {
+          "text": "letters,",
+          "time": 65.6,
+          "endTime": 65.97,
+          "duration": 0.37
+        },
+        {
+          "text": "then",
+          "time": 65.97,
+          "endTime": 66.14,
+          "duration": 0.17
+        },
+        {
+          "text": "I",
+          "time": 66.14,
+          "endTime": 66.37,
+          "duration": 0.23
+        },
+        {
+          "text": "throw",
+          "time": 66.37,
+          "endTime": 66.64,
+          "duration": 0.27
+        },
+        {
+          "text": "them",
+          "time": 66.64,
+          "endTime": 66.82,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "time": 66.82,
+          "endTime": 66.99,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 66.99,
+          "endTime": 67.12,
+          "duration": 0.13
+        },
+        {
+          "text": "trash",
+          "time": 67.12,
+          "endTime": 67.42,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 67.42,
+      "endTime": 70.32,
+      "duration": 2.9,
+      "text": "'cause i miss the way he kisses and the way he made me laugh",
+      "words": [
+        {
+          "text": "'cause",
+          "time": 67.42,
+          "endTime": 67.62,
+          "duration": 0.2
+        },
+        {
+          "text": "i",
+          "time": 67.62,
+          "endTime": 67.82,
+          "duration": 0.2
+        },
+        {
+          "text": "miss",
+          "time": 67.82,
+          "endTime": 68.01,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 68.01,
+          "endTime": 68.17,
+          "duration": 0.16
+        },
+        {
+          "text": "way",
+          "time": 68.17,
+          "endTime": 68.35,
+          "duration": 0.18
+        },
+        {
+          "text": "he",
+          "time": 68.35,
+          "endTime": 68.54,
+          "duration": 0.19
+        },
+        {
+          "text": "kisses",
+          "time": 68.54,
+          "endTime": 68.93,
+          "duration": 0.39
+        },
+        {
+          "text": "and",
+          "time": 68.93,
+          "endTime": 69.14,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "time": 69.14,
+          "endTime": 69.31,
+          "duration": 0.17
+        },
+        {
+          "text": "way",
+          "time": 69.31,
+          "endTime": 69.49,
+          "duration": 0.18
+        },
+        {
+          "text": "he",
+          "time": 69.49,
+          "endTime": 69.67,
+          "duration": 0.18
+        },
+        {
+          "text": "made",
+          "time": 69.67,
+          "endTime": 69.86,
+          "duration": 0.19
+        },
+        {
+          "text": "me",
+          "time": 69.86,
+          "endTime": 70.02,
+          "duration": 0.16
+        },
+        {
+          "text": "laugh",
+          "time": 70.02,
+          "endTime": 70.32,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 70.32,
+      "endTime": 73.45,
+      "duration": 3.13,
+      "text": "yeah, i pour my little heart out, but as i'm hitting send",
+      "words": [
+        {
+          "text": "yeah,",
+          "time": 70.32,
+          "endTime": 70.53,
+          "duration": 0.21
+        },
+        {
+          "text": "i",
+          "time": 70.53,
+          "endTime": 70.71,
+          "duration": 0.18
+        },
+        {
+          "text": "pour",
+          "time": 70.71,
+          "endTime": 70.97,
+          "duration": 0.26
+        },
+        {
+          "text": "my",
+          "time": 70.97,
+          "endTime": 71.13,
+          "duration": 0.16
+        },
+        {
+          "text": "little",
+          "time": 71.13,
+          "endTime": 71.37,
+          "duration": 0.24
+        },
+        {
+          "text": "heart",
+          "time": 71.37,
+          "endTime": 71.55,
+          "duration": 0.18
+        },
+        {
+          "text": "out,",
+          "time": 71.55,
+          "endTime": 72.05,
+          "duration": 0.5
+        },
+        {
+          "text": "but",
+          "time": 72.05,
+          "endTime": 72.25,
+          "duration": 0.2
+        },
+        {
+          "text": "as",
+          "time": 72.25,
+          "endTime": 72.44,
+          "duration": 0.19
+        },
+        {
+          "text": "i'm",
+          "time": 72.44,
+          "endTime": 72.6,
+          "duration": 0.16
+        },
+        {
+          "text": "hitting",
+          "time": 72.6,
+          "endTime": 72.96,
+          "duration": 0.36
+        },
+        {
+          "text": "send",
+          "time": 72.96,
+          "endTime": 73.45,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 73.61,
+      "endTime": 76.3,
+      "duration": 2.69,
+      "text": "i picture all the faces of my disappointed friends",
+      "words": [
+        {
+          "text": "i",
+          "time": 73.61,
+          "endTime": 73.73,
+          "duration": 0.12
+        },
+        {
+          "text": "picture",
+          "time": 73.73,
+          "endTime": 74.06,
+          "duration": 0.33
+        },
+        {
+          "text": "all",
+          "time": 74.06,
+          "endTime": 74.33,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 74.33,
+          "endTime": 74.53,
+          "duration": 0.2
+        },
+        {
+          "text": "faces",
+          "time": 74.53,
+          "endTime": 74.83,
+          "duration": 0.3
+        },
+        {
+          "text": "of",
+          "time": 74.83,
+          "endTime": 74.97,
+          "duration": 0.14
+        },
+        {
+          "text": "my",
+          "time": 74.97,
+          "endTime": 75.19,
+          "duration": 0.22
+        },
+        {
+          "text": "disappointed",
+          "time": 75.19,
+          "endTime": 75.9,
+          "duration": 0.71
+        },
+        {
+          "text": "friends",
+          "time": 75.9,
+          "endTime": 76.3,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 76.3,
+      "endTime": 78.97,
+      "duration": 2.67,
+      "text": "because everyone knew all of the shit that he'd do",
+      "words": [
+        {
+          "text": "because",
+          "time": 76.3,
+          "endTime": 76.65,
+          "duration": 0.35
+        },
+        {
+          "text": "everyone",
+          "time": 76.65,
+          "endTime": 77.16,
+          "duration": 0.51
+        },
+        {
+          "text": "knew",
+          "time": 77.16,
+          "endTime": 77.47,
+          "duration": 0.31
+        },
+        {
+          "text": "all",
+          "time": 77.61,
+          "endTime": 77.79,
+          "duration": 0.18
+        },
+        {
+          "text": "of",
+          "time": 77.79,
+          "endTime": 77.96,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 77.96,
+          "endTime": 78.16,
+          "duration": 0.2
+        },
+        {
+          "text": "shit",
+          "time": 78.16,
+          "endTime": 78.34,
+          "duration": 0.18
+        },
+        {
+          "text": "that",
+          "time": 78.34,
+          "endTime": 78.52,
+          "duration": 0.18
+        },
+        {
+          "text": "he'd",
+          "time": 78.52,
+          "endTime": 78.69,
+          "duration": 0.17
+        },
+        {
+          "text": "do",
+          "time": 78.69,
+          "endTime": 78.97,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 79.09,
+      "endTime": 82.17,
+      "duration": 3.08,
+      "text": "he said i was the only girl, but that just wasn't the truth",
+      "words": [
+        {
+          "text": "he",
+          "time": 79.09,
+          "endTime": 79.27,
+          "duration": 0.18
+        },
+        {
+          "text": "said",
+          "time": 79.27,
+          "endTime": 79.47,
+          "duration": 0.2
+        },
+        {
+          "text": "i",
+          "time": 79.47,
+          "endTime": 79.69,
+          "duration": 0.22
+        },
+        {
+          "text": "was",
+          "time": 79.69,
+          "endTime": 79.97,
+          "duration": 0.28
+        },
+        {
+          "text": "the",
+          "time": 79.97,
+          "endTime": 80.15,
+          "duration": 0.18
+        },
+        {
+          "text": "only",
+          "time": 80.15,
+          "endTime": 80.39,
+          "duration": 0.24
+        },
+        {
+          "text": "girl,",
+          "time": 80.39,
+          "endTime": 80.76,
+          "duration": 0.37
+        },
+        {
+          "text": "but",
+          "time": 80.76,
+          "endTime": 80.94,
+          "duration": 0.18
+        },
+        {
+          "text": "that",
+          "time": 80.94,
+          "endTime": 81.14,
+          "duration": 0.2
+        },
+        {
+          "text": "just",
+          "time": 81.14,
+          "endTime": 81.34,
+          "duration": 0.2
+        },
+        {
+          "text": "wasn't",
+          "time": 81.34,
+          "endTime": 81.56,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 81.56,
+          "endTime": 81.74,
+          "duration": 0.18
+        },
+        {
+          "text": "truth",
+          "time": 81.74,
+          "endTime": 82.17,
+          "duration": 0.43
+        }
+      ]
+    },
+    {
+      "time": 82.17,
+      "endTime": 85.2,
+      "duration": 3.03,
+      "text": "and when i told him how he hurt me, he'd tell me i was tripping",
+      "words": [
+        {
+          "text": "and",
+          "time": 82.17,
+          "endTime": 82.27,
+          "duration": 0.1
+        },
+        {
+          "text": "when",
+          "time": 82.27,
+          "endTime": 82.4,
+          "duration": 0.13
+        },
+        {
+          "text": "i",
+          "time": 82.4,
+          "endTime": 82.6,
+          "duration": 0.2
+        },
+        {
+          "text": "told",
+          "time": 82.6,
+          "endTime": 82.8,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 82.8,
+          "endTime": 83,
+          "duration": 0.2
+        },
+        {
+          "text": "how",
+          "time": 83,
+          "endTime": 83.19,
+          "duration": 0.19
+        },
+        {
+          "text": "he",
+          "time": 83.19,
+          "endTime": 83.38,
+          "duration": 0.19
+        },
+        {
+          "text": "hurt",
+          "time": 83.38,
+          "endTime": 83.55,
+          "duration": 0.17
+        },
+        {
+          "text": "me,",
+          "time": 83.55,
+          "endTime": 83.73,
+          "duration": 0.18
+        },
+        {
+          "text": "he'd",
+          "time": 83.73,
+          "endTime": 83.93,
+          "duration": 0.2
+        },
+        {
+          "text": "tell",
+          "time": 83.93,
+          "endTime": 84.1,
+          "duration": 0.17
+        },
+        {
+          "text": "me",
+          "time": 84.1,
+          "endTime": 84.28,
+          "duration": 0.18
+        },
+        {
+          "text": "i",
+          "time": 84.28,
+          "endTime": 84.41,
+          "duration": 0.13
+        },
+        {
+          "text": "was",
+          "time": 84.41,
+          "endTime": 84.63,
+          "duration": 0.22
+        },
+        {
+          "text": "tripping",
+          "time": 84.63,
+          "endTime": 85.2,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 85.2,
+      "endTime": 88.47,
+      "duration": 3.27,
+      "text": "but i am my father's daughter, so maybe i could fix him",
+      "words": [
+        {
+          "text": "but",
+          "time": 85.2,
+          "endTime": 85.37,
+          "duration": 0.17
+        },
+        {
+          "text": "i",
+          "time": 85.37,
+          "endTime": 85.59,
+          "duration": 0.22
+        },
+        {
+          "text": "am",
+          "time": 85.59,
+          "endTime": 85.75,
+          "duration": 0.16
+        },
+        {
+          "text": "my",
+          "time": 85.75,
+          "endTime": 85.95,
+          "duration": 0.2
+        },
+        {
+          "text": "father's",
+          "time": 85.95,
+          "endTime": 86.3,
+          "duration": 0.35
+        },
+        {
+          "text": "daughter,",
+          "time": 86.3,
+          "endTime": 86.93,
+          "duration": 0.63
+        },
+        {
+          "text": "so",
+          "time": 86.93,
+          "endTime": 87.03,
+          "duration": 0.1
+        },
+        {
+          "text": "maybe",
+          "time": 87.03,
+          "endTime": 87.4,
+          "duration": 0.37
+        },
+        {
+          "text": "i",
+          "time": 87.4,
+          "endTime": 87.55,
+          "duration": 0.15
+        },
+        {
+          "text": "could",
+          "time": 87.55,
+          "endTime": 87.78,
+          "duration": 0.23
+        },
+        {
+          "text": "fix",
+          "time": 87.78,
+          "endTime": 88.17,
+          "duration": 0.39
+        },
+        {
+          "text": "him",
+          "time": 88.17,
+          "endTime": 88.47,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 88.49,
+      "endTime": 90.96,
+      "duration": 2.47,
+      "text": "i wanna get him back",
+      "words": [
+        {
+          "text": "i",
+          "time": 88.49,
+          "endTime": 89.28,
+          "duration": 0.79
+        },
+        {
+          "text": "wanna",
+          "time": 89.28,
+          "endTime": 90.01,
+          "duration": 0.73
+        },
+        {
+          "text": "get",
+          "time": 90.01,
+          "endTime": 90.21,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 90.21,
+          "endTime": 90.55,
+          "duration": 0.34
+        },
+        {
+          "text": "back",
+          "time": 90.55,
+          "endTime": 90.96,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 90.96,
+      "endTime": 94.18,
+      "duration": 3.22,
+      "text": "i wanna make him really jealous, wanna make him feel bad",
+      "words": [
+        {
+          "text": "i",
+          "time": 90.96,
+          "endTime": 91.15,
+          "duration": 0.19
+        },
+        {
+          "text": "wanna",
+          "time": 91.15,
+          "endTime": 91.51,
+          "duration": 0.36
+        },
+        {
+          "text": "make",
+          "time": 91.51,
+          "endTime": 91.71,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 91.71,
+          "endTime": 91.9,
+          "duration": 0.19
+        },
+        {
+          "text": "really",
+          "time": 91.9,
+          "endTime": 92.25,
+          "duration": 0.35
+        },
+        {
+          "text": "jealous,",
+          "time": 92.25,
+          "endTime": 92.6,
+          "duration": 0.35
+        },
+        {
+          "text": "wanna",
+          "time": 92.6,
+          "endTime": 92.98,
+          "duration": 0.38
+        },
+        {
+          "text": "make",
+          "time": 92.98,
+          "endTime": 93.15,
+          "duration": 0.17
+        },
+        {
+          "text": "him",
+          "time": 93.15,
+          "endTime": 93.35,
+          "duration": 0.2
+        },
+        {
+          "text": "feel",
+          "time": 93.35,
+          "endTime": 93.71,
+          "duration": 0.36
+        },
+        {
+          "text": "bad",
+          "time": 93.71,
+          "endTime": 94.18,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 94.18,
+      "endTime": 96.87,
+      "duration": 2.69,
+      "text": "oh, i wanna get him back",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 94.18,
+          "endTime": 94.43,
+          "duration": 0.25
+        },
+        {
+          "text": "i",
+          "time": 94.43,
+          "endTime": 95.18,
+          "duration": 0.75
+        },
+        {
+          "text": "wanna",
+          "time": 95.18,
+          "endTime": 95.91,
+          "duration": 0.73
+        },
+        {
+          "text": "get",
+          "time": 95.91,
+          "endTime": 96.1,
+          "duration": 0.19
+        },
+        {
+          "text": "him",
+          "time": 96.1,
+          "endTime": 96.47,
+          "duration": 0.37
+        },
+        {
+          "text": "back",
+          "time": 96.47,
+          "endTime": 96.87,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 96.87,
+      "endTime": 100.02,
+      "duration": 3.15,
+      "text": "'cause, then again, i really miss him and it makes me real sad",
+      "words": [
+        {
+          "text": "'cause,",
+          "time": 96.87,
+          "endTime": 97.08,
+          "duration": 0.21
+        },
+        {
+          "text": "then",
+          "time": 97.08,
+          "endTime": 97.27,
+          "duration": 0.19
+        },
+        {
+          "text": "again,",
+          "time": 97.27,
+          "endTime": 97.56,
+          "duration": 0.29
+        },
+        {
+          "text": "i",
+          "time": 97.56,
+          "endTime": 97.83,
+          "duration": 0.27
+        },
+        {
+          "text": "really",
+          "time": 97.83,
+          "endTime": 98.18,
+          "duration": 0.35
+        },
+        {
+          "text": "miss",
+          "time": 98.18,
+          "endTime": 98.44,
+          "duration": 0.26
+        },
+        {
+          "text": "him",
+          "time": 98.44,
+          "endTime": 98.63,
+          "duration": 0.19
+        },
+        {
+          "text": "and",
+          "time": 98.63,
+          "endTime": 98.79,
+          "duration": 0.16
+        },
+        {
+          "text": "it",
+          "time": 98.79,
+          "endTime": 98.98,
+          "duration": 0.19
+        },
+        {
+          "text": "makes",
+          "time": 98.98,
+          "endTime": 99.18,
+          "duration": 0.2
+        },
+        {
+          "text": "me",
+          "time": 99.18,
+          "endTime": 99.34,
+          "duration": 0.16
+        },
+        {
+          "text": "real",
+          "time": 99.34,
+          "endTime": 99.64,
+          "duration": 0.3
+        },
+        {
+          "text": "sad",
+          "time": 99.64,
+          "endTime": 100.02,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 100.02,
+      "endTime": 103.01,
+      "duration": 2.99,
+      "text": "oh, i want sweet revenge",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 100.02,
+          "endTime": 100.45,
+          "duration": 0.43
+        },
+        {
+          "text": "i",
+          "time": 100.74,
+          "endTime": 101.1,
+          "duration": 0.36
+        },
+        {
+          "text": "want",
+          "time": 101.1,
+          "endTime": 101.55,
+          "duration": 0.45
+        },
+        {
+          "text": "sweet",
+          "time": 101.85,
+          "endTime": 102.27,
+          "duration": 0.42
+        },
+        {
+          "text": "revenge",
+          "time": 102.27,
+          "endTime": 103.01,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 103.01,
+      "endTime": 106.43,
+      "duration": 3.42,
+      "text": "and i want him again",
+      "words": [
+        {
+          "text": "and",
+          "time": 103.01,
+          "endTime": 103.52,
+          "duration": 0.51
+        },
+        {
+          "text": "i",
+          "time": 103.7,
+          "endTime": 104.01,
+          "duration": 0.31
+        },
+        {
+          "text": "want",
+          "time": 104.01,
+          "endTime": 104.52,
+          "duration": 0.51
+        },
+        {
+          "text": "him",
+          "time": 104.74,
+          "endTime": 105.16,
+          "duration": 0.42
+        },
+        {
+          "text": "again",
+          "time": 105.16,
+          "endTime": 106.43,
+          "duration": 1.27
+        }
+      ]
+    },
+    {
+      "time": 106.64,
+      "endTime": 109.96,
+      "duration": 3.32,
+      "text": "i want to get him back",
+      "words": [
+        {
+          "text": "i",
+          "time": 106.64,
+          "endTime": 107.04,
+          "duration": 0.4
+        },
+        {
+          "text": "want",
+          "time": 107.04,
+          "endTime": 107.66,
+          "duration": 0.62
+        },
+        {
+          "text": "to",
+          "time": 108.38,
+          "endTime": 108.51,
+          "duration": 0.13
+        },
+        {
+          "text": "get",
+          "time": 108.51,
+          "endTime": 108.69,
+          "duration": 0.18
+        },
+        {
+          "text": "him",
+          "time": 108.69,
+          "endTime": 109.07,
+          "duration": 0.38
+        },
+        {
+          "text": "back",
+          "time": 109.07,
+          "endTime": 109.96,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 110.33,
+      "endTime": 110.98,
+      "duration": 0.65,
+      "text": "and then?",
+      "words": [
+        {
+          "text": "and",
+          "time": 110.33,
+          "endTime": 110.62,
+          "duration": 0.29
+        },
+        {
+          "text": "then?",
+          "time": 110.62,
+          "endTime": 110.98,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 111.06,
+      "endTime": 111.98,
+      "duration": 0.92,
+      "text": "and then",
+      "words": [
+        {
+          "text": "and",
+          "time": 111.06,
+          "endTime": 111.37,
+          "duration": 0.31
+        },
+        {
+          "text": "then",
+          "time": 111.37,
+          "endTime": 111.98,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 112.18,
+      "endTime": 117.41,
+      "duration": 5.23,
+      "text": "i want to get him back, back, back",
+      "words": [
+        {
+          "text": "i",
+          "time": 112.18,
+          "endTime": 112.95,
+          "duration": 0.77
+        },
+        {
+          "text": "want",
+          "time": 112.95,
+          "endTime": 113.7,
+          "duration": 0.75
+        },
+        {
+          "text": "to",
+          "time": 114.27,
+          "endTime": 114.5,
+          "duration": 0.23
+        },
+        {
+          "text": "get",
+          "time": 114.5,
+          "endTime": 114.68,
+          "duration": 0.18
+        },
+        {
+          "text": "him",
+          "time": 114.68,
+          "endTime": 115.07,
+          "duration": 0.39
+        },
+        {
+          "text": "back,",
+          "time": 115.07,
+          "endTime": 115.75,
+          "duration": 0.68
+        },
+        {
+          "text": "back,",
+          "time": 115.78,
+          "endTime": 116.43,
+          "duration": 0.65
+        },
+        {
+          "text": "back",
+          "time": 116.43,
+          "endTime": 117.41,
+          "duration": 0.98
+        }
+      ]
+    },
+    {
+      "time": 117.66,
+      "endTime": 120.22,
+      "duration": 2.56,
+      "text": "i wanna key his car",
+      "words": [
+        {
+          "text": "i",
+          "time": 117.66,
+          "endTime": 117.85,
+          "duration": 0.19
+        },
+        {
+          "text": "wanna",
+          "time": 117.85,
+          "endTime": 118.22,
+          "duration": 0.37
+        },
+        {
+          "text": "key",
+          "time": 118.22,
+          "endTime": 118.53,
+          "duration": 0.31
+        },
+        {
+          "text": "his",
+          "time": 118.53,
+          "endTime": 118.88,
+          "duration": 0.35
+        },
+        {
+          "text": "car",
+          "time": 118.88,
+          "endTime": 120.22,
+          "duration": 1.34
+        }
+      ]
+    },
+    {
+      "time": 120.62,
+      "endTime": 122.96,
+      "duration": 2.34,
+      "text": "i wanna make him lunch",
+      "words": [
+        {
+          "text": "i",
+          "time": 120.62,
+          "endTime": 120.72,
+          "duration": 0.1
+        },
+        {
+          "text": "wanna",
+          "time": 120.72,
+          "endTime": 121.06,
+          "duration": 0.34
+        },
+        {
+          "text": "make",
+          "time": 121.06,
+          "endTime": 121.38,
+          "duration": 0.32
+        },
+        {
+          "text": "him",
+          "time": 121.38,
+          "endTime": 121.8,
+          "duration": 0.42
+        },
+        {
+          "text": "lunch",
+          "time": 121.8,
+          "endTime": 122.96,
+          "duration": 1.16
+        }
+      ]
+    },
+    {
+      "time": 123.51,
+      "endTime": 125.98,
+      "duration": 2.47,
+      "text": "i wanna break his heart",
+      "words": [
+        {
+          "text": "i",
+          "time": 123.51,
+          "endTime": 123.71,
+          "duration": 0.2
+        },
+        {
+          "text": "wanna",
+          "time": 123.71,
+          "endTime": 124.1,
+          "duration": 0.39
+        },
+        {
+          "text": "break",
+          "time": 124.1,
+          "endTime": 124.4,
+          "duration": 0.3
+        },
+        {
+          "text": "his",
+          "time": 124.4,
+          "endTime": 124.75,
+          "duration": 0.35
+        },
+        {
+          "text": "heart",
+          "time": 124.75,
+          "endTime": 125.98,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 126.57,
+      "endTime": 129.61,
+      "duration": 3.04,
+      "text": "then be the one to stitch it up",
+      "words": [
+        {
+          "text": "then",
+          "time": 126.57,
+          "endTime": 126.67,
+          "duration": 0.1
+        },
+        {
+          "text": "be",
+          "time": 126.67,
+          "endTime": 126.85,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "time": 126.85,
+          "endTime": 127.05,
+          "duration": 0.2
+        },
+        {
+          "text": "one",
+          "time": 127.05,
+          "endTime": 127.33,
+          "duration": 0.28
+        },
+        {
+          "text": "to",
+          "time": 127.33,
+          "endTime": 127.7,
+          "duration": 0.37
+        },
+        {
+          "text": "stitch",
+          "time": 127.7,
+          "endTime": 128.09,
+          "duration": 0.39
+        },
+        {
+          "text": "it",
+          "time": 128.09,
+          "endTime": 128.47,
+          "duration": 0.38
+        },
+        {
+          "text": "up",
+          "time": 128.47,
+          "endTime": 129.61,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 129.61,
+      "endTime": 132.09,
+      "duration": 2.48,
+      "text": "wanna kiss his face",
+      "words": [
+        {
+          "text": "wanna",
+          "time": 129.61,
+          "endTime": 129.96,
+          "duration": 0.35
+        },
+        {
+          "text": "kiss",
+          "time": 129.96,
+          "endTime": 130.33,
+          "duration": 0.37
+        },
+        {
+          "text": "his",
+          "time": 130.33,
+          "endTime": 130.69,
+          "duration": 0.36
+        },
+        {
+          "text": "face",
+          "time": 130.69,
+          "endTime": 132.09,
+          "duration": 1.4
+        }
+      ]
+    },
+    {
+      "time": 132.56,
+      "endTime": 135.12,
+      "duration": 2.56,
+      "text": "with an uppercut",
+      "words": [
+        {
+          "text": "with",
+          "time": 132.56,
+          "endTime": 132.71,
+          "duration": 0.15
+        },
+        {
+          "text": "an",
+          "time": 132.71,
+          "endTime": 132.98,
+          "duration": 0.27
+        },
+        {
+          "text": "uppercut",
+          "time": 132.98,
+          "endTime": 135.12,
+          "duration": 2.14
+        }
+      ]
+    },
+    {
+      "time": 135.4,
+      "endTime": 137.75,
+      "duration": 2.35,
+      "text": "i wanna meet his mom",
+      "words": [
+        {
+          "text": "i",
+          "time": 135.4,
+          "endTime": 135.53,
+          "duration": 0.13
+        },
+        {
+          "text": "wanna",
+          "time": 135.53,
+          "endTime": 135.88,
+          "duration": 0.35
+        },
+        {
+          "text": "meet",
+          "time": 135.88,
+          "endTime": 136.24,
+          "duration": 0.36
+        },
+        {
+          "text": "his",
+          "time": 136.24,
+          "endTime": 136.63,
+          "duration": 0.39
+        },
+        {
+          "text": "mom",
+          "time": 136.63,
+          "endTime": 137.75,
+          "duration": 1.12
+        }
+      ]
+    },
+    {
+      "time": 138.53,
+      "endTime": 141.13,
+      "duration": 2.6,
+      "text": "just to tell her her son sucks",
+      "words": [
+        {
+          "text": "just",
+          "time": 138.53,
+          "endTime": 138.63,
+          "duration": 0.1
+        },
+        {
+          "text": "to",
+          "time": 138.63,
+          "endTime": 138.81,
+          "duration": 0.18
+        },
+        {
+          "text": "tell",
+          "time": 138.81,
+          "endTime": 139.03,
+          "duration": 0.22
+        },
+        {
+          "text": "her",
+          "time": 139.03,
+          "endTime": 139.41,
+          "duration": 0.38
+        },
+        {
+          "text": "her",
+          "time": 139.41,
+          "endTime": 139.73,
+          "duration": 0.32
+        },
+        {
+          "text": "son",
+          "time": 139.73,
+          "endTime": 140.22,
+          "duration": 0.49
+        },
+        {
+          "text": "sucks",
+          "time": 140.22,
+          "endTime": 141.13,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 141.13,
+      "endTime": 144.29,
+      "duration": 3.16,
+      "text": "oh, i wanna key his car, i wanna make him lunch",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 141.13,
+          "endTime": 141.33,
+          "duration": 0.2
+        },
+        {
+          "text": "i",
+          "time": 141.33,
+          "endTime": 141.53,
+          "duration": 0.2
+        },
+        {
+          "text": "wanna",
+          "time": 141.53,
+          "endTime": 141.84,
+          "duration": 0.31
+        },
+        {
+          "text": "key",
+          "time": 141.84,
+          "endTime": 142.04,
+          "duration": 0.2
+        },
+        {
+          "text": "his",
+          "time": 142.04,
+          "endTime": 142.38,
+          "duration": 0.34
+        },
+        {
+          "text": "car,",
+          "time": 142.38,
+          "endTime": 142.79,
+          "duration": 0.41
+        },
+        {
+          "text": "i",
+          "time": 142.79,
+          "endTime": 142.93,
+          "duration": 0.14
+        },
+        {
+          "text": "wanna",
+          "time": 142.93,
+          "endTime": 143.26,
+          "duration": 0.33
+        },
+        {
+          "text": "make",
+          "time": 143.26,
+          "endTime": 143.54,
+          "duration": 0.28
+        },
+        {
+          "text": "him",
+          "time": 143.54,
+          "endTime": 143.89,
+          "duration": 0.35
+        },
+        {
+          "text": "lunch",
+          "time": 143.89,
+          "endTime": 144.29,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 144.29,
+      "endTime": 147.34,
+      "duration": 3.05,
+      "text": "i wanna break his heart, stitch it right back up",
+      "words": [
+        {
+          "text": "i",
+          "time": 144.29,
+          "endTime": 144.49,
+          "duration": 0.2
+        },
+        {
+          "text": "wanna",
+          "time": 144.49,
+          "endTime": 144.74,
+          "duration": 0.25
+        },
+        {
+          "text": "break",
+          "time": 144.74,
+          "endTime": 145.01,
+          "duration": 0.27
+        },
+        {
+          "text": "his",
+          "time": 145.01,
+          "endTime": 145.36,
+          "duration": 0.35
+        },
+        {
+          "text": "heart,",
+          "time": 145.36,
+          "endTime": 145.68,
+          "duration": 0.32
+        },
+        {
+          "text": "stitch",
+          "time": 145.82,
+          "endTime": 146.05,
+          "duration": 0.23
+        },
+        {
+          "text": "it",
+          "time": 146.05,
+          "endTime": 146.26,
+          "duration": 0.21
+        },
+        {
+          "text": "right",
+          "time": 146.26,
+          "endTime": 146.46,
+          "duration": 0.2
+        },
+        {
+          "text": "back",
+          "time": 146.46,
+          "endTime": 146.81,
+          "duration": 0.35
+        },
+        {
+          "text": "up",
+          "time": 146.81,
+          "endTime": 147.34,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 147.34,
+      "endTime": 150.17,
+      "duration": 2.83,
+      "text": "i wanna kiss his face with an uppercut",
+      "words": [
+        {
+          "text": "i",
+          "time": 147.34,
+          "endTime": 147.47,
+          "duration": 0.13
+        },
+        {
+          "text": "wanna",
+          "time": 147.47,
+          "endTime": 147.8,
+          "duration": 0.33
+        },
+        {
+          "text": "kiss",
+          "time": 147.8,
+          "endTime": 148.02,
+          "duration": 0.22
+        },
+        {
+          "text": "his",
+          "time": 148.02,
+          "endTime": 148.32,
+          "duration": 0.3
+        },
+        {
+          "text": "face",
+          "time": 148.32,
+          "endTime": 148.71,
+          "duration": 0.39
+        },
+        {
+          "text": "with",
+          "time": 148.8,
+          "endTime": 149.07,
+          "duration": 0.27
+        },
+        {
+          "text": "an",
+          "time": 149.07,
+          "endTime": 149.29,
+          "duration": 0.22
+        },
+        {
+          "text": "uppercut",
+          "time": 149.29,
+          "endTime": 150.17,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 150.37,
+      "endTime": 153.74,
+      "duration": 3.37,
+      "text": "i wanna meet his mom, and tell her her son sucks, yeah",
+      "words": [
+        {
+          "text": "i",
+          "time": 150.37,
+          "endTime": 150.47,
+          "duration": 0.1
+        },
+        {
+          "text": "wanna",
+          "time": 150.47,
+          "endTime": 150.77,
+          "duration": 0.3
+        },
+        {
+          "text": "meet",
+          "time": 150.77,
+          "endTime": 150.99,
+          "duration": 0.22
+        },
+        {
+          "text": "his",
+          "time": 150.99,
+          "endTime": 151.3,
+          "duration": 0.31
+        },
+        {
+          "text": "mom,",
+          "time": 151.3,
+          "endTime": 151.76,
+          "duration": 0.46
+        },
+        {
+          "text": "and",
+          "time": 151.76,
+          "endTime": 151.89,
+          "duration": 0.13
+        },
+        {
+          "text": "tell",
+          "time": 151.89,
+          "endTime": 152.05,
+          "duration": 0.16
+        },
+        {
+          "text": "her",
+          "time": 152.05,
+          "endTime": 152.22,
+          "duration": 0.17
+        },
+        {
+          "text": "her",
+          "time": 152.22,
+          "endTime": 152.55,
+          "duration": 0.33
+        },
+        {
+          "text": "son",
+          "time": 152.55,
+          "endTime": 152.9,
+          "duration": 0.35
+        },
+        {
+          "text": "sucks,",
+          "time": 152.9,
+          "endTime": 153.29,
+          "duration": 0.39
+        },
+        {
+          "text": "yeah",
+          "time": 153.29,
+          "endTime": 153.74,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 153.72,
+      "endTime": 156.16,
+      "duration": 2.44,
+      "text": "i wanna get him back",
+      "words": [
+        {
+          "text": "i",
+          "time": 153.72,
+          "endTime": 154.41,
+          "duration": 0.69
+        },
+        {
+          "text": "wanna",
+          "time": 154.41,
+          "endTime": 155.14,
+          "duration": 0.73
+        },
+        {
+          "text": "get",
+          "time": 155.14,
+          "endTime": 155.34,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 155.34,
+          "endTime": 155.76,
+          "duration": 0.42
+        },
+        {
+          "text": "back",
+          "time": 155.76,
+          "endTime": 156.16,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 156.16,
+      "endTime": 159.38,
+      "duration": 3.22,
+      "text": "i wanna make him really jealous, wanna make him feel bad",
+      "words": [
+        {
+          "text": "i",
+          "time": 156.16,
+          "endTime": 156.29,
+          "duration": 0.13
+        },
+        {
+          "text": "wanna",
+          "time": 156.29,
+          "endTime": 156.71,
+          "duration": 0.42
+        },
+        {
+          "text": "make",
+          "time": 156.71,
+          "endTime": 156.88,
+          "duration": 0.17
+        },
+        {
+          "text": "him",
+          "time": 156.88,
+          "endTime": 157.06,
+          "duration": 0.18
+        },
+        {
+          "text": "really",
+          "time": 157.06,
+          "endTime": 157.39,
+          "duration": 0.33
+        },
+        {
+          "text": "jealous,",
+          "time": 157.39,
+          "endTime": 157.79,
+          "duration": 0.4
+        },
+        {
+          "text": "wanna",
+          "time": 157.79,
+          "endTime": 158.18,
+          "duration": 0.39
+        },
+        {
+          "text": "make",
+          "time": 158.18,
+          "endTime": 158.34,
+          "duration": 0.16
+        },
+        {
+          "text": "him",
+          "time": 158.34,
+          "endTime": 158.53,
+          "duration": 0.19
+        },
+        {
+          "text": "feel",
+          "time": 158.53,
+          "endTime": 158.84,
+          "duration": 0.31
+        },
+        {
+          "text": "bad",
+          "time": 158.84,
+          "endTime": 159.38,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 159.38,
+      "endTime": 161.99,
+      "duration": 2.61,
+      "text": "oh, i wanna get him back",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 159.38,
+          "endTime": 159.61,
+          "duration": 0.23
+        },
+        {
+          "text": "i",
+          "time": 159.61,
+          "endTime": 160.36,
+          "duration": 0.75
+        },
+        {
+          "text": "wanna",
+          "time": 160.36,
+          "endTime": 161.08,
+          "duration": 0.72
+        },
+        {
+          "text": "get",
+          "time": 161.08,
+          "endTime": 161.25,
+          "duration": 0.17
+        },
+        {
+          "text": "him",
+          "time": 161.25,
+          "endTime": 161.65,
+          "duration": 0.4
+        },
+        {
+          "text": "back",
+          "time": 161.65,
+          "endTime": 161.99,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 161.99,
+      "endTime": 165.45,
+      "duration": 3.46,
+      "text": "'cause, then again, i really miss him and it makes me real sad",
+      "words": [
+        {
+          "text": "'cause,",
+          "time": 161.99,
+          "endTime": 162.23,
+          "duration": 0.24
+        },
+        {
+          "text": "then",
+          "time": 162.23,
+          "endTime": 162.48,
+          "duration": 0.25
+        },
+        {
+          "text": "again,",
+          "time": 162.48,
+          "endTime": 162.82,
+          "duration": 0.34
+        },
+        {
+          "text": "i",
+          "time": 162.82,
+          "endTime": 162.99,
+          "duration": 0.17
+        },
+        {
+          "text": "really",
+          "time": 162.99,
+          "endTime": 163.24,
+          "duration": 0.25
+        },
+        {
+          "text": "miss",
+          "time": 163.24,
+          "endTime": 163.45,
+          "duration": 0.21
+        },
+        {
+          "text": "him",
+          "time": 163.45,
+          "endTime": 163.74,
+          "duration": 0.29
+        },
+        {
+          "text": "and",
+          "time": 163.74,
+          "endTime": 163.92,
+          "duration": 0.18
+        },
+        {
+          "text": "it",
+          "time": 163.92,
+          "endTime": 164.09,
+          "duration": 0.17
+        },
+        {
+          "text": "makes",
+          "time": 164.09,
+          "endTime": 164.24,
+          "duration": 0.15
+        },
+        {
+          "text": "me",
+          "time": 164.24,
+          "endTime": 164.42,
+          "duration": 0.18
+        },
+        {
+          "text": "real",
+          "time": 164.42,
+          "endTime": 164.77,
+          "duration": 0.35
+        },
+        {
+          "text": "sad",
+          "time": 164.77,
+          "endTime": 165.45,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 165.45,
+      "endTime": 168.24,
+      "duration": 2.79,
+      "text": "oh, i want sweet revenge",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 165.45,
+          "endTime": 165.86,
+          "duration": 0.41
+        },
+        {
+          "text": "i",
+          "time": 165.97,
+          "endTime": 166.32,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 166.32,
+          "endTime": 166.97,
+          "duration": 0.65
+        },
+        {
+          "text": "sweet",
+          "time": 167.04,
+          "endTime": 167.39,
+          "duration": 0.35
+        },
+        {
+          "text": "revenge",
+          "time": 167.39,
+          "endTime": 168.24,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 168.24,
+      "endTime": 171.64,
+      "duration": 3.4,
+      "text": "and i want him again",
+      "words": [
+        {
+          "text": "and",
+          "time": 168.24,
+          "endTime": 168.67,
+          "duration": 0.43
+        },
+        {
+          "text": "i",
+          "time": 168.9,
+          "endTime": 169.26,
+          "duration": 0.36
+        },
+        {
+          "text": "want",
+          "time": 169.26,
+          "endTime": 169.75,
+          "duration": 0.49
+        },
+        {
+          "text": "him",
+          "time": 169.98,
+          "endTime": 170.45,
+          "duration": 0.47
+        },
+        {
+          "text": "again",
+          "time": 170.45,
+          "endTime": 171.64,
+          "duration": 1.19
+        }
+      ]
+    },
+    {
+      "time": 171.87,
+      "endTime": 175.11,
+      "duration": 3.24,
+      "text": "i want to get him back",
+      "words": [
+        {
+          "text": "i",
+          "time": 171.87,
+          "endTime": 172.22,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 172.22,
+          "endTime": 172.76,
+          "duration": 0.54
+        },
+        {
+          "text": "to",
+          "time": 173.47,
+          "endTime": 173.67,
+          "duration": 0.2
+        },
+        {
+          "text": "get",
+          "time": 173.67,
+          "endTime": 173.87,
+          "duration": 0.2
+        },
+        {
+          "text": "him",
+          "time": 173.87,
+          "endTime": 174.24,
+          "duration": 0.37
+        },
+        {
+          "text": "back",
+          "time": 174.24,
+          "endTime": 175.11,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 175.62,
+      "endTime": 176.18,
+      "duration": 0.56,
+      "text": "and then?",
+      "words": [
+        {
+          "text": "and",
+          "time": 175.62,
+          "endTime": 175.74,
+          "duration": 0.12
+        },
+        {
+          "text": "then?",
+          "time": 175.74,
+          "endTime": 176.18,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 176.28,
+      "endTime": 177.14,
+      "duration": 0.86,
+      "text": "and then",
+      "words": [
+        {
+          "text": "and",
+          "time": 176.28,
+          "endTime": 176.53,
+          "duration": 0.25
+        },
+        {
+          "text": "then",
+          "time": 176.53,
+          "endTime": 177.14,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 177.44,
+      "endTime": 183.8,
+      "duration": 6.36,
+      "text": "i want to get him back, back, back",
+      "words": [
+        {
+          "text": "i",
+          "time": 177.44,
+          "endTime": 178.16,
+          "duration": 0.72
+        },
+        {
+          "text": "want",
+          "time": 178.16,
+          "endTime": 179,
+          "duration": 0.84
+        },
+        {
+          "text": "to",
+          "time": 179.45,
+          "endTime": 179.67,
+          "duration": 0.22
+        },
+        {
+          "text": "get",
+          "time": 179.67,
+          "endTime": 179.88,
+          "duration": 0.21
+        },
+        {
+          "text": "him",
+          "time": 179.88,
+          "endTime": 180.23,
+          "duration": 0.35
+        },
+        {
+          "text": "back,",
+          "time": 180.23,
+          "endTime": 180.91,
+          "duration": 0.68
+        },
+        {
+          "text": "back,",
+          "time": 180.95,
+          "endTime": 181.65,
+          "duration": 0.7
+        },
+        {
+          "text": "back",
+          "time": 181.65,
+          "endTime": 183.8,
+          "duration": 2.15
+        }
+      ]
+    },
+    {
+      "time": 186.15,
+      "endTime": 190.6,
+      "duration": 4.45,
+      "text": "i'll get him, i'll get him, i'll get him, i'll get him back",
+      "words": [
+        {
+          "text": "i'll",
+          "time": 186.15,
+          "endTime": 186.25,
+          "duration": 0.1
+        },
+        {
+          "text": "get",
+          "time": 186.25,
+          "endTime": 186.46,
+          "duration": 0.21
+        },
+        {
+          "text": "him,",
+          "time": 186.46,
+          "endTime": 186.77,
+          "duration": 0.31
+        },
+        {
+          "text": "i'll",
+          "time": 186.89,
+          "endTime": 187.16,
+          "duration": 0.27
+        },
+        {
+          "text": "get",
+          "time": 187.16,
+          "endTime": 187.29,
+          "duration": 0.13
+        },
+        {
+          "text": "him,",
+          "time": 187.29,
+          "endTime": 187.53,
+          "duration": 0.24
+        },
+        {
+          "text": "i'll",
+          "time": 187.64,
+          "endTime": 187.84,
+          "duration": 0.2
+        },
+        {
+          "text": "get",
+          "time": 187.84,
+          "endTime": 188.04,
+          "duration": 0.2
+        },
+        {
+          "text": "him,",
+          "time": 188.04,
+          "endTime": 188.26,
+          "duration": 0.22
+        },
+        {
+          "text": "i'll",
+          "time": 188.38,
+          "endTime": 188.53,
+          "duration": 0.15
+        },
+        {
+          "text": "get",
+          "time": 188.53,
+          "endTime": 188.71,
+          "duration": 0.18
+        },
+        {
+          "text": "him",
+          "time": 188.71,
+          "endTime": 189.11,
+          "duration": 0.4
+        },
+        {
+          "text": "back",
+          "time": 189.11,
+          "endTime": 190.6,
+          "duration": 1.49
+        }
+      ]
+    },
+    {
+      "time": 191.46,
+      "endTime": 194.44,
+      "duration": 2.98,
+      "text": "get him back",
+      "words": [
+        {
+          "text": "get",
+          "time": 191.46,
+          "endTime": 191.82,
+          "duration": 0.36
+        },
+        {
+          "text": "him",
+          "time": 191.82,
+          "endTime": 192.17,
+          "duration": 0.35
+        },
+        {
+          "text": "back",
+          "time": 192.17,
+          "endTime": 194.44,
+          "duration": 2.27
+        }
+      ]
+    },
+    {
+      "time": 195.93,
+      "endTime": 199.55,
+      "duration": 3.62,
+      "text": "i'm gonna get him so good, he's not even gonna know what hit him",
+      "words": [
+        {
+          "text": "i'm",
+          "time": 195.93,
+          "endTime": 196.07,
+          "duration": 0.14
+        },
+        {
+          "text": "gonna",
+          "time": 196.07,
+          "endTime": 196.33,
+          "duration": 0.26
+        },
+        {
+          "text": "get",
+          "time": 196.33,
+          "endTime": 196.57,
+          "duration": 0.24
+        },
+        {
+          "text": "him",
+          "time": 196.57,
+          "endTime": 196.8,
+          "duration": 0.23
+        },
+        {
+          "text": "so",
+          "time": 196.8,
+          "endTime": 197.23,
+          "duration": 0.43
+        },
+        {
+          "text": "good,",
+          "time": 197.23,
+          "endTime": 197.59,
+          "duration": 0.36
+        },
+        {
+          "text": "he's",
+          "time": 197.59,
+          "endTime": 197.75,
+          "duration": 0.16
+        },
+        {
+          "text": "not",
+          "time": 197.75,
+          "endTime": 197.88,
+          "duration": 0.13
+        },
+        {
+          "text": "even",
+          "time": 197.88,
+          "endTime": 198.05,
+          "duration": 0.17
+        },
+        {
+          "text": "gonna",
+          "time": 198.05,
+          "endTime": 198.32,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "time": 198.32,
+          "endTime": 198.67,
+          "duration": 0.35
+        },
+        {
+          "text": "what",
+          "time": 198.67,
+          "endTime": 198.97,
+          "duration": 0.3
+        },
+        {
+          "text": "hit",
+          "time": 199.07,
+          "endTime": 199.31,
+          "duration": 0.24
+        },
+        {
+          "text": "him",
+          "time": 199.31,
+          "endTime": 199.55,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 199.61,
+      "endTime": 202.7,
+      "duration": 3.09,
+      "text": "he's gonna love me and hate me at the same time",
+      "words": [
+        {
+          "text": "he's",
+          "time": 199.61,
+          "endTime": 199.82,
+          "duration": 0.21
+        },
+        {
+          "text": "gonna",
+          "time": 199.82,
+          "endTime": 200.12,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "time": 200.12,
+          "endTime": 200.3,
+          "duration": 0.18
+        },
+        {
+          "text": "me",
+          "time": 200.3,
+          "endTime": 200.57,
+          "duration": 0.27
+        },
+        {
+          "text": "and",
+          "time": 200.57,
+          "endTime": 200.75,
+          "duration": 0.18
+        },
+        {
+          "text": "hate",
+          "time": 200.75,
+          "endTime": 201,
+          "duration": 0.25
+        },
+        {
+          "text": "me",
+          "time": 201,
+          "endTime": 201.2,
+          "duration": 0.2
+        },
+        {
+          "text": "at",
+          "time": 201.2,
+          "endTime": 201.37,
+          "duration": 0.17
+        },
+        {
+          "text": "the",
+          "time": 201.37,
+          "endTime": 201.47,
+          "duration": 0.1
+        },
+        {
+          "text": "same",
+          "time": 201.47,
+          "endTime": 201.88,
+          "duration": 0.41
+        },
+        {
+          "text": "time",
+          "time": 201.88,
+          "endTime": 202.7,
+          "duration": 0.82
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\ni met a guy in the summer and i left him in the spring\nhe argued with me about everything\nhe had an ego and a temper and a wandering eye\nhe said he's six foot two, and i'm like, \"dude, nice try\"\nbut he was so much fun, and he had such weird friends\nand he would take us out to parties, and the night would never end\nanother song, another club, another bar, another dance\nand when he said something wrong, he'd just fly me to france\nso i miss him some nights when i'm feeling depressed\ntill i remember every time he made a pass on my friend\ndo i love him? do i hate him? i guess it's up and down\nif i had to choose, i would say right now\ni wanna get him back\ni wanna make him really jealous, wanna make him feel bad\noh, i wanna get him back\n'cause, then again, i really miss him and it makes me real sad\noh, i want sweet revenge\nand i want him again\ni want to get him back, back, back\nso i write him all these letters, then I throw them in the trash\n'cause i miss the way he kisses and the way he made me laugh\nyeah, i pour my little heart out, but as i'm hitting send\ni picture all the faces of my disappointed friends\nbecause everyone knew all of the shit that he'd do\nhe said i was the only girl, but that just wasn't the truth\nand when i told him how he hurt me, he'd tell me i was tripping\nbut i am my father's daughter, so maybe i could fix him\ni wanna get him back\ni wanna make him really jealous, wanna make him feel bad\noh, i wanna get him back\n'cause, then again, i really miss him and it makes me real sad\noh, i want sweet revenge\nand i want him again\ni want to get him back\nand then?\nand then\ni want to get him back, back, back\ni wanna key his car\ni wanna make him lunch\ni wanna break his heart\nthen be the one to stitch it up\nwanna kiss his face\nwith an uppercut\ni wanna meet his mom\njust to tell her her son sucks\noh, i wanna key his car, i wanna make him lunch\ni wanna break his heart, stitch it right back up\ni wanna kiss his face with an uppercut\ni wanna meet his mom, and tell her her son sucks, yeah\ni wanna get him back\ni wanna make him really jealous, wanna make him feel bad\noh, i wanna get him back\n'cause, then again, i really miss him and it makes me real sad\noh, i want sweet revenge\nand i want him again\ni want to get him back\nand then?\nand then\ni want to get him back, back, back\ni'll get him, i'll get him, i'll get him, i'll get him back\nget him back\ni'm gonna get him so good, he's not even gonna know what hit him\nhe's gonna love me and hate me at the same time"
+}

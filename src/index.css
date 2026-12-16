@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+  body {
+    background-color: #0c0e12;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    color-scheme: dark;
+  }
+}
+
+/* ── High-Performance Matte Surfaces (120 FPS / Zero GPU Blur Lag) ── */
+.matte-panel {
+  background-color: #14171f;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.matte-dock {
+  background-color: #14171f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 36px -4px rgba(0, 0, 0, 0.65);
+}
+
+.matte-card {
+  background-color: #1a1d26;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.matte-card:hover {
+  background-color: #222634;
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+/* ── Slim High-Performance Scrollbar ── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.12) transparent;
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Range input for Scrubber & Volume ── */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: transparent;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffffff;
+  margin-top: -4px;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+}
+.range-group:hover input[type='range']::-webkit-slider-thumb,
+input[type='range']:active::-webkit-slider-thumb {
+  opacity: 1;
+}
+
+input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: transparent;
+}
+input[type='range']::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+}
+.range-group:hover input[type='range']::-moz-range-thumb {
+  opacity: 1;
+}
+
+/* ── Cross-Browser Vynity Crossfade Slider (Always 100% visible on Firefox & WebKit) ── */
+.vynity-crossfade-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+  background-color: #4d4d4d;
+}
+
+.vynity-crossfade-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+.vynity-crossfade-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff !important;
+  opacity: 1 !important;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  margin-top: -5px;
+  transition: transform 0.1s ease;
+}
+
+.vynity-crossfade-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #ffffff !important;
+}
+
+.vynity-crossfade-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+  border: none;
+}
+
+.vynity-crossfade-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: #ffffff !important;
+  opacity: 1 !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.vynity-crossfade-slider::-moz-range-thumb:hover {
+  transform: scale(1.15);
+  background: #ffffff !important;
+}
+
+/* ── Vynity Animated Equalizer ── */
+@keyframes vynity-eq-1 { 0%, 100% { height: 4px; } 50% { height: 16px; } }
+@keyframes vynity-eq-2 { 0%, 100% { height: 14px; } 50% { height: 6px; } }
+@keyframes vynity-eq-3 { 0%, 100% { height: 8px; } 50% { height: 18px; } }
+@keyframes vynity-eq-4 { 0%, 100% { height: 16px; } 50% { height: 4px; } }
+
+.animate-vynity-eq-1 { animation: vynity-eq-1 0.75s ease-in-out infinite; }
+.animate-vynity-eq-2 { animation: vynity-eq-2 0.65s ease-in-out infinite; }
+.animate-vynity-eq-3 { animation: vynity-eq-3 0.85s ease-in-out infinite; }
+.animate-vynity-eq-4 { animation: vynity-eq-4 0.7s ease-in-out infinite; }
+
+/* ── Vynity Spinning Vinyl Animation ── */
+@keyframes vynity-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+

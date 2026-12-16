@@ -1,0 +1,2877 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 16.88,
+      "duration": 16.88,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 17.18,
+      "endTime": 19.34,
+      "duration": 2.16,
+      "text": "Do the D. A. N. C. E.",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 17.18,
+          "endTime": 17.54,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 17.54,
+          "endTime": 17.75,
+          "duration": 0.21
+        },
+        {
+          "text": "D.",
+          "hasTrailingSpace": false,
+          "time": 17.75,
+          "endTime": 18.35,
+          "duration": 0.6
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 18.35,
+          "endTime": 18.47,
+          "duration": 0.12
+        },
+        {
+          "text": "N.",
+          "hasTrailingSpace": false,
+          "time": 18.47,
+          "endTime": 18.56,
+          "duration": 0.09
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 18.56,
+          "endTime": 19.31,
+          "duration": 0.75
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 19.31,
+          "endTime": 19.34,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 19.34,
+      "endTime": 21.44,
+      "duration": 2.1,
+      "text": "1 2 3 4 fight",
+      "words": [
+        {
+          "text": "1",
+          "hasTrailingSpace": true,
+          "time": 19.34,
+          "endTime": 19.67,
+          "duration": 0.33
+        },
+        {
+          "text": "2",
+          "hasTrailingSpace": true,
+          "time": 19.67,
+          "endTime": 19.88,
+          "duration": 0.21
+        },
+        {
+          "text": "3",
+          "hasTrailingSpace": true,
+          "time": 19.88,
+          "endTime": 20.15,
+          "duration": 0.27
+        },
+        {
+          "text": "4",
+          "hasTrailingSpace": true,
+          "time": 20.15,
+          "endTime": 20.39,
+          "duration": 0.24
+        },
+        {
+          "text": "fight",
+          "hasTrailingSpace": false,
+          "time": 20.39,
+          "endTime": 21.44,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 21.44,
+      "endTime": 23.36,
+      "duration": 1.92,
+      "text": "Stick to the B. E. A. T.",
+      "words": [
+        {
+          "text": "Stick",
+          "hasTrailingSpace": true,
+          "time": 21.44,
+          "endTime": 21.8,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 21.8,
+          "endTime": 22.04,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 22.04,
+          "endTime": 22.31,
+          "duration": 0.27
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 22.31,
+          "endTime": 22.55,
+          "duration": 0.24
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 22.55,
+          "endTime": 23.15,
+          "duration": 0.6
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 23.15,
+          "endTime": 23.18,
+          "duration": 0.03
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 23.18,
+          "endTime": 23.36,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 23.36,
+      "endTime": 25.37,
+      "duration": 2.01,
+      "text": "Get ready to ignite",
+      "words": [
+        {
+          "text": "Get",
+          "hasTrailingSpace": true,
+          "time": 23.36,
+          "endTime": 23.63,
+          "duration": 0.27
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 23.63,
+          "endTime": 24.11,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 24.11,
+          "endTime": 24.47,
+          "duration": 0.36
+        },
+        {
+          "text": "ignite",
+          "hasTrailingSpace": false,
+          "time": 24.47,
+          "endTime": 25.37,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 25.7,
+      "endTime": 27.8,
+      "duration": 2.1,
+      "text": "You were such a P. Y. T.",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 25.7,
+          "endTime": 26.03,
+          "duration": 0.33
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 26.03,
+          "endTime": 26.24,
+          "duration": 0.21
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 26.24,
+          "endTime": 26.66,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 26.66,
+          "endTime": 26.75,
+          "duration": 0.09
+        },
+        {
+          "text": "P.",
+          "hasTrailingSpace": false,
+          "time": 26.75,
+          "endTime": 27.05,
+          "duration": 0.3
+        },
+        {
+          "text": "Y.",
+          "hasTrailingSpace": false,
+          "time": 27.05,
+          "endTime": 27.32,
+          "duration": 0.27
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 27.32,
+          "endTime": 27.8,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 27.8,
+      "endTime": 29.57,
+      "duration": 1.77,
+      "text": "Catching all the lights",
+      "words": [
+        {
+          "text": "Catching",
+          "hasTrailingSpace": true,
+          "time": 27.8,
+          "endTime": 28.46,
+          "duration": 0.66
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 28.46,
+          "endTime": 28.7,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 28.7,
+          "endTime": 28.88,
+          "duration": 0.18
+        },
+        {
+          "text": "lights",
+          "hasTrailingSpace": false,
+          "time": 28.88,
+          "endTime": 29.57,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 29.9,
+      "endTime": 31.82,
+      "duration": 1.92,
+      "text": "Just easy as A. B. C.",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 29.9,
+          "endTime": 30.35,
+          "duration": 0.45
+        },
+        {
+          "text": "easy",
+          "hasTrailingSpace": true,
+          "time": 30.35,
+          "endTime": 30.89,
+          "duration": 0.54
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 30.89,
+          "endTime": 31.16,
+          "duration": 0.27
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 31.16,
+          "endTime": 31.37,
+          "duration": 0.21
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 31.37,
+          "endTime": 31.55,
+          "duration": 0.18
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 31.55,
+          "endTime": 31.82,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 31.82,
+      "endTime": 34.25,
+      "duration": 2.43,
+      "text": "That's how you make it right",
+      "words": [
+        {
+          "text": "That's",
+          "hasTrailingSpace": true,
+          "time": 31.82,
+          "endTime": 32.18,
+          "duration": 0.36
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 32.18,
+          "endTime": 32.45,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 32.45,
+          "endTime": 32.63,
+          "duration": 0.18
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 32.63,
+          "endTime": 33.05,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 33.05,
+          "endTime": 33.17,
+          "duration": 0.12
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 33.17,
+          "endTime": 34.25,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 34.28,
+      "endTime": 36.23,
+      "duration": 1.95,
+      "text": "Do the D. A. N. C. E.",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 34.28,
+          "endTime": 34.49,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 34.49,
+          "endTime": 34.79,
+          "duration": 0.3
+        },
+        {
+          "text": "D.",
+          "hasTrailingSpace": false,
+          "time": 34.79,
+          "endTime": 34.91,
+          "duration": 0.12
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 34.91,
+          "endTime": 35.51,
+          "duration": 0.6
+        },
+        {
+          "text": "N.",
+          "hasTrailingSpace": false,
+          "time": 35.51,
+          "endTime": 35.57,
+          "duration": 0.06
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 35.57,
+          "endTime": 36.14,
+          "duration": 0.57
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 36.14,
+          "endTime": 36.23,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 36.23,
+      "endTime": 38.42,
+      "duration": 2.19,
+      "text": "Stick to the B. E. A. T.",
+      "words": [
+        {
+          "text": "Stick",
+          "hasTrailingSpace": true,
+          "time": 36.23,
+          "endTime": 36.65,
+          "duration": 0.42
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 36.65,
+          "endTime": 36.89,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 36.89,
+          "endTime": 37.16,
+          "duration": 0.27
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 37.16,
+          "endTime": 37.52,
+          "duration": 0.36
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 37.52,
+          "endTime": 37.94,
+          "duration": 0.42
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 37.94,
+          "endTime": 38,
+          "duration": 0.06
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 38,
+          "endTime": 38.42,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 38.42,
+      "endTime": 40.64,
+      "duration": 2.22,
+      "text": "Just easy as A. B. C.",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 38.42,
+          "endTime": 38.84,
+          "duration": 0.42
+        },
+        {
+          "text": "easy",
+          "hasTrailingSpace": true,
+          "time": 38.84,
+          "endTime": 39.35,
+          "duration": 0.51
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 39.35,
+          "endTime": 39.59,
+          "duration": 0.24
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 39.59,
+          "endTime": 39.83,
+          "duration": 0.24
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 39.83,
+          "endTime": 40.04,
+          "duration": 0.21
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 40.04,
+          "endTime": 40.64,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 40.64,
+      "endTime": 41.78,
+      "duration": 1.14,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 40.64,
+          "endTime": 40.88,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 40.88,
+          "endTime": 41.12,
+          "duration": 0.24
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 41.12,
+          "endTime": 41.78,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 41.78,
+      "endTime": 43.82,
+      "duration": 2.04,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 41.78,
+          "endTime": 42.53,
+          "duration": 0.75
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 42.53,
+          "endTime": 42.71,
+          "duration": 0.18
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 42.71,
+          "endTime": 43.82,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 45.08,
+      "endTime": 48.08,
+      "duration": 3,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 45.08,
+          "endTime": 45.35,
+          "duration": 0.27
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 45.35,
+          "endTime": 45.68,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 45.68,
+          "endTime": 46.01,
+          "duration": 0.33
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 46.01,
+          "endTime": 46.25,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 46.25,
+          "endTime": 46.61,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 46.61,
+          "endTime": 46.7,
+          "duration": 0.09
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 46.7,
+          "endTime": 48.08,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 51.14,
+      "endTime": 52.82,
+      "duration": 1.68,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 51.14,
+          "endTime": 51.47,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 51.47,
+          "endTime": 51.74,
+          "duration": 0.27
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 51.74,
+          "endTime": 52.82,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 53.54,
+      "endTime": 56.48,
+      "duration": 2.94,
+      "text": "You're always there for music and me",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 53.54,
+          "endTime": 54.02,
+          "duration": 0.48
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 54.02,
+          "endTime": 54.47,
+          "duration": 0.45
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 54.47,
+          "endTime": 54.68,
+          "duration": 0.21
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 54.68,
+          "endTime": 54.92,
+          "duration": 0.24
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 54.92,
+          "endTime": 55.82,
+          "duration": 0.9
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 55.82,
+          "endTime": 56.03,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 56.03,
+          "endTime": 56.48,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 59.63,
+      "endTime": 62.18,
+      "duration": 2.55,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 59.63,
+          "endTime": 60.59,
+          "duration": 0.96
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 60.59,
+          "endTime": 60.77,
+          "duration": 0.18
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 60.77,
+          "endTime": 62.18,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 62.18,
+      "endTime": 65.45,
+      "duration": 3.27,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 62.18,
+          "endTime": 62.33,
+          "duration": 0.15
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 62.33,
+          "endTime": 62.66,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 62.66,
+          "endTime": 63.02,
+          "duration": 0.36
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 63.02,
+          "endTime": 63.26,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 63.26,
+          "endTime": 63.59,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 63.59,
+          "endTime": 63.68,
+          "duration": 0.09
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 63.68,
+          "endTime": 65.45,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 69.26,
+      "endTime": 70.67,
+      "duration": 1.41,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 69.26,
+          "endTime": 69.5,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 69.5,
+          "endTime": 69.68,
+          "duration": 0.18
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 69.68,
+          "endTime": 70.67,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 70.67,
+      "endTime": 73.07,
+      "duration": 2.4,
+      "text": "You're always there for music and me",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 70.67,
+          "endTime": 71,
+          "duration": 0.33
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 71,
+          "endTime": 71.48,
+          "duration": 0.48
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 71.48,
+          "endTime": 71.66,
+          "duration": 0.18
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 71.66,
+          "endTime": 72.02,
+          "duration": 0.36
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 72.02,
+          "endTime": 72.74,
+          "duration": 0.72
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 72.74,
+          "endTime": 72.98,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 72.98,
+          "endTime": 73.07,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 73.07,
+      "endTime": 78.92,
+      "duration": 5.85,
+      "text": "Do the D. A. N. C. E.",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 73.07,
+          "endTime": 76.76,
+          "duration": 3.69
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 76.76,
+          "endTime": 77.24,
+          "duration": 0.48
+        },
+        {
+          "text": "D.",
+          "hasTrailingSpace": false,
+          "time": 77.24,
+          "endTime": 77.57,
+          "duration": 0.33
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 77.57,
+          "endTime": 77.81,
+          "duration": 0.24
+        },
+        {
+          "text": "N.",
+          "hasTrailingSpace": false,
+          "time": 77.81,
+          "endTime": 78.02,
+          "duration": 0.21
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 78.02,
+          "endTime": 78.89,
+          "duration": 0.87
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 78.89,
+          "endTime": 78.92,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 78.92,
+      "endTime": 80.9,
+      "duration": 1.98,
+      "text": "1 2 3 4 fight",
+      "words": [
+        {
+          "text": "1",
+          "hasTrailingSpace": true,
+          "time": 78.92,
+          "endTime": 79.16,
+          "duration": 0.24
+        },
+        {
+          "text": "2",
+          "hasTrailingSpace": true,
+          "time": 79.16,
+          "endTime": 79.46,
+          "duration": 0.3
+        },
+        {
+          "text": "3",
+          "hasTrailingSpace": true,
+          "time": 79.46,
+          "endTime": 79.49,
+          "duration": 0.03
+        },
+        {
+          "text": "4",
+          "hasTrailingSpace": true,
+          "time": 79.49,
+          "endTime": 79.97,
+          "duration": 0.48
+        },
+        {
+          "text": "fight",
+          "hasTrailingSpace": false,
+          "time": 79.97,
+          "endTime": 80.9,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 80.9,
+      "endTime": 82.82,
+      "duration": 1.92,
+      "text": "Stick to the B. E. A. T.",
+      "words": [
+        {
+          "text": "Stick",
+          "hasTrailingSpace": true,
+          "time": 80.9,
+          "endTime": 81.26,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 81.26,
+          "endTime": 81.5,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 81.5,
+          "endTime": 81.77,
+          "duration": 0.27
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 81.77,
+          "endTime": 82.16,
+          "duration": 0.39
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 82.16,
+          "endTime": 82.61,
+          "duration": 0.45
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 82.61,
+          "endTime": 82.7,
+          "duration": 0.09
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 82.7,
+          "endTime": 82.82,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 82.82,
+      "endTime": 84.14,
+      "duration": 1.32,
+      "text": "Get ready to ignite",
+      "words": [
+        {
+          "text": "Get",
+          "hasTrailingSpace": true,
+          "time": 82.82,
+          "endTime": 83.15,
+          "duration": 0.33
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 83.15,
+          "endTime": 83.6,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 83.6,
+          "endTime": 83.81,
+          "duration": 0.21
+        },
+        {
+          "text": "ignite",
+          "hasTrailingSpace": false,
+          "time": 83.81,
+          "endTime": 84.14,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 84.14,
+      "endTime": 87.5,
+      "duration": 3.36,
+      "text": "You were such a P. Y. T.",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 84.14,
+          "endTime": 85.49,
+          "duration": 1.35
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 85.49,
+          "endTime": 85.73,
+          "duration": 0.24
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 85.73,
+          "endTime": 86.12,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 86.12,
+          "endTime": 86.24,
+          "duration": 0.12
+        },
+        {
+          "text": "P.",
+          "hasTrailingSpace": false,
+          "time": 86.24,
+          "endTime": 86.54,
+          "duration": 0.3
+        },
+        {
+          "text": "Y.",
+          "hasTrailingSpace": false,
+          "time": 86.54,
+          "endTime": 86.75,
+          "duration": 0.21
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 86.75,
+          "endTime": 87.5,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 87.5,
+      "endTime": 89.09,
+      "duration": 1.59,
+      "text": "Catching all the lights",
+      "words": [
+        {
+          "text": "Catching",
+          "hasTrailingSpace": true,
+          "time": 87.5,
+          "endTime": 87.98,
+          "duration": 0.48
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 87.98,
+          "endTime": 88.16,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 88.16,
+          "endTime": 88.34,
+          "duration": 0.18
+        },
+        {
+          "text": "lights",
+          "hasTrailingSpace": false,
+          "time": 88.34,
+          "endTime": 89.09,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 89.39,
+      "endTime": 91.31,
+      "duration": 1.92,
+      "text": "Just easy as A. B. C.",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 89.39,
+          "endTime": 89.81,
+          "duration": 0.42
+        },
+        {
+          "text": "easy",
+          "hasTrailingSpace": true,
+          "time": 89.81,
+          "endTime": 90.35,
+          "duration": 0.54
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 90.35,
+          "endTime": 90.56,
+          "duration": 0.21
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 90.56,
+          "endTime": 90.62,
+          "duration": 0.06
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 90.62,
+          "endTime": 91.04,
+          "duration": 0.42
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 91.04,
+          "endTime": 91.31,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 91.31,
+      "endTime": 93.29,
+      "duration": 1.98,
+      "text": "That's how you make it right",
+      "words": [
+        {
+          "text": "That's",
+          "hasTrailingSpace": true,
+          "time": 91.31,
+          "endTime": 91.64,
+          "duration": 0.33
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 91.64,
+          "endTime": 91.91,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 91.91,
+          "endTime": 92.09,
+          "duration": 0.18
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 92.09,
+          "endTime": 92.48,
+          "duration": 0.39
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 92.48,
+          "endTime": 92.66,
+          "duration": 0.18
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 92.66,
+          "endTime": 93.29,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 93.77,
+      "endTime": 96.38,
+      "duration": 2.61,
+      "text": "Do the DANCE (do the dance)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 93.77,
+          "endTime": 94.01,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 94.01,
+          "endTime": 94.22,
+          "duration": 0.21
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": true,
+          "time": 94.22,
+          "endTime": 94.88,
+          "duration": 0.66
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 94.88,
+          "endTime": 94.88,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 94.88,
+          "endTime": 95.57,
+          "duration": 0.69
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 95.57,
+          "endTime": 95.81,
+          "duration": 0.24
+        },
+        {
+          "text": "dance)",
+          "hasTrailingSpace": false,
+          "time": 95.81,
+          "endTime": 96.38,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 96.38,
+      "endTime": 99.14,
+      "duration": 2.76,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 96.38,
+          "endTime": 96.44,
+          "duration": 0.06
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 96.44,
+          "endTime": 96.65,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 96.65,
+          "endTime": 97.01,
+          "duration": 0.36
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 97.01,
+          "endTime": 97.22,
+          "duration": 0.21
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 97.22,
+          "endTime": 97.55,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 97.55,
+          "endTime": 97.64,
+          "duration": 0.09
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 97.64,
+          "endTime": 99.14,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 102.11,
+      "endTime": 104.69,
+      "duration": 2.58,
+      "text": "Do the DANCE (do the dance)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 102.11,
+          "endTime": 102.47,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 102.47,
+          "endTime": 102.71,
+          "duration": 0.24
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": true,
+          "time": 102.71,
+          "endTime": 103.37,
+          "duration": 0.66
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 103.37,
+          "endTime": 103.37,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 103.37,
+          "endTime": 103.85,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 103.85,
+          "endTime": 104.3,
+          "duration": 0.45
+        },
+        {
+          "text": "dance)",
+          "hasTrailingSpace": false,
+          "time": 104.3,
+          "endTime": 104.69,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 104.69,
+      "endTime": 107.93,
+      "duration": 3.24,
+      "text": "You're always there for music and me",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 104.69,
+          "endTime": 104.99,
+          "duration": 0.3
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 104.99,
+          "endTime": 105.47,
+          "duration": 0.48
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 105.47,
+          "endTime": 105.68,
+          "duration": 0.21
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 105.68,
+          "endTime": 106.04,
+          "duration": 0.36
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 106.04,
+          "endTime": 106.82,
+          "duration": 0.78
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 106.82,
+          "endTime": 107.09,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 107.09,
+          "endTime": 107.93,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 110.63,
+      "endTime": 113.15,
+      "duration": 2.52,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 110.63,
+          "endTime": 111.56,
+          "duration": 0.93
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 111.56,
+          "endTime": 111.74,
+          "duration": 0.18
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 111.74,
+          "endTime": 113.15,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 113.15,
+      "endTime": 116.42,
+      "duration": 3.27,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 113.15,
+          "endTime": 113.33,
+          "duration": 0.18
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 113.33,
+          "endTime": 113.63,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 113.63,
+          "endTime": 114.11,
+          "duration": 0.48
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 114.11,
+          "endTime": 114.23,
+          "duration": 0.12
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 114.23,
+          "endTime": 114.56,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 114.56,
+          "endTime": 114.65,
+          "duration": 0.09
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 114.65,
+          "endTime": 116.42,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 119.12,
+      "endTime": 121.64,
+      "duration": 2.52,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 119.12,
+          "endTime": 120.08,
+          "duration": 0.96
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 120.08,
+          "endTime": 120.23,
+          "duration": 0.15
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 120.23,
+          "endTime": 121.64,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 121.64,
+      "endTime": 125.24,
+      "duration": 3.6,
+      "text": "You're always there for music and me",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 121.64,
+          "endTime": 121.97,
+          "duration": 0.33
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 121.97,
+          "endTime": 122.45,
+          "duration": 0.48
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 122.45,
+          "endTime": 122.66,
+          "duration": 0.21
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 122.66,
+          "endTime": 122.99,
+          "duration": 0.33
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 122.99,
+          "endTime": 123.71,
+          "duration": 0.72
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 123.71,
+          "endTime": 123.98,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 123.98,
+          "endTime": 125.24,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 139.67,
+      "endTime": 148.82,
+      "duration": 9.15,
+      "text": "Do the D. A. N. C. E. (do the dance...)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 139.67,
+          "endTime": 144.71,
+          "duration": 5.04
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 144.71,
+          "endTime": 145.25,
+          "duration": 0.54
+        },
+        {
+          "text": "D.",
+          "hasTrailingSpace": false,
+          "time": 145.25,
+          "endTime": 145.55,
+          "duration": 0.3
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 145.55,
+          "endTime": 145.7,
+          "duration": 0.15
+        },
+        {
+          "text": "N.",
+          "hasTrailingSpace": false,
+          "time": 145.7,
+          "endTime": 145.97,
+          "duration": 0.27
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 145.97,
+          "endTime": 146.81,
+          "duration": 0.84
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 146.81,
+          "endTime": 146.85,
+          "duration": 0.04
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 146.85,
+          "endTime": 146.87,
+          "duration": 0.02
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 146.87,
+          "endTime": 147.05,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 147.05,
+          "endTime": 147.29,
+          "duration": 0.24
+        },
+        {
+          "text": "dance...)",
+          "hasTrailingSpace": false,
+          "time": 147.29,
+          "endTime": 148.82,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 148.82,
+      "endTime": 152.21,
+      "duration": 3.39,
+      "text": "Stick to the B. E. A. T. (do the dance...)",
+      "words": [
+        {
+          "text": "Stick",
+          "hasTrailingSpace": true,
+          "time": 148.82,
+          "endTime": 149.21,
+          "duration": 0.39
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 149.21,
+          "endTime": 149.48,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 149.48,
+          "endTime": 149.72,
+          "duration": 0.24
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 149.72,
+          "endTime": 150.14,
+          "duration": 0.42
+        },
+        {
+          "text": "E.",
+          "hasTrailingSpace": false,
+          "time": 150.14,
+          "endTime": 150.59,
+          "duration": 0.45
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 150.59,
+          "endTime": 150.62,
+          "duration": 0.03
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 150.62,
+          "endTime": 151.04,
+          "duration": 0.42
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 151.04,
+          "endTime": 151.04,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 151.04,
+          "endTime": 151.31,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 151.31,
+          "endTime": 151.55,
+          "duration": 0.24
+        },
+        {
+          "text": "dance...)",
+          "hasTrailingSpace": false,
+          "time": 151.55,
+          "endTime": 152.21,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 152.21,
+      "endTime": 157.37,
+      "duration": 5.16,
+      "text": "You were such a P. Y. T. (do the dance...)",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 152.21,
+          "endTime": 153.83,
+          "duration": 1.62
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 153.83,
+          "endTime": 153.95,
+          "duration": 0.12
+        },
+        {
+          "text": "such",
+          "hasTrailingSpace": true,
+          "time": 153.95,
+          "endTime": 154.25,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 154.25,
+          "endTime": 154.31,
+          "duration": 0.06
+        },
+        {
+          "text": "P.",
+          "hasTrailingSpace": false,
+          "time": 154.31,
+          "endTime": 154.52,
+          "duration": 0.21
+        },
+        {
+          "text": "Y.",
+          "hasTrailingSpace": false,
+          "time": 154.52,
+          "endTime": 154.73,
+          "duration": 0.21
+        },
+        {
+          "text": "T.",
+          "hasTrailingSpace": false,
+          "time": 154.73,
+          "endTime": 155.3,
+          "duration": 0.57
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 155.3,
+          "endTime": 155.3,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 155.3,
+          "endTime": 155.57,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 155.57,
+          "endTime": 155.81,
+          "duration": 0.24
+        },
+        {
+          "text": "dance...)",
+          "hasTrailingSpace": false,
+          "time": 155.81,
+          "endTime": 157.37,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 157.37,
+      "endTime": 162.47,
+      "duration": 5.1,
+      "text": "Just easy as A. B. C. (do the dance...)",
+      "words": [
+        {
+          "text": "Just",
+          "hasTrailingSpace": true,
+          "time": 157.37,
+          "endTime": 157.76,
+          "duration": 0.39
+        },
+        {
+          "text": "easy",
+          "hasTrailingSpace": true,
+          "time": 157.76,
+          "endTime": 158.3,
+          "duration": 0.54
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 158.3,
+          "endTime": 158.51,
+          "duration": 0.21
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 158.51,
+          "endTime": 158.57,
+          "duration": 0.06
+        },
+        {
+          "text": "B.",
+          "hasTrailingSpace": false,
+          "time": 158.57,
+          "endTime": 158.99,
+          "duration": 0.42
+        },
+        {
+          "text": "C.",
+          "hasTrailingSpace": false,
+          "time": 158.99,
+          "endTime": 160.04,
+          "duration": 1.05
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 160.04,
+          "endTime": 160.61,
+          "duration": 0.57
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 160.61,
+          "endTime": 161.12,
+          "duration": 0.51
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 161.12,
+          "endTime": 161.63,
+          "duration": 0.51
+        },
+        {
+          "text": "dance...)",
+          "hasTrailingSpace": false,
+          "time": 161.63,
+          "endTime": 162.47,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 162.47,
+      "endTime": 164,
+      "duration": 1.53,
+      "text": "Under the spotlights",
+      "words": [
+        {
+          "text": "Under",
+          "hasTrailingSpace": true,
+          "time": 162.47,
+          "endTime": 162.86,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 162.86,
+          "endTime": 163.07,
+          "duration": 0.21
+        },
+        {
+          "text": "spotlights",
+          "hasTrailingSpace": false,
+          "time": 163.07,
+          "endTime": 164,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 164.03,
+      "endTime": 166.16,
+      "duration": 2.13,
+      "text": "Neither black nor white",
+      "words": [
+        {
+          "text": "Neither",
+          "hasTrailingSpace": true,
+          "time": 164.03,
+          "endTime": 164.87,
+          "duration": 0.84
+        },
+        {
+          "text": "black",
+          "hasTrailingSpace": true,
+          "time": 164.87,
+          "endTime": 165.26,
+          "duration": 0.39
+        },
+        {
+          "text": "nor",
+          "hasTrailingSpace": true,
+          "time": 165.26,
+          "endTime": 165.65,
+          "duration": 0.39
+        },
+        {
+          "text": "white",
+          "hasTrailingSpace": false,
+          "time": 165.65,
+          "endTime": 166.16,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 166.22,
+      "endTime": 168.11,
+      "duration": 1.89,
+      "text": "It doesn't matter",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 166.22,
+          "endTime": 166.61,
+          "duration": 0.39
+        },
+        {
+          "text": "doesn't",
+          "hasTrailingSpace": true,
+          "time": 166.61,
+          "endTime": 167.42,
+          "duration": 0.81
+        },
+        {
+          "text": "matter",
+          "hasTrailingSpace": false,
+          "time": 167.42,
+          "endTime": 168.11,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 168.11,
+      "endTime": 170.48,
+      "duration": 2.37,
+      "text": "Do the DANCE (do the dance)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 168.11,
+          "endTime": 168.29,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 168.29,
+          "endTime": 168.53,
+          "duration": 0.24
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": true,
+          "time": 168.53,
+          "endTime": 169.22,
+          "duration": 0.69
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 169.22,
+          "endTime": 169.22,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 169.22,
+          "endTime": 169.34,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 169.34,
+          "endTime": 169.61,
+          "duration": 0.27
+        },
+        {
+          "text": "dance)",
+          "hasTrailingSpace": false,
+          "time": 169.61,
+          "endTime": 170.48,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 170.48,
+      "endTime": 172.49,
+      "duration": 2.01,
+      "text": "As strong as you might",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 170.48,
+          "endTime": 170.84,
+          "duration": 0.36
+        },
+        {
+          "text": "strong",
+          "hasTrailingSpace": true,
+          "time": 170.84,
+          "endTime": 171.53,
+          "duration": 0.69
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 171.53,
+          "endTime": 171.68,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 171.68,
+          "endTime": 172.01,
+          "duration": 0.33
+        },
+        {
+          "text": "might",
+          "hasTrailingSpace": false,
+          "time": 172.01,
+          "endTime": 172.49,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 172.52,
+      "endTime": 174.56,
+      "duration": 2.04,
+      "text": "Working day and night",
+      "words": [
+        {
+          "text": "Working",
+          "hasTrailingSpace": true,
+          "time": 172.52,
+          "endTime": 173.3,
+          "duration": 0.78
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 173.3,
+          "endTime": 173.81,
+          "duration": 0.51
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 173.81,
+          "endTime": 174.17,
+          "duration": 0.36
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 174.17,
+          "endTime": 174.56,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 174.65,
+      "endTime": 176.6,
+      "duration": 1.95,
+      "text": "Whatever happens",
+      "words": [
+        {
+          "text": "Whatever",
+          "hasTrailingSpace": true,
+          "time": 174.65,
+          "endTime": 175.88,
+          "duration": 1.23
+        },
+        {
+          "text": "happens",
+          "hasTrailingSpace": false,
+          "time": 175.88,
+          "endTime": 176.6,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 176.6,
+      "endTime": 179.36,
+      "duration": 2.76,
+      "text": "Do the DANCE (do the dance)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 176.6,
+          "endTime": 176.81,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 176.81,
+          "endTime": 177.05,
+          "duration": 0.24
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": true,
+          "time": 177.05,
+          "endTime": 177.71,
+          "duration": 0.66
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 177.71,
+          "endTime": 177.71,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 177.71,
+          "endTime": 178.13,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 178.13,
+          "endTime": 178.67,
+          "duration": 0.54
+        },
+        {
+          "text": "dance)",
+          "hasTrailingSpace": false,
+          "time": 178.67,
+          "endTime": 179.36,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 179.36,
+      "endTime": 180.95,
+      "duration": 1.59,
+      "text": "Under the spotlights",
+      "words": [
+        {
+          "text": "Under",
+          "hasTrailingSpace": true,
+          "time": 179.36,
+          "endTime": 179.78,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 179.78,
+          "endTime": 180.05,
+          "duration": 0.27
+        },
+        {
+          "text": "spotlights",
+          "hasTrailingSpace": false,
+          "time": 180.05,
+          "endTime": 180.95,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 181.01,
+      "endTime": 183.14,
+      "duration": 2.13,
+      "text": "Neither black nor white",
+      "words": [
+        {
+          "text": "Neither",
+          "hasTrailingSpace": true,
+          "time": 181.01,
+          "endTime": 181.82,
+          "duration": 0.81
+        },
+        {
+          "text": "black",
+          "hasTrailingSpace": true,
+          "time": 181.82,
+          "endTime": 182.27,
+          "duration": 0.45
+        },
+        {
+          "text": "nor",
+          "hasTrailingSpace": true,
+          "time": 182.27,
+          "endTime": 182.66,
+          "duration": 0.39
+        },
+        {
+          "text": "white",
+          "hasTrailingSpace": false,
+          "time": 182.66,
+          "endTime": 183.14,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 183.2,
+      "endTime": 185.09,
+      "duration": 1.89,
+      "text": "It doesn't matter",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 183.2,
+          "endTime": 183.56,
+          "duration": 0.36
+        },
+        {
+          "text": "doesn't",
+          "hasTrailingSpace": true,
+          "time": 183.56,
+          "endTime": 184.4,
+          "duration": 0.84
+        },
+        {
+          "text": "matter",
+          "hasTrailingSpace": false,
+          "time": 184.4,
+          "endTime": 185.09,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 185.09,
+      "endTime": 187.49,
+      "duration": 2.4,
+      "text": "Do the DANCE (do the dance)",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 185.09,
+          "endTime": 185.33,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 185.33,
+          "endTime": 185.54,
+          "duration": 0.21
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": true,
+          "time": 185.54,
+          "endTime": 186.2,
+          "duration": 0.66
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 186.2,
+          "endTime": 186.2,
+          "duration": 0
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 186.2,
+          "endTime": 186.38,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 186.38,
+          "endTime": 186.62,
+          "duration": 0.24
+        },
+        {
+          "text": "dance)",
+          "hasTrailingSpace": false,
+          "time": 186.62,
+          "endTime": 187.49,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 187.49,
+      "endTime": 189.44,
+      "duration": 1.95,
+      "text": "As strong as you might",
+      "words": [
+        {
+          "text": "As",
+          "hasTrailingSpace": true,
+          "time": 187.49,
+          "endTime": 187.82,
+          "duration": 0.33
+        },
+        {
+          "text": "strong",
+          "hasTrailingSpace": true,
+          "time": 187.82,
+          "endTime": 188.33,
+          "duration": 0.51
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 188.33,
+          "endTime": 188.69,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 188.69,
+          "endTime": 188.99,
+          "duration": 0.3
+        },
+        {
+          "text": "might",
+          "hasTrailingSpace": false,
+          "time": 188.99,
+          "endTime": 189.44,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 189.47,
+      "endTime": 191.54,
+      "duration": 2.07,
+      "text": "Working day and night",
+      "words": [
+        {
+          "text": "Working",
+          "hasTrailingSpace": true,
+          "time": 189.47,
+          "endTime": 190.31,
+          "duration": 0.84
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 190.31,
+          "endTime": 191,
+          "duration": 0.69
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 191,
+          "endTime": 191.15,
+          "duration": 0.15
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 191.15,
+          "endTime": 191.54,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 191.66,
+      "endTime": 193.61,
+      "duration": 1.95,
+      "text": "Whatever happens",
+      "words": [
+        {
+          "text": "Whatever",
+          "hasTrailingSpace": true,
+          "time": 191.66,
+          "endTime": 192.83,
+          "duration": 1.17
+        },
+        {
+          "text": "happens",
+          "hasTrailingSpace": false,
+          "time": 192.83,
+          "endTime": 193.61,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 193.61,
+      "endTime": 194.69,
+      "duration": 1.08,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 193.61,
+          "endTime": 193.82,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 193.82,
+          "endTime": 194.03,
+          "duration": 0.21
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 194.03,
+          "endTime": 194.69,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 194.69,
+      "endTime": 196.73,
+      "duration": 2.04,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 194.69,
+          "endTime": 195.2,
+          "duration": 0.51
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 195.2,
+          "endTime": 195.62,
+          "duration": 0.42
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 195.62,
+          "endTime": 196.73,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 198.08,
+      "endTime": 200.51,
+      "duration": 2.43,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 198.08,
+          "endTime": 198.29,
+          "duration": 0.21
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 198.29,
+          "endTime": 198.62,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 198.62,
+          "endTime": 198.95,
+          "duration": 0.33
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 198.95,
+          "endTime": 199.19,
+          "duration": 0.24
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 199.19,
+          "endTime": 199.49,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 199.49,
+          "endTime": 199.64,
+          "duration": 0.15
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 199.64,
+          "endTime": 200.51,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 204.08,
+      "endTime": 206.6,
+      "duration": 2.52,
+      "text": "Do the DANCE",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 204.08,
+          "endTime": 204.74,
+          "duration": 0.66
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 204.74,
+          "endTime": 205.19,
+          "duration": 0.45
+        },
+        {
+          "text": "DANCE",
+          "hasTrailingSpace": false,
+          "time": 205.19,
+          "endTime": 206.6,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 206.6,
+      "endTime": 209.51,
+      "duration": 2.91,
+      "text": "You're always there for music and me",
+      "words": [
+        {
+          "text": "You're",
+          "hasTrailingSpace": true,
+          "time": 206.6,
+          "endTime": 206.93,
+          "duration": 0.33
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 206.93,
+          "endTime": 207.44,
+          "duration": 0.51
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 207.44,
+          "endTime": 207.59,
+          "duration": 0.15
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 207.59,
+          "endTime": 207.83,
+          "duration": 0.24
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 207.83,
+          "endTime": 208.58,
+          "duration": 0.75
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 208.58,
+          "endTime": 209.06,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 209.06,
+          "endTime": 209.51,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 214.97,
+      "endTime": 218.33,
+      "duration": 3.36,
+      "text": "The way you move is a mystery",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 214.97,
+          "endTime": 215.27,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 215.27,
+          "endTime": 215.57,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 215.57,
+          "endTime": 215.81,
+          "duration": 0.24
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 215.81,
+          "endTime": 216.17,
+          "duration": 0.36
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 216.17,
+          "endTime": 216.44,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 216.44,
+          "endTime": 216.62,
+          "duration": 0.18
+        },
+        {
+          "text": "mystery",
+          "hasTrailingSpace": false,
+          "time": 216.62,
+          "endTime": 218.33,
+          "duration": 1.71
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nDo the D. A. N. C. E.\n1 2 3 4 fight\nStick to the B. E. A. T.\nGet ready to ignite\nYou were such a P. Y. T.\nCatching all the lights\nJust easy as A. B. C.\nThat's how you make it right\nDo the D. A. N. C. E.\nStick to the B. E. A. T.\nJust easy as A. B. C.\nDo the DANCE\nDo the DANCE\nThe way you move is a mystery\nDo the DANCE\nYou're always there for music and me\nDo the DANCE\nThe way you move is a mystery\nDo the DANCE\nYou're always there for music and me\nDo the D. A. N. C. E.\n1 2 3 4 fight\nStick to the B. E. A. T.\nGet ready to ignite\nYou were such a P. Y. T.\nCatching all the lights\nJust easy as A. B. C.\nThat's how you make it right\nDo the DANCE (do the dance)\nThe way you move is a mystery\nDo the DANCE (do the dance)\nYou're always there for music and me\nDo the DANCE\nThe way you move is a mystery\nDo the DANCE\nYou're always there for music and me\nDo the D. A. N. C. E. (do the dance...)\nStick to the B. E. A. T. (do the dance...)\nYou were such a P. Y. T. (do the dance...)\nJust easy as A. B. C. (do the dance...)\nUnder the spotlights\nNeither black nor white\nIt doesn't matter\nDo the DANCE (do the dance)\nAs strong as you might\nWorking day and night\nWhatever happens\nDo the DANCE (do the dance)\nUnder the spotlights\nNeither black nor white\nIt doesn't matter\nDo the DANCE (do the dance)\nAs strong as you might\nWorking day and night\nWhatever happens\nDo the DANCE\nDo the DANCE\nThe way you move is a mystery\nDo the DANCE\nYou're always there for music and me\nThe way you move is a mystery"
+}

@@ -1,0 +1,2108 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.92,
+      "duration": 14.92,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.22,
+      "endTime": 18.01,
+      "duration": 2.79,
+      "text": "Darling you gotta let me know",
+      "words": [
+        {
+          "text": "Darling",
+          "hasTrailingSpace": true,
+          "time": 15.22,
+          "endTime": 15.88,
+          "duration": 0.66
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 15.88,
+          "endTime": 16.03,
+          "duration": 0.15
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 16.03,
+          "endTime": 16.57,
+          "duration": 0.54
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 16.57,
+          "endTime": 16.84,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 16.84,
+          "endTime": 17.11,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 17.11,
+          "endTime": 18.01,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 19.6,
+      "endTime": 23.8,
+      "duration": 4.2,
+      "text": "Should I stay or should I go?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 19.6,
+          "endTime": 20.14,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 20.14,
+          "endTime": 20.23,
+          "duration": 0.09
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 20.23,
+          "endTime": 20.65,
+          "duration": 0.42
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 20.65,
+          "endTime": 20.77,
+          "duration": 0.12
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 20.77,
+          "endTime": 21.19,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 21.19,
+          "endTime": 21.37,
+          "duration": 0.18
+        },
+        {
+          "text": "go?",
+          "hasTrailingSpace": false,
+          "time": 21.37,
+          "endTime": 23.8,
+          "duration": 2.43
+        }
+      ]
+    },
+    {
+      "time": 23.8,
+      "endTime": 26.95,
+      "duration": 3.15,
+      "text": "If you say that you are mine",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 23.8,
+          "endTime": 24.25,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 24.25,
+          "endTime": 24.43,
+          "duration": 0.18
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": true,
+          "time": 24.43,
+          "endTime": 24.82,
+          "duration": 0.39
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 24.82,
+          "endTime": 25.15,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 25.15,
+          "endTime": 25.42,
+          "duration": 0.27
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 25.42,
+          "endTime": 25.63,
+          "duration": 0.21
+        },
+        {
+          "text": "mine",
+          "hasTrailingSpace": false,
+          "time": 25.63,
+          "endTime": 26.95,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 27.94,
+      "endTime": 30.55,
+      "duration": 2.61,
+      "text": "I ′ ll be here ′ til the end of time",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 27.94,
+          "endTime": 28.18,
+          "duration": 0.24
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 28.18,
+          "endTime": 28.21,
+          "duration": 0.03
+        },
+        {
+          "text": "ll",
+          "hasTrailingSpace": true,
+          "time": 28.21,
+          "endTime": 28.24,
+          "duration": 0.03
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 28.24,
+          "endTime": 28.51,
+          "duration": 0.27
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 28.51,
+          "endTime": 28.78,
+          "duration": 0.27
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 28.78,
+          "endTime": 28.81,
+          "duration": 0.03
+        },
+        {
+          "text": "til",
+          "hasTrailingSpace": true,
+          "time": 28.81,
+          "endTime": 29.11,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 29.11,
+          "endTime": 29.35,
+          "duration": 0.24
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 29.35,
+          "endTime": 29.68,
+          "duration": 0.33
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 29.68,
+          "endTime": 29.83,
+          "duration": 0.15
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 29.83,
+          "endTime": 30.55,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 32.11,
+      "endTime": 35.68,
+      "duration": 3.57,
+      "text": "So you got to let me know",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 32.11,
+          "endTime": 32.74,
+          "duration": 0.63
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 32.74,
+          "endTime": 33.01,
+          "duration": 0.27
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 33.01,
+          "endTime": 33.34,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 33.34,
+          "endTime": 33.55,
+          "duration": 0.21
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 33.55,
+          "endTime": 33.85,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 33.85,
+          "endTime": 34.09,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 34.09,
+          "endTime": 35.68,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 36.67,
+      "endTime": 40.69,
+      "duration": 4.02,
+      "text": "Should I stay or should I go?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 36.67,
+          "endTime": 37.15,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 37.15,
+          "endTime": 37.27,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 37.27,
+          "endTime": 37.66,
+          "duration": 0.39
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 37.66,
+          "endTime": 37.81,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 37.81,
+          "endTime": 38.17,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 38.17,
+          "endTime": 38.35,
+          "duration": 0.18
+        },
+        {
+          "text": "go?",
+          "hasTrailingSpace": false,
+          "time": 38.35,
+          "endTime": 40.69,
+          "duration": 2.34
+        }
+      ]
+    },
+    {
+      "time": 40.69,
+      "endTime": 43.48,
+      "duration": 2.79,
+      "text": "It's always tease tease tease",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 40.69,
+          "endTime": 41.08,
+          "duration": 0.39
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": true,
+          "time": 41.08,
+          "endTime": 41.5,
+          "duration": 0.42
+        },
+        {
+          "text": "tease",
+          "hasTrailingSpace": true,
+          "time": 41.5,
+          "endTime": 42.01,
+          "duration": 0.51
+        },
+        {
+          "text": "tease",
+          "hasTrailingSpace": true,
+          "time": 42.01,
+          "endTime": 42.61,
+          "duration": 0.6
+        },
+        {
+          "text": "tease",
+          "hasTrailingSpace": false,
+          "time": 42.61,
+          "endTime": 43.48,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 44.86,
+      "endTime": 47.71,
+      "duration": 2.85,
+      "text": "You ′ re happy when I ′ m on my knees",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": false,
+          "time": 44.86,
+          "endTime": 45.19,
+          "duration": 0.33
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 45.19,
+          "endTime": 45.22,
+          "duration": 0.03
+        },
+        {
+          "text": "re",
+          "hasTrailingSpace": true,
+          "time": 45.22,
+          "endTime": 45.28,
+          "duration": 0.06
+        },
+        {
+          "text": "happy",
+          "hasTrailingSpace": true,
+          "time": 45.28,
+          "endTime": 45.73,
+          "duration": 0.45
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 45.73,
+          "endTime": 46.09,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 46.09,
+          "endTime": 46.12,
+          "duration": 0.03
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 46.12,
+          "endTime": 46.21,
+          "duration": 0.09
+        },
+        {
+          "text": "m",
+          "hasTrailingSpace": true,
+          "time": 46.21,
+          "endTime": 46.33,
+          "duration": 0.12
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 46.33,
+          "endTime": 46.54,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 46.54,
+          "endTime": 46.81,
+          "duration": 0.27
+        },
+        {
+          "text": "knees",
+          "hasTrailingSpace": false,
+          "time": 46.81,
+          "endTime": 47.71,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 49.12,
+      "endTime": 51.79,
+      "duration": 2.67,
+      "text": "One day is fine, next is black",
+      "words": [
+        {
+          "text": "One",
+          "hasTrailingSpace": true,
+          "time": 49.12,
+          "endTime": 49.45,
+          "duration": 0.33
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 49.45,
+          "endTime": 49.72,
+          "duration": 0.27
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 49.72,
+          "endTime": 49.96,
+          "duration": 0.24
+        },
+        {
+          "text": "fine,",
+          "hasTrailingSpace": false,
+          "time": 49.96,
+          "endTime": 50.47,
+          "duration": 0.51
+        },
+        {
+          "text": "next",
+          "hasTrailingSpace": true,
+          "time": 50.47,
+          "endTime": 50.83,
+          "duration": 0.36
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 50.83,
+          "endTime": 51.01,
+          "duration": 0.18
+        },
+        {
+          "text": "black",
+          "hasTrailingSpace": false,
+          "time": 51.01,
+          "endTime": 51.79,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 53.29,
+      "endTime": 55.99,
+      "duration": 2.7,
+      "text": "So if you want me off your back",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 53.29,
+          "endTime": 53.8,
+          "duration": 0.51
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 53.8,
+          "endTime": 54.01,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 54.01,
+          "endTime": 54.19,
+          "duration": 0.18
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 54.19,
+          "endTime": 54.49,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 54.49,
+          "endTime": 54.82,
+          "duration": 0.33
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 54.82,
+          "endTime": 55.03,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 55.03,
+          "endTime": 55.27,
+          "duration": 0.24
+        },
+        {
+          "text": "back",
+          "hasTrailingSpace": false,
+          "time": 55.27,
+          "endTime": 55.99,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 57.61,
+      "endTime": 61.09,
+      "duration": 3.48,
+      "text": "Well come on and let me know",
+      "words": [
+        {
+          "text": "Well",
+          "hasTrailingSpace": true,
+          "time": 57.61,
+          "endTime": 57.91,
+          "duration": 0.3
+        },
+        {
+          "text": "come",
+          "hasTrailingSpace": true,
+          "time": 57.91,
+          "endTime": 58.3,
+          "duration": 0.39
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 58.3,
+          "endTime": 58.84,
+          "duration": 0.54
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 58.84,
+          "endTime": 58.99,
+          "duration": 0.15
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 58.99,
+          "endTime": 59.29,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 59.29,
+          "endTime": 59.56,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 59.56,
+          "endTime": 61.09,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 62.14,
+      "endTime": 66.37,
+      "duration": 4.23,
+      "text": "Should I Stay or should I go?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 62.14,
+          "endTime": 62.62,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 62.62,
+          "endTime": 62.74,
+          "duration": 0.12
+        },
+        {
+          "text": "Stay",
+          "hasTrailingSpace": true,
+          "time": 62.74,
+          "endTime": 63.13,
+          "duration": 0.39
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 63.13,
+          "endTime": 63.28,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 63.28,
+          "endTime": 63.67,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 63.67,
+          "endTime": 63.85,
+          "duration": 0.18
+        },
+        {
+          "text": "go?",
+          "hasTrailingSpace": false,
+          "time": 63.85,
+          "endTime": 66.37,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 66.37,
+      "endTime": 70.66,
+      "duration": 4.29,
+      "text": "Should I stay or should I go now?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 66.37,
+          "endTime": 66.85,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 66.85,
+          "endTime": 66.94,
+          "duration": 0.09
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 66.94,
+          "endTime": 67.33,
+          "duration": 0.39
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 67.33,
+          "endTime": 67.48,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 67.48,
+          "endTime": 67.87,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 67.87,
+          "endTime": 68.02,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 68.02,
+          "endTime": 68.35,
+          "duration": 0.33
+        },
+        {
+          "text": "now?",
+          "hasTrailingSpace": false,
+          "time": 68.35,
+          "endTime": 70.66,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 70.66,
+      "endTime": 75.04,
+      "duration": 4.38,
+      "text": "Should I stay or should I go now?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 70.66,
+          "endTime": 71.11,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 71.11,
+          "endTime": 71.23,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 71.23,
+          "endTime": 71.65,
+          "duration": 0.42
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 71.65,
+          "endTime": 71.8,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 71.8,
+          "endTime": 72.22,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 72.22,
+          "endTime": 72.34,
+          "duration": 0.12
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 72.34,
+          "endTime": 72.64,
+          "duration": 0.3
+        },
+        {
+          "text": "now?",
+          "hasTrailingSpace": false,
+          "time": 72.64,
+          "endTime": 75.04,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 75.04,
+      "endTime": 78.46,
+      "duration": 3.42,
+      "text": "If I go there will be trouble",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 75.04,
+          "endTime": 75.37,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 75.37,
+          "endTime": 75.55,
+          "duration": 0.18
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 75.55,
+          "endTime": 75.91,
+          "duration": 0.36
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 75.91,
+          "endTime": 76.15,
+          "duration": 0.24
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 76.15,
+          "endTime": 76.39,
+          "duration": 0.24
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 76.39,
+          "endTime": 76.57,
+          "duration": 0.18
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 76.57,
+          "endTime": 78.46,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 79.09,
+      "endTime": 82.36,
+      "duration": 3.27,
+      "text": "An ′ if I stay it will be double",
+      "words": [
+        {
+          "text": "An",
+          "hasTrailingSpace": false,
+          "time": 79.09,
+          "endTime": 79.45,
+          "duration": 0.36
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": true,
+          "time": 79.45,
+          "endTime": 79.48,
+          "duration": 0.03
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 79.48,
+          "endTime": 79.69,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 79.69,
+          "endTime": 79.81,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 79.81,
+          "endTime": 80.23,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 80.23,
+          "endTime": 80.44,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 80.44,
+          "endTime": 80.71,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 80.71,
+          "endTime": 80.92,
+          "duration": 0.21
+        },
+        {
+          "text": "double",
+          "hasTrailingSpace": false,
+          "time": 80.92,
+          "endTime": 82.36,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 83.53,
+      "endTime": 87.31,
+      "duration": 3.78,
+      "text": "So come on and let me know",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 83.53,
+          "endTime": 83.86,
+          "duration": 0.33
+        },
+        {
+          "text": "come",
+          "hasTrailingSpace": true,
+          "time": 83.86,
+          "endTime": 84.25,
+          "duration": 0.39
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 84.25,
+          "endTime": 84.58,
+          "duration": 0.33
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 84.58,
+          "endTime": 84.7,
+          "duration": 0.12
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 84.7,
+          "endTime": 85,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 85,
+          "endTime": 85.24,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 85.24,
+          "endTime": 87.31,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 89.98,
+      "endTime": 92.2,
+      "duration": 2.22,
+      "text": "This indecision ′ s bugging me",
+      "words": [
+        {
+          "text": "This",
+          "hasTrailingSpace": true,
+          "time": 89.98,
+          "endTime": 90.34,
+          "duration": 0.36
+        },
+        {
+          "text": "indecision",
+          "hasTrailingSpace": false,
+          "time": 90.34,
+          "endTime": 91.21,
+          "duration": 0.87
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 91.21,
+          "endTime": 91.24,
+          "duration": 0.03
+        },
+        {
+          "text": "s",
+          "hasTrailingSpace": true,
+          "time": 91.24,
+          "endTime": 91.33,
+          "duration": 0.09
+        },
+        {
+          "text": "bugging",
+          "hasTrailingSpace": true,
+          "time": 91.33,
+          "endTime": 91.78,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 91.78,
+          "endTime": 92.2,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 94.45,
+      "endTime": 96.43,
+      "duration": 1.98,
+      "text": "If you don ′ t want me, set me free",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 94.45,
+          "endTime": 94.54,
+          "duration": 0.09
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 94.54,
+          "endTime": 94.75,
+          "duration": 0.21
+        },
+        {
+          "text": "don",
+          "hasTrailingSpace": false,
+          "time": 94.75,
+          "endTime": 94.96,
+          "duration": 0.21
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 94.96,
+          "endTime": 94.99,
+          "duration": 0.03
+        },
+        {
+          "text": "t",
+          "hasTrailingSpace": true,
+          "time": 94.99,
+          "endTime": 95.05,
+          "duration": 0.06
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 95.05,
+          "endTime": 95.29,
+          "duration": 0.24
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 95.29,
+          "endTime": 95.47,
+          "duration": 0.18
+        },
+        {
+          "text": "set",
+          "hasTrailingSpace": true,
+          "time": 95.47,
+          "endTime": 95.8,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 95.8,
+          "endTime": 96.01,
+          "duration": 0.21
+        },
+        {
+          "text": "free",
+          "hasTrailingSpace": false,
+          "time": 96.01,
+          "endTime": 96.43,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 98.5,
+      "endTime": 100.87,
+      "duration": 2.37,
+      "text": "Exactly who ′ m I ′ m supposed to be",
+      "words": [
+        {
+          "text": "Exactly",
+          "hasTrailingSpace": true,
+          "time": 98.5,
+          "endTime": 98.74,
+          "duration": 0.24
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": false,
+          "time": 98.74,
+          "endTime": 98.97,
+          "duration": 0.24
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 98.97,
+          "endTime": 99.21,
+          "duration": 0.24
+        },
+        {
+          "text": "m",
+          "hasTrailingSpace": true,
+          "time": 99.21,
+          "endTime": 99.45,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": false,
+          "time": 99.45,
+          "endTime": 99.69,
+          "duration": 0.24
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 99.69,
+          "endTime": 99.92,
+          "duration": 0.24
+        },
+        {
+          "text": "m",
+          "hasTrailingSpace": true,
+          "time": 99.92,
+          "endTime": 100.16,
+          "duration": 0.24
+        },
+        {
+          "text": "supposed",
+          "hasTrailingSpace": true,
+          "time": 100.16,
+          "endTime": 100.4,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 100.4,
+          "endTime": 100.63,
+          "duration": 0.24
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": false,
+          "time": 100.63,
+          "endTime": 100.87,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 102.7,
+      "endTime": 107.38,
+      "duration": 4.68,
+      "text": "Don ′ t you know which clothes even fit me?",
+      "words": [
+        {
+          "text": "Don",
+          "hasTrailingSpace": false,
+          "time": 102.7,
+          "endTime": 102.91,
+          "duration": 0.21
+        },
+        {
+          "text": "′",
+          "hasTrailingSpace": false,
+          "time": 102.91,
+          "endTime": 102.94,
+          "duration": 0.03
+        },
+        {
+          "text": "t",
+          "hasTrailingSpace": true,
+          "time": 102.94,
+          "endTime": 103.21,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 103.21,
+          "endTime": 103.27,
+          "duration": 0.06
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 103.27,
+          "endTime": 103.48,
+          "duration": 0.21
+        },
+        {
+          "text": "which",
+          "hasTrailingSpace": true,
+          "time": 103.48,
+          "endTime": 103.75,
+          "duration": 0.27
+        },
+        {
+          "text": "clothes",
+          "hasTrailingSpace": true,
+          "time": 103.75,
+          "endTime": 104.14,
+          "duration": 0.39
+        },
+        {
+          "text": "even",
+          "hasTrailingSpace": true,
+          "time": 104.14,
+          "endTime": 104.5,
+          "duration": 0.36
+        },
+        {
+          "text": "fit",
+          "hasTrailingSpace": true,
+          "time": 104.5,
+          "endTime": 104.83,
+          "duration": 0.33
+        },
+        {
+          "text": "me?",
+          "hasTrailingSpace": false,
+          "time": 104.83,
+          "endTime": 107.38,
+          "duration": 2.55
+        }
+      ]
+    },
+    {
+      "time": 107.38,
+      "endTime": 109.6,
+      "duration": 2.22,
+      "text": "Come on and let me know",
+      "words": [
+        {
+          "text": "Come",
+          "hasTrailingSpace": true,
+          "time": 107.38,
+          "endTime": 107.83,
+          "duration": 0.45
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 107.83,
+          "endTime": 108.1,
+          "duration": 0.27
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 108.1,
+          "endTime": 108.25,
+          "duration": 0.15
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 108.25,
+          "endTime": 108.55,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 108.55,
+          "endTime": 108.79,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 108.79,
+          "endTime": 109.6,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 111.16,
+      "endTime": 140.86,
+      "duration": 29.7,
+      "text": "Should I cool it or should I blow?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 111.16,
+          "endTime": 111.55,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 111.55,
+          "endTime": 111.67,
+          "duration": 0.12
+        },
+        {
+          "text": "cool",
+          "hasTrailingSpace": true,
+          "time": 111.67,
+          "endTime": 112.09,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 112.09,
+          "endTime": 112.33,
+          "duration": 0.24
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 112.33,
+          "endTime": 112.45,
+          "duration": 0.12
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 112.45,
+          "endTime": 112.84,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 112.84,
+          "endTime": 113.02,
+          "duration": 0.18
+        },
+        {
+          "text": "blow?",
+          "hasTrailingSpace": false,
+          "time": 113.02,
+          "endTime": 140.86,
+          "duration": 27.84
+        }
+      ]
+    },
+    {
+      "time": 140.86,
+      "endTime": 145.06,
+      "duration": 4.2,
+      "text": "Should I stay or should I go now?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 140.86,
+          "endTime": 141.31,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 141.31,
+          "endTime": 141.43,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 141.43,
+          "endTime": 141.85,
+          "duration": 0.42
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 141.85,
+          "endTime": 141.97,
+          "duration": 0.12
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 141.97,
+          "endTime": 142.36,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 142.36,
+          "endTime": 142.51,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 142.51,
+          "endTime": 142.81,
+          "duration": 0.3
+        },
+        {
+          "text": "now?",
+          "hasTrailingSpace": false,
+          "time": 142.81,
+          "endTime": 145.06,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 145.06,
+      "endTime": 149.47,
+      "duration": 4.41,
+      "text": "Should I stay or should I go now?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 145.06,
+          "endTime": 145.48,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 145.48,
+          "endTime": 145.6,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 145.6,
+          "endTime": 146.02,
+          "duration": 0.42
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 146.02,
+          "endTime": 146.17,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 146.17,
+          "endTime": 146.59,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 146.59,
+          "endTime": 146.74,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 146.74,
+          "endTime": 147.01,
+          "duration": 0.27
+        },
+        {
+          "text": "now?",
+          "hasTrailingSpace": false,
+          "time": 147.01,
+          "endTime": 149.47,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 149.47,
+      "endTime": 152.59,
+      "duration": 3.12,
+      "text": "If I go there will be trouble",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 149.47,
+          "endTime": 149.77,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 149.77,
+          "endTime": 149.95,
+          "duration": 0.18
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 149.95,
+          "endTime": 150.28,
+          "duration": 0.33
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 150.28,
+          "endTime": 150.49,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 150.49,
+          "endTime": 150.79,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 150.79,
+          "endTime": 150.97,
+          "duration": 0.18
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 150.97,
+          "endTime": 152.59,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 153.49,
+      "endTime": 156.25,
+      "duration": 2.76,
+      "text": "And if I stay it will be double",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 153.49,
+          "endTime": 153.88,
+          "duration": 0.39
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 153.88,
+          "endTime": 154.03,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 154.03,
+          "endTime": 154.18,
+          "duration": 0.15
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 154.18,
+          "endTime": 154.63,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 154.63,
+          "endTime": 154.81,
+          "duration": 0.18
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 154.81,
+          "endTime": 155.08,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 155.08,
+          "endTime": 155.29,
+          "duration": 0.21
+        },
+        {
+          "text": "double",
+          "hasTrailingSpace": false,
+          "time": 155.29,
+          "endTime": 156.25,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 157.93,
+      "endTime": 161.26,
+      "duration": 3.33,
+      "text": "So you gotta let me know",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 157.93,
+          "endTime": 158.32,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 158.32,
+          "endTime": 158.53,
+          "duration": 0.21
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 158.53,
+          "endTime": 159.1,
+          "duration": 0.57
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 159.1,
+          "endTime": 159.43,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 159.43,
+          "endTime": 159.64,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 159.64,
+          "endTime": 161.26,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 163.36,
+      "endTime": 166.54,
+      "duration": 3.18,
+      "text": "Should I cool it or should I blow?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 163.36,
+          "endTime": 163.81,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 163.81,
+          "endTime": 163.99,
+          "duration": 0.18
+        },
+        {
+          "text": "cool",
+          "hasTrailingSpace": true,
+          "time": 163.99,
+          "endTime": 165.16,
+          "duration": 1.17
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 165.16,
+          "endTime": 165.4,
+          "duration": 0.24
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 165.4,
+          "endTime": 165.55,
+          "duration": 0.15
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 165.55,
+          "endTime": 165.7,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 165.7,
+          "endTime": 165.82,
+          "duration": 0.12
+        },
+        {
+          "text": "blow?",
+          "hasTrailingSpace": false,
+          "time": 165.82,
+          "endTime": 166.54,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 166.54,
+      "endTime": 170.95,
+      "duration": 4.41,
+      "text": "Should I stay or should I go now?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 166.54,
+          "endTime": 166.99,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 166.99,
+          "endTime": 167.08,
+          "duration": 0.09
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 167.08,
+          "endTime": 167.53,
+          "duration": 0.45
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 167.53,
+          "endTime": 167.65,
+          "duration": 0.12
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 167.65,
+          "endTime": 168.07,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 168.07,
+          "endTime": 168.22,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 168.22,
+          "endTime": 168.52,
+          "duration": 0.3
+        },
+        {
+          "text": "now?",
+          "hasTrailingSpace": false,
+          "time": 168.52,
+          "endTime": 170.95,
+          "duration": 2.43
+        }
+      ]
+    },
+    {
+      "time": 170.95,
+      "endTime": 173.14,
+      "duration": 2.19,
+      "text": "If I go there will be trouble",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 170.95,
+          "endTime": 171.25,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 171.25,
+          "endTime": 171.43,
+          "duration": 0.18
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 171.43,
+          "endTime": 171.76,
+          "duration": 0.33
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 171.76,
+          "endTime": 172,
+          "duration": 0.24
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 172,
+          "endTime": 172.27,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 172.27,
+          "endTime": 172.42,
+          "duration": 0.15
+        },
+        {
+          "text": "trouble",
+          "hasTrailingSpace": false,
+          "time": 172.42,
+          "endTime": 173.14,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 174.16,
+      "endTime": 178.54,
+      "duration": 4.38,
+      "text": "And if I stay it will be double",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 174.16,
+          "endTime": 175.33,
+          "duration": 1.17
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 175.33,
+          "endTime": 175.51,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 175.51,
+          "endTime": 175.63,
+          "duration": 0.12
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 175.63,
+          "endTime": 176.05,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 176.05,
+          "endTime": 176.23,
+          "duration": 0.18
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 176.23,
+          "endTime": 176.53,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 176.53,
+          "endTime": 176.71,
+          "duration": 0.18
+        },
+        {
+          "text": "double",
+          "hasTrailingSpace": false,
+          "time": 176.71,
+          "endTime": 178.54,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 179.29,
+      "endTime": 182.14,
+      "duration": 2.85,
+      "text": "So you gotta let me know",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 179.29,
+          "endTime": 179.65,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 179.65,
+          "endTime": 179.86,
+          "duration": 0.21
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 179.86,
+          "endTime": 180.43,
+          "duration": 0.57
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 180.43,
+          "endTime": 180.73,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 180.73,
+          "endTime": 180.94,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 180.94,
+          "endTime": 182.14,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 183.55,
+      "endTime": 188.5,
+      "duration": 4.95,
+      "text": "Should I stay or should I go?",
+      "words": [
+        {
+          "text": "Should",
+          "hasTrailingSpace": true,
+          "time": 183.55,
+          "endTime": 184.03,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 184.03,
+          "endTime": 184.18,
+          "duration": 0.15
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": true,
+          "time": 184.18,
+          "endTime": 184.57,
+          "duration": 0.39
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 184.57,
+          "endTime": 184.75,
+          "duration": 0.18
+        },
+        {
+          "text": "should",
+          "hasTrailingSpace": true,
+          "time": 184.75,
+          "endTime": 185.17,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 185.17,
+          "endTime": 185.32,
+          "duration": 0.15
+        },
+        {
+          "text": "go?",
+          "hasTrailingSpace": false,
+          "time": 185.32,
+          "endTime": 188.5,
+          "duration": 3.18
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nDarling you gotta let me know\nShould I stay or should I go?\nIf you say that you are mine\nI ′ ll be here ′ til the end of time\nSo you got to let me know\nShould I stay or should I go?\nIt's always tease tease tease\nYou ′ re happy when I ′ m on my knees\nOne day is fine, next is black\nSo if you want me off your back\nWell come on and let me know\nShould I Stay or should I go?\nShould I stay or should I go now?\nShould I stay or should I go now?\nIf I go there will be trouble\nAn ′ if I stay it will be double\nSo come on and let me know\nThis indecision ′ s bugging me\nIf you don ′ t want me, set me free\nExactly who ′ m I ′ m supposed to be\nDon ′ t you know which clothes even fit me?\nCome on and let me know\nShould I cool it or should I blow?\nShould I stay or should I go now?\nShould I stay or should I go now?\nIf I go there will be trouble\nAnd if I stay it will be double\nSo you gotta let me know\nShould I cool it or should I blow?\nShould I stay or should I go now?\nIf I go there will be trouble\nAnd if I stay it will be double\nSo you gotta let me know\nShould I stay or should I go?"
+}

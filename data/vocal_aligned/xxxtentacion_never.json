@@ -1,0 +1,1143 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 36.34,
+      "duration": 36.34,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 36.64,
+      "endTime": 40.54,
+      "duration": 3.9,
+      "text": "Sing, me a sad song",
+      "words": [
+        {
+          "text": "Sing,",
+          "hasTrailingSpace": false,
+          "time": 36.64,
+          "endTime": 39.4,
+          "duration": 2.76
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 39.4,
+          "endTime": 39.55,
+          "duration": 0.15
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 39.55,
+          "endTime": 39.64,
+          "duration": 0.09
+        },
+        {
+          "text": "sad",
+          "hasTrailingSpace": true,
+          "time": 39.64,
+          "endTime": 40.03,
+          "duration": 0.39
+        },
+        {
+          "text": "song",
+          "hasTrailingSpace": false,
+          "time": 40.03,
+          "endTime": 40.54,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 40.75,
+      "endTime": 42.37,
+      "duration": 1.62,
+      "text": "Top of the morning too",
+      "words": [
+        {
+          "text": "Top",
+          "hasTrailingSpace": true,
+          "time": 40.75,
+          "endTime": 41.17,
+          "duration": 0.42
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 41.17,
+          "endTime": 41.29,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 41.29,
+          "endTime": 41.35,
+          "duration": 0.06
+        },
+        {
+          "text": "morning",
+          "hasTrailingSpace": true,
+          "time": 41.35,
+          "endTime": 41.74,
+          "duration": 0.39
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": false,
+          "time": 41.74,
+          "endTime": 42.37,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 43.9,
+      "endTime": 45.16,
+      "duration": 1.26,
+      "text": "By the catacombs",
+      "words": [
+        {
+          "text": "By",
+          "hasTrailingSpace": true,
+          "time": 43.9,
+          "endTime": 44.08,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 44.08,
+          "endTime": 44.17,
+          "duration": 0.09
+        },
+        {
+          "text": "catacombs",
+          "hasTrailingSpace": false,
+          "time": 44.17,
+          "endTime": 45.16,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 45.34,
+      "endTime": 47.35,
+      "duration": 2.01,
+      "text": "You and I, it's do or die",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 45.34,
+          "endTime": 45.67,
+          "duration": 0.33
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 45.67,
+          "endTime": 45.91,
+          "duration": 0.24
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 45.91,
+          "endTime": 46.12,
+          "duration": 0.21
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 46.12,
+          "endTime": 46.54,
+          "duration": 0.42
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 46.54,
+          "endTime": 46.78,
+          "duration": 0.24
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 46.78,
+          "endTime": 46.93,
+          "duration": 0.15
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 46.93,
+          "endTime": 47.35,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 47.47,
+      "endTime": 49.87,
+      "duration": 2.4,
+      "text": "Skies are grey, so you flew a kite",
+      "words": [
+        {
+          "text": "Skies",
+          "hasTrailingSpace": true,
+          "time": 47.47,
+          "endTime": 48.01,
+          "duration": 0.54
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 48.01,
+          "endTime": 48.1,
+          "duration": 0.09
+        },
+        {
+          "text": "grey,",
+          "hasTrailingSpace": false,
+          "time": 48.1,
+          "endTime": 48.37,
+          "duration": 0.27
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 48.37,
+          "endTime": 48.55,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 48.55,
+          "endTime": 48.73,
+          "duration": 0.18
+        },
+        {
+          "text": "flew",
+          "hasTrailingSpace": true,
+          "time": 48.73,
+          "endTime": 49.09,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 49.09,
+          "endTime": 49.18,
+          "duration": 0.09
+        },
+        {
+          "text": "kite",
+          "hasTrailingSpace": false,
+          "time": 49.18,
+          "endTime": 49.87,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 50.2,
+      "endTime": 50.95,
+      "duration": 0.75,
+      "text": "We knew",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 50.2,
+          "endTime": 50.5,
+          "duration": 0.3
+        },
+        {
+          "text": "knew",
+          "hasTrailingSpace": false,
+          "time": 50.5,
+          "endTime": 50.95,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 54.64,
+      "endTime": 55.66,
+      "duration": 1.02,
+      "text": "And I'll take",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 54.64,
+          "endTime": 54.91,
+          "duration": 0.27
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 54.91,
+          "endTime": 55.09,
+          "duration": 0.18
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": false,
+          "time": 55.09,
+          "endTime": 55.66,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 57.64,
+      "endTime": 60.1,
+      "duration": 2.46,
+      "text": "My lifetime, better days",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 57.64,
+          "endTime": 57.94,
+          "duration": 0.3
+        },
+        {
+          "text": "lifetime,",
+          "hasTrailingSpace": false,
+          "time": 57.94,
+          "endTime": 59.02,
+          "duration": 1.08
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 59.02,
+          "endTime": 59.47,
+          "duration": 0.45
+        },
+        {
+          "text": "days",
+          "hasTrailingSpace": false,
+          "time": 59.47,
+          "endTime": 60.1,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 60.13,
+      "endTime": 60.97,
+      "duration": 0.84,
+      "text": "I won't awake",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 60.13,
+          "endTime": 60.22,
+          "duration": 0.09
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 60.22,
+          "endTime": 60.58,
+          "duration": 0.36
+        },
+        {
+          "text": "awake",
+          "hasTrailingSpace": false,
+          "time": 60.58,
+          "endTime": 60.97,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 63.88,
+      "endTime": 64.75,
+      "duration": 0.87,
+      "text": "And I know",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 63.88,
+          "endTime": 64.06,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 64.06,
+          "endTime": 64.24,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 64.24,
+          "endTime": 64.75,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 73.3,
+      "endTime": 75.67,
+      "duration": 2.37,
+      "text": "You, I, we die",
+      "words": [
+        {
+          "text": "You,",
+          "hasTrailingSpace": false,
+          "time": 73.3,
+          "endTime": 73.99,
+          "duration": 0.69
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 73.99,
+          "endTime": 74.56,
+          "duration": 0.57
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 74.56,
+          "endTime": 75.1,
+          "duration": 0.54
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 75.1,
+          "endTime": 75.67,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 75.7,
+      "endTime": 77.95,
+      "duration": 2.25,
+      "text": "It's so hard to take",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 75.7,
+          "endTime": 76,
+          "duration": 0.3
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 76,
+          "endTime": 76.81,
+          "duration": 0.81
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 76.81,
+          "endTime": 77.35,
+          "duration": 0.54
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 77.35,
+          "endTime": 77.59,
+          "duration": 0.24
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": false,
+          "time": 77.59,
+          "endTime": 77.95,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 77.95,
+      "endTime": 80.2,
+      "duration": 2.25,
+      "text": "This time, I'll fly",
+      "words": [
+        {
+          "text": "This",
+          "hasTrailingSpace": true,
+          "time": 77.95,
+          "endTime": 78.49,
+          "duration": 0.54
+        },
+        {
+          "text": "time,",
+          "hasTrailingSpace": false,
+          "time": 78.49,
+          "endTime": 79.15,
+          "duration": 0.66
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 79.15,
+          "endTime": 79.51,
+          "duration": 0.36
+        },
+        {
+          "text": "fly",
+          "hasTrailingSpace": false,
+          "time": 79.51,
+          "endTime": 80.2,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 80.23,
+      "endTime": 82.54,
+      "duration": 2.31,
+      "text": "We won't ever break",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 80.23,
+          "endTime": 80.77,
+          "duration": 0.54
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 80.77,
+          "endTime": 81.37,
+          "duration": 0.6
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 81.37,
+          "endTime": 82.15,
+          "duration": 0.78
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": false,
+          "time": 82.15,
+          "endTime": 82.54,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 82.54,
+      "endTime": 84.7,
+      "duration": 2.16,
+      "text": "It's all I know",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 82.54,
+          "endTime": 83.05,
+          "duration": 0.51
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 83.05,
+          "endTime": 83.59,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 83.59,
+          "endTime": 84.04,
+          "duration": 0.45
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 84.04,
+          "endTime": 84.7,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 84.73,
+      "endTime": 89.92,
+      "duration": 5.19,
+      "text": "You can't ever say",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 84.73,
+          "endTime": 85.24,
+          "duration": 0.51
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 85.24,
+          "endTime": 85.96,
+          "duration": 0.72
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 85.96,
+          "endTime": 86.65,
+          "duration": 0.69
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": false,
+          "time": 86.65,
+          "endTime": 89.92,
+          "duration": 3.27
+        }
+      ]
+    },
+    {
+      "time": 91.63,
+      "endTime": 93.88,
+      "duration": 2.25,
+      "text": "You, I, we die",
+      "words": [
+        {
+          "text": "You,",
+          "hasTrailingSpace": false,
+          "time": 91.63,
+          "endTime": 92.26,
+          "duration": 0.63
+        },
+        {
+          "text": "I,",
+          "hasTrailingSpace": false,
+          "time": 92.26,
+          "endTime": 92.8,
+          "duration": 0.54
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 92.8,
+          "endTime": 93.31,
+          "duration": 0.51
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 93.31,
+          "endTime": 93.88,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 93.91,
+      "endTime": 96.22,
+      "duration": 2.31,
+      "text": "It's so hard to take",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 93.91,
+          "endTime": 94.36,
+          "duration": 0.45
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 94.36,
+          "endTime": 94.99,
+          "duration": 0.63
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 94.99,
+          "endTime": 95.71,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 95.71,
+          "endTime": 95.83,
+          "duration": 0.12
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": false,
+          "time": 95.83,
+          "endTime": 96.22,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 96.22,
+      "endTime": 98.5,
+      "duration": 2.28,
+      "text": "This time, I'll fly",
+      "words": [
+        {
+          "text": "This",
+          "hasTrailingSpace": true,
+          "time": 96.22,
+          "endTime": 96.76,
+          "duration": 0.54
+        },
+        {
+          "text": "time,",
+          "hasTrailingSpace": false,
+          "time": 96.76,
+          "endTime": 97.36,
+          "duration": 0.6
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 97.36,
+          "endTime": 97.84,
+          "duration": 0.48
+        },
+        {
+          "text": "fly",
+          "hasTrailingSpace": false,
+          "time": 97.84,
+          "endTime": 98.5,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 98.5,
+      "endTime": 100.84,
+      "duration": 2.34,
+      "text": "We won't ever break",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 98.5,
+          "endTime": 99.04,
+          "duration": 0.54
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 99.04,
+          "endTime": 99.61,
+          "duration": 0.57
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 99.61,
+          "endTime": 100.42,
+          "duration": 0.81
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": false,
+          "time": 100.42,
+          "endTime": 100.84,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 100.84,
+      "endTime": 103.12,
+      "duration": 2.28,
+      "text": "It's all I know",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 100.84,
+          "endTime": 101.38,
+          "duration": 0.54
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 101.38,
+          "endTime": 101.95,
+          "duration": 0.57
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 101.95,
+          "endTime": 102.43,
+          "duration": 0.48
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 102.43,
+          "endTime": 103.12,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 103.12,
+      "endTime": 110.11,
+      "duration": 6.99,
+      "text": "You can't ever say",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 103.12,
+          "endTime": 103.57,
+          "duration": 0.45
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 103.57,
+          "endTime": 104.23,
+          "duration": 0.66
+        },
+        {
+          "text": "ever",
+          "hasTrailingSpace": true,
+          "time": 104.23,
+          "endTime": 104.92,
+          "duration": 0.69
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": false,
+          "time": 104.92,
+          "endTime": 110.11,
+          "duration": 5.19
+        }
+      ]
+    },
+    {
+      "time": 110.11,
+      "endTime": 112.6,
+      "duration": 2.49,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 110.11,
+          "endTime": 110.47,
+          "duration": 0.36
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 110.47,
+          "endTime": 110.82,
+          "duration": 0.36
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 110.82,
+          "endTime": 111.18,
+          "duration": 0.36
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 111.18,
+          "endTime": 111.53,
+          "duration": 0.36
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 111.53,
+          "endTime": 112.24,
+          "duration": 0.71
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 112.24,
+          "endTime": 112.6,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 112.6,
+      "endTime": 117.22,
+      "duration": 4.62,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 112.6,
+          "endTime": 113.26,
+          "duration": 0.66
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 113.26,
+          "endTime": 113.92,
+          "duration": 0.66
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 113.92,
+          "endTime": 114.58,
+          "duration": 0.66
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 114.58,
+          "endTime": 115.24,
+          "duration": 0.66
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 115.24,
+          "endTime": 116.56,
+          "duration": 1.32
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 116.56,
+          "endTime": 117.22,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 117.22,
+      "endTime": 121.72,
+      "duration": 4.5,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 117.22,
+          "endTime": 119.17,
+          "duration": 1.95
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 119.17,
+          "endTime": 119.56,
+          "duration": 0.39
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 119.56,
+          "endTime": 120.04,
+          "duration": 0.48
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 120.04,
+          "endTime": 120.73,
+          "duration": 0.69
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 120.73,
+          "endTime": 121.63,
+          "duration": 0.9
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 121.63,
+          "endTime": 121.72,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 121.72,
+      "endTime": 130.78,
+      "duration": 9.06,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 121.72,
+          "endTime": 128.38,
+          "duration": 6.66
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 128.38,
+          "endTime": 128.74,
+          "duration": 0.36
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 128.74,
+          "endTime": 129.19,
+          "duration": 0.45
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 129.19,
+          "endTime": 129.88,
+          "duration": 0.69
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 129.88,
+          "endTime": 130.69,
+          "duration": 0.81
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 130.69,
+          "endTime": 130.78,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 130.78,
+      "endTime": 135.4,
+      "duration": 4.62,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 130.78,
+          "endTime": 131.44,
+          "duration": 0.66
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 131.44,
+          "endTime": 132.1,
+          "duration": 0.66
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 132.1,
+          "endTime": 132.76,
+          "duration": 0.66
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 132.76,
+          "endTime": 133.42,
+          "duration": 0.66
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 133.42,
+          "endTime": 134.74,
+          "duration": 1.32
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 134.74,
+          "endTime": 135.4,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 135.4,
+      "endTime": 220.15,
+      "duration": 84.75,
+      "text": "The end just never comes, ooohh",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 135.4,
+          "endTime": 147.51,
+          "duration": 12.11
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 147.51,
+          "endTime": 159.61,
+          "duration": 12.11
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 159.61,
+          "endTime": 171.72,
+          "duration": 12.11
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 171.72,
+          "endTime": 183.83,
+          "duration": 12.11
+        },
+        {
+          "text": "comes,",
+          "hasTrailingSpace": false,
+          "time": 183.83,
+          "endTime": 208.04,
+          "duration": 24.21
+        },
+        {
+          "text": "ooohh",
+          "hasTrailingSpace": false,
+          "time": 208.04,
+          "endTime": 220.15,
+          "duration": 12.11
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nSing, me a sad song\nTop of the morning too\nBy the catacombs\nYou and I, it's do or die\nSkies are grey, so you flew a kite\nWe knew\nAnd I'll take\nMy lifetime, better days\nI won't awake\nAnd I know\nYou, I, we die\nIt's so hard to take\nThis time, I'll fly\nWe won't ever break\nIt's all I know\nYou can't ever say\nYou, I, we die\nIt's so hard to take\nThis time, I'll fly\nWe won't ever break\nIt's all I know\nYou can't ever say\nThe end just never comes, ooohh\nThe end just never comes, ooohh\nThe end just never comes, ooohh\nThe end just never comes, ooohh\nThe end just never comes, ooohh\nThe end just never comes, ooohh"
+}

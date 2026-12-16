@@ -1,0 +1,780 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 0.33,
+      "duration": 0.33,
+      "text": "Freaks",
+      "words": [
+        {
+          "text": "Freaks",
+          "hasTrailingSpace": false,
+          "time": 0,
+          "endTime": 0.33,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 0.33,
+      "endTime": 0.51,
+      "duration": 0.18,
+      "text": "Surf Curse",
+      "words": [
+        {
+          "text": "Surf",
+          "hasTrailingSpace": true,
+          "time": 0.33,
+          "endTime": 0.42,
+          "duration": 0.09
+        },
+        {
+          "text": "Curse",
+          "hasTrailingSpace": false,
+          "time": 0.42,
+          "endTime": 0.51,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 21.75,
+      "endTime": 28.26,
+      "duration": 6.51,
+      "text": "Don't kill me, just help me run away",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 21.75,
+          "endTime": 23.07,
+          "duration": 1.32
+        },
+        {
+          "text": "kill",
+          "hasTrailingSpace": true,
+          "time": 23.07,
+          "endTime": 24.48,
+          "duration": 1.41
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 24.48,
+          "endTime": 25.68,
+          "duration": 1.2
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 25.68,
+          "endTime": 25.92,
+          "duration": 0.24
+        },
+        {
+          "text": "help",
+          "hasTrailingSpace": true,
+          "time": 25.92,
+          "endTime": 26.28,
+          "duration": 0.36
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 26.28,
+          "endTime": 26.58,
+          "duration": 0.3
+        },
+        {
+          "text": "run",
+          "hasTrailingSpace": true,
+          "time": 26.58,
+          "endTime": 27,
+          "duration": 0.42
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 27,
+          "endTime": 28.26,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 28.29,
+      "endTime": 33.57,
+      "duration": 5.28,
+      "text": "From everyone, I need a place to stay",
+      "words": [
+        {
+          "text": "From",
+          "hasTrailingSpace": true,
+          "time": 28.29,
+          "endTime": 29.64,
+          "duration": 1.35
+        },
+        {
+          "text": "everyone,",
+          "hasTrailingSpace": false,
+          "time": 29.64,
+          "endTime": 31.02,
+          "duration": 1.38
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 31.02,
+          "endTime": 31.17,
+          "duration": 0.15
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 31.17,
+          "endTime": 31.62,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 31.62,
+          "endTime": 31.8,
+          "duration": 0.18
+        },
+        {
+          "text": "place",
+          "hasTrailingSpace": true,
+          "time": 31.8,
+          "endTime": 32.22,
+          "duration": 0.42
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 32.22,
+          "endTime": 32.37,
+          "duration": 0.15
+        },
+        {
+          "text": "stay",
+          "hasTrailingSpace": false,
+          "time": 32.37,
+          "endTime": 33.57,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 33.63,
+      "endTime": 38.82,
+      "duration": 5.19,
+      "text": "Where I can cover up my face",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 33.63,
+          "endTime": 33.96,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 33.96,
+          "endTime": 35.07,
+          "duration": 1.11
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 35.07,
+          "endTime": 36.42,
+          "duration": 1.35
+        },
+        {
+          "text": "cover",
+          "hasTrailingSpace": true,
+          "time": 36.42,
+          "endTime": 37.26,
+          "duration": 0.84
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 37.26,
+          "endTime": 37.53,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 37.53,
+          "endTime": 37.86,
+          "duration": 0.33
+        },
+        {
+          "text": "face",
+          "hasTrailingSpace": false,
+          "time": 37.86,
+          "endTime": 38.82,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 39.09,
+      "endTime": 43.86,
+      "duration": 4.77,
+      "text": "Don't cry, I am just a freak",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 39.09,
+          "endTime": 40.41,
+          "duration": 1.32
+        },
+        {
+          "text": "cry,",
+          "hasTrailingSpace": false,
+          "time": 40.41,
+          "endTime": 41.79,
+          "duration": 1.38
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 41.79,
+          "endTime": 42.33,
+          "duration": 0.54
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 42.33,
+          "endTime": 42.51,
+          "duration": 0.18
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 42.51,
+          "endTime": 42.93,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 42.93,
+          "endTime": 43.74,
+          "duration": 0.81
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": false,
+          "time": 43.74,
+          "endTime": 43.86,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 47.07,
+      "endTime": 49.14,
+      "duration": 2.07,
+      "text": "I am just a freak",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 47.07,
+          "endTime": 47.64,
+          "duration": 0.57
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 47.64,
+          "endTime": 47.79,
+          "duration": 0.15
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 47.79,
+          "endTime": 48.24,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 48.24,
+          "endTime": 48.45,
+          "duration": 0.21
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": false,
+          "time": 48.45,
+          "endTime": 49.14,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 52.41,
+      "endTime": 53.97,
+      "duration": 1.56,
+      "text": "I am just a freak",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 52.41,
+          "endTime": 52.86,
+          "duration": 0.45
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 52.86,
+          "endTime": 53.07,
+          "duration": 0.21
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 53.07,
+          "endTime": 53.55,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 53.55,
+          "endTime": 53.76,
+          "duration": 0.21
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": false,
+          "time": 53.76,
+          "endTime": 53.97,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 57.72,
+      "endTime": 59.25,
+      "duration": 1.53,
+      "text": "I am just a freak",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 57.72,
+          "endTime": 58.23,
+          "duration": 0.51
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 58.23,
+          "endTime": 58.41,
+          "duration": 0.18
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 58.41,
+          "endTime": 58.86,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 58.86,
+          "endTime": 59.07,
+          "duration": 0.21
+        },
+        {
+          "text": "freak",
+          "hasTrailingSpace": false,
+          "time": 59.07,
+          "endTime": 59.25,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 80.46,
+      "endTime": 87.12,
+      "duration": 6.66,
+      "text": "My head is filled with parasites",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 80.46,
+          "endTime": 81.87,
+          "duration": 1.41
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": true,
+          "time": 81.87,
+          "endTime": 83.25,
+          "duration": 1.38
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 83.25,
+          "endTime": 84.48,
+          "duration": 1.23
+        },
+        {
+          "text": "filled",
+          "hasTrailingSpace": true,
+          "time": 84.48,
+          "endTime": 84.99,
+          "duration": 0.51
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 84.99,
+          "endTime": 85.32,
+          "duration": 0.33
+        },
+        {
+          "text": "parasites",
+          "hasTrailingSpace": false,
+          "time": 85.32,
+          "endTime": 87.12,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 87.21,
+      "endTime": 92.37,
+      "duration": 5.16,
+      "text": "Black holes cover up my eyes",
+      "words": [
+        {
+          "text": "Black",
+          "hasTrailingSpace": true,
+          "time": 87.21,
+          "endTime": 88.56,
+          "duration": 1.35
+        },
+        {
+          "text": "holes",
+          "hasTrailingSpace": true,
+          "time": 88.56,
+          "endTime": 89.91,
+          "duration": 1.35
+        },
+        {
+          "text": "cover",
+          "hasTrailingSpace": true,
+          "time": 89.91,
+          "endTime": 90.72,
+          "duration": 0.81
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 90.72,
+          "endTime": 91.05,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 91.05,
+          "endTime": 91.44,
+          "duration": 0.39
+        },
+        {
+          "text": "eyes",
+          "hasTrailingSpace": false,
+          "time": 91.44,
+          "endTime": 92.37,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 92.46,
+      "endTime": 97.74,
+      "duration": 5.28,
+      "text": "I dream of you almost every night",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 92.46,
+          "endTime": 92.61,
+          "duration": 0.15
+        },
+        {
+          "text": "dream",
+          "hasTrailingSpace": true,
+          "time": 92.61,
+          "endTime": 93.84,
+          "duration": 1.23
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 93.84,
+          "endTime": 94.05,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 94.05,
+          "endTime": 95.31,
+          "duration": 1.26
+        },
+        {
+          "text": "almost",
+          "hasTrailingSpace": true,
+          "time": 95.31,
+          "endTime": 96.15,
+          "duration": 0.84
+        },
+        {
+          "text": "every",
+          "hasTrailingSpace": true,
+          "time": 96.15,
+          "endTime": 96.66,
+          "duration": 0.51
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 96.66,
+          "endTime": 97.74,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 97.98,
+      "endTime": 102.84,
+      "duration": 4.86,
+      "text": "Hopefully I won't wake up this time",
+      "words": [
+        {
+          "text": "Hopefully",
+          "hasTrailingSpace": true,
+          "time": 97.98,
+          "endTime": 100.47,
+          "duration": 2.49
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 100.47,
+          "endTime": 100.65,
+          "duration": 0.18
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 100.65,
+          "endTime": 101.07,
+          "duration": 0.42
+        },
+        {
+          "text": "wake",
+          "hasTrailingSpace": true,
+          "time": 101.07,
+          "endTime": 101.46,
+          "duration": 0.39
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 101.46,
+          "endTime": 101.76,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 101.76,
+          "endTime": 102.03,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 102.03,
+          "endTime": 102.84,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 105.81,
+      "endTime": 108.21,
+      "duration": 2.4,
+      "text": "I won't wake up this time",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 105.81,
+          "endTime": 105.93,
+          "duration": 0.12
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 105.93,
+          "endTime": 106.32,
+          "duration": 0.39
+        },
+        {
+          "text": "wake",
+          "hasTrailingSpace": true,
+          "time": 106.32,
+          "endTime": 106.74,
+          "duration": 0.42
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 106.74,
+          "endTime": 107.04,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 107.04,
+          "endTime": 107.31,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 107.31,
+          "endTime": 108.21,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 111.12,
+      "endTime": 113.61,
+      "duration": 2.49,
+      "text": "I won't wake up this time",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 111.12,
+          "endTime": 111.24,
+          "duration": 0.12
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 111.24,
+          "endTime": 111.63,
+          "duration": 0.39
+        },
+        {
+          "text": "wake",
+          "hasTrailingSpace": true,
+          "time": 111.63,
+          "endTime": 112.08,
+          "duration": 0.45
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 112.08,
+          "endTime": 112.35,
+          "duration": 0.27
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 112.35,
+          "endTime": 112.62,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 112.62,
+          "endTime": 113.61,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 116.46,
+      "endTime": 118.8,
+      "duration": 2.34,
+      "text": "I won't wake up this time",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 116.46,
+          "endTime": 116.58,
+          "duration": 0.12
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 116.58,
+          "endTime": 116.97,
+          "duration": 0.39
+        },
+        {
+          "text": "wake",
+          "hasTrailingSpace": true,
+          "time": 116.97,
+          "endTime": 117.39,
+          "duration": 0.42
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 117.39,
+          "endTime": 117.66,
+          "duration": 0.27
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 117.66,
+          "endTime": 117.93,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 117.93,
+          "endTime": 118.8,
+          "duration": 0.87
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Freaks\nSurf Curse\nDon't kill me, just help me run away\nFrom everyone, I need a place to stay\nWhere I can cover up my face\nDon't cry, I am just a freak\nI am just a freak\nI am just a freak\nI am just a freak\nMy head is filled with parasites\nBlack holes cover up my eyes\nI dream of you almost every night\nHopefully I won't wake up this time\nI won't wake up this time\nI won't wake up this time\nI won't wake up this time"
+}

@@ -1,0 +1,1340 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 1.44,
+      "endTime": 4.72,
+      "duration": 3.28,
+      "text": "Now hush little baby don't you cry",
+      "words": [
+        {
+          "text": "Now",
+          "time": 1.44,
+          "endTime": 1.72,
+          "duration": 0.28
+        },
+        {
+          "text": "hush",
+          "time": 1.72,
+          "endTime": 2.13,
+          "duration": 0.41
+        },
+        {
+          "text": "little",
+          "time": 2.13,
+          "endTime": 2.52,
+          "duration": 0.39
+        },
+        {
+          "text": "baby",
+          "time": 2.52,
+          "endTime": 3.03,
+          "duration": 0.51
+        },
+        {
+          "text": "don't",
+          "time": 3.03,
+          "endTime": 3.38,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 3.38,
+          "endTime": 3.95,
+          "duration": 0.57
+        },
+        {
+          "text": "cry",
+          "time": 3.95,
+          "endTime": 4.72,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 4.72,
+      "endTime": 7,
+      "duration": 2.28,
+      "text": "Everything's gonna be alright",
+      "words": [
+        {
+          "text": "Everything's",
+          "time": 4.72,
+          "endTime": 5.2,
+          "duration": 0.48
+        },
+        {
+          "text": "gonna",
+          "time": 5.2,
+          "endTime": 5.64,
+          "duration": 0.44
+        },
+        {
+          "text": "be",
+          "time": 5.64,
+          "endTime": 6.09,
+          "duration": 0.45
+        },
+        {
+          "text": "alright",
+          "time": 6.09,
+          "endTime": 7,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 7,
+      "endTime": 9.22,
+      "duration": 2.22,
+      "text": "Stiffen that upper lip up little",
+      "words": [
+        {
+          "text": "Stiffen",
+          "time": 7,
+          "endTime": 7.3,
+          "duration": 0.3
+        },
+        {
+          "text": "that",
+          "time": 7.3,
+          "endTime": 7.69,
+          "duration": 0.39
+        },
+        {
+          "text": "upper",
+          "time": 7.69,
+          "endTime": 8.05,
+          "duration": 0.36
+        },
+        {
+          "text": "lip",
+          "time": 8.05,
+          "endTime": 8.46,
+          "duration": 0.41
+        },
+        {
+          "text": "up",
+          "time": 8.46,
+          "endTime": 8.9,
+          "duration": 0.44
+        },
+        {
+          "text": "little",
+          "time": 8.9,
+          "endTime": 9.22,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 9.22,
+      "endTime": 10.57,
+      "duration": 1.35,
+      "text": "Lady I told ya",
+      "words": [
+        {
+          "text": "Lady",
+          "time": 9.22,
+          "endTime": 9.49,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 9.49,
+          "endTime": 9.78,
+          "duration": 0.29
+        },
+        {
+          "text": "told",
+          "time": 9.78,
+          "endTime": 10.05,
+          "duration": 0.27
+        },
+        {
+          "text": "ya",
+          "time": 10.05,
+          "endTime": 10.57,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 10.57,
+      "endTime": 13.69,
+      "duration": 3.12,
+      "text": "Daddy's here to hold ya through the night",
+      "words": [
+        {
+          "text": "Daddy's",
+          "time": 10.57,
+          "endTime": 10.84,
+          "duration": 0.27
+        },
+        {
+          "text": "here",
+          "time": 10.84,
+          "endTime": 11.19,
+          "duration": 0.35
+        },
+        {
+          "text": "to",
+          "time": 11.19,
+          "endTime": 11.46,
+          "duration": 0.27
+        },
+        {
+          "text": "hold",
+          "time": 11.46,
+          "endTime": 11.78,
+          "duration": 0.32
+        },
+        {
+          "text": "ya",
+          "time": 11.78,
+          "endTime": 12.11,
+          "duration": 0.33
+        },
+        {
+          "text": "through",
+          "time": 12.11,
+          "endTime": 12.47,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 12.47,
+          "endTime": 12.81,
+          "duration": 0.34
+        },
+        {
+          "text": "night",
+          "time": 12.81,
+          "endTime": 13.69,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 13.69,
+      "endTime": 17.48,
+      "duration": 3.79,
+      "text": "I know mommy's not here right now and we don't know why",
+      "words": [
+        {
+          "text": "I",
+          "time": 13.69,
+          "endTime": 13.93,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "time": 13.93,
+          "endTime": 14.19,
+          "duration": 0.26
+        },
+        {
+          "text": "mommy's",
+          "time": 14.19,
+          "endTime": 14.52,
+          "duration": 0.33
+        },
+        {
+          "text": "not",
+          "time": 14.52,
+          "endTime": 14.89,
+          "duration": 0.37
+        },
+        {
+          "text": "here",
+          "time": 14.89,
+          "endTime": 15.15,
+          "duration": 0.26
+        },
+        {
+          "text": "right",
+          "time": 15.15,
+          "endTime": 15.43,
+          "duration": 0.28
+        },
+        {
+          "text": "now",
+          "time": 15.43,
+          "endTime": 15.7,
+          "duration": 0.27
+        },
+        {
+          "text": "and",
+          "time": 15.7,
+          "endTime": 15.96,
+          "duration": 0.26
+        },
+        {
+          "text": "we",
+          "time": 15.96,
+          "endTime": 16.21,
+          "duration": 0.25
+        },
+        {
+          "text": "don't",
+          "time": 16.21,
+          "endTime": 16.52,
+          "duration": 0.31
+        },
+        {
+          "text": "know",
+          "time": 16.52,
+          "endTime": 16.95,
+          "duration": 0.43
+        },
+        {
+          "text": "why",
+          "time": 16.95,
+          "endTime": 17.48,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 17.48,
+      "endTime": 19.61,
+      "duration": 2.13,
+      "text": "We fear how we feel inside",
+      "words": [
+        {
+          "text": "We",
+          "time": 17.48,
+          "endTime": 17.8,
+          "duration": 0.32
+        },
+        {
+          "text": "fear",
+          "time": 17.8,
+          "endTime": 18.13,
+          "duration": 0.33
+        },
+        {
+          "text": "how",
+          "time": 18.13,
+          "endTime": 18.51,
+          "duration": 0.38
+        },
+        {
+          "text": "we",
+          "time": 18.51,
+          "endTime": 18.77,
+          "duration": 0.26
+        },
+        {
+          "text": "feel",
+          "time": 18.77,
+          "endTime": 19.06,
+          "duration": 0.29
+        },
+        {
+          "text": "inside",
+          "time": 19.06,
+          "endTime": 19.61,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 19.61,
+      "endTime": 22.9,
+      "duration": 3.29,
+      "text": "It may seem a little crazy pretty baby",
+      "words": [
+        {
+          "text": "It",
+          "time": 19.61,
+          "endTime": 19.91,
+          "duration": 0.3
+        },
+        {
+          "text": "may",
+          "time": 19.91,
+          "endTime": 20.24,
+          "duration": 0.33
+        },
+        {
+          "text": "seem",
+          "time": 20.24,
+          "endTime": 20.56,
+          "duration": 0.32
+        },
+        {
+          "text": "a",
+          "time": 20.56,
+          "endTime": 20.8,
+          "duration": 0.24
+        },
+        {
+          "text": "little",
+          "time": 20.8,
+          "endTime": 21.07,
+          "duration": 0.27
+        },
+        {
+          "text": "crazy",
+          "time": 21.07,
+          "endTime": 21.77,
+          "duration": 0.7
+        },
+        {
+          "text": "pretty",
+          "time": 21.77,
+          "endTime": 22.3,
+          "duration": 0.53
+        },
+        {
+          "text": "baby",
+          "time": 22.3,
+          "endTime": 22.9,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 22.9,
+      "endTime": 27.18,
+      "duration": 4.28,
+      "text": "But I promise mama's gon' be alright",
+      "words": [
+        {
+          "text": "But",
+          "time": 22.9,
+          "endTime": 23.16,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 23.16,
+          "endTime": 23.43,
+          "duration": 0.27
+        },
+        {
+          "text": "promise",
+          "time": 23.43,
+          "endTime": 24,
+          "duration": 0.57
+        },
+        {
+          "text": "mama's",
+          "time": 24,
+          "endTime": 24.57,
+          "duration": 0.57
+        },
+        {
+          "text": "gon'",
+          "time": 24.57,
+          "endTime": 24.91,
+          "duration": 0.34
+        },
+        {
+          "text": "be",
+          "time": 24.91,
+          "endTime": 25.32,
+          "duration": 0.41
+        },
+        {
+          "text": "alright",
+          "time": 25.32,
+          "endTime": 27.18,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 27.18,
+      "endTime": 30.59,
+      "duration": 3.41,
+      "text": "Now hush little baby don't you cry",
+      "words": [
+        {
+          "text": "Now",
+          "time": 27.18,
+          "endTime": 27.45,
+          "duration": 0.27
+        },
+        {
+          "text": "hush",
+          "time": 27.45,
+          "endTime": 27.84,
+          "duration": 0.39
+        },
+        {
+          "text": "little",
+          "time": 27.84,
+          "endTime": 28.3,
+          "duration": 0.46
+        },
+        {
+          "text": "baby",
+          "time": 28.3,
+          "endTime": 28.78,
+          "duration": 0.48
+        },
+        {
+          "text": "don't",
+          "time": 28.78,
+          "endTime": 29.07,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 29.07,
+          "endTime": 29.69,
+          "duration": 0.62
+        },
+        {
+          "text": "cry",
+          "time": 29.69,
+          "endTime": 30.59,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 30.59,
+      "endTime": 32.66,
+      "duration": 2.07,
+      "text": "Everything's gonna be alright",
+      "words": [
+        {
+          "text": "Everything's",
+          "time": 30.59,
+          "endTime": 31.43,
+          "duration": 0.84
+        },
+        {
+          "text": "gonna",
+          "time": 31.43,
+          "endTime": 31.75,
+          "duration": 0.32
+        },
+        {
+          "text": "be",
+          "time": 31.75,
+          "endTime": 32.02,
+          "duration": 0.27
+        },
+        {
+          "text": "alright",
+          "time": 32.02,
+          "endTime": 32.66,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 32.66,
+      "endTime": 34.92,
+      "duration": 2.26,
+      "text": "Stiffen that upper lip up little",
+      "words": [
+        {
+          "text": "Stiffen",
+          "time": 32.66,
+          "endTime": 32.95,
+          "duration": 0.29
+        },
+        {
+          "text": "that",
+          "time": 32.95,
+          "endTime": 33.31,
+          "duration": 0.36
+        },
+        {
+          "text": "upper",
+          "time": 33.31,
+          "endTime": 33.89,
+          "duration": 0.58
+        },
+        {
+          "text": "lip",
+          "time": 33.89,
+          "endTime": 34.16,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "time": 34.16,
+          "endTime": 34.57,
+          "duration": 0.41
+        },
+        {
+          "text": "little",
+          "time": 34.57,
+          "endTime": 34.92,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 34.92,
+      "endTime": 36.18,
+      "duration": 1.26,
+      "text": "Lady I told ya",
+      "words": [
+        {
+          "text": "Lady",
+          "time": 34.92,
+          "endTime": 35.17,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 35.17,
+          "endTime": 35.41,
+          "duration": 0.24
+        },
+        {
+          "text": "told",
+          "time": 35.41,
+          "endTime": 35.83,
+          "duration": 0.42
+        },
+        {
+          "text": "ya",
+          "time": 35.83,
+          "endTime": 36.18,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 36.18,
+      "endTime": 39.33,
+      "duration": 3.15,
+      "text": "Daddy's here to hold ya through the night",
+      "words": [
+        {
+          "text": "Daddy's",
+          "time": 36.18,
+          "endTime": 36.49,
+          "duration": 0.31
+        },
+        {
+          "text": "here",
+          "time": 36.49,
+          "endTime": 36.95,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 36.95,
+          "endTime": 37.22,
+          "duration": 0.27
+        },
+        {
+          "text": "hold",
+          "time": 37.22,
+          "endTime": 37.52,
+          "duration": 0.3
+        },
+        {
+          "text": "ya",
+          "time": 37.52,
+          "endTime": 37.84,
+          "duration": 0.32
+        },
+        {
+          "text": "through",
+          "time": 37.84,
+          "endTime": 38.18,
+          "duration": 0.34
+        },
+        {
+          "text": "the",
+          "time": 38.18,
+          "endTime": 38.49,
+          "duration": 0.31
+        },
+        {
+          "text": "night",
+          "time": 38.49,
+          "endTime": 39.33,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 39.33,
+      "endTime": 43.31,
+      "duration": 3.98,
+      "text": "I know mommy's not here right now and we don't know why",
+      "words": [
+        {
+          "text": "I",
+          "time": 39.33,
+          "endTime": 39.54,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "time": 39.54,
+          "endTime": 39.8,
+          "duration": 0.26
+        },
+        {
+          "text": "mommy's",
+          "time": 39.8,
+          "endTime": 40.08,
+          "duration": 0.28
+        },
+        {
+          "text": "not",
+          "time": 40.08,
+          "endTime": 40.39,
+          "duration": 0.31
+        },
+        {
+          "text": "here",
+          "time": 40.39,
+          "endTime": 40.75,
+          "duration": 0.36
+        },
+        {
+          "text": "right",
+          "time": 40.75,
+          "endTime": 41.13,
+          "duration": 0.38
+        },
+        {
+          "text": "now",
+          "time": 41.13,
+          "endTime": 41.48,
+          "duration": 0.35
+        },
+        {
+          "text": "and",
+          "time": 41.48,
+          "endTime": 41.77,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 41.77,
+          "endTime": 42,
+          "duration": 0.23
+        },
+        {
+          "text": "don't",
+          "time": 42,
+          "endTime": 42.32,
+          "duration": 0.32
+        },
+        {
+          "text": "know",
+          "time": 42.32,
+          "endTime": 42.68,
+          "duration": 0.36
+        },
+        {
+          "text": "why",
+          "time": 42.68,
+          "endTime": 43.31,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 43.31,
+      "endTime": 45.49,
+      "duration": 2.18,
+      "text": "We fear how we feel inside",
+      "words": [
+        {
+          "text": "We",
+          "time": 43.31,
+          "endTime": 43.74,
+          "duration": 0.43
+        },
+        {
+          "text": "fear",
+          "time": 43.74,
+          "endTime": 44.06,
+          "duration": 0.32
+        },
+        {
+          "text": "how",
+          "time": 44.06,
+          "endTime": 44.35,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 44.35,
+          "endTime": 44.6,
+          "duration": 0.25
+        },
+        {
+          "text": "feel",
+          "time": 44.6,
+          "endTime": 44.9,
+          "duration": 0.3
+        },
+        {
+          "text": "inside",
+          "time": 44.9,
+          "endTime": 45.49,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 45.49,
+      "endTime": 48.65,
+      "duration": 3.16,
+      "text": "It may seem a little crazy pretty baby",
+      "words": [
+        {
+          "text": "It",
+          "time": 45.49,
+          "endTime": 45.76,
+          "duration": 0.27
+        },
+        {
+          "text": "may",
+          "time": 45.76,
+          "endTime": 46.1,
+          "duration": 0.34
+        },
+        {
+          "text": "seem",
+          "time": 46.1,
+          "endTime": 46.39,
+          "duration": 0.29
+        },
+        {
+          "text": "a",
+          "time": 46.39,
+          "endTime": 46.68,
+          "duration": 0.29
+        },
+        {
+          "text": "little",
+          "time": 46.68,
+          "endTime": 46.96,
+          "duration": 0.28
+        },
+        {
+          "text": "crazy",
+          "time": 46.96,
+          "endTime": 47.5,
+          "duration": 0.54
+        },
+        {
+          "text": "pretty",
+          "time": 47.5,
+          "endTime": 47.9,
+          "duration": 0.4
+        },
+        {
+          "text": "baby",
+          "time": 47.9,
+          "endTime": 48.65,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 48.65,
+      "endTime": 78.66,
+      "duration": 30.01,
+      "text": "But I promise mama's gon' be alright",
+      "words": [
+        {
+          "text": "But",
+          "time": 48.65,
+          "endTime": 48.92,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 48.92,
+          "endTime": 49.21,
+          "duration": 0.29
+        },
+        {
+          "text": "promise",
+          "time": 49.21,
+          "endTime": 49.8,
+          "duration": 0.59
+        },
+        {
+          "text": "mama's",
+          "time": 49.8,
+          "endTime": 50.24,
+          "duration": 0.44
+        },
+        {
+          "text": "gon'",
+          "time": 50.24,
+          "endTime": 50.65,
+          "duration": 0.41
+        },
+        {
+          "text": "be",
+          "time": 50.65,
+          "endTime": 51.09,
+          "duration": 0.44
+        },
+        {
+          "text": "alright",
+          "time": 51.09,
+          "endTime": 78.66,
+          "duration": 27.57
+        }
+      ]
+    },
+    {
+      "time": 78.66,
+      "endTime": 82.26,
+      "duration": 3.6,
+      "text": "Now hush little baby don't you cry",
+      "words": [
+        {
+          "text": "Now",
+          "time": 78.66,
+          "endTime": 78.98,
+          "duration": 0.32
+        },
+        {
+          "text": "hush",
+          "time": 78.98,
+          "endTime": 79.37,
+          "duration": 0.39
+        },
+        {
+          "text": "little",
+          "time": 79.37,
+          "endTime": 79.84,
+          "duration": 0.47
+        },
+        {
+          "text": "baby",
+          "time": 79.84,
+          "endTime": 80.46,
+          "duration": 0.62
+        },
+        {
+          "text": "don't",
+          "time": 80.46,
+          "endTime": 80.84,
+          "duration": 0.38
+        },
+        {
+          "text": "you",
+          "time": 80.84,
+          "endTime": 81.32,
+          "duration": 0.48
+        },
+        {
+          "text": "cry",
+          "time": 81.32,
+          "endTime": 82.26,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 82.26,
+      "endTime": 84.46,
+      "duration": 2.2,
+      "text": "Everything's gonna be alright",
+      "words": [
+        {
+          "text": "Everything's",
+          "time": 82.26,
+          "endTime": 82.96,
+          "duration": 0.7
+        },
+        {
+          "text": "gonna",
+          "time": 82.96,
+          "endTime": 83.27,
+          "duration": 0.31
+        },
+        {
+          "text": "be",
+          "time": 83.27,
+          "endTime": 83.52,
+          "duration": 0.25
+        },
+        {
+          "text": "alright",
+          "time": 83.52,
+          "endTime": 84.46,
+          "duration": 0.94
+        }
+      ]
+    },
+    {
+      "time": 84.46,
+      "endTime": 86.3,
+      "duration": 1.84,
+      "text": "Stiffen that upper lip up little",
+      "words": [
+        {
+          "text": "Stiffen",
+          "time": 84.46,
+          "endTime": 84.73,
+          "duration": 0.27
+        },
+        {
+          "text": "that",
+          "time": 84.73,
+          "endTime": 85.02,
+          "duration": 0.29
+        },
+        {
+          "text": "upper",
+          "time": 85.02,
+          "endTime": 85.33,
+          "duration": 0.31
+        },
+        {
+          "text": "lip",
+          "time": 85.33,
+          "endTime": 85.64,
+          "duration": 0.31
+        },
+        {
+          "text": "up",
+          "time": 85.64,
+          "endTime": 85.95,
+          "duration": 0.31
+        },
+        {
+          "text": "little",
+          "time": 85.95,
+          "endTime": 86.3,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 86.3,
+      "endTime": 87.79,
+      "duration": 1.49,
+      "text": "Lady I told ya",
+      "words": [
+        {
+          "text": "Lady",
+          "time": 86.3,
+          "endTime": 86.62,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 86.62,
+          "endTime": 86.9,
+          "duration": 0.28
+        },
+        {
+          "text": "told",
+          "time": 86.9,
+          "endTime": 87.31,
+          "duration": 0.41
+        },
+        {
+          "text": "ya",
+          "time": 87.31,
+          "endTime": 87.79,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 87.79,
+      "endTime": 90.88,
+      "duration": 3.09,
+      "text": "Daddy's here to hold ya through the night",
+      "words": [
+        {
+          "text": "Daddy's",
+          "time": 87.79,
+          "endTime": 88.18,
+          "duration": 0.39
+        },
+        {
+          "text": "here",
+          "time": 88.18,
+          "endTime": 88.54,
+          "duration": 0.36
+        },
+        {
+          "text": "to",
+          "time": 88.54,
+          "endTime": 88.83,
+          "duration": 0.29
+        },
+        {
+          "text": "hold",
+          "time": 88.83,
+          "endTime": 89.14,
+          "duration": 0.31
+        },
+        {
+          "text": "ya",
+          "time": 89.14,
+          "endTime": 89.46,
+          "duration": 0.32
+        },
+        {
+          "text": "through",
+          "time": 89.46,
+          "endTime": 89.79,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "time": 89.79,
+          "endTime": 90.11,
+          "duration": 0.32
+        },
+        {
+          "text": "night",
+          "time": 90.11,
+          "endTime": 90.88,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 90.88,
+      "endTime": 94.88,
+      "duration": 4,
+      "text": "I know mommy's not here right now and we don't know why",
+      "words": [
+        {
+          "text": "I",
+          "time": 90.88,
+          "endTime": 91.08,
+          "duration": 0.2
+        },
+        {
+          "text": "know",
+          "time": 91.08,
+          "endTime": 91.34,
+          "duration": 0.26
+        },
+        {
+          "text": "mommy's",
+          "time": 91.34,
+          "endTime": 91.73,
+          "duration": 0.39
+        },
+        {
+          "text": "not",
+          "time": 91.73,
+          "endTime": 92.06,
+          "duration": 0.33
+        },
+        {
+          "text": "here",
+          "time": 92.06,
+          "endTime": 92.36,
+          "duration": 0.3
+        },
+        {
+          "text": "right",
+          "time": 92.36,
+          "endTime": 92.7,
+          "duration": 0.34
+        },
+        {
+          "text": "now",
+          "time": 92.7,
+          "endTime": 93.02,
+          "duration": 0.32
+        },
+        {
+          "text": "and",
+          "time": 93.02,
+          "endTime": 93.33,
+          "duration": 0.31
+        },
+        {
+          "text": "we",
+          "time": 93.33,
+          "endTime": 93.6,
+          "duration": 0.27
+        },
+        {
+          "text": "don't",
+          "time": 93.6,
+          "endTime": 93.93,
+          "duration": 0.33
+        },
+        {
+          "text": "know",
+          "time": 93.93,
+          "endTime": 94.32,
+          "duration": 0.39
+        },
+        {
+          "text": "why",
+          "time": 94.32,
+          "endTime": 94.88,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 94.88,
+      "endTime": 97.19,
+      "duration": 2.31,
+      "text": "We fear how we feel inside",
+      "words": [
+        {
+          "text": "We",
+          "time": 94.88,
+          "endTime": 95.33,
+          "duration": 0.45
+        },
+        {
+          "text": "fear",
+          "time": 95.33,
+          "endTime": 95.67,
+          "duration": 0.34
+        },
+        {
+          "text": "how",
+          "time": 95.67,
+          "endTime": 96,
+          "duration": 0.33
+        },
+        {
+          "text": "we",
+          "time": 96,
+          "endTime": 96.26,
+          "duration": 0.26
+        },
+        {
+          "text": "feel",
+          "time": 96.26,
+          "endTime": 96.62,
+          "duration": 0.36
+        },
+        {
+          "text": "inside",
+          "time": 96.62,
+          "endTime": 97.19,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 97.19,
+      "endTime": 100.27,
+      "duration": 3.08,
+      "text": "It may seem a little crazy pretty baby",
+      "words": [
+        {
+          "text": "It",
+          "time": 97.19,
+          "endTime": 97.45,
+          "duration": 0.26
+        },
+        {
+          "text": "may",
+          "time": 97.45,
+          "endTime": 97.76,
+          "duration": 0.31
+        },
+        {
+          "text": "seem",
+          "time": 97.76,
+          "endTime": 98.06,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "time": 98.06,
+          "endTime": 98.32,
+          "duration": 0.26
+        },
+        {
+          "text": "little",
+          "time": 98.32,
+          "endTime": 98.61,
+          "duration": 0.29
+        },
+        {
+          "text": "crazy",
+          "time": 98.61,
+          "endTime": 99.18,
+          "duration": 0.57
+        },
+        {
+          "text": "pretty",
+          "time": 99.18,
+          "endTime": 99.7,
+          "duration": 0.52
+        },
+        {
+          "text": "baby",
+          "time": 99.7,
+          "endTime": 100.27,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 100.27,
+      "endTime": 105.8,
+      "duration": 5.53,
+      "text": "But I promise mama's gon' be alright",
+      "words": [
+        {
+          "text": "But",
+          "time": 100.27,
+          "endTime": 100.54,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 100.54,
+          "endTime": 100.9,
+          "duration": 0.36
+        },
+        {
+          "text": "promise",
+          "time": 100.9,
+          "endTime": 101.5,
+          "duration": 0.6
+        },
+        {
+          "text": "mama's",
+          "time": 101.5,
+          "endTime": 102.13,
+          "duration": 0.63
+        },
+        {
+          "text": "gon'",
+          "time": 102.13,
+          "endTime": 102.43,
+          "duration": 0.3
+        },
+        {
+          "text": "be",
+          "time": 102.43,
+          "endTime": 102.8,
+          "duration": 0.37
+        },
+        {
+          "text": "alright",
+          "time": 102.8,
+          "endTime": 105.8,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Now hush little baby don't you cry\nEverything's gonna be alright\nStiffen that upper lip up little\nLady I told ya\nDaddy's here to hold ya through the night\nI know mommy's not here right now and we don't know why\nWe fear how we feel inside\nIt may seem a little crazy pretty baby\nBut I promise mama's gon' be alright\nNow hush little baby don't you cry\nEverything's gonna be alright\nStiffen that upper lip up little\nLady I told ya\nDaddy's here to hold ya through the night\nI know mommy's not here right now and we don't know why\nWe fear how we feel inside\nIt may seem a little crazy pretty baby\nBut I promise mama's gon' be alright\nNow hush little baby don't you cry\nEverything's gonna be alright\nStiffen that upper lip up little\nLady I told ya\nDaddy's here to hold ya through the night\nI know mommy's not here right now and we don't know why\nWe fear how we feel inside\nIt may seem a little crazy pretty baby\nBut I promise mama's gon' be alright"
+}

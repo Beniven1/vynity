@@ -1,0 +1,1871 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 13.55,
+      "duration": 13.55,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 13.85,
+      "endTime": 16.58,
+      "duration": 2.73,
+      "text": "Knew a boy once, when I was small",
+      "words": [
+        {
+          "text": "Knew",
+          "hasTrailingSpace": true,
+          "time": 13.85,
+          "endTime": 14.21,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 14.21,
+          "endTime": 14.42,
+          "duration": 0.21
+        },
+        {
+          "text": "boy",
+          "hasTrailingSpace": true,
+          "time": 14.42,
+          "endTime": 14.93,
+          "duration": 0.51
+        },
+        {
+          "text": "once,",
+          "hasTrailingSpace": false,
+          "time": 14.93,
+          "endTime": 15.32,
+          "duration": 0.39
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 15.32,
+          "endTime": 15.53,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 15.53,
+          "endTime": 15.74,
+          "duration": 0.21
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 15.74,
+          "endTime": 15.89,
+          "duration": 0.15
+        },
+        {
+          "text": "small",
+          "hasTrailingSpace": false,
+          "time": 15.89,
+          "endTime": 16.58,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 19.64,
+      "endTime": 23.03,
+      "duration": 3.39,
+      "text": "He played the drum in the marching band",
+      "words": [
+        {
+          "text": "He",
+          "hasTrailingSpace": true,
+          "time": 19.64,
+          "endTime": 19.97,
+          "duration": 0.33
+        },
+        {
+          "text": "played",
+          "hasTrailingSpace": true,
+          "time": 19.97,
+          "endTime": 20.45,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 20.45,
+          "endTime": 20.6,
+          "duration": 0.15
+        },
+        {
+          "text": "drum",
+          "hasTrailingSpace": true,
+          "time": 20.6,
+          "endTime": 21.29,
+          "duration": 0.69
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 21.29,
+          "endTime": 21.44,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 21.44,
+          "endTime": 21.53,
+          "duration": 0.09
+        },
+        {
+          "text": "marching",
+          "hasTrailingSpace": true,
+          "time": 21.53,
+          "endTime": 22.22,
+          "duration": 0.69
+        },
+        {
+          "text": "band",
+          "hasTrailingSpace": false,
+          "time": 22.22,
+          "endTime": 23.03,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 26,
+      "endTime": 29.15,
+      "duration": 3.15,
+      "text": "His parents cared more about the Bible",
+      "words": [
+        {
+          "text": "His",
+          "hasTrailingSpace": true,
+          "time": 26,
+          "endTime": 26.18,
+          "duration": 0.18
+        },
+        {
+          "text": "parents",
+          "hasTrailingSpace": true,
+          "time": 26.18,
+          "endTime": 26.78,
+          "duration": 0.6
+        },
+        {
+          "text": "cared",
+          "hasTrailingSpace": true,
+          "time": 26.78,
+          "endTime": 27.29,
+          "duration": 0.51
+        },
+        {
+          "text": "more",
+          "hasTrailingSpace": true,
+          "time": 27.29,
+          "endTime": 27.65,
+          "duration": 0.36
+        },
+        {
+          "text": "about",
+          "hasTrailingSpace": true,
+          "time": 27.65,
+          "endTime": 28.13,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 28.13,
+          "endTime": 28.28,
+          "duration": 0.15
+        },
+        {
+          "text": "Bible",
+          "hasTrailingSpace": false,
+          "time": 28.28,
+          "endTime": 29.15,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 29.15,
+      "endTime": 32.3,
+      "duration": 3.15,
+      "text": "Than being good to their own child",
+      "words": [
+        {
+          "text": "Than",
+          "hasTrailingSpace": true,
+          "time": 29.15,
+          "endTime": 29.33,
+          "duration": 0.18
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 29.33,
+          "endTime": 29.87,
+          "duration": 0.54
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 29.87,
+          "endTime": 30.47,
+          "duration": 0.6
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 30.47,
+          "endTime": 30.68,
+          "duration": 0.21
+        },
+        {
+          "text": "their",
+          "hasTrailingSpace": true,
+          "time": 30.68,
+          "endTime": 31.16,
+          "duration": 0.48
+        },
+        {
+          "text": "own",
+          "hasTrailingSpace": true,
+          "time": 31.16,
+          "endTime": 31.37,
+          "duration": 0.21
+        },
+        {
+          "text": "child",
+          "hasTrailingSpace": false,
+          "time": 31.37,
+          "endTime": 32.3,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 32.3,
+      "endTime": 35.18,
+      "duration": 2.88,
+      "text": "He wore long sleeves 'cause of his dad",
+      "words": [
+        {
+          "text": "He",
+          "hasTrailingSpace": true,
+          "time": 32.3,
+          "endTime": 32.42,
+          "duration": 0.12
+        },
+        {
+          "text": "wore",
+          "hasTrailingSpace": true,
+          "time": 32.42,
+          "endTime": 32.78,
+          "duration": 0.36
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 32.78,
+          "endTime": 33.11,
+          "duration": 0.33
+        },
+        {
+          "text": "sleeves",
+          "hasTrailingSpace": true,
+          "time": 33.11,
+          "endTime": 33.77,
+          "duration": 0.66
+        },
+        {
+          "text": "'cause",
+          "hasTrailingSpace": true,
+          "time": 33.77,
+          "endTime": 34.04,
+          "duration": 0.27
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 34.04,
+          "endTime": 34.19,
+          "duration": 0.15
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 34.19,
+          "endTime": 34.49,
+          "duration": 0.3
+        },
+        {
+          "text": "dad",
+          "hasTrailingSpace": false,
+          "time": 34.49,
+          "endTime": 35.18,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 37.49,
+      "endTime": 42.08,
+      "duration": 4.59,
+      "text": "And somehow, we fell out of touch",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 37.49,
+          "endTime": 37.67,
+          "duration": 0.18
+        },
+        {
+          "text": "somehow,",
+          "hasTrailingSpace": false,
+          "time": 37.67,
+          "endTime": 38.87,
+          "duration": 1.2
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 38.87,
+          "endTime": 39.08,
+          "duration": 0.21
+        },
+        {
+          "text": "fell",
+          "hasTrailingSpace": true,
+          "time": 39.08,
+          "endTime": 39.65,
+          "duration": 0.57
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 39.65,
+          "endTime": 40.52,
+          "duration": 0.87
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 40.52,
+          "endTime": 40.76,
+          "duration": 0.24
+        },
+        {
+          "text": "touch",
+          "hasTrailingSpace": false,
+          "time": 40.76,
+          "endTime": 42.08,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 43.01,
+      "endTime": 47.99,
+      "duration": 4.98,
+      "text": "Hope he took his bad deal and made a royal flush",
+      "words": [
+        {
+          "text": "Hope",
+          "hasTrailingSpace": true,
+          "time": 43.01,
+          "endTime": 43.37,
+          "duration": 0.36
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 43.37,
+          "endTime": 43.61,
+          "duration": 0.24
+        },
+        {
+          "text": "took",
+          "hasTrailingSpace": true,
+          "time": 43.61,
+          "endTime": 44.06,
+          "duration": 0.45
+        },
+        {
+          "text": "his",
+          "hasTrailingSpace": true,
+          "time": 44.06,
+          "endTime": 44.51,
+          "duration": 0.45
+        },
+        {
+          "text": "bad",
+          "hasTrailingSpace": true,
+          "time": 44.51,
+          "endTime": 44.93,
+          "duration": 0.42
+        },
+        {
+          "text": "deal",
+          "hasTrailingSpace": true,
+          "time": 44.93,
+          "endTime": 45.35,
+          "duration": 0.42
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 45.35,
+          "endTime": 45.5,
+          "duration": 0.15
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 45.5,
+          "endTime": 45.95,
+          "duration": 0.45
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 45.95,
+          "endTime": 46.04,
+          "duration": 0.09
+        },
+        {
+          "text": "royal",
+          "hasTrailingSpace": true,
+          "time": 46.04,
+          "endTime": 46.79,
+          "duration": 0.75
+        },
+        {
+          "text": "flush",
+          "hasTrailingSpace": false,
+          "time": 46.79,
+          "endTime": 47.99,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 49.55,
+      "endTime": 54.23,
+      "duration": 4.68,
+      "text": "Don't know if I'll see you again someday",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 49.55,
+          "endTime": 49.88,
+          "duration": 0.33
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 49.88,
+          "endTime": 50.54,
+          "duration": 0.66
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 50.54,
+          "endTime": 50.81,
+          "duration": 0.27
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 50.81,
+          "endTime": 51.17,
+          "duration": 0.36
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 51.17,
+          "endTime": 51.53,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 51.53,
+          "endTime": 52.04,
+          "duration": 0.51
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": true,
+          "time": 52.04,
+          "endTime": 52.76,
+          "duration": 0.72
+        },
+        {
+          "text": "someday",
+          "hasTrailingSpace": false,
+          "time": 52.76,
+          "endTime": 54.23,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 55.16,
+      "endTime": 63.14,
+      "duration": 7.98,
+      "text": "But if you're out there, I hope that you're okay",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 55.16,
+          "endTime": 55.49,
+          "duration": 0.33
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 55.49,
+          "endTime": 55.85,
+          "duration": 0.36
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 55.85,
+          "endTime": 56.12,
+          "duration": 0.27
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 56.12,
+          "endTime": 56.57,
+          "duration": 0.45
+        },
+        {
+          "text": "there,",
+          "hasTrailingSpace": false,
+          "time": 56.57,
+          "endTime": 60.41,
+          "duration": 3.84
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 60.41,
+          "endTime": 60.71,
+          "duration": 0.3
+        },
+        {
+          "text": "hope",
+          "hasTrailingSpace": true,
+          "time": 60.71,
+          "endTime": 61.22,
+          "duration": 0.51
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 61.22,
+          "endTime": 61.52,
+          "duration": 0.3
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 61.52,
+          "endTime": 61.91,
+          "duration": 0.39
+        },
+        {
+          "text": "okay",
+          "hasTrailingSpace": false,
+          "time": 61.91,
+          "endTime": 63.14,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 75.14,
+      "endTime": 78.11,
+      "duration": 2.97,
+      "text": "My middle school friend grew up alone",
+      "words": [
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 75.14,
+          "endTime": 75.35,
+          "duration": 0.21
+        },
+        {
+          "text": "middle",
+          "hasTrailingSpace": true,
+          "time": 75.35,
+          "endTime": 75.71,
+          "duration": 0.36
+        },
+        {
+          "text": "school",
+          "hasTrailingSpace": true,
+          "time": 75.71,
+          "endTime": 76.1,
+          "duration": 0.39
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": true,
+          "time": 76.1,
+          "endTime": 76.64,
+          "duration": 0.54
+        },
+        {
+          "text": "grew",
+          "hasTrailingSpace": true,
+          "time": 76.64,
+          "endTime": 76.91,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 76.91,
+          "endTime": 77.48,
+          "duration": 0.57
+        },
+        {
+          "text": "alone",
+          "hasTrailingSpace": false,
+          "time": 77.48,
+          "endTime": 78.11,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 78.32,
+      "endTime": 81.14,
+      "duration": 2.82,
+      "text": "She raised her brothers on her own",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 78.32,
+          "endTime": 78.53,
+          "duration": 0.21
+        },
+        {
+          "text": "raised",
+          "hasTrailingSpace": true,
+          "time": 78.53,
+          "endTime": 79.04,
+          "duration": 0.51
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 79.04,
+          "endTime": 79.22,
+          "duration": 0.18
+        },
+        {
+          "text": "brothers",
+          "hasTrailingSpace": true,
+          "time": 79.22,
+          "endTime": 80,
+          "duration": 0.78
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 80,
+          "endTime": 80.42,
+          "duration": 0.42
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 80.42,
+          "endTime": 80.72,
+          "duration": 0.3
+        },
+        {
+          "text": "own",
+          "hasTrailingSpace": false,
+          "time": 80.72,
+          "endTime": 81.14,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 81.17,
+      "endTime": 84.65,
+      "duration": 3.48,
+      "text": "Her parents hated who she loved",
+      "words": [
+        {
+          "text": "Her",
+          "hasTrailingSpace": true,
+          "time": 81.17,
+          "endTime": 81.56,
+          "duration": 0.39
+        },
+        {
+          "text": "parents",
+          "hasTrailingSpace": true,
+          "time": 81.56,
+          "endTime": 82.16,
+          "duration": 0.6
+        },
+        {
+          "text": "hated",
+          "hasTrailingSpace": true,
+          "time": 82.16,
+          "endTime": 83.33,
+          "duration": 1.17
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 83.33,
+          "endTime": 83.45,
+          "duration": 0.12
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 83.45,
+          "endTime": 83.78,
+          "duration": 0.33
+        },
+        {
+          "text": "loved",
+          "hasTrailingSpace": false,
+          "time": 83.78,
+          "endTime": 84.65,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 87.53,
+      "endTime": 90.77,
+      "duration": 3.24,
+      "text": "She couldn't wait to go to college",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 87.53,
+          "endTime": 87.77,
+          "duration": 0.24
+        },
+        {
+          "text": "couldn't",
+          "hasTrailingSpace": true,
+          "time": 87.77,
+          "endTime": 88.37,
+          "duration": 0.6
+        },
+        {
+          "text": "wait",
+          "hasTrailingSpace": true,
+          "time": 88.37,
+          "endTime": 88.94,
+          "duration": 0.57
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 88.94,
+          "endTime": 89.09,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 89.09,
+          "endTime": 89.75,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 89.75,
+          "endTime": 89.84,
+          "duration": 0.09
+        },
+        {
+          "text": "college",
+          "hasTrailingSpace": false,
+          "time": 89.84,
+          "endTime": 90.77,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 90.77,
+      "endTime": 93.68,
+      "duration": 2.91,
+      "text": "She was tired 'cause she was brought",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 90.77,
+          "endTime": 91.1,
+          "duration": 0.33
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 91.1,
+          "endTime": 91.46,
+          "duration": 0.36
+        },
+        {
+          "text": "tired",
+          "hasTrailingSpace": true,
+          "time": 91.46,
+          "endTime": 92.24,
+          "duration": 0.78
+        },
+        {
+          "text": "'cause",
+          "hasTrailingSpace": true,
+          "time": 92.24,
+          "endTime": 92.42,
+          "duration": 0.18
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 92.42,
+          "endTime": 92.66,
+          "duration": 0.24
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 92.66,
+          "endTime": 92.99,
+          "duration": 0.33
+        },
+        {
+          "text": "brought",
+          "hasTrailingSpace": false,
+          "time": 92.99,
+          "endTime": 93.68,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 93.68,
+      "endTime": 98.45,
+      "duration": 4.77,
+      "text": "Into a world where family was merely blood",
+      "words": [
+        {
+          "text": "Into",
+          "hasTrailingSpace": true,
+          "time": 93.68,
+          "endTime": 94.31,
+          "duration": 0.63
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 94.31,
+          "endTime": 94.46,
+          "duration": 0.15
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 94.46,
+          "endTime": 95.09,
+          "duration": 0.63
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": true,
+          "time": 95.09,
+          "endTime": 95.39,
+          "duration": 0.3
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 95.39,
+          "endTime": 96.41,
+          "duration": 1.02
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 96.41,
+          "endTime": 96.8,
+          "duration": 0.39
+        },
+        {
+          "text": "merely",
+          "hasTrailingSpace": true,
+          "time": 96.8,
+          "endTime": 97.52,
+          "duration": 0.72
+        },
+        {
+          "text": "blood",
+          "hasTrailingSpace": false,
+          "time": 97.52,
+          "endTime": 98.45,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 98.81,
+      "endTime": 103.97,
+      "duration": 5.16,
+      "text": "Does she know how proud I am she was created",
+      "words": [
+        {
+          "text": "Does",
+          "hasTrailingSpace": true,
+          "time": 98.81,
+          "endTime": 98.93,
+          "duration": 0.12
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 98.93,
+          "endTime": 99.14,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 99.14,
+          "endTime": 99.62,
+          "duration": 0.48
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 99.62,
+          "endTime": 99.89,
+          "duration": 0.27
+        },
+        {
+          "text": "proud",
+          "hasTrailingSpace": true,
+          "time": 99.89,
+          "endTime": 100.58,
+          "duration": 0.69
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 100.58,
+          "endTime": 100.76,
+          "duration": 0.18
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 100.76,
+          "endTime": 101.15,
+          "duration": 0.39
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 101.15,
+          "endTime": 101.45,
+          "duration": 0.3
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 101.45,
+          "endTime": 101.93,
+          "duration": 0.48
+        },
+        {
+          "text": "created",
+          "hasTrailingSpace": false,
+          "time": 101.93,
+          "endTime": 103.97,
+          "duration": 2.04
+        }
+      ]
+    },
+    {
+      "time": 104.81,
+      "endTime": 110.33,
+      "duration": 5.52,
+      "text": "With the courage to unlearn all of their hatred",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 104.81,
+          "endTime": 105.11,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 105.11,
+          "endTime": 105.2,
+          "duration": 0.09
+        },
+        {
+          "text": "courage",
+          "hasTrailingSpace": true,
+          "time": 105.2,
+          "endTime": 106.13,
+          "duration": 0.93
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 106.13,
+          "endTime": 106.61,
+          "duration": 0.48
+        },
+        {
+          "text": "unlearn",
+          "hasTrailingSpace": true,
+          "time": 106.61,
+          "endTime": 107.33,
+          "duration": 0.72
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 107.33,
+          "endTime": 107.87,
+          "duration": 0.54
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 107.87,
+          "endTime": 108.2,
+          "duration": 0.33
+        },
+        {
+          "text": "their",
+          "hasTrailingSpace": true,
+          "time": 108.2,
+          "endTime": 108.5,
+          "duration": 0.3
+        },
+        {
+          "text": "hatred",
+          "hasTrailingSpace": false,
+          "time": 108.5,
+          "endTime": 110.33,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 111.14,
+      "endTime": 115.7,
+      "duration": 4.56,
+      "text": "We don't talk much but I just gotta say",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 111.14,
+          "endTime": 111.41,
+          "duration": 0.27
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 111.41,
+          "endTime": 111.77,
+          "duration": 0.36
+        },
+        {
+          "text": "talk",
+          "hasTrailingSpace": true,
+          "time": 111.77,
+          "endTime": 112.31,
+          "duration": 0.54
+        },
+        {
+          "text": "much",
+          "hasTrailingSpace": true,
+          "time": 112.31,
+          "endTime": 112.79,
+          "duration": 0.48
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 112.79,
+          "endTime": 113.12,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 113.12,
+          "endTime": 113.39,
+          "duration": 0.27
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 113.39,
+          "endTime": 113.81,
+          "duration": 0.42
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 113.81,
+          "endTime": 114.5,
+          "duration": 0.69
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": false,
+          "time": 114.5,
+          "endTime": 115.7,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 115.7,
+      "endTime": 124.28,
+      "duration": 8.58,
+      "text": "\" I miss you, and I hope that you're okay \"",
+      "words": [
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 115.7,
+          "endTime": 117.32,
+          "duration": 1.62
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 117.32,
+          "endTime": 117.56,
+          "duration": 0.24
+        },
+        {
+          "text": "miss",
+          "hasTrailingSpace": true,
+          "time": 117.56,
+          "endTime": 118.19,
+          "duration": 0.63
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 118.19,
+          "endTime": 121.88,
+          "duration": 3.69
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 121.88,
+          "endTime": 122.06,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 122.06,
+          "endTime": 122.27,
+          "duration": 0.21
+        },
+        {
+          "text": "hope",
+          "hasTrailingSpace": true,
+          "time": 122.27,
+          "endTime": 122.75,
+          "duration": 0.48
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 122.75,
+          "endTime": 123.02,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 123.02,
+          "endTime": 123.41,
+          "duration": 0.39
+        },
+        {
+          "text": "okay",
+          "hasTrailingSpace": false,
+          "time": 123.41,
+          "endTime": 124.25,
+          "duration": 0.84
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 124.25,
+          "endTime": 124.28,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 124.34,
+      "endTime": 130.43,
+      "duration": 6.09,
+      "text": "Address the letters, to the holes in my butterfly wings",
+      "words": [
+        {
+          "text": "Address",
+          "hasTrailingSpace": true,
+          "time": 124.34,
+          "endTime": 125.15,
+          "duration": 0.81
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 125.15,
+          "endTime": 125.45,
+          "duration": 0.3
+        },
+        {
+          "text": "letters,",
+          "hasTrailingSpace": false,
+          "time": 125.45,
+          "endTime": 127.31,
+          "duration": 1.86
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 127.31,
+          "endTime": 127.55,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 127.55,
+          "endTime": 127.73,
+          "duration": 0.18
+        },
+        {
+          "text": "holes",
+          "hasTrailingSpace": true,
+          "time": 127.73,
+          "endTime": 128.21,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 128.21,
+          "endTime": 128.33,
+          "duration": 0.12
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 128.33,
+          "endTime": 128.51,
+          "duration": 0.18
+        },
+        {
+          "text": "butterfly",
+          "hasTrailingSpace": true,
+          "time": 128.51,
+          "endTime": 129.71,
+          "duration": 1.2
+        },
+        {
+          "text": "wings",
+          "hasTrailingSpace": false,
+          "time": 129.71,
+          "endTime": 130.43,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 130.43,
+      "endTime": 136.67,
+      "duration": 6.24,
+      "text": "Nothing's forever, nothing is as good as it seems",
+      "words": [
+        {
+          "text": "Nothing's",
+          "hasTrailingSpace": true,
+          "time": 130.43,
+          "endTime": 131.24,
+          "duration": 0.81
+        },
+        {
+          "text": "forever,",
+          "hasTrailingSpace": false,
+          "time": 131.24,
+          "endTime": 133.52,
+          "duration": 2.28
+        },
+        {
+          "text": "nothing",
+          "hasTrailingSpace": true,
+          "time": 133.52,
+          "endTime": 134.21,
+          "duration": 0.69
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 134.21,
+          "endTime": 134.39,
+          "duration": 0.18
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 134.39,
+          "endTime": 134.72,
+          "duration": 0.33
+        },
+        {
+          "text": "good",
+          "hasTrailingSpace": true,
+          "time": 134.72,
+          "endTime": 135.17,
+          "duration": 0.45
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 135.17,
+          "endTime": 135.59,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 135.59,
+          "endTime": 135.71,
+          "duration": 0.12
+        },
+        {
+          "text": "seems",
+          "hasTrailingSpace": false,
+          "time": 135.71,
+          "endTime": 136.67,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 136.85,
+      "endTime": 139.79,
+      "duration": 2.94,
+      "text": "And when the clouds are ironed out",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 136.85,
+          "endTime": 136.97,
+          "duration": 0.12
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 136.97,
+          "endTime": 137.24,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 137.24,
+          "endTime": 137.45,
+          "duration": 0.21
+        },
+        {
+          "text": "clouds",
+          "hasTrailingSpace": true,
+          "time": 137.45,
+          "endTime": 138.26,
+          "duration": 0.81
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 138.26,
+          "endTime": 138.5,
+          "duration": 0.24
+        },
+        {
+          "text": "ironed",
+          "hasTrailingSpace": true,
+          "time": 138.5,
+          "endTime": 139.16,
+          "duration": 0.66
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 139.16,
+          "endTime": 139.79,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 139.79,
+      "endTime": 143.09,
+      "duration": 3.3,
+      "text": "And the monsters creep into your house",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 139.79,
+          "endTime": 139.91,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 139.91,
+          "endTime": 140,
+          "duration": 0.09
+        },
+        {
+          "text": "monsters",
+          "hasTrailingSpace": true,
+          "time": 140,
+          "endTime": 140.66,
+          "duration": 0.66
+        },
+        {
+          "text": "creep",
+          "hasTrailingSpace": true,
+          "time": 140.66,
+          "endTime": 141.32,
+          "duration": 0.66
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 141.32,
+          "endTime": 141.8,
+          "duration": 0.48
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 141.8,
+          "endTime": 142.13,
+          "duration": 0.33
+        },
+        {
+          "text": "house",
+          "hasTrailingSpace": false,
+          "time": 142.13,
+          "endTime": 143.09,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 143.09,
+      "endTime": 146.93,
+      "duration": 3.84,
+      "text": "And every door is hard to close",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 143.09,
+          "endTime": 143.21,
+          "duration": 0.12
+        },
+        {
+          "text": "every",
+          "hasTrailingSpace": true,
+          "time": 143.21,
+          "endTime": 143.72,
+          "duration": 0.51
+        },
+        {
+          "text": "door",
+          "hasTrailingSpace": true,
+          "time": 143.72,
+          "endTime": 144.41,
+          "duration": 0.69
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 144.41,
+          "endTime": 144.71,
+          "duration": 0.3
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 144.71,
+          "endTime": 145.04,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 145.04,
+          "endTime": 145.22,
+          "duration": 0.18
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": false,
+          "time": 145.22,
+          "endTime": 146.93,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 147.26,
+      "endTime": 153.29,
+      "duration": 6.03,
+      "text": "Well, I hope you know how proud I am you were created",
+      "words": [
+        {
+          "text": "Well,",
+          "hasTrailingSpace": false,
+          "time": 147.26,
+          "endTime": 147.56,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 147.56,
+          "endTime": 147.68,
+          "duration": 0.12
+        },
+        {
+          "text": "hope",
+          "hasTrailingSpace": true,
+          "time": 147.68,
+          "endTime": 148.01,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 148.01,
+          "endTime": 148.31,
+          "duration": 0.3
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 148.31,
+          "endTime": 148.82,
+          "duration": 0.51
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 148.82,
+          "endTime": 149.12,
+          "duration": 0.3
+        },
+        {
+          "text": "proud",
+          "hasTrailingSpace": true,
+          "time": 149.12,
+          "endTime": 149.78,
+          "duration": 0.66
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 149.78,
+          "endTime": 149.99,
+          "duration": 0.21
+        },
+        {
+          "text": "am",
+          "hasTrailingSpace": true,
+          "time": 149.99,
+          "endTime": 150.5,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 150.5,
+          "endTime": 150.65,
+          "duration": 0.15
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 150.65,
+          "endTime": 151.16,
+          "duration": 0.51
+        },
+        {
+          "text": "created",
+          "hasTrailingSpace": false,
+          "time": 151.16,
+          "endTime": 153.29,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 154.07,
+      "endTime": 159.5,
+      "duration": 5.43,
+      "text": "With the courage to unlearn all of their hatred",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 154.07,
+          "endTime": 154.37,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 154.37,
+          "endTime": 154.46,
+          "duration": 0.09
+        },
+        {
+          "text": "courage",
+          "hasTrailingSpace": true,
+          "time": 154.46,
+          "endTime": 155.42,
+          "duration": 0.96
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 155.42,
+          "endTime": 155.81,
+          "duration": 0.39
+        },
+        {
+          "text": "unlearn",
+          "hasTrailingSpace": true,
+          "time": 155.81,
+          "endTime": 156.53,
+          "duration": 0.72
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 156.53,
+          "endTime": 157.04,
+          "duration": 0.51
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 157.04,
+          "endTime": 157.46,
+          "duration": 0.42
+        },
+        {
+          "text": "their",
+          "hasTrailingSpace": true,
+          "time": 157.46,
+          "endTime": 157.79,
+          "duration": 0.33
+        },
+        {
+          "text": "hatred",
+          "hasTrailingSpace": false,
+          "time": 157.79,
+          "endTime": 159.5,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 160.37,
+      "endTime": 165.11,
+      "duration": 4.74,
+      "text": "God, I hope that you're happier today",
+      "words": [
+        {
+          "text": "God,",
+          "hasTrailingSpace": false,
+          "time": 160.37,
+          "endTime": 160.76,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 160.76,
+          "endTime": 160.97,
+          "duration": 0.21
+        },
+        {
+          "text": "hope",
+          "hasTrailingSpace": true,
+          "time": 160.97,
+          "endTime": 161.54,
+          "duration": 0.57
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 161.54,
+          "endTime": 162.08,
+          "duration": 0.54
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 162.08,
+          "endTime": 162.29,
+          "duration": 0.21
+        },
+        {
+          "text": "happier",
+          "hasTrailingSpace": true,
+          "time": 162.29,
+          "endTime": 163.55,
+          "duration": 1.26
+        },
+        {
+          "text": "today",
+          "hasTrailingSpace": false,
+          "time": 163.55,
+          "endTime": 165.11,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 166.22,
+      "endTime": 173.75,
+      "duration": 7.53,
+      "text": "'Cause I love you, and I hope that you're okay",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 166.22,
+          "endTime": 166.67,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 166.67,
+          "endTime": 166.82,
+          "duration": 0.15
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 166.82,
+          "endTime": 167.45,
+          "duration": 0.63
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 167.45,
+          "endTime": 171.14,
+          "duration": 3.69
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 171.14,
+          "endTime": 171.29,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 171.29,
+          "endTime": 171.5,
+          "duration": 0.21
+        },
+        {
+          "text": "hope",
+          "hasTrailingSpace": true,
+          "time": 171.5,
+          "endTime": 171.98,
+          "duration": 0.48
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 171.98,
+          "endTime": 172.25,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "hasTrailingSpace": true,
+          "time": 172.25,
+          "endTime": 172.64,
+          "duration": 0.39
+        },
+        {
+          "text": "okay",
+          "hasTrailingSpace": false,
+          "time": 172.64,
+          "endTime": 173.75,
+          "duration": 1.11
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nKnew a boy once, when I was small\nHe played the drum in the marching band\nHis parents cared more about the Bible\nThan being good to their own child\nHe wore long sleeves 'cause of his dad\nAnd somehow, we fell out of touch\nHope he took his bad deal and made a royal flush\nDon't know if I'll see you again someday\nBut if you're out there, I hope that you're okay\nMy middle school friend grew up alone\nShe raised her brothers on her own\nHer parents hated who she loved\nShe couldn't wait to go to college\nShe was tired 'cause she was brought\nInto a world where family was merely blood\nDoes she know how proud I am she was created\nWith the courage to unlearn all of their hatred\nWe don't talk much but I just gotta say\n\" I miss you, and I hope that you're okay \"\nAddress the letters, to the holes in my butterfly wings\nNothing's forever, nothing is as good as it seems\nAnd when the clouds are ironed out\nAnd the monsters creep into your house\nAnd every door is hard to close\nWell, I hope you know how proud I am you were created\nWith the courage to unlearn all of their hatred\nGod, I hope that you're happier today\n'Cause I love you, and I hope that you're okay"
+}

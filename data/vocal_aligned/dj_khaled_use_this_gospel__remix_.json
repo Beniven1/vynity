@@ -1,0 +1,3759 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 20.79,
+      "duration": 20.79,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 21.09,
+      "endTime": 26.73,
+      "duration": 5.64,
+      "text": "Oh, oh, oh, oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 21.09,
+          "endTime": 22.11,
+          "duration": 1.02
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 22.11,
+          "endTime": 23.14,
+          "duration": 1.03
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 23.14,
+          "endTime": 24.16,
+          "duration": 1.02
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 24.16,
+          "endTime": 25.19,
+          "duration": 1.03
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 25.19,
+          "endTime": 26.21,
+          "duration": 1.02
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 26.21,
+          "endTime": 26.73,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 33.78,
+      "endTime": 45.18,
+      "duration": 11.4,
+      "text": "Oh, oh, oh, oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 33.78,
+          "endTime": 33.9,
+          "duration": 0.12
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 33.9,
+          "endTime": 34.74,
+          "duration": 0.84
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 34.74,
+          "endTime": 41.07,
+          "duration": 6.33
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 41.07,
+          "endTime": 42.27,
+          "duration": 1.2
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 42.27,
+          "endTime": 44.31,
+          "duration": 2.04
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 44.31,
+          "endTime": 45.18,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 45.54,
+      "endTime": 49.5,
+      "duration": 3.96,
+      "text": "Oh, oh, oh, oh-oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 45.54,
+          "endTime": 46.15,
+          "duration": 0.61
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 46.15,
+          "endTime": 46.76,
+          "duration": 0.61
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 46.76,
+          "endTime": 47.36,
+          "duration": 0.6
+        },
+        {
+          "text": "oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 47.36,
+          "endTime": 48.58,
+          "duration": 1.22
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 48.58,
+          "endTime": 49.19,
+          "duration": 0.61
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 49.19,
+          "endTime": 49.5,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 50.88,
+      "endTime": 54.54,
+      "duration": 3.66,
+      "text": "Use this gospel for protection",
+      "words": [
+        {
+          "text": "Use",
+          "hasTrailingSpace": true,
+          "time": 50.88,
+          "endTime": 51.36,
+          "duration": 0.48
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 51.36,
+          "endTime": 51.72,
+          "duration": 0.36
+        },
+        {
+          "text": "gospel",
+          "hasTrailingSpace": true,
+          "time": 51.72,
+          "endTime": 52.86,
+          "duration": 1.14
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 52.86,
+          "endTime": 53.1,
+          "duration": 0.24
+        },
+        {
+          "text": "protection",
+          "hasTrailingSpace": false,
+          "time": 53.1,
+          "endTime": 54.54,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 54.6,
+      "endTime": 57.84,
+      "duration": 3.24,
+      "text": "It's a hard road to Heaven",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 54.6,
+          "endTime": 54.84,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 54.84,
+          "endTime": 54.93,
+          "duration": 0.09
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 54.93,
+          "endTime": 55.62,
+          "duration": 0.69
+        },
+        {
+          "text": "road",
+          "hasTrailingSpace": true,
+          "time": 55.62,
+          "endTime": 56.4,
+          "duration": 0.78
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 56.4,
+          "endTime": 56.61,
+          "duration": 0.21
+        },
+        {
+          "text": "Heaven",
+          "hasTrailingSpace": false,
+          "time": 56.61,
+          "endTime": 57.84,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 57.99,
+      "endTime": 60.96,
+      "duration": 2.97,
+      "text": "We call on Your blessings",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 57.99,
+          "endTime": 58.23,
+          "duration": 0.24
+        },
+        {
+          "text": "call",
+          "hasTrailingSpace": true,
+          "time": 58.23,
+          "endTime": 58.98,
+          "duration": 0.75
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 58.98,
+          "endTime": 59.64,
+          "duration": 0.66
+        },
+        {
+          "text": "Your",
+          "hasTrailingSpace": true,
+          "time": 59.64,
+          "endTime": 59.85,
+          "duration": 0.21
+        },
+        {
+          "text": "blessings",
+          "hasTrailingSpace": false,
+          "time": 59.85,
+          "endTime": 60.96,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 61.08,
+      "endTime": 64.62,
+      "duration": 3.54,
+      "text": "In the Father, we put our faith",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 61.08,
+          "endTime": 61.29,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 61.29,
+          "endTime": 61.41,
+          "duration": 0.12
+        },
+        {
+          "text": "Father,",
+          "hasTrailingSpace": false,
+          "time": 61.41,
+          "endTime": 62.67,
+          "duration": 1.26
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 62.67,
+          "endTime": 62.85,
+          "duration": 0.18
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 62.85,
+          "endTime": 63.12,
+          "duration": 0.27
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 63.12,
+          "endTime": 63.69,
+          "duration": 0.57
+        },
+        {
+          "text": "faith",
+          "hasTrailingSpace": false,
+          "time": 63.69,
+          "endTime": 64.62,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 64.65,
+      "endTime": 67.71,
+      "duration": 3.06,
+      "text": "King of the kingdom",
+      "words": [
+        {
+          "text": "King",
+          "hasTrailingSpace": true,
+          "time": 64.65,
+          "endTime": 65.4,
+          "duration": 0.75
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 65.4,
+          "endTime": 66.09,
+          "duration": 0.69
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 66.09,
+          "endTime": 66.27,
+          "duration": 0.18
+        },
+        {
+          "text": "kingdom",
+          "hasTrailingSpace": false,
+          "time": 66.27,
+          "endTime": 67.71,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 67.77,
+      "endTime": 70.77,
+      "duration": 3,
+      "text": "Our demons are tremblin'",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 67.77,
+          "endTime": 67.95,
+          "duration": 0.18
+        },
+        {
+          "text": "demons",
+          "hasTrailingSpace": true,
+          "time": 67.95,
+          "endTime": 69.39,
+          "duration": 1.44
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 69.39,
+          "endTime": 69.57,
+          "duration": 0.18
+        },
+        {
+          "text": "tremblin'",
+          "hasTrailingSpace": false,
+          "time": 69.57,
+          "endTime": 70.77,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 70.77,
+      "endTime": 74.1,
+      "duration": 3.33,
+      "text": "Holy angels defendin'",
+      "words": [
+        {
+          "text": "Holy",
+          "hasTrailingSpace": true,
+          "time": 70.77,
+          "endTime": 71.28,
+          "duration": 0.51
+        },
+        {
+          "text": "angels",
+          "hasTrailingSpace": true,
+          "time": 71.28,
+          "endTime": 72.6,
+          "duration": 1.32
+        },
+        {
+          "text": "defendin'",
+          "hasTrailingSpace": false,
+          "time": 72.6,
+          "endTime": 74.1,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 74.1,
+      "endTime": 77.34,
+      "duration": 3.24,
+      "text": "In the Father, we put our faith",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 74.1,
+          "endTime": 74.28,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 74.28,
+          "endTime": 74.34,
+          "duration": 0.06
+        },
+        {
+          "text": "Father,",
+          "hasTrailingSpace": false,
+          "time": 74.34,
+          "endTime": 75.63,
+          "duration": 1.29
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 75.63,
+          "endTime": 75.78,
+          "duration": 0.15
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 75.78,
+          "endTime": 76.14,
+          "duration": 0.36
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 76.14,
+          "endTime": 76.59,
+          "duration": 0.45
+        },
+        {
+          "text": "faith",
+          "hasTrailingSpace": false,
+          "time": 76.59,
+          "endTime": 77.34,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 77.37,
+      "endTime": 80.52,
+      "duration": 3.15,
+      "text": "I'm holding on (Yeah) but I don't know if I can take it much longer",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 77.37,
+          "endTime": 77.49,
+          "duration": 0.12
+        },
+        {
+          "text": "holding",
+          "hasTrailingSpace": true,
+          "time": 77.49,
+          "endTime": 77.91,
+          "duration": 0.42
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 77.91,
+          "endTime": 78.12,
+          "duration": 0.21
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 78.12,
+          "endTime": 78.12,
+          "duration": 0
+        },
+        {
+          "text": "Yeah)",
+          "hasTrailingSpace": false,
+          "time": 78.12,
+          "endTime": 78.21,
+          "duration": 0.09
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 78.21,
+          "endTime": 78.36,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 78.36,
+          "endTime": 78.48,
+          "duration": 0.12
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 78.48,
+          "endTime": 78.78,
+          "duration": 0.3
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 78.78,
+          "endTime": 78.96,
+          "duration": 0.18
+        },
+        {
+          "text": "if",
+          "hasTrailingSpace": true,
+          "time": 78.96,
+          "endTime": 79.14,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 79.14,
+          "endTime": 79.26,
+          "duration": 0.12
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 79.26,
+          "endTime": 79.47,
+          "duration": 0.21
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 79.47,
+          "endTime": 79.8,
+          "duration": 0.33
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 79.8,
+          "endTime": 79.89,
+          "duration": 0.09
+        },
+        {
+          "text": "much",
+          "hasTrailingSpace": true,
+          "time": 79.89,
+          "endTime": 80.13,
+          "duration": 0.24
+        },
+        {
+          "text": "longer",
+          "hasTrailingSpace": false,
+          "time": 80.13,
+          "endTime": 80.52,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 80.52,
+      "endTime": 83.76,
+      "duration": 3.24,
+      "text": "Today's the day that I put all of my trust and faith in You, Father",
+      "words": [
+        {
+          "text": "Today's",
+          "hasTrailingSpace": true,
+          "time": 80.52,
+          "endTime": 80.97,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 80.97,
+          "endTime": 81.09,
+          "duration": 0.12
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 81.09,
+          "endTime": 81.3,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 81.3,
+          "endTime": 81.45,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 81.45,
+          "endTime": 81.51,
+          "duration": 0.06
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 81.51,
+          "endTime": 81.78,
+          "duration": 0.27
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 81.78,
+          "endTime": 82.05,
+          "duration": 0.27
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 82.05,
+          "endTime": 82.14,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 82.14,
+          "endTime": 82.26,
+          "duration": 0.12
+        },
+        {
+          "text": "trust",
+          "hasTrailingSpace": true,
+          "time": 82.26,
+          "endTime": 82.62,
+          "duration": 0.36
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 82.62,
+          "endTime": 82.74,
+          "duration": 0.12
+        },
+        {
+          "text": "faith",
+          "hasTrailingSpace": true,
+          "time": 82.74,
+          "endTime": 83.04,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 83.04,
+          "endTime": 83.16,
+          "duration": 0.12
+        },
+        {
+          "text": "You,",
+          "hasTrailingSpace": false,
+          "time": 83.16,
+          "endTime": 83.34,
+          "duration": 0.18
+        },
+        {
+          "text": "Father",
+          "hasTrailingSpace": false,
+          "time": 83.34,
+          "endTime": 83.76,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 83.76,
+      "endTime": 85.41,
+      "duration": 1.65,
+      "text": "Please let this hate make me stronger",
+      "words": [
+        {
+          "text": "Please",
+          "hasTrailingSpace": true,
+          "time": 83.76,
+          "endTime": 84,
+          "duration": 0.24
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 84,
+          "endTime": 84.18,
+          "duration": 0.18
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 84.18,
+          "endTime": 84.39,
+          "duration": 0.21
+        },
+        {
+          "text": "hate",
+          "hasTrailingSpace": true,
+          "time": 84.39,
+          "endTime": 84.6,
+          "duration": 0.21
+        },
+        {
+          "text": "make",
+          "hasTrailingSpace": true,
+          "time": 84.6,
+          "endTime": 84.78,
+          "duration": 0.18
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 84.78,
+          "endTime": 84.93,
+          "duration": 0.15
+        },
+        {
+          "text": "stronger",
+          "hasTrailingSpace": false,
+          "time": 84.93,
+          "endTime": 85.41,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 85.41,
+      "endTime": 86.97,
+      "duration": 1.56,
+      "text": "'Fore they turn on me like a zombie",
+      "words": [
+        {
+          "text": "'Fore",
+          "hasTrailingSpace": true,
+          "time": 85.41,
+          "endTime": 85.56,
+          "duration": 0.15
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 85.56,
+          "endTime": 85.74,
+          "duration": 0.18
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 85.74,
+          "endTime": 86.01,
+          "duration": 0.27
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 86.01,
+          "endTime": 86.22,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 86.22,
+          "endTime": 86.34,
+          "duration": 0.12
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 86.34,
+          "endTime": 86.49,
+          "duration": 0.15
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 86.49,
+          "endTime": 86.58,
+          "duration": 0.09
+        },
+        {
+          "text": "zombie",
+          "hasTrailingSpace": false,
+          "time": 86.58,
+          "endTime": 86.97,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 86.97,
+      "endTime": 88.92,
+      "duration": 1.95,
+      "text": "It's like I'm being strangled unconscious (Yeah)",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 86.97,
+          "endTime": 87.12,
+          "duration": 0.15
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 87.12,
+          "endTime": 87.24,
+          "duration": 0.12
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 87.24,
+          "endTime": 87.39,
+          "duration": 0.15
+        },
+        {
+          "text": "being",
+          "hasTrailingSpace": true,
+          "time": 87.39,
+          "endTime": 87.57,
+          "duration": 0.18
+        },
+        {
+          "text": "strangled",
+          "hasTrailingSpace": true,
+          "time": 87.57,
+          "endTime": 88.05,
+          "duration": 0.48
+        },
+        {
+          "text": "unconscious",
+          "hasTrailingSpace": true,
+          "time": 88.05,
+          "endTime": 88.68,
+          "duration": 0.63
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 88.68,
+          "endTime": 88.68,
+          "duration": 0
+        },
+        {
+          "text": "Yeah)",
+          "hasTrailingSpace": false,
+          "time": 88.68,
+          "endTime": 88.92,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 88.92,
+      "endTime": 90.27,
+      "duration": 1.35,
+      "text": "When temptations is almost",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 88.92,
+          "endTime": 89.1,
+          "duration": 0.18
+        },
+        {
+          "text": "temptations",
+          "hasTrailingSpace": true,
+          "time": 89.1,
+          "endTime": 89.73,
+          "duration": 0.63
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 89.73,
+          "endTime": 89.91,
+          "duration": 0.18
+        },
+        {
+          "text": "almost",
+          "hasTrailingSpace": false,
+          "time": 89.91,
+          "endTime": 90.27,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 90.27,
+      "endTime": 91.83,
+      "duration": 1.56,
+      "text": "Like Satan is making you tryna",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 90.27,
+          "endTime": 90.39,
+          "duration": 0.12
+        },
+        {
+          "text": "Satan",
+          "hasTrailingSpace": true,
+          "time": 90.39,
+          "endTime": 90.72,
+          "duration": 0.33
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 90.72,
+          "endTime": 90.87,
+          "duration": 0.15
+        },
+        {
+          "text": "making",
+          "hasTrailingSpace": true,
+          "time": 90.87,
+          "endTime": 91.23,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 91.23,
+          "endTime": 91.41,
+          "duration": 0.18
+        },
+        {
+          "text": "tryna",
+          "hasTrailingSpace": false,
+          "time": 91.41,
+          "endTime": 91.83,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 91.83,
+      "endTime": 93.48,
+      "duration": 1.65,
+      "text": "Take you away from your daughters",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 91.83,
+          "endTime": 92.13,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 92.13,
+          "endTime": 92.34,
+          "duration": 0.21
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": true,
+          "time": 92.34,
+          "endTime": 92.64,
+          "duration": 0.3
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 92.64,
+          "endTime": 92.88,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 92.88,
+          "endTime": 93.06,
+          "duration": 0.18
+        },
+        {
+          "text": "daughters",
+          "hasTrailingSpace": false,
+          "time": 93.06,
+          "endTime": 93.48,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 93.48,
+      "endTime": 95.07,
+      "duration": 1.59,
+      "text": "Dangling a bunch of painkillers on ya",
+      "words": [
+        {
+          "text": "Dangling",
+          "hasTrailingSpace": true,
+          "time": 93.48,
+          "endTime": 93.71,
+          "duration": 0.23
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 93.71,
+          "endTime": 93.93,
+          "duration": 0.23
+        },
+        {
+          "text": "bunch",
+          "hasTrailingSpace": true,
+          "time": 93.93,
+          "endTime": 94.16,
+          "duration": 0.23
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 94.16,
+          "endTime": 94.39,
+          "duration": 0.23
+        },
+        {
+          "text": "painkillers",
+          "hasTrailingSpace": true,
+          "time": 94.39,
+          "endTime": 94.62,
+          "duration": 0.23
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 94.62,
+          "endTime": 94.84,
+          "duration": 0.23
+        },
+        {
+          "text": "ya",
+          "hasTrailingSpace": false,
+          "time": 94.84,
+          "endTime": 95.07,
+          "duration": 0.23
+        }
+      ]
+    },
+    {
+      "time": 95.07,
+      "endTime": 97.62,
+      "duration": 2.55,
+      "text": "Wavin'em in your face and then watch'em comin'extra strength",
+      "words": [
+        {
+          "text": "Wavin'em",
+          "hasTrailingSpace": true,
+          "time": 95.07,
+          "endTime": 95.55,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 95.55,
+          "endTime": 95.61,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 95.61,
+          "endTime": 95.7,
+          "duration": 0.09
+        },
+        {
+          "text": "face",
+          "hasTrailingSpace": true,
+          "time": 95.7,
+          "endTime": 96,
+          "duration": 0.3
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 96,
+          "endTime": 96.18,
+          "duration": 0.18
+        },
+        {
+          "text": "then",
+          "hasTrailingSpace": true,
+          "time": 96.18,
+          "endTime": 96.3,
+          "duration": 0.12
+        },
+        {
+          "text": "watch'em",
+          "hasTrailingSpace": true,
+          "time": 96.3,
+          "endTime": 96.75,
+          "duration": 0.45
+        },
+        {
+          "text": "comin'extra",
+          "hasTrailingSpace": true,
+          "time": 96.75,
+          "endTime": 97.26,
+          "duration": 0.51
+        },
+        {
+          "text": "strength",
+          "hasTrailingSpace": false,
+          "time": 97.26,
+          "endTime": 97.62,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 97.62,
+      "endTime": 98.34,
+      "duration": 0.72,
+      "text": "And that's why they",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 97.62,
+          "endTime": 97.77,
+          "duration": 0.15
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 97.77,
+          "endTime": 97.98,
+          "duration": 0.21
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 97.98,
+          "endTime": 98.19,
+          "duration": 0.21
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": false,
+          "time": 98.19,
+          "endTime": 98.34,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 98.34,
+      "endTime": 100.02,
+      "duration": 1.68,
+      "text": "Make'em in rectangular objects",
+      "words": [
+        {
+          "text": "Make'em",
+          "hasTrailingSpace": true,
+          "time": 98.34,
+          "endTime": 98.61,
+          "duration": 0.27
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 98.61,
+          "endTime": 98.76,
+          "duration": 0.15
+        },
+        {
+          "text": "rectangular",
+          "hasTrailingSpace": true,
+          "time": 98.76,
+          "endTime": 99.57,
+          "duration": 0.81
+        },
+        {
+          "text": "objects",
+          "hasTrailingSpace": false,
+          "time": 99.57,
+          "endTime": 100.02,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 100.02,
+      "endTime": 101.61,
+      "duration": 1.59,
+      "text": "'Cause that's the shape of a coffin",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 100.02,
+          "endTime": 100.2,
+          "duration": 0.18
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 100.2,
+          "endTime": 100.41,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 100.41,
+          "endTime": 100.5,
+          "duration": 0.09
+        },
+        {
+          "text": "shape",
+          "hasTrailingSpace": true,
+          "time": 100.5,
+          "endTime": 100.86,
+          "duration": 0.36
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 100.86,
+          "endTime": 101.04,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 101.04,
+          "endTime": 101.1,
+          "duration": 0.06
+        },
+        {
+          "text": "coffin",
+          "hasTrailingSpace": false,
+          "time": 101.1,
+          "endTime": 101.61,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 101.97,
+      "endTime": 103.44,
+      "duration": 1.47,
+      "text": "Though it ain't medication this time",
+      "words": [
+        {
+          "text": "Though",
+          "hasTrailingSpace": true,
+          "time": 101.97,
+          "endTime": 102.15,
+          "duration": 0.18
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 102.15,
+          "endTime": 102.27,
+          "duration": 0.12
+        },
+        {
+          "text": "ain't",
+          "hasTrailingSpace": true,
+          "time": 102.27,
+          "endTime": 102.45,
+          "duration": 0.18
+        },
+        {
+          "text": "medication",
+          "hasTrailingSpace": true,
+          "time": 102.45,
+          "endTime": 103.11,
+          "duration": 0.66
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 103.11,
+          "endTime": 103.23,
+          "duration": 0.12
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 103.23,
+          "endTime": 103.44,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 103.44,
+      "endTime": 104.7,
+      "duration": 1.26,
+      "text": "But the Devil's egging me on",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 103.44,
+          "endTime": 103.53,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 103.53,
+          "endTime": 103.62,
+          "duration": 0.09
+        },
+        {
+          "text": "Devil's",
+          "hasTrailingSpace": true,
+          "time": 103.62,
+          "endTime": 103.89,
+          "duration": 0.27
+        },
+        {
+          "text": "egging",
+          "hasTrailingSpace": true,
+          "time": 103.89,
+          "endTime": 104.22,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 104.22,
+          "endTime": 104.46,
+          "duration": 0.24
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 104.46,
+          "endTime": 104.7,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 104.7,
+      "endTime": 105.81,
+      "duration": 1.11,
+      "text": "And I ain't gonna let them break me",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 104.7,
+          "endTime": 104.84,
+          "duration": 0.14
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 104.84,
+          "endTime": 104.98,
+          "duration": 0.14
+        },
+        {
+          "text": "ain't",
+          "hasTrailingSpace": true,
+          "time": 104.98,
+          "endTime": 105.11,
+          "duration": 0.14
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 105.11,
+          "endTime": 105.25,
+          "duration": 0.14
+        },
+        {
+          "text": "let",
+          "hasTrailingSpace": true,
+          "time": 105.25,
+          "endTime": 105.39,
+          "duration": 0.14
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 105.39,
+          "endTime": 105.53,
+          "duration": 0.14
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": true,
+          "time": 105.53,
+          "endTime": 105.67,
+          "duration": 0.14
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 105.67,
+          "endTime": 105.81,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 105.81,
+      "endTime": 106.83,
+      "duration": 1.02,
+      "text": "'Cause I'm a soldier",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 105.81,
+          "endTime": 106.08,
+          "duration": 0.27
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 106.08,
+          "endTime": 106.32,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 106.32,
+          "endTime": 106.38,
+          "duration": 0.06
+        },
+        {
+          "text": "soldier",
+          "hasTrailingSpace": false,
+          "time": 106.38,
+          "endTime": 106.83,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 106.83,
+      "endTime": 108.33,
+      "duration": 1.5,
+      "text": "You can bank on that promise",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 106.83,
+          "endTime": 106.95,
+          "duration": 0.12
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 106.95,
+          "endTime": 107.07,
+          "duration": 0.12
+        },
+        {
+          "text": "bank",
+          "hasTrailingSpace": true,
+          "time": 107.07,
+          "endTime": 107.34,
+          "duration": 0.27
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 107.34,
+          "endTime": 107.46,
+          "duration": 0.12
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 107.46,
+          "endTime": 107.64,
+          "duration": 0.18
+        },
+        {
+          "text": "promise",
+          "hasTrailingSpace": false,
+          "time": 107.64,
+          "endTime": 108.33,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 108.39,
+      "endTime": 109.83,
+      "duration": 1.44,
+      "text": "Like the Chamber of Commerce",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 108.39,
+          "endTime": 108.57,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 108.57,
+          "endTime": 108.66,
+          "duration": 0.09
+        },
+        {
+          "text": "Chamber",
+          "hasTrailingSpace": true,
+          "time": 108.66,
+          "endTime": 109.11,
+          "duration": 0.45
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 109.11,
+          "endTime": 109.23,
+          "duration": 0.12
+        },
+        {
+          "text": "Commerce",
+          "hasTrailingSpace": false,
+          "time": 109.23,
+          "endTime": 109.83,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 109.92,
+      "endTime": 111.36,
+      "duration": 1.44,
+      "text": "So my savior, I call on",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 109.92,
+          "endTime": 110.16,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 110.16,
+          "endTime": 110.28,
+          "duration": 0.12
+        },
+        {
+          "text": "savior,",
+          "hasTrailingSpace": false,
+          "time": 110.28,
+          "endTime": 110.73,
+          "duration": 0.45
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 110.73,
+          "endTime": 110.88,
+          "duration": 0.15
+        },
+        {
+          "text": "call",
+          "hasTrailingSpace": true,
+          "time": 110.88,
+          "endTime": 111.24,
+          "duration": 0.36
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 111.24,
+          "endTime": 111.36,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 111.36,
+      "endTime": 113.13,
+      "duration": 1.77,
+      "text": "To rescue me from these depths of despair",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 111.36,
+          "endTime": 111.51,
+          "duration": 0.15
+        },
+        {
+          "text": "rescue",
+          "hasTrailingSpace": true,
+          "time": 111.51,
+          "endTime": 111.93,
+          "duration": 0.42
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 111.93,
+          "endTime": 112.11,
+          "duration": 0.18
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 112.11,
+          "endTime": 112.32,
+          "duration": 0.21
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 112.32,
+          "endTime": 112.53,
+          "duration": 0.21
+        },
+        {
+          "text": "depths",
+          "hasTrailingSpace": true,
+          "time": 112.53,
+          "endTime": 112.77,
+          "duration": 0.24
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 112.77,
+          "endTime": 112.83,
+          "duration": 0.06
+        },
+        {
+          "text": "despair",
+          "hasTrailingSpace": false,
+          "time": 112.83,
+          "endTime": 113.13,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 113.13,
+      "endTime": 114.81,
+      "duration": 1.68,
+      "text": "So these demons better step like a stair",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 113.13,
+          "endTime": 113.31,
+          "duration": 0.18
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 113.31,
+          "endTime": 113.55,
+          "duration": 0.24
+        },
+        {
+          "text": "demons",
+          "hasTrailingSpace": true,
+          "time": 113.55,
+          "endTime": 113.94,
+          "duration": 0.39
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 113.94,
+          "endTime": 114.12,
+          "duration": 0.18
+        },
+        {
+          "text": "step",
+          "hasTrailingSpace": true,
+          "time": 114.12,
+          "endTime": 114.36,
+          "duration": 0.24
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 114.36,
+          "endTime": 114.48,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 114.48,
+          "endTime": 114.51,
+          "duration": 0.03
+        },
+        {
+          "text": "stair",
+          "hasTrailingSpace": false,
+          "time": 114.51,
+          "endTime": 114.81,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 114.9,
+      "endTime": 116.1,
+      "duration": 1.2,
+      "text": "'Cause He is my shepherd",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 114.9,
+          "endTime": 115.2,
+          "duration": 0.3
+        },
+        {
+          "text": "He",
+          "hasTrailingSpace": true,
+          "time": 115.2,
+          "endTime": 115.32,
+          "duration": 0.12
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 115.32,
+          "endTime": 115.56,
+          "duration": 0.24
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 115.56,
+          "endTime": 115.71,
+          "duration": 0.15
+        },
+        {
+          "text": "shepherd",
+          "hasTrailingSpace": false,
+          "time": 115.71,
+          "endTime": 116.1,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 116.22,
+      "endTime": 118.8,
+      "duration": 2.58,
+      "text": "I'm armed with Jesus, my weapon is prayer soon I squeeze it",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 116.22,
+          "endTime": 116.43,
+          "duration": 0.21
+        },
+        {
+          "text": "armed",
+          "hasTrailingSpace": true,
+          "time": 116.43,
+          "endTime": 116.61,
+          "duration": 0.18
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 116.61,
+          "endTime": 116.76,
+          "duration": 0.15
+        },
+        {
+          "text": "Jesus,",
+          "hasTrailingSpace": false,
+          "time": 116.76,
+          "endTime": 117.21,
+          "duration": 0.45
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 117.21,
+          "endTime": 117.39,
+          "duration": 0.18
+        },
+        {
+          "text": "weapon",
+          "hasTrailingSpace": true,
+          "time": 117.39,
+          "endTime": 117.69,
+          "duration": 0.3
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 117.69,
+          "endTime": 117.78,
+          "duration": 0.09
+        },
+        {
+          "text": "prayer",
+          "hasTrailingSpace": true,
+          "time": 117.78,
+          "endTime": 117.99,
+          "duration": 0.21
+        },
+        {
+          "text": "soon",
+          "hasTrailingSpace": true,
+          "time": 117.99,
+          "endTime": 118.26,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 118.26,
+          "endTime": 118.35,
+          "duration": 0.09
+        },
+        {
+          "text": "squeeze",
+          "hasTrailingSpace": true,
+          "time": 118.35,
+          "endTime": 118.68,
+          "duration": 0.33
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": false,
+          "time": 118.68,
+          "endTime": 118.8,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "time": 118.83,
+      "endTime": 119.82,
+      "duration": 0.99,
+      "text": "I'm blessed like sneezes",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 118.83,
+          "endTime": 119.01,
+          "duration": 0.18
+        },
+        {
+          "text": "blessed",
+          "hasTrailingSpace": true,
+          "time": 119.01,
+          "endTime": 119.25,
+          "duration": 0.24
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 119.25,
+          "endTime": 119.4,
+          "duration": 0.15
+        },
+        {
+          "text": "sneezes",
+          "hasTrailingSpace": false,
+          "time": 119.4,
+          "endTime": 119.82,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 119.82,
+      "endTime": 120.51,
+      "duration": 0.69,
+      "text": "Call me Yeezus",
+      "words": [
+        {
+          "text": "Call",
+          "hasTrailingSpace": true,
+          "time": 119.82,
+          "endTime": 119.97,
+          "duration": 0.15
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 119.97,
+          "endTime": 120.06,
+          "duration": 0.09
+        },
+        {
+          "text": "Yeezus",
+          "hasTrailingSpace": false,
+          "time": 120.06,
+          "endTime": 120.51,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 120.51,
+      "endTime": 121.62,
+      "duration": 1.11,
+      "text": "I'm effed in the head",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 120.51,
+          "endTime": 120.72,
+          "duration": 0.21
+        },
+        {
+          "text": "effed",
+          "hasTrailingSpace": true,
+          "time": 120.72,
+          "endTime": 120.99,
+          "duration": 0.27
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 120.99,
+          "endTime": 121.11,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 121.11,
+          "endTime": 121.26,
+          "duration": 0.15
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": false,
+          "time": 121.26,
+          "endTime": 121.62,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 121.65,
+      "endTime": 122.64,
+      "duration": 0.99,
+      "text": "Maybe I'm bonkers",
+      "words": [
+        {
+          "text": "Maybe",
+          "hasTrailingSpace": true,
+          "time": 121.65,
+          "endTime": 122.07,
+          "duration": 0.42
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 122.07,
+          "endTime": 122.25,
+          "duration": 0.18
+        },
+        {
+          "text": "bonkers",
+          "hasTrailingSpace": false,
+          "time": 122.25,
+          "endTime": 122.64,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 122.64,
+      "endTime": 124.32,
+      "duration": 1.68,
+      "text": "Regardless, never claimed to be flawless",
+      "words": [
+        {
+          "text": "Regardless,",
+          "hasTrailingSpace": false,
+          "time": 122.64,
+          "endTime": 123.12,
+          "duration": 0.48
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 123.12,
+          "endTime": 123.27,
+          "duration": 0.15
+        },
+        {
+          "text": "claimed",
+          "hasTrailingSpace": true,
+          "time": 123.27,
+          "endTime": 123.57,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 123.57,
+          "endTime": 123.66,
+          "duration": 0.09
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 123.66,
+          "endTime": 123.87,
+          "duration": 0.21
+        },
+        {
+          "text": "flawless",
+          "hasTrailingSpace": false,
+          "time": 123.87,
+          "endTime": 124.32,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 124.32,
+      "endTime": 125.94,
+      "duration": 1.62,
+      "text": "Long as the mistakes I've acknowledged",
+      "words": [
+        {
+          "text": "Long",
+          "hasTrailingSpace": true,
+          "time": 124.32,
+          "endTime": 124.59,
+          "duration": 0.27
+        },
+        {
+          "text": "as",
+          "hasTrailingSpace": true,
+          "time": 124.59,
+          "endTime": 124.71,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 124.71,
+          "endTime": 124.8,
+          "duration": 0.09
+        },
+        {
+          "text": "mistakes",
+          "hasTrailingSpace": true,
+          "time": 124.8,
+          "endTime": 125.16,
+          "duration": 0.36
+        },
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 125.16,
+          "endTime": 125.34,
+          "duration": 0.18
+        },
+        {
+          "text": "acknowledged",
+          "hasTrailingSpace": false,
+          "time": 125.34,
+          "endTime": 125.94,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 125.94,
+      "endTime": 127.83,
+      "duration": 1.89,
+      "text": "Y'all wish I would take something positive",
+      "words": [
+        {
+          "text": "Y'all",
+          "hasTrailingSpace": true,
+          "time": 125.94,
+          "endTime": 126.12,
+          "duration": 0.18
+        },
+        {
+          "text": "wish",
+          "hasTrailingSpace": true,
+          "time": 126.12,
+          "endTime": 126.36,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 126.36,
+          "endTime": 126.42,
+          "duration": 0.06
+        },
+        {
+          "text": "would",
+          "hasTrailingSpace": true,
+          "time": 126.42,
+          "endTime": 126.51,
+          "duration": 0.09
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 126.51,
+          "endTime": 126.69,
+          "duration": 0.18
+        },
+        {
+          "text": "something",
+          "hasTrailingSpace": true,
+          "time": 126.69,
+          "endTime": 127.11,
+          "duration": 0.42
+        },
+        {
+          "text": "positive",
+          "hasTrailingSpace": false,
+          "time": 127.11,
+          "endTime": 127.83,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 127.86,
+      "endTime": 129.18,
+      "duration": 1.32,
+      "text": "Well, okay, then I'm positive",
+      "words": [
+        {
+          "text": "Well,",
+          "hasTrailingSpace": false,
+          "time": 127.86,
+          "endTime": 128.04,
+          "duration": 0.18
+        },
+        {
+          "text": "okay,",
+          "hasTrailingSpace": false,
+          "time": 128.04,
+          "endTime": 128.34,
+          "duration": 0.3
+        },
+        {
+          "text": "then",
+          "hasTrailingSpace": true,
+          "time": 128.34,
+          "endTime": 128.58,
+          "duration": 0.24
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 128.58,
+          "endTime": 128.73,
+          "duration": 0.15
+        },
+        {
+          "text": "positive",
+          "hasTrailingSpace": false,
+          "time": 128.73,
+          "endTime": 129.18,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 129.18,
+      "endTime": 130.62,
+      "duration": 1.44,
+      "text": "They'd rather trade wether with Mayweather",
+      "words": [
+        {
+          "text": "They'd",
+          "hasTrailingSpace": true,
+          "time": 129.18,
+          "endTime": 129.39,
+          "duration": 0.21
+        },
+        {
+          "text": "rather",
+          "hasTrailingSpace": true,
+          "time": 129.39,
+          "endTime": 129.57,
+          "duration": 0.18
+        },
+        {
+          "text": "trade",
+          "hasTrailingSpace": true,
+          "time": 129.57,
+          "endTime": 129.84,
+          "duration": 0.27
+        },
+        {
+          "text": "wether",
+          "hasTrailingSpace": true,
+          "time": 129.84,
+          "endTime": 130.02,
+          "duration": 0.18
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 130.02,
+          "endTime": 130.17,
+          "duration": 0.15
+        },
+        {
+          "text": "Mayweather",
+          "hasTrailingSpace": false,
+          "time": 130.17,
+          "endTime": 130.62,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 130.62,
+      "endTime": 132.27,
+      "duration": 1.65,
+      "text": "'Cause they would fare way better with them odds",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 130.62,
+          "endTime": 130.8,
+          "duration": 0.18
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 130.8,
+          "endTime": 130.95,
+          "duration": 0.15
+        },
+        {
+          "text": "would",
+          "hasTrailingSpace": true,
+          "time": 130.95,
+          "endTime": 131.16,
+          "duration": 0.21
+        },
+        {
+          "text": "fare",
+          "hasTrailingSpace": true,
+          "time": 131.16,
+          "endTime": 131.4,
+          "duration": 0.24
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 131.4,
+          "endTime": 131.58,
+          "duration": 0.18
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 131.58,
+          "endTime": 131.82,
+          "duration": 0.24
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 131.82,
+          "endTime": 131.91,
+          "duration": 0.09
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 131.91,
+          "endTime": 132.06,
+          "duration": 0.15
+        },
+        {
+          "text": "odds",
+          "hasTrailingSpace": false,
+          "time": 132.06,
+          "endTime": 132.27,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 132.27,
+      "endTime": 133.92,
+      "duration": 1.65,
+      "text": "Than they would exchanging some bars",
+      "words": [
+        {
+          "text": "Than",
+          "hasTrailingSpace": true,
+          "time": 132.27,
+          "endTime": 132.39,
+          "duration": 0.12
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 132.39,
+          "endTime": 132.57,
+          "duration": 0.18
+        },
+        {
+          "text": "would",
+          "hasTrailingSpace": true,
+          "time": 132.57,
+          "endTime": 132.81,
+          "duration": 0.24
+        },
+        {
+          "text": "exchanging",
+          "hasTrailingSpace": true,
+          "time": 132.81,
+          "endTime": 133.41,
+          "duration": 0.6
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": true,
+          "time": 133.41,
+          "endTime": 133.62,
+          "duration": 0.21
+        },
+        {
+          "text": "bars",
+          "hasTrailingSpace": false,
+          "time": 133.62,
+          "endTime": 133.92,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 133.92,
+      "endTime": 137.28,
+      "duration": 3.36,
+      "text": "Or trading any bars with Shady and probably is painfully obvious",
+      "words": [
+        {
+          "text": "Or",
+          "hasTrailingSpace": true,
+          "time": 133.92,
+          "endTime": 134.01,
+          "duration": 0.09
+        },
+        {
+          "text": "trading",
+          "hasTrailingSpace": true,
+          "time": 134.01,
+          "endTime": 134.4,
+          "duration": 0.39
+        },
+        {
+          "text": "any",
+          "hasTrailingSpace": true,
+          "time": 134.4,
+          "endTime": 134.61,
+          "duration": 0.21
+        },
+        {
+          "text": "bars",
+          "hasTrailingSpace": true,
+          "time": 134.61,
+          "endTime": 134.88,
+          "duration": 0.27
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 134.88,
+          "endTime": 135,
+          "duration": 0.12
+        },
+        {
+          "text": "Shady",
+          "hasTrailingSpace": true,
+          "time": 135,
+          "endTime": 135.45,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 135.45,
+          "endTime": 135.63,
+          "duration": 0.18
+        },
+        {
+          "text": "probably",
+          "hasTrailingSpace": true,
+          "time": 135.63,
+          "endTime": 136.02,
+          "duration": 0.39
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 136.02,
+          "endTime": 136.23,
+          "duration": 0.21
+        },
+        {
+          "text": "painfully",
+          "hasTrailingSpace": true,
+          "time": 136.23,
+          "endTime": 136.89,
+          "duration": 0.66
+        },
+        {
+          "text": "obvious",
+          "hasTrailingSpace": false,
+          "time": 136.89,
+          "endTime": 137.28,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 137.28,
+      "endTime": 138.93,
+      "duration": 1.65,
+      "text": "To compare Godliness to an atheist",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 137.28,
+          "endTime": 137.37,
+          "duration": 0.09
+        },
+        {
+          "text": "compare",
+          "hasTrailingSpace": true,
+          "time": 137.37,
+          "endTime": 137.67,
+          "duration": 0.3
+        },
+        {
+          "text": "Godliness",
+          "hasTrailingSpace": true,
+          "time": 137.67,
+          "endTime": 138.27,
+          "duration": 0.6
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 138.27,
+          "endTime": 138.42,
+          "duration": 0.15
+        },
+        {
+          "text": "an",
+          "hasTrailingSpace": true,
+          "time": 138.42,
+          "endTime": 138.51,
+          "duration": 0.09
+        },
+        {
+          "text": "atheist",
+          "hasTrailingSpace": false,
+          "time": 138.51,
+          "endTime": 138.93,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 138.93,
+      "endTime": 141.51,
+      "duration": 2.58,
+      "text": "But I got them audiences raving (Woo) in amidst my squabbles",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 138.93,
+          "endTime": 139.02,
+          "duration": 0.09
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 139.02,
+          "endTime": 139.08,
+          "duration": 0.06
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 139.08,
+          "endTime": 139.2,
+          "duration": 0.12
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 139.2,
+          "endTime": 139.35,
+          "duration": 0.15
+        },
+        {
+          "text": "audiences",
+          "hasTrailingSpace": true,
+          "time": 139.35,
+          "endTime": 140.13,
+          "duration": 0.78
+        },
+        {
+          "text": "raving",
+          "hasTrailingSpace": true,
+          "time": 140.13,
+          "endTime": 140.55,
+          "duration": 0.42
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 140.55,
+          "endTime": 140.55,
+          "duration": 0
+        },
+        {
+          "text": "Woo)",
+          "hasTrailingSpace": false,
+          "time": 140.55,
+          "endTime": 140.61,
+          "duration": 0.06
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 140.61,
+          "endTime": 140.67,
+          "duration": 0.06
+        },
+        {
+          "text": "amidst",
+          "hasTrailingSpace": true,
+          "time": 140.67,
+          "endTime": 140.94,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 140.94,
+          "endTime": 141.06,
+          "duration": 0.12
+        },
+        {
+          "text": "squabbles",
+          "hasTrailingSpace": false,
+          "time": 141.06,
+          "endTime": 141.51,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 141.54,
+      "endTime": 144.15,
+      "duration": 2.61,
+      "text": "I got some awesome inspiration to drop'em, off'em",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 141.54,
+          "endTime": 141.66,
+          "duration": 0.12
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 141.66,
+          "endTime": 141.9,
+          "duration": 0.24
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": true,
+          "time": 141.9,
+          "endTime": 142.11,
+          "duration": 0.21
+        },
+        {
+          "text": "awesome",
+          "hasTrailingSpace": true,
+          "time": 142.11,
+          "endTime": 142.53,
+          "duration": 0.42
+        },
+        {
+          "text": "inspiration",
+          "hasTrailingSpace": true,
+          "time": 142.53,
+          "endTime": 143.19,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 143.19,
+          "endTime": 143.31,
+          "duration": 0.12
+        },
+        {
+          "text": "drop'em,",
+          "hasTrailingSpace": false,
+          "time": 143.31,
+          "endTime": 143.79,
+          "duration": 0.48
+        },
+        {
+          "text": "off'em",
+          "hasTrailingSpace": false,
+          "time": 143.79,
+          "endTime": 144.15,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 144.15,
+      "endTime": 145.59,
+      "duration": 1.44,
+      "text": "Pen and paper, I'm knockin'em off",
+      "words": [
+        {
+          "text": "Pen",
+          "hasTrailingSpace": true,
+          "time": 144.15,
+          "endTime": 144.3,
+          "duration": 0.15
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 144.3,
+          "endTime": 144.39,
+          "duration": 0.09
+        },
+        {
+          "text": "paper,",
+          "hasTrailingSpace": false,
+          "time": 144.39,
+          "endTime": 144.75,
+          "duration": 0.36
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 144.75,
+          "endTime": 144.99,
+          "duration": 0.24
+        },
+        {
+          "text": "knockin'em",
+          "hasTrailingSpace": true,
+          "time": 144.99,
+          "endTime": 145.41,
+          "duration": 0.42
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": false,
+          "time": 145.41,
+          "endTime": 145.59,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 145.59,
+      "endTime": 147,
+      "duration": 1.41,
+      "text": "Woke up on stage at concert",
+      "words": [
+        {
+          "text": "Woke",
+          "hasTrailingSpace": true,
+          "time": 145.59,
+          "endTime": 145.74,
+          "duration": 0.15
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 145.74,
+          "endTime": 145.83,
+          "duration": 0.09
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 145.83,
+          "endTime": 145.95,
+          "duration": 0.12
+        },
+        {
+          "text": "stage",
+          "hasTrailingSpace": true,
+          "time": 145.95,
+          "endTime": 146.28,
+          "duration": 0.33
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 146.28,
+          "endTime": 146.55,
+          "duration": 0.27
+        },
+        {
+          "text": "concert",
+          "hasTrailingSpace": false,
+          "time": 146.55,
+          "endTime": 147,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 147,
+      "endTime": 148.2,
+      "duration": 1.2,
+      "text": "Whole place looking like a moshpit",
+      "words": [
+        {
+          "text": "Whole",
+          "hasTrailingSpace": true,
+          "time": 147,
+          "endTime": 147.15,
+          "duration": 0.15
+        },
+        {
+          "text": "place",
+          "hasTrailingSpace": true,
+          "time": 147.15,
+          "endTime": 147.45,
+          "duration": 0.3
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 147.45,
+          "endTime": 147.63,
+          "duration": 0.18
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 147.63,
+          "endTime": 147.75,
+          "duration": 0.12
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 147.75,
+          "endTime": 147.81,
+          "duration": 0.06
+        },
+        {
+          "text": "moshpit",
+          "hasTrailingSpace": false,
+          "time": 147.81,
+          "endTime": 148.2,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 148.2,
+      "endTime": 149.07,
+      "duration": 0.87,
+      "text": "Bible at my side",
+      "words": [
+        {
+          "text": "Bible",
+          "hasTrailingSpace": true,
+          "time": 148.2,
+          "endTime": 148.56,
+          "duration": 0.36
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 148.56,
+          "endTime": 148.65,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 148.65,
+          "endTime": 148.77,
+          "duration": 0.12
+        },
+        {
+          "text": "side",
+          "hasTrailingSpace": false,
+          "time": 148.77,
+          "endTime": 149.07,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 149.07,
+      "endTime": 150.48,
+      "duration": 1.41,
+      "text": "Like a rifle with a God-givengift",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 149.07,
+          "endTime": 149.23,
+          "duration": 0.16
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 149.23,
+          "endTime": 149.38,
+          "duration": 0.16
+        },
+        {
+          "text": "rifle",
+          "hasTrailingSpace": true,
+          "time": 149.38,
+          "endTime": 149.54,
+          "duration": 0.16
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 149.54,
+          "endTime": 149.69,
+          "duration": 0.16
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 149.69,
+          "endTime": 149.85,
+          "duration": 0.16
+        },
+        {
+          "text": "God-givengift",
+          "hasTrailingSpace": false,
+          "time": 149.85,
+          "endTime": 150.48,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 150.48,
+      "endTime": 151.83,
+      "duration": 1.35,
+      "text": "Every single day I thank God for",
+      "words": [
+        {
+          "text": "Every",
+          "hasTrailingSpace": true,
+          "time": 150.48,
+          "endTime": 150.63,
+          "duration": 0.15
+        },
+        {
+          "text": "single",
+          "hasTrailingSpace": true,
+          "time": 150.63,
+          "endTime": 150.87,
+          "duration": 0.24
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 150.87,
+          "endTime": 151.08,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 151.08,
+          "endTime": 151.17,
+          "duration": 0.09
+        },
+        {
+          "text": "thank",
+          "hasTrailingSpace": true,
+          "time": 151.17,
+          "endTime": 151.44,
+          "duration": 0.27
+        },
+        {
+          "text": "God",
+          "hasTrailingSpace": true,
+          "time": 151.44,
+          "endTime": 151.68,
+          "duration": 0.24
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": false,
+          "time": 151.68,
+          "endTime": 151.83,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 151.86,
+      "endTime": 153.51,
+      "duration": 1.65,
+      "text": "That's why I pay so much homage",
+      "words": [
+        {
+          "text": "That's",
+          "hasTrailingSpace": true,
+          "time": 151.86,
+          "endTime": 152.1,
+          "duration": 0.24
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 152.1,
+          "endTime": 152.25,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 152.25,
+          "endTime": 152.4,
+          "duration": 0.15
+        },
+        {
+          "text": "pay",
+          "hasTrailingSpace": true,
+          "time": 152.4,
+          "endTime": 152.64,
+          "duration": 0.24
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 152.64,
+          "endTime": 152.85,
+          "duration": 0.21
+        },
+        {
+          "text": "much",
+          "hasTrailingSpace": true,
+          "time": 152.85,
+          "endTime": 153.12,
+          "duration": 0.27
+        },
+        {
+          "text": "homage",
+          "hasTrailingSpace": false,
+          "time": 153.12,
+          "endTime": 153.51,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 153.51,
+      "endTime": 154.98,
+      "duration": 1.47,
+      "text": "Praises to Jesus, I'll always",
+      "words": [
+        {
+          "text": "Praises",
+          "hasTrailingSpace": true,
+          "time": 153.51,
+          "endTime": 153.93,
+          "duration": 0.42
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 153.93,
+          "endTime": 154.14,
+          "duration": 0.21
+        },
+        {
+          "text": "Jesus,",
+          "hasTrailingSpace": false,
+          "time": 154.14,
+          "endTime": 154.56,
+          "duration": 0.42
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 154.56,
+          "endTime": 154.74,
+          "duration": 0.18
+        },
+        {
+          "text": "always",
+          "hasTrailingSpace": false,
+          "time": 154.74,
+          "endTime": 154.98,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 154.98,
+      "endTime": 158.34,
+      "duration": 3.36,
+      "text": "Use this gospel for protection",
+      "words": [
+        {
+          "text": "Use",
+          "hasTrailingSpace": true,
+          "time": 154.98,
+          "endTime": 155.16,
+          "duration": 0.18
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 155.16,
+          "endTime": 155.52,
+          "duration": 0.36
+        },
+        {
+          "text": "gospel",
+          "hasTrailingSpace": true,
+          "time": 155.52,
+          "endTime": 156.66,
+          "duration": 1.14
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 156.66,
+          "endTime": 156.9,
+          "duration": 0.24
+        },
+        {
+          "text": "protection",
+          "hasTrailingSpace": false,
+          "time": 156.9,
+          "endTime": 158.34,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 158.37,
+      "endTime": 161.61,
+      "duration": 3.24,
+      "text": "It's a hard road to Heaven",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 158.37,
+          "endTime": 158.64,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 158.64,
+          "endTime": 158.7,
+          "duration": 0.06
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 158.7,
+          "endTime": 159.42,
+          "duration": 0.72
+        },
+        {
+          "text": "road",
+          "hasTrailingSpace": true,
+          "time": 159.42,
+          "endTime": 160.17,
+          "duration": 0.75
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 160.17,
+          "endTime": 160.41,
+          "duration": 0.24
+        },
+        {
+          "text": "Heaven",
+          "hasTrailingSpace": false,
+          "time": 160.41,
+          "endTime": 161.61,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 161.79,
+      "endTime": 164.73,
+      "duration": 2.94,
+      "text": "We call on Your blessings",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 161.79,
+          "endTime": 162,
+          "duration": 0.21
+        },
+        {
+          "text": "call",
+          "hasTrailingSpace": true,
+          "time": 162,
+          "endTime": 162.78,
+          "duration": 0.78
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 162.78,
+          "endTime": 163.41,
+          "duration": 0.63
+        },
+        {
+          "text": "Your",
+          "hasTrailingSpace": true,
+          "time": 163.41,
+          "endTime": 163.65,
+          "duration": 0.24
+        },
+        {
+          "text": "blessings",
+          "hasTrailingSpace": false,
+          "time": 163.65,
+          "endTime": 164.73,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 164.85,
+      "endTime": 168.42,
+      "duration": 3.57,
+      "text": "In the Father, we put our faith",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 164.85,
+          "endTime": 165.09,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 165.09,
+          "endTime": 165.21,
+          "duration": 0.12
+        },
+        {
+          "text": "Father,",
+          "hasTrailingSpace": false,
+          "time": 165.21,
+          "endTime": 166.44,
+          "duration": 1.23
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 166.44,
+          "endTime": 166.62,
+          "duration": 0.18
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 166.62,
+          "endTime": 166.89,
+          "duration": 0.27
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 166.89,
+          "endTime": 167.49,
+          "duration": 0.6
+        },
+        {
+          "text": "faith",
+          "hasTrailingSpace": false,
+          "time": 167.49,
+          "endTime": 168.42,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 168.45,
+      "endTime": 171.48,
+      "duration": 3.03,
+      "text": "King of the kingdom",
+      "words": [
+        {
+          "text": "King",
+          "hasTrailingSpace": true,
+          "time": 168.45,
+          "endTime": 169.17,
+          "duration": 0.72
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 169.17,
+          "endTime": 169.86,
+          "duration": 0.69
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 169.86,
+          "endTime": 170.04,
+          "duration": 0.18
+        },
+        {
+          "text": "kingdom",
+          "hasTrailingSpace": false,
+          "time": 170.04,
+          "endTime": 171.48,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 171.57,
+      "endTime": 174.57,
+      "duration": 3,
+      "text": "Our demons are tremblin'",
+      "words": [
+        {
+          "text": "Our",
+          "hasTrailingSpace": true,
+          "time": 171.57,
+          "endTime": 171.75,
+          "duration": 0.18
+        },
+        {
+          "text": "demons",
+          "hasTrailingSpace": true,
+          "time": 171.75,
+          "endTime": 173.19,
+          "duration": 1.44
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 173.19,
+          "endTime": 173.37,
+          "duration": 0.18
+        },
+        {
+          "text": "tremblin'",
+          "hasTrailingSpace": false,
+          "time": 173.37,
+          "endTime": 174.57,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 174.57,
+      "endTime": 177.87,
+      "duration": 3.3,
+      "text": "Holy angels defendin'",
+      "words": [
+        {
+          "text": "Holy",
+          "hasTrailingSpace": true,
+          "time": 174.57,
+          "endTime": 175.05,
+          "duration": 0.48
+        },
+        {
+          "text": "angels",
+          "hasTrailingSpace": true,
+          "time": 175.05,
+          "endTime": 176.37,
+          "duration": 1.32
+        },
+        {
+          "text": "defendin'",
+          "hasTrailingSpace": false,
+          "time": 176.37,
+          "endTime": 177.87,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 177.87,
+      "endTime": 181.32,
+      "duration": 3.45,
+      "text": "In the Father, we put our faith",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 177.87,
+          "endTime": 178.05,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 178.05,
+          "endTime": 178.11,
+          "duration": 0.06
+        },
+        {
+          "text": "Father,",
+          "hasTrailingSpace": false,
+          "time": 178.11,
+          "endTime": 179.37,
+          "duration": 1.26
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 179.37,
+          "endTime": 179.55,
+          "duration": 0.18
+        },
+        {
+          "text": "put",
+          "hasTrailingSpace": true,
+          "time": 179.55,
+          "endTime": 179.94,
+          "duration": 0.39
+        },
+        {
+          "text": "our",
+          "hasTrailingSpace": true,
+          "time": 179.94,
+          "endTime": 180.36,
+          "duration": 0.42
+        },
+        {
+          "text": "faith",
+          "hasTrailingSpace": false,
+          "time": 180.36,
+          "endTime": 181.32,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 196.32,
+      "endTime": 196.65,
+      "duration": 0.33,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 196.32,
+          "endTime": 196.45,
+          "duration": 0.13
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 196.45,
+          "endTime": 196.58,
+          "duration": 0.13
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 196.58,
+          "endTime": 196.65,
+          "duration": 0.07
+        }
+      ]
+    },
+    {
+      "time": 196.65,
+      "endTime": 196.74,
+      "duration": 0.09,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 196.65,
+          "endTime": 196.69,
+          "duration": 0.04
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 196.69,
+          "endTime": 196.72,
+          "duration": 0.03
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 196.72,
+          "endTime": 196.74,
+          "duration": 0.02
+        }
+      ]
+    },
+    {
+      "time": 196.74,
+      "endTime": 196.83,
+      "duration": 0.09,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 196.74,
+          "endTime": 196.78,
+          "duration": 0.04
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 196.78,
+          "endTime": 196.81,
+          "duration": 0.03
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 196.81,
+          "endTime": 196.83,
+          "duration": 0.02
+        }
+      ]
+    },
+    {
+      "time": 196.83,
+      "endTime": 203.13,
+      "duration": 6.3,
+      "text": "Oh-oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 196.83,
+          "endTime": 200.43,
+          "duration": 3.6
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 200.43,
+          "endTime": 202.23,
+          "duration": 1.8
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 202.23,
+          "endTime": 203.13,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 203.37,
+      "endTime": 205.47,
+      "duration": 2.1,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 203.37,
+          "endTime": 205.17,
+          "duration": 1.8
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 205.17,
+          "endTime": 205.29,
+          "duration": 0.12
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 205.29,
+          "endTime": 205.47,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 205.47,
+      "endTime": 207.57,
+      "duration": 2.1,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 205.47,
+          "endTime": 206.31,
+          "duration": 0.84
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 206.31,
+          "endTime": 207.15,
+          "duration": 0.84
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 207.15,
+          "endTime": 207.57,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 207.57,
+      "endTime": 209.7,
+      "duration": 2.13,
+      "text": "Oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 207.57,
+          "endTime": 208.42,
+          "duration": 0.85
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 208.42,
+          "endTime": 209.27,
+          "duration": 0.85
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 209.27,
+          "endTime": 209.7,
+          "duration": 0.43
+        }
+      ]
+    },
+    {
+      "time": 209.7,
+      "endTime": 217.38,
+      "duration": 7.68,
+      "text": "Oh-oh, oh, oh",
+      "words": [
+        {
+          "text": "Oh-oh,",
+          "hasTrailingSpace": false,
+          "time": 209.7,
+          "endTime": 214.09,
+          "duration": 4.39
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 214.09,
+          "endTime": 216.28,
+          "duration": 2.19
+        },
+        {
+          "text": "oh",
+          "hasTrailingSpace": false,
+          "time": 216.28,
+          "endTime": 217.38,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "time": 217.41,
+      "endTime": 223.44,
+      "duration": 6.03,
+      "text": "They'd rather trade wether with Mayweather",
+      "words": [
+        {
+          "text": "They'd",
+          "hasTrailingSpace": true,
+          "time": 217.41,
+          "endTime": 218.42,
+          "duration": 1.01
+        },
+        {
+          "text": "rather",
+          "hasTrailingSpace": true,
+          "time": 218.42,
+          "endTime": 219.42,
+          "duration": 1.01
+        },
+        {
+          "text": "trade",
+          "hasTrailingSpace": true,
+          "time": 219.42,
+          "endTime": 220.43,
+          "duration": 1.01
+        },
+        {
+          "text": "wether",
+          "hasTrailingSpace": true,
+          "time": 220.43,
+          "endTime": 221.43,
+          "duration": 1.01
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 221.43,
+          "endTime": 222.44,
+          "duration": 1.01
+        },
+        {
+          "text": "Mayweather",
+          "hasTrailingSpace": false,
+          "time": 222.44,
+          "endTime": 223.44,
+          "duration": 1.01
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nOh, oh, oh, oh, oh, oh\nOh, oh, oh, oh, oh, oh\nOh, oh, oh, oh-oh, oh, oh\nUse this gospel for protection\nIt's a hard road to Heaven\nWe call on Your blessings\nIn the Father, we put our faith\nKing of the kingdom\nOur demons are tremblin'\nHoly angels defendin'\nIn the Father, we put our faith\nI'm holding on (Yeah) but I don't know if I can take it much longer\nToday's the day that I put all of my trust and faith in You, Father\nPlease let this hate make me stronger\n'Fore they turn on me like a zombie\nIt's like I'm being strangled unconscious (Yeah)\nWhen temptations is almost\nLike Satan is making you tryna\nTake you away from your daughters\nDangling a bunch of painkillers on ya\nWavin'em in your face and then watch'em comin'extra strength\nAnd that's why they\nMake'em in rectangular objects\n'Cause that's the shape of a coffin\nThough it ain't medication this time\nBut the Devil's egging me on\nAnd I ain't gonna let them break me\n'Cause I'm a soldier\nYou can bank on that promise\nLike the Chamber of Commerce\nSo my savior, I call on\nTo rescue me from these depths of despair\nSo these demons better step like a stair\n'Cause He is my shepherd\nI'm armed with Jesus, my weapon is prayer soon I squeeze it\nI'm blessed like sneezes\nCall me Yeezus\nI'm effed in the head\nMaybe I'm bonkers\nRegardless, never claimed to be flawless\nLong as the mistakes I've acknowledged\nY'all wish I would take something positive\nWell, okay, then I'm positive\nThey'd rather trade wether with Mayweather\n'Cause they would fare way better with them odds\nThan they would exchanging some bars\nOr trading any bars with Shady and probably is painfully obvious\nTo compare Godliness to an atheist\nBut I got them audiences raving (Woo) in amidst my squabbles\nI got some awesome inspiration to drop'em, off'em\nPen and paper, I'm knockin'em off\nWoke up on stage at concert\nWhole place looking like a moshpit\nBible at my side\nLike a rifle with a God-givengift\nEvery single day I thank God for\nThat's why I pay so much homage\nPraises to Jesus, I'll always\nUse this gospel for protection\nIt's a hard road to Heaven\nWe call on Your blessings\nIn the Father, we put our faith\nKing of the kingdom\nOur demons are tremblin'\nHoly angels defendin'\nIn the Father, we put our faith\nOh, oh, oh\nOh, oh, oh\nOh, oh, oh\nOh-oh, oh, oh\nOh, oh, oh\nOh, oh, oh\nOh, oh, oh\nOh-oh, oh, oh\nThey'd rather trade wether with Mayweather"
+}

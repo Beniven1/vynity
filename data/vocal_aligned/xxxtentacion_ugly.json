@@ -1,0 +1,417 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 19.61,
+      "duration": 19.61,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 19.91,
+      "endTime": 20.33,
+      "duration": 0.42,
+      "text": "[Verse]",
+      "words": [
+        {
+          "text": "[",
+          "hasTrailingSpace": false,
+          "time": 19.91,
+          "endTime": 20.05,
+          "duration": 0.14
+        },
+        {
+          "text": "Verse]",
+          "hasTrailingSpace": false,
+          "time": 20.05,
+          "endTime": 20.33,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "time": 22.58,
+      "endTime": 28.34,
+      "duration": 5.76,
+      "text": "I seem out of it",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 22.58,
+          "endTime": 23.73,
+          "duration": 1.15
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 23.73,
+          "endTime": 24.88,
+          "duration": 1.15
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 24.88,
+          "endTime": 26.04,
+          "duration": 1.15
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 26.04,
+          "endTime": 27.19,
+          "duration": 1.15
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": false,
+          "time": 27.19,
+          "endTime": 28.34,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 28.34,
+      "endTime": 33.65,
+      "duration": 5.31,
+      "text": "The dream I had no better in my head",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 28.34,
+          "endTime": 28.55,
+          "duration": 0.21
+        },
+        {
+          "text": "dream",
+          "hasTrailingSpace": true,
+          "time": 28.55,
+          "endTime": 29.54,
+          "duration": 0.99
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 29.54,
+          "endTime": 29.75,
+          "duration": 0.21
+        },
+        {
+          "text": "had",
+          "hasTrailingSpace": true,
+          "time": 29.75,
+          "endTime": 30.56,
+          "duration": 0.81
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 30.56,
+          "endTime": 30.77,
+          "duration": 0.21
+        },
+        {
+          "text": "better",
+          "hasTrailingSpace": true,
+          "time": 30.77,
+          "endTime": 31.7,
+          "duration": 0.93
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 31.7,
+          "endTime": 31.91,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 31.91,
+          "endTime": 32.54,
+          "duration": 0.63
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": false,
+          "time": 32.54,
+          "endTime": 33.65,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 34.07,
+      "endTime": 39.26,
+      "duration": 5.19,
+      "text": "It seems I won't forget",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 34.07,
+          "endTime": 34.22,
+          "duration": 0.15
+        },
+        {
+          "text": "seems",
+          "hasTrailingSpace": true,
+          "time": 34.22,
+          "endTime": 35.27,
+          "duration": 1.05
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 35.27,
+          "endTime": 35.54,
+          "duration": 0.27
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 35.54,
+          "endTime": 36.08,
+          "duration": 0.54
+        },
+        {
+          "text": "forget",
+          "hasTrailingSpace": false,
+          "time": 36.08,
+          "endTime": 39.26,
+          "duration": 3.18
+        }
+      ]
+    },
+    {
+      "time": 40.46,
+      "endTime": 45.17,
+      "duration": 4.71,
+      "text": "I'm insecure, I'm not really sure",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 40.46,
+          "endTime": 41.03,
+          "duration": 0.57
+        },
+        {
+          "text": "insecure,",
+          "hasTrailingSpace": false,
+          "time": 41.03,
+          "endTime": 43.28,
+          "duration": 2.25
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 43.28,
+          "endTime": 43.34,
+          "duration": 0.06
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 43.34,
+          "endTime": 43.91,
+          "duration": 0.57
+        },
+        {
+          "text": "really",
+          "hasTrailingSpace": true,
+          "time": 43.91,
+          "endTime": 44.18,
+          "duration": 0.27
+        },
+        {
+          "text": "sure",
+          "hasTrailingSpace": false,
+          "time": 44.18,
+          "endTime": 45.17,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 45.56,
+      "endTime": 51.71,
+      "duration": 6.15,
+      "text": "It seems effortless",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 45.56,
+          "endTime": 45.68,
+          "duration": 0.12
+        },
+        {
+          "text": "seems",
+          "hasTrailingSpace": true,
+          "time": 45.68,
+          "endTime": 47,
+          "duration": 1.32
+        },
+        {
+          "text": "effortless",
+          "hasTrailingSpace": false,
+          "time": 47,
+          "endTime": 51.71,
+          "duration": 4.71
+        }
+      ]
+    },
+    {
+      "time": 51.89,
+      "endTime": 56.81,
+      "duration": 4.92,
+      "text": "Crying a river, miss me or deliver",
+      "words": [
+        {
+          "text": "Crying",
+          "hasTrailingSpace": true,
+          "time": 51.89,
+          "endTime": 52.73,
+          "duration": 0.84
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 52.73,
+          "endTime": 53,
+          "duration": 0.27
+        },
+        {
+          "text": "river,",
+          "hasTrailingSpace": false,
+          "time": 53,
+          "endTime": 54.08,
+          "duration": 1.08
+        },
+        {
+          "text": "miss",
+          "hasTrailingSpace": true,
+          "time": 54.08,
+          "endTime": 54.89,
+          "duration": 0.81
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 54.89,
+          "endTime": 55.31,
+          "duration": 0.42
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 55.31,
+          "endTime": 55.61,
+          "duration": 0.3
+        },
+        {
+          "text": "deliver",
+          "hasTrailingSpace": false,
+          "time": 55.61,
+          "endTime": 56.81,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 57.02,
+      "endTime": 63.11,
+      "duration": 6.09,
+      "text": "It seems effortless",
+      "words": [
+        {
+          "text": "It",
+          "hasTrailingSpace": true,
+          "time": 57.02,
+          "endTime": 57.14,
+          "duration": 0.12
+        },
+        {
+          "text": "seems",
+          "hasTrailingSpace": true,
+          "time": 57.14,
+          "endTime": 58.52,
+          "duration": 1.38
+        },
+        {
+          "text": "effortless",
+          "hasTrailingSpace": false,
+          "time": 58.52,
+          "endTime": 63.11,
+          "duration": 4.59
+        }
+      ]
+    },
+    {
+      "time": 63.14,
+      "endTime": 68.93,
+      "duration": 5.79,
+      "text": "Crying a river, miss me or deliver",
+      "words": [
+        {
+          "text": "Crying",
+          "hasTrailingSpace": true,
+          "time": 63.14,
+          "endTime": 64.1,
+          "duration": 0.96
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 64.1,
+          "endTime": 64.13,
+          "duration": 0.03
+        },
+        {
+          "text": "river,",
+          "hasTrailingSpace": false,
+          "time": 64.13,
+          "endTime": 65.57,
+          "duration": 1.44
+        },
+        {
+          "text": "miss",
+          "hasTrailingSpace": true,
+          "time": 65.57,
+          "endTime": 66.32,
+          "duration": 0.75
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 66.32,
+          "endTime": 66.83,
+          "duration": 0.51
+        },
+        {
+          "text": "or",
+          "hasTrailingSpace": true,
+          "time": 66.83,
+          "endTime": 67.13,
+          "duration": 0.3
+        },
+        {
+          "text": "deliver",
+          "hasTrailingSpace": false,
+          "time": 67.13,
+          "endTime": 68.93,
+          "duration": 1.8
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\n[Verse]\nI seem out of it\nThe dream I had no better in my head\nIt seems I won't forget\nI'm insecure, I'm not really sure\nIt seems effortless\nCrying a river, miss me or deliver\nIt seems effortless\nCrying a river, miss me or deliver"
+}

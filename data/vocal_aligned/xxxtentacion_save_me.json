@@ -1,0 +1,868 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 8.67,
+      "duration": 8.67,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 8.97,
+      "endTime": 30.48,
+      "duration": 21.51,
+      "text": "Up there (Yeah)",
+      "words": [
+        {
+          "text": "Up",
+          "hasTrailingSpace": true,
+          "time": 8.97,
+          "endTime": 9.21,
+          "duration": 0.24
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 9.21,
+          "endTime": 9.69,
+          "duration": 0.48
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 9.69,
+          "endTime": 9.72,
+          "duration": 0.03
+        },
+        {
+          "text": "Yeah)",
+          "hasTrailingSpace": false,
+          "time": 9.72,
+          "endTime": 30.48,
+          "duration": 20.76
+        }
+      ]
+    },
+    {
+      "time": 30.48,
+      "endTime": 37.08,
+      "duration": 6.6,
+      "text": "Who do I have?",
+      "words": [
+        {
+          "text": "Who",
+          "hasTrailingSpace": true,
+          "time": 30.48,
+          "endTime": 30.9,
+          "duration": 0.42
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 30.9,
+          "endTime": 31.32,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 31.32,
+          "endTime": 31.53,
+          "duration": 0.21
+        },
+        {
+          "text": "have?",
+          "hasTrailingSpace": false,
+          "time": 31.53,
+          "endTime": 37.08,
+          "duration": 5.55
+        }
+      ]
+    },
+    {
+      "time": 37.08,
+      "endTime": 42.36,
+      "duration": 5.28,
+      "text": "Heaven and hell, my friend, my friend",
+      "words": [
+        {
+          "text": "Heaven",
+          "hasTrailingSpace": true,
+          "time": 37.08,
+          "endTime": 38.13,
+          "duration": 1.05
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 38.13,
+          "endTime": 38.31,
+          "duration": 0.18
+        },
+        {
+          "text": "hell,",
+          "hasTrailingSpace": false,
+          "time": 38.31,
+          "endTime": 39.18,
+          "duration": 0.87
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 39.18,
+          "endTime": 40.05,
+          "duration": 0.87
+        },
+        {
+          "text": "friend,",
+          "hasTrailingSpace": false,
+          "time": 40.05,
+          "endTime": 40.89,
+          "duration": 0.84
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 40.89,
+          "endTime": 41.28,
+          "duration": 0.39
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": false,
+          "time": 41.28,
+          "endTime": 42.36,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 43.68,
+      "endTime": 45.69,
+      "duration": 2.01,
+      "text": "I won't shed a tear",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 43.68,
+          "endTime": 43.89,
+          "duration": 0.21
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 43.89,
+          "endTime": 44.22,
+          "duration": 0.33
+        },
+        {
+          "text": "shed",
+          "hasTrailingSpace": true,
+          "time": 44.22,
+          "endTime": 44.88,
+          "duration": 0.66
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 44.88,
+          "endTime": 45.06,
+          "duration": 0.18
+        },
+        {
+          "text": "tear",
+          "hasTrailingSpace": false,
+          "time": 45.06,
+          "endTime": 45.69,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 45.69,
+      "endTime": 54.87,
+      "duration": 9.18,
+      "text": "Let, em see me in pain again",
+      "words": [
+        {
+          "text": "Let,",
+          "hasTrailingSpace": false,
+          "time": 45.69,
+          "endTime": 46.14,
+          "duration": 0.45
+        },
+        {
+          "text": "em",
+          "hasTrailingSpace": true,
+          "time": 46.14,
+          "endTime": 48.48,
+          "duration": 2.34
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 48.48,
+          "endTime": 48.54,
+          "duration": 0.06
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 48.54,
+          "endTime": 49.62,
+          "duration": 1.08
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 49.62,
+          "endTime": 51.81,
+          "duration": 2.19
+        },
+        {
+          "text": "pain",
+          "hasTrailingSpace": true,
+          "time": 51.81,
+          "endTime": 52.86,
+          "duration": 1.05
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 52.86,
+          "endTime": 54.87,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 56.88,
+      "endTime": 58.23,
+      "duration": 1.35,
+      "text": "Hello",
+      "words": [
+        {
+          "text": "Hello",
+          "hasTrailingSpace": false,
+          "time": 56.88,
+          "endTime": 58.23,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 58.65,
+      "endTime": 60.57,
+      "duration": 1.92,
+      "text": "From the dark side in",
+      "words": [
+        {
+          "text": "From",
+          "hasTrailingSpace": true,
+          "time": 58.65,
+          "endTime": 58.95,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 58.95,
+          "endTime": 59.07,
+          "duration": 0.12
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 59.07,
+          "endTime": 59.43,
+          "duration": 0.36
+        },
+        {
+          "text": "side",
+          "hasTrailingSpace": true,
+          "time": 59.43,
+          "endTime": 60.06,
+          "duration": 0.63
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": false,
+          "time": 60.06,
+          "endTime": 60.57,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 60.57,
+      "endTime": 65.46,
+      "duration": 4.89,
+      "text": "Does anybody here wanna be my friend (my friend)",
+      "words": [
+        {
+          "text": "Does",
+          "hasTrailingSpace": true,
+          "time": 60.57,
+          "endTime": 60.84,
+          "duration": 0.27
+        },
+        {
+          "text": "anybody",
+          "hasTrailingSpace": true,
+          "time": 60.84,
+          "endTime": 61.68,
+          "duration": 0.84
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 61.68,
+          "endTime": 62.07,
+          "duration": 0.39
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 62.07,
+          "endTime": 62.49,
+          "duration": 0.42
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 62.49,
+          "endTime": 62.85,
+          "duration": 0.36
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 62.85,
+          "endTime": 63.69,
+          "duration": 0.84
+        },
+        {
+          "text": "friend",
+          "hasTrailingSpace": true,
+          "time": 63.69,
+          "endTime": 64.5,
+          "duration": 0.81
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 64.5,
+          "endTime": 64.5,
+          "duration": 0
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 64.5,
+          "endTime": 65.01,
+          "duration": 0.51
+        },
+        {
+          "text": "friend)",
+          "hasTrailingSpace": false,
+          "time": 65.01,
+          "endTime": 65.46,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 65.46,
+      "endTime": 67.5,
+      "duration": 2.04,
+      "text": "Want it all to end",
+      "words": [
+        {
+          "text": "Want",
+          "hasTrailingSpace": true,
+          "time": 65.46,
+          "endTime": 65.79,
+          "duration": 0.33
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 65.79,
+          "endTime": 65.94,
+          "duration": 0.15
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 65.94,
+          "endTime": 66.24,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 66.24,
+          "endTime": 66.72,
+          "duration": 0.48
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 66.72,
+          "endTime": 67.5,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 67.5,
+      "endTime": 72.15,
+      "duration": 4.65,
+      "text": "Tell me when the * * * * is it all gon, end?",
+      "words": [
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 67.5,
+          "endTime": 67.8,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 67.8,
+          "endTime": 67.98,
+          "duration": 0.18
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 67.98,
+          "endTime": 68.22,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 68.22,
+          "endTime": 68.37,
+          "duration": 0.15
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 68.37,
+          "endTime": 68.49,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 68.49,
+          "endTime": 68.61,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 68.61,
+          "endTime": 68.73,
+          "duration": 0.12
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 68.73,
+          "endTime": 68.88,
+          "duration": 0.15
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 68.88,
+          "endTime": 69.15,
+          "duration": 0.27
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 69.15,
+          "endTime": 69.33,
+          "duration": 0.18
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 69.33,
+          "endTime": 69.63,
+          "duration": 0.3
+        },
+        {
+          "text": "gon,",
+          "hasTrailingSpace": true,
+          "time": 69.63,
+          "endTime": 70.17,
+          "duration": 0.54
+        },
+        {
+          "text": "end?",
+          "hasTrailingSpace": false,
+          "time": 70.17,
+          "endTime": 72.15,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 72.15,
+      "endTime": 77.22,
+      "duration": 5.07,
+      "text": "Voices in my head telling me I'm gonna end up dead",
+      "words": [
+        {
+          "text": "Voices",
+          "hasTrailingSpace": true,
+          "time": 72.15,
+          "endTime": 72.72,
+          "duration": 0.57
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 72.72,
+          "endTime": 72.99,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 72.99,
+          "endTime": 73.38,
+          "duration": 0.39
+        },
+        {
+          "text": "head",
+          "hasTrailingSpace": true,
+          "time": 73.38,
+          "endTime": 74.28,
+          "duration": 0.9
+        },
+        {
+          "text": "telling",
+          "hasTrailingSpace": true,
+          "time": 74.28,
+          "endTime": 74.73,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 74.73,
+          "endTime": 75.27,
+          "duration": 0.54
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 75.27,
+          "endTime": 75.6,
+          "duration": 0.33
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 75.6,
+          "endTime": 75.96,
+          "duration": 0.36
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 75.96,
+          "endTime": 76.53,
+          "duration": 0.57
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 76.53,
+          "endTime": 76.98,
+          "duration": 0.45
+        },
+        {
+          "text": "dead",
+          "hasTrailingSpace": false,
+          "time": 76.98,
+          "endTime": 77.22,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 83.91,
+      "endTime": 86.22,
+      "duration": 2.31,
+      "text": "So save me",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 83.91,
+          "endTime": 84.3,
+          "duration": 0.39
+        },
+        {
+          "text": "save",
+          "hasTrailingSpace": true,
+          "time": 84.3,
+          "endTime": 85.29,
+          "duration": 0.99
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 85.29,
+          "endTime": 86.22,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 89.07,
+      "endTime": 93.03,
+      "duration": 3.96,
+      "text": "Before I fall",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 89.07,
+          "endTime": 90.12,
+          "duration": 1.05
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 90.12,
+          "endTime": 90.69,
+          "duration": 0.57
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": false,
+          "time": 90.69,
+          "endTime": 93.03,
+          "duration": 2.34
+        }
+      ]
+    },
+    {
+      "time": 97.41,
+      "endTime": 100.02,
+      "duration": 2.61,
+      "text": "So save me",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 97.41,
+          "endTime": 97.8,
+          "duration": 0.39
+        },
+        {
+          "text": "save",
+          "hasTrailingSpace": true,
+          "time": 97.8,
+          "endTime": 98.73,
+          "duration": 0.93
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 98.73,
+          "endTime": 100.02,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 103.05,
+      "endTime": 108.24,
+      "duration": 5.19,
+      "text": "I don't wanna be alone",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 103.05,
+          "endTime": 103.56,
+          "duration": 0.51
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 103.56,
+          "endTime": 103.92,
+          "duration": 0.36
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 103.92,
+          "endTime": 104.73,
+          "duration": 0.81
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 104.73,
+          "endTime": 105.99,
+          "duration": 1.26
+        },
+        {
+          "text": "alone",
+          "hasTrailingSpace": false,
+          "time": 105.99,
+          "endTime": 108.24,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 110.88,
+      "endTime": 113.25,
+      "duration": 2.37,
+      "text": "So save me",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 110.88,
+          "endTime": 111.27,
+          "duration": 0.39
+        },
+        {
+          "text": "save",
+          "hasTrailingSpace": true,
+          "time": 111.27,
+          "endTime": 112.26,
+          "duration": 0.99
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 112.26,
+          "endTime": 113.25,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 116.16,
+      "endTime": 120.09,
+      "duration": 3.93,
+      "text": "Before I fall",
+      "words": [
+        {
+          "text": "Before",
+          "hasTrailingSpace": true,
+          "time": 116.16,
+          "endTime": 117.18,
+          "duration": 1.02
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 117.18,
+          "endTime": 117.69,
+          "duration": 0.51
+        },
+        {
+          "text": "fall",
+          "hasTrailingSpace": false,
+          "time": 117.69,
+          "endTime": 120.09,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 124.44,
+      "endTime": 126.69,
+      "duration": 2.25,
+      "text": "So save me",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 124.44,
+          "endTime": 124.8,
+          "duration": 0.36
+        },
+        {
+          "text": "save",
+          "hasTrailingSpace": true,
+          "time": 124.8,
+          "endTime": 125.85,
+          "duration": 1.05
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 125.85,
+          "endTime": 126.69,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 130.02,
+      "endTime": 135.24,
+      "duration": 5.22,
+      "text": "I don't wanna be alone",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 130.02,
+          "endTime": 130.53,
+          "duration": 0.51
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 130.53,
+          "endTime": 130.95,
+          "duration": 0.42
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 130.95,
+          "endTime": 132.18,
+          "duration": 1.23
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 132.18,
+          "endTime": 132.27,
+          "duration": 0.09
+        },
+        {
+          "text": "alone",
+          "hasTrailingSpace": false,
+          "time": 132.27,
+          "endTime": 135.24,
+          "duration": 2.97
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nUp there (Yeah)\nWho do I have?\nHeaven and hell, my friend, my friend\nI won't shed a tear\nLet, em see me in pain again\nHello\nFrom the dark side in\nDoes anybody here wanna be my friend (my friend)\nWant it all to end\nTell me when the * * * * is it all gon, end?\nVoices in my head telling me I'm gonna end up dead\nSo save me\nBefore I fall\nSo save me\nI don't wanna be alone\nSo save me\nBefore I fall\nSo save me\nI don't wanna be alone"
+}

@@ -1,0 +1,2632 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 6.12,
+      "duration": 6.12,
+      "text": "True love shouldn't be this complicated",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 0,
+          "endTime": 0.45,
+          "duration": 0.45
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 0.45,
+          "endTime": 2.61,
+          "duration": 2.16
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 2.61,
+          "endTime": 3.54,
+          "duration": 0.93
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 3.54,
+          "endTime": 3.93,
+          "duration": 0.39
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 3.93,
+          "endTime": 4.26,
+          "duration": 0.33
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": false,
+          "time": 4.26,
+          "endTime": 6.12,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 6.15,
+      "endTime": 9.03,
+      "duration": 2.88,
+      "text": "Thought I'd die in your arms",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 6.15,
+          "endTime": 6.66,
+          "duration": 0.51
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 6.66,
+          "endTime": 6.93,
+          "duration": 0.27
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 6.93,
+          "endTime": 7.5,
+          "duration": 0.57
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 7.5,
+          "endTime": 7.74,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 7.74,
+          "endTime": 8.25,
+          "duration": 0.51
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 8.25,
+          "endTime": 9.03,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 9.03,
+      "endTime": 11.4,
+      "duration": 2.37,
+      "text": "I thought I'd die in your —",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 9.03,
+          "endTime": 9.21,
+          "duration": 0.18
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 9.21,
+          "endTime": 9.72,
+          "duration": 0.51
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 9.72,
+          "endTime": 9.96,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 9.96,
+          "endTime": 10.44,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 10.44,
+          "endTime": 10.77,
+          "duration": 0.33
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 10.77,
+          "endTime": 11.37,
+          "duration": 0.6
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 11.37,
+          "endTime": 11.4,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 11.4,
+      "endTime": 17.55,
+      "duration": 6.15,
+      "text": "True love shouldn't be this complicated",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 11.4,
+          "endTime": 11.82,
+          "duration": 0.42
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 11.82,
+          "endTime": 14.13,
+          "duration": 2.31
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 14.13,
+          "endTime": 15,
+          "duration": 0.87
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 15,
+          "endTime": 15.39,
+          "duration": 0.39
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 15.39,
+          "endTime": 15.72,
+          "duration": 0.33
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": false,
+          "time": 15.72,
+          "endTime": 17.55,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 17.58,
+      "endTime": 20.43,
+      "duration": 2.85,
+      "text": "Thought I'd die in your arms",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 17.58,
+          "endTime": 18.12,
+          "duration": 0.54
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 18.12,
+          "endTime": 18.36,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 18.36,
+          "endTime": 18.96,
+          "duration": 0.6
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 18.96,
+          "endTime": 19.2,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 19.2,
+          "endTime": 19.71,
+          "duration": 0.51
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 19.71,
+          "endTime": 20.43,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 20.43,
+      "endTime": 22.32,
+      "duration": 1.89,
+      "text": "I thought I'd die in your —",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 20.43,
+          "endTime": 20.61,
+          "duration": 0.18
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 20.61,
+          "endTime": 21.18,
+          "duration": 0.57
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 21.18,
+          "endTime": 21.42,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 21.42,
+          "endTime": 21.87,
+          "duration": 0.45
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 21.87,
+          "endTime": 22.17,
+          "duration": 0.3
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 22.17,
+          "endTime": 22.29,
+          "duration": 0.12
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 22.29,
+          "endTime": 22.32,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 22.32,
+      "endTime": 24.66,
+      "duration": 2.34,
+      "text": "No hard feelings, but these feelings harder",
+      "words": [
+        {
+          "text": "No",
+          "hasTrailingSpace": true,
+          "time": 22.32,
+          "endTime": 22.56,
+          "duration": 0.24
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 22.56,
+          "endTime": 22.89,
+          "duration": 0.33
+        },
+        {
+          "text": "feelings,",
+          "hasTrailingSpace": false,
+          "time": 22.89,
+          "endTime": 23.28,
+          "duration": 0.39
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 23.28,
+          "endTime": 23.46,
+          "duration": 0.18
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 23.46,
+          "endTime": 23.61,
+          "duration": 0.15
+        },
+        {
+          "text": "feelings",
+          "hasTrailingSpace": true,
+          "time": 23.61,
+          "endTime": 24.06,
+          "duration": 0.45
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 24.06,
+          "endTime": 24.66,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 30.42,
+      "endTime": 33.24,
+      "duration": 2.82,
+      "text": "Wait, when you see the kids? I'll see y'all tomorrow",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 30.42,
+          "endTime": 30.78,
+          "duration": 0.36
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 30.78,
+          "endTime": 31.02,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 31.02,
+          "endTime": 31.11,
+          "duration": 0.09
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 31.11,
+          "endTime": 31.32,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 31.32,
+          "endTime": 31.44,
+          "duration": 0.12
+        },
+        {
+          "text": "kids?",
+          "hasTrailingSpace": false,
+          "time": 31.44,
+          "endTime": 31.92,
+          "duration": 0.48
+        },
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 31.92,
+          "endTime": 32.01,
+          "duration": 0.09
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 32.01,
+          "endTime": 32.19,
+          "duration": 0.18
+        },
+        {
+          "text": "y'all",
+          "hasTrailingSpace": true,
+          "time": 32.19,
+          "endTime": 32.37,
+          "duration": 0.18
+        },
+        {
+          "text": "tomorrow",
+          "hasTrailingSpace": false,
+          "time": 32.37,
+          "endTime": 33.24,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 33.27,
+      "endTime": 36.09,
+      "duration": 2.82,
+      "text": "Wait, when the sun set? I see y'all tomorrow",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 33.27,
+          "endTime": 33.63,
+          "duration": 0.36
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 33.63,
+          "endTime": 33.87,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 33.87,
+          "endTime": 33.93,
+          "duration": 0.06
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": true,
+          "time": 33.93,
+          "endTime": 34.29,
+          "duration": 0.36
+        },
+        {
+          "text": "set?",
+          "hasTrailingSpace": false,
+          "time": 34.29,
+          "endTime": 34.71,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 34.71,
+          "endTime": 34.86,
+          "duration": 0.15
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 34.86,
+          "endTime": 35.07,
+          "duration": 0.21
+        },
+        {
+          "text": "y'all",
+          "hasTrailingSpace": true,
+          "time": 35.07,
+          "endTime": 35.25,
+          "duration": 0.18
+        },
+        {
+          "text": "tomorrow",
+          "hasTrailingSpace": false,
+          "time": 35.25,
+          "endTime": 36.09,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 36.12,
+      "endTime": 38.94,
+      "duration": 2.82,
+      "text": "Wait, when I pick'em up, I feel like they borrowed",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 36.12,
+          "endTime": 36.48,
+          "duration": 0.36
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 36.48,
+          "endTime": 36.72,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 36.72,
+          "endTime": 36.81,
+          "duration": 0.09
+        },
+        {
+          "text": "pick'em",
+          "hasTrailingSpace": true,
+          "time": 36.81,
+          "endTime": 37.32,
+          "duration": 0.51
+        },
+        {
+          "text": "up,",
+          "hasTrailingSpace": false,
+          "time": 37.32,
+          "endTime": 37.59,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 37.59,
+          "endTime": 37.74,
+          "duration": 0.15
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 37.74,
+          "endTime": 37.95,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 37.95,
+          "endTime": 38.13,
+          "duration": 0.18
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 38.13,
+          "endTime": 38.28,
+          "duration": 0.15
+        },
+        {
+          "text": "borrowed",
+          "hasTrailingSpace": false,
+          "time": 38.28,
+          "endTime": 38.94,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 38.97,
+      "endTime": 41.82,
+      "duration": 2.85,
+      "text": "When I gotta return them, scan'em like a bar code",
+      "words": [
+        {
+          "text": "When",
+          "hasTrailingSpace": true,
+          "time": 38.97,
+          "endTime": 39.33,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 39.33,
+          "endTime": 39.54,
+          "duration": 0.21
+        },
+        {
+          "text": "gotta",
+          "hasTrailingSpace": true,
+          "time": 39.54,
+          "endTime": 39.84,
+          "duration": 0.3
+        },
+        {
+          "text": "return",
+          "hasTrailingSpace": true,
+          "time": 39.84,
+          "endTime": 40.29,
+          "duration": 0.45
+        },
+        {
+          "text": "them,",
+          "hasTrailingSpace": false,
+          "time": 40.29,
+          "endTime": 40.38,
+          "duration": 0.09
+        },
+        {
+          "text": "scan'em",
+          "hasTrailingSpace": true,
+          "time": 40.38,
+          "endTime": 40.8,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 40.8,
+          "endTime": 41.04,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 41.04,
+          "endTime": 41.1,
+          "duration": 0.06
+        },
+        {
+          "text": "bar",
+          "hasTrailingSpace": true,
+          "time": 41.1,
+          "endTime": 41.46,
+          "duration": 0.36
+        },
+        {
+          "text": "code",
+          "hasTrailingSpace": false,
+          "time": 41.46,
+          "endTime": 41.82,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 41.85,
+      "endTime": 44.67,
+      "duration": 2.82,
+      "text": "Wait, no hard feelings, but these feelings hard though",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 41.85,
+          "endTime": 42.18,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 42.18,
+          "endTime": 42.51,
+          "duration": 0.33
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 42.51,
+          "endTime": 42.9,
+          "duration": 0.39
+        },
+        {
+          "text": "feelings,",
+          "hasTrailingSpace": false,
+          "time": 42.9,
+          "endTime": 43.29,
+          "duration": 0.39
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 43.29,
+          "endTime": 43.47,
+          "duration": 0.18
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 43.47,
+          "endTime": 43.62,
+          "duration": 0.15
+        },
+        {
+          "text": "feelings",
+          "hasTrailingSpace": true,
+          "time": 43.62,
+          "endTime": 44.04,
+          "duration": 0.42
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 44.04,
+          "endTime": 44.37,
+          "duration": 0.33
+        },
+        {
+          "text": "though",
+          "hasTrailingSpace": false,
+          "time": 44.37,
+          "endTime": 44.67,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 44.7,
+      "endTime": 47.61,
+      "duration": 2.91,
+      "text": "Wait, who got the kids in those \" What are thos е? \"",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 44.7,
+          "endTime": 45.06,
+          "duration": 0.36
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 45.06,
+          "endTime": 45.42,
+          "duration": 0.36
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 45.42,
+          "endTime": 45.63,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 45.63,
+          "endTime": 45.72,
+          "duration": 0.09
+        },
+        {
+          "text": "kids",
+          "hasTrailingSpace": true,
+          "time": 45.72,
+          "endTime": 46.23,
+          "duration": 0.51
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 46.23,
+          "endTime": 46.32,
+          "duration": 0.09
+        },
+        {
+          "text": "those",
+          "hasTrailingSpace": true,
+          "time": 46.32,
+          "endTime": 46.53,
+          "duration": 0.21
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 46.53,
+          "endTime": 46.56,
+          "duration": 0.03
+        },
+        {
+          "text": "What",
+          "hasTrailingSpace": true,
+          "time": 46.56,
+          "endTime": 46.89,
+          "duration": 0.33
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 46.89,
+          "endTime": 47.25,
+          "duration": 0.36
+        },
+        {
+          "text": "thos",
+          "hasTrailingSpace": false,
+          "time": 47.25,
+          "endTime": 47.55,
+          "duration": 0.3
+        },
+        {
+          "text": "е?",
+          "hasTrailingSpace": false,
+          "time": 47.55,
+          "endTime": 47.58,
+          "duration": 0.03
+        },
+        {
+          "text": "\"",
+          "hasTrailingSpace": false,
+          "time": 47.58,
+          "endTime": 47.61,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 47.61,
+      "endTime": 50.46,
+      "duration": 2.85,
+      "text": "Wait, why they can't wear Yeezys with the cargos?",
+      "words": [
+        {
+          "text": "Wait,",
+          "hasTrailingSpace": false,
+          "time": 47.61,
+          "endTime": 47.91,
+          "duration": 0.3
+        },
+        {
+          "text": "why",
+          "hasTrailingSpace": true,
+          "time": 47.91,
+          "endTime": 48.12,
+          "duration": 0.21
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 48.12,
+          "endTime": 48.24,
+          "duration": 0.12
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 48.24,
+          "endTime": 48.66,
+          "duration": 0.42
+        },
+        {
+          "text": "wear",
+          "hasTrailingSpace": true,
+          "time": 48.66,
+          "endTime": 48.96,
+          "duration": 0.3
+        },
+        {
+          "text": "Yeezys",
+          "hasTrailingSpace": true,
+          "time": 48.96,
+          "endTime": 49.38,
+          "duration": 0.42
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 49.38,
+          "endTime": 49.56,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 49.56,
+          "endTime": 49.65,
+          "duration": 0.09
+        },
+        {
+          "text": "cargos?",
+          "hasTrailingSpace": false,
+          "time": 49.65,
+          "endTime": 50.46,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 50.46,
+      "endTime": 53.25,
+      "duration": 2.79,
+      "text": "Y'all know Nik е don't like me, y'all take it too far, though",
+      "words": [
+        {
+          "text": "Y'all",
+          "hasTrailingSpace": true,
+          "time": 50.46,
+          "endTime": 50.64,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 50.64,
+          "endTime": 50.73,
+          "duration": 0.09
+        },
+        {
+          "text": "Nik",
+          "hasTrailingSpace": false,
+          "time": 50.73,
+          "endTime": 50.94,
+          "duration": 0.21
+        },
+        {
+          "text": "е",
+          "hasTrailingSpace": true,
+          "time": 50.94,
+          "endTime": 51.12,
+          "duration": 0.18
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 51.12,
+          "endTime": 51.51,
+          "duration": 0.39
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 51.51,
+          "endTime": 51.72,
+          "duration": 0.21
+        },
+        {
+          "text": "me,",
+          "hasTrailingSpace": false,
+          "time": 51.72,
+          "endTime": 51.84,
+          "duration": 0.12
+        },
+        {
+          "text": "y'all",
+          "hasTrailingSpace": true,
+          "time": 51.84,
+          "endTime": 51.99,
+          "duration": 0.15
+        },
+        {
+          "text": "take",
+          "hasTrailingSpace": true,
+          "time": 51.99,
+          "endTime": 52.26,
+          "duration": 0.27
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 52.26,
+          "endTime": 52.38,
+          "duration": 0.12
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": true,
+          "time": 52.38,
+          "endTime": 52.53,
+          "duration": 0.15
+        },
+        {
+          "text": "far,",
+          "hasTrailingSpace": false,
+          "time": 52.53,
+          "endTime": 52.98,
+          "duration": 0.45
+        },
+        {
+          "text": "though",
+          "hasTrailingSpace": false,
+          "time": 52.98,
+          "endTime": 53.25,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 53.31,
+      "endTime": 55.98,
+      "duration": 2.67,
+      "text": "At least have'em in some Mike's, he played for Chicago",
+      "words": [
+        {
+          "text": "At",
+          "hasTrailingSpace": true,
+          "time": 53.31,
+          "endTime": 53.49,
+          "duration": 0.18
+        },
+        {
+          "text": "least",
+          "hasTrailingSpace": true,
+          "time": 53.49,
+          "endTime": 53.7,
+          "duration": 0.21
+        },
+        {
+          "text": "have'em",
+          "hasTrailingSpace": true,
+          "time": 53.7,
+          "endTime": 54.03,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 54.03,
+          "endTime": 54.15,
+          "duration": 0.12
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": true,
+          "time": 54.15,
+          "endTime": 54.33,
+          "duration": 0.18
+        },
+        {
+          "text": "Mike's,",
+          "hasTrailingSpace": false,
+          "time": 54.33,
+          "endTime": 54.72,
+          "duration": 0.39
+        },
+        {
+          "text": "he",
+          "hasTrailingSpace": true,
+          "time": 54.72,
+          "endTime": 54.81,
+          "duration": 0.09
+        },
+        {
+          "text": "played",
+          "hasTrailingSpace": true,
+          "time": 54.81,
+          "endTime": 55.08,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 55.08,
+          "endTime": 55.2,
+          "duration": 0.12
+        },
+        {
+          "text": "Chicago",
+          "hasTrailingSpace": false,
+          "time": 55.2,
+          "endTime": 55.98,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 56.07,
+      "endTime": 59.01,
+      "duration": 2.94,
+      "text": "I only see three kids, who watchin'Chicago?",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 56.07,
+          "endTime": 56.13,
+          "duration": 0.06
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 56.13,
+          "endTime": 56.46,
+          "duration": 0.33
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 56.46,
+          "endTime": 56.79,
+          "duration": 0.33
+        },
+        {
+          "text": "three",
+          "hasTrailingSpace": true,
+          "time": 56.79,
+          "endTime": 57.15,
+          "duration": 0.36
+        },
+        {
+          "text": "kids,",
+          "hasTrailingSpace": false,
+          "time": 57.15,
+          "endTime": 57.63,
+          "duration": 0.48
+        },
+        {
+          "text": "who",
+          "hasTrailingSpace": true,
+          "time": 57.63,
+          "endTime": 57.72,
+          "duration": 0.09
+        },
+        {
+          "text": "watchin'Chicago?",
+          "hasTrailingSpace": false,
+          "time": 57.72,
+          "endTime": 59.01,
+          "duration": 1.29
+        }
+      ]
+    },
+    {
+      "time": 59.01,
+      "endTime": 61.8,
+      "duration": 2.79,
+      "text": "And you know all the nannies is Donnie Nesbrasco",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 59.01,
+          "endTime": 59.19,
+          "duration": 0.18
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 59.19,
+          "endTime": 59.37,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 59.37,
+          "endTime": 59.7,
+          "duration": 0.33
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 59.7,
+          "endTime": 59.94,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 59.94,
+          "endTime": 60.06,
+          "duration": 0.12
+        },
+        {
+          "text": "nannies",
+          "hasTrailingSpace": true,
+          "time": 60.06,
+          "endTime": 60.51,
+          "duration": 0.45
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 60.51,
+          "endTime": 60.63,
+          "duration": 0.12
+        },
+        {
+          "text": "Donnie",
+          "hasTrailingSpace": true,
+          "time": 60.63,
+          "endTime": 60.93,
+          "duration": 0.3
+        },
+        {
+          "text": "Nesbrasco",
+          "hasTrailingSpace": false,
+          "time": 60.93,
+          "endTime": 61.8,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 61.8,
+      "endTime": 64.65,
+      "duration": 2.85,
+      "text": "Let the kids dig a tunnel to my house like Chapo",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 61.8,
+          "endTime": 62.04,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 62.04,
+          "endTime": 62.13,
+          "duration": 0.09
+        },
+        {
+          "text": "kids",
+          "hasTrailingSpace": true,
+          "time": 62.13,
+          "endTime": 62.58,
+          "duration": 0.45
+        },
+        {
+          "text": "dig",
+          "hasTrailingSpace": true,
+          "time": 62.58,
+          "endTime": 62.79,
+          "duration": 0.21
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 62.79,
+          "endTime": 62.85,
+          "duration": 0.06
+        },
+        {
+          "text": "tunnel",
+          "hasTrailingSpace": true,
+          "time": 62.85,
+          "endTime": 63.24,
+          "duration": 0.39
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 63.24,
+          "endTime": 63.45,
+          "duration": 0.21
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 63.45,
+          "endTime": 63.63,
+          "duration": 0.18
+        },
+        {
+          "text": "house",
+          "hasTrailingSpace": true,
+          "time": 63.63,
+          "endTime": 63.84,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 63.84,
+          "endTime": 63.96,
+          "duration": 0.12
+        },
+        {
+          "text": "Chapo",
+          "hasTrailingSpace": false,
+          "time": 63.96,
+          "endTime": 64.65,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 64.71,
+      "endTime": 67.5,
+      "duration": 2.79,
+      "text": "Only neighbor in the hood with a door they can knock on",
+      "words": [
+        {
+          "text": "Only",
+          "hasTrailingSpace": true,
+          "time": 64.71,
+          "endTime": 65.01,
+          "duration": 0.3
+        },
+        {
+          "text": "neighbor",
+          "hasTrailingSpace": true,
+          "time": 65.01,
+          "endTime": 65.43,
+          "duration": 0.42
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 65.43,
+          "endTime": 65.67,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 65.67,
+          "endTime": 65.79,
+          "duration": 0.12
+        },
+        {
+          "text": "hood",
+          "hasTrailingSpace": true,
+          "time": 65.79,
+          "endTime": 66.03,
+          "duration": 0.24
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 66.03,
+          "endTime": 66.21,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 66.21,
+          "endTime": 66.3,
+          "duration": 0.09
+        },
+        {
+          "text": "door",
+          "hasTrailingSpace": true,
+          "time": 66.3,
+          "endTime": 66.54,
+          "duration": 0.24
+        },
+        {
+          "text": "they",
+          "hasTrailingSpace": true,
+          "time": 66.54,
+          "endTime": 66.66,
+          "duration": 0.12
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 66.66,
+          "endTime": 66.87,
+          "duration": 0.21
+        },
+        {
+          "text": "knock",
+          "hasTrailingSpace": true,
+          "time": 66.87,
+          "endTime": 67.29,
+          "duration": 0.42
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 67.29,
+          "endTime": 67.5,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 67.5,
+      "endTime": 68.64,
+      "duration": 1.14,
+      "text": "I leave the light on",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 67.5,
+          "endTime": 67.56,
+          "duration": 0.06
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 67.56,
+          "endTime": 67.8,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 67.8,
+          "endTime": 67.89,
+          "duration": 0.09
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": true,
+          "time": 67.89,
+          "endTime": 68.34,
+          "duration": 0.45
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 68.34,
+          "endTime": 68.64,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 68.64,
+      "endTime": 73.2,
+      "duration": 4.56,
+      "text": "True love (Daddy's not gone) shouldn't be this complicated",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 68.64,
+          "endTime": 69,
+          "duration": 0.36
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 69,
+          "endTime": 70.32,
+          "duration": 1.32
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 70.32,
+          "endTime": 70.35,
+          "duration": 0.03
+        },
+        {
+          "text": "Daddy's",
+          "hasTrailingSpace": true,
+          "time": 70.35,
+          "endTime": 70.8,
+          "duration": 0.45
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 70.8,
+          "endTime": 71.07,
+          "duration": 0.27
+        },
+        {
+          "text": "gone)",
+          "hasTrailingSpace": false,
+          "time": 71.07,
+          "endTime": 71.43,
+          "duration": 0.36
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 71.43,
+          "endTime": 72.12,
+          "duration": 0.69
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 72.12,
+          "endTime": 72.51,
+          "duration": 0.39
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 72.51,
+          "endTime": 72.84,
+          "duration": 0.33
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": false,
+          "time": 72.84,
+          "endTime": 73.2,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 73.2,
+      "endTime": 74.58,
+      "duration": 1.38,
+      "text": "(You see the light on)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 73.2,
+          "endTime": 73.2,
+          "duration": 0
+        },
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 73.2,
+          "endTime": 73.26,
+          "duration": 0.06
+        },
+        {
+          "text": "see",
+          "hasTrailingSpace": true,
+          "time": 73.26,
+          "endTime": 73.5,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 73.5,
+          "endTime": 73.62,
+          "duration": 0.12
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": true,
+          "time": 73.62,
+          "endTime": 74.1,
+          "duration": 0.48
+        },
+        {
+          "text": "on)",
+          "hasTrailingSpace": false,
+          "time": 74.1,
+          "endTime": 74.58,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 74.58,
+      "endTime": 77.58,
+      "duration": 3,
+      "text": "Thought I'd die in your arms (Daddy's at home)",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 74.58,
+          "endTime": 75.27,
+          "duration": 0.69
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 75.27,
+          "endTime": 75.51,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 75.51,
+          "endTime": 75.9,
+          "duration": 0.39
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 75.9,
+          "endTime": 75.96,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 75.96,
+          "endTime": 76.05,
+          "duration": 0.09
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": true,
+          "time": 76.05,
+          "endTime": 76.17,
+          "duration": 0.12
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 76.17,
+          "endTime": 76.17,
+          "duration": 0
+        },
+        {
+          "text": "Daddy's",
+          "hasTrailingSpace": true,
+          "time": 76.17,
+          "endTime": 76.56,
+          "duration": 0.39
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 76.56,
+          "endTime": 76.8,
+          "duration": 0.24
+        },
+        {
+          "text": "home)",
+          "hasTrailingSpace": false,
+          "time": 76.8,
+          "endTime": 77.58,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 77.58,
+      "endTime": 80.07,
+      "duration": 2.49,
+      "text": "I thought I'd die in your — (Tell Gekyume)",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 77.58,
+          "endTime": 77.79,
+          "duration": 0.21
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 77.79,
+          "endTime": 78.33,
+          "duration": 0.54
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 78.33,
+          "endTime": 78.57,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 78.57,
+          "endTime": 78.81,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 78.81,
+          "endTime": 78.87,
+          "duration": 0.06
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 78.87,
+          "endTime": 78.96,
+          "duration": 0.09
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": true,
+          "time": 78.96,
+          "endTime": 78.99,
+          "duration": 0.03
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 78.99,
+          "endTime": 78.99,
+          "duration": 0
+        },
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 78.99,
+          "endTime": 79.29,
+          "duration": 0.3
+        },
+        {
+          "text": "Gekyume)",
+          "hasTrailingSpace": false,
+          "time": 79.29,
+          "endTime": 80.07,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 80.07,
+      "endTime": 86.22,
+      "duration": 6.15,
+      "text": "True love (Daddy's not gone) shouldn't be this complicated (Tell Gekyume)",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 80.07,
+          "endTime": 80.37,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 80.37,
+          "endTime": 81.75,
+          "duration": 1.38
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 81.75,
+          "endTime": 81.78,
+          "duration": 0.03
+        },
+        {
+          "text": "Daddy's",
+          "hasTrailingSpace": true,
+          "time": 81.78,
+          "endTime": 82.23,
+          "duration": 0.45
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 82.23,
+          "endTime": 82.5,
+          "duration": 0.27
+        },
+        {
+          "text": "gone)",
+          "hasTrailingSpace": false,
+          "time": 82.5,
+          "endTime": 82.83,
+          "duration": 0.33
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 82.83,
+          "endTime": 83.55,
+          "duration": 0.72
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 83.55,
+          "endTime": 83.97,
+          "duration": 0.42
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 83.97,
+          "endTime": 84.3,
+          "duration": 0.33
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": true,
+          "time": 84.3,
+          "endTime": 84.69,
+          "duration": 0.39
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 84.69,
+          "endTime": 84.69,
+          "duration": 0
+        },
+        {
+          "text": "Tell",
+          "hasTrailingSpace": true,
+          "time": 84.69,
+          "endTime": 84.99,
+          "duration": 0.3
+        },
+        {
+          "text": "Gekyume)",
+          "hasTrailingSpace": false,
+          "time": 84.99,
+          "endTime": 86.22,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 86.22,
+      "endTime": 89.01,
+      "duration": 2.79,
+      "text": "Thought I'd die in your arms",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 86.22,
+          "endTime": 86.7,
+          "duration": 0.48
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 86.7,
+          "endTime": 86.94,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 86.94,
+          "endTime": 87.6,
+          "duration": 0.66
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 87.6,
+          "endTime": 87.81,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 87.81,
+          "endTime": 88.32,
+          "duration": 0.51
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 88.32,
+          "endTime": 89.01,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 89.01,
+      "endTime": 91.35,
+      "duration": 2.34,
+      "text": "I thought I'd die in your —",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 89.01,
+          "endTime": 89.19,
+          "duration": 0.18
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 89.19,
+          "endTime": 89.73,
+          "duration": 0.54
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 89.73,
+          "endTime": 90,
+          "duration": 0.27
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 90,
+          "endTime": 90.45,
+          "duration": 0.45
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 90.45,
+          "endTime": 90.75,
+          "duration": 0.3
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 90.75,
+          "endTime": 91.32,
+          "duration": 0.57
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 91.32,
+          "endTime": 91.35,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 91.41,
+      "endTime": 98.22,
+      "duration": 6.81,
+      "text": "Oh, woah, oh, woah, oh, woah",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 91.41,
+          "endTime": 91.83,
+          "duration": 0.42
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 91.83,
+          "endTime": 92.52,
+          "duration": 0.69
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 92.52,
+          "endTime": 93.96,
+          "duration": 1.44
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 93.96,
+          "endTime": 97.17,
+          "duration": 3.21
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 97.17,
+          "endTime": 97.56,
+          "duration": 0.39
+        },
+        {
+          "text": "woah",
+          "hasTrailingSpace": false,
+          "time": 97.56,
+          "endTime": 98.22,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 98.28,
+      "endTime": 102.93,
+      "duration": 4.65,
+      "text": "Oh, woah, oh, woah, oh, woah (Love)",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 98.28,
+          "endTime": 98.61,
+          "duration": 0.33
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 98.61,
+          "endTime": 99.36,
+          "duration": 0.75
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 99.36,
+          "endTime": 99.39,
+          "duration": 0.03
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 99.39,
+          "endTime": 99.6,
+          "duration": 0.21
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 99.6,
+          "endTime": 99.63,
+          "duration": 0.03
+        },
+        {
+          "text": "woah",
+          "hasTrailingSpace": true,
+          "time": 99.63,
+          "endTime": 100.08,
+          "duration": 0.45
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 100.08,
+          "endTime": 100.08,
+          "duration": 0
+        },
+        {
+          "text": "Love)",
+          "hasTrailingSpace": false,
+          "time": 100.08,
+          "endTime": 102.93,
+          "duration": 2.85
+        }
+      ]
+    },
+    {
+      "time": 102.93,
+      "endTime": 107.19,
+      "duration": 4.26,
+      "text": "Oh, woah, oh, woah, oh, woah",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 102.93,
+          "endTime": 103.2,
+          "duration": 0.27
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 103.2,
+          "endTime": 103.92,
+          "duration": 0.72
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 103.92,
+          "endTime": 104.28,
+          "duration": 0.36
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 104.28,
+          "endTime": 105.33,
+          "duration": 1.05
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 105.33,
+          "endTime": 105.36,
+          "duration": 0.03
+        },
+        {
+          "text": "woah",
+          "hasTrailingSpace": false,
+          "time": 105.36,
+          "endTime": 107.19,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 108.57,
+      "endTime": 113.58,
+      "duration": 5.01,
+      "text": "Oh, woah, oh, woah, oh, woah",
+      "words": [
+        {
+          "text": "Oh,",
+          "hasTrailingSpace": false,
+          "time": 108.57,
+          "endTime": 108.93,
+          "duration": 0.36
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 108.93,
+          "endTime": 109.71,
+          "duration": 0.78
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 109.71,
+          "endTime": 109.98,
+          "duration": 0.27
+        },
+        {
+          "text": "woah,",
+          "hasTrailingSpace": false,
+          "time": 109.98,
+          "endTime": 110.82,
+          "duration": 0.84
+        },
+        {
+          "text": "oh,",
+          "hasTrailingSpace": false,
+          "time": 110.82,
+          "endTime": 111.12,
+          "duration": 0.3
+        },
+        {
+          "text": "woah",
+          "hasTrailingSpace": false,
+          "time": 111.12,
+          "endTime": 113.58,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 113.61,
+      "endTime": 115.98,
+      "duration": 2.37,
+      "text": "No hard feelings, but these feelings harder",
+      "words": [
+        {
+          "text": "No",
+          "hasTrailingSpace": true,
+          "time": 113.61,
+          "endTime": 113.97,
+          "duration": 0.36
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 113.97,
+          "endTime": 114.33,
+          "duration": 0.36
+        },
+        {
+          "text": "feelings,",
+          "hasTrailingSpace": false,
+          "time": 114.33,
+          "endTime": 114.69,
+          "duration": 0.36
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 114.69,
+          "endTime": 114.9,
+          "duration": 0.21
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 114.9,
+          "endTime": 115.05,
+          "duration": 0.15
+        },
+        {
+          "text": "feelings",
+          "hasTrailingSpace": true,
+          "time": 115.05,
+          "endTime": 115.47,
+          "duration": 0.42
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 115.47,
+          "endTime": 115.98,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 116.16,
+      "endTime": 118.86,
+      "duration": 2.7,
+      "text": "No-nohard feelings, but these feelings harder",
+      "words": [
+        {
+          "text": "No-nohard",
+          "hasTrailingSpace": true,
+          "time": 116.16,
+          "endTime": 117.18,
+          "duration": 1.02
+        },
+        {
+          "text": "feelings,",
+          "hasTrailingSpace": false,
+          "time": 117.18,
+          "endTime": 117.54,
+          "duration": 0.36
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 117.54,
+          "endTime": 117.75,
+          "duration": 0.21
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 117.75,
+          "endTime": 117.9,
+          "duration": 0.15
+        },
+        {
+          "text": "feelings",
+          "hasTrailingSpace": true,
+          "time": 117.9,
+          "endTime": 118.32,
+          "duration": 0.42
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 118.32,
+          "endTime": 118.86,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 119.4,
+      "endTime": 121.71,
+      "duration": 2.31,
+      "text": "No hard feelings, but these feelings harder",
+      "words": [
+        {
+          "text": "No",
+          "hasTrailingSpace": true,
+          "time": 119.4,
+          "endTime": 119.7,
+          "duration": 0.3
+        },
+        {
+          "text": "hard",
+          "hasTrailingSpace": true,
+          "time": 119.7,
+          "endTime": 120.06,
+          "duration": 0.36
+        },
+        {
+          "text": "feelings,",
+          "hasTrailingSpace": false,
+          "time": 120.06,
+          "endTime": 120.42,
+          "duration": 0.36
+        },
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 120.42,
+          "endTime": 120.6,
+          "duration": 0.18
+        },
+        {
+          "text": "these",
+          "hasTrailingSpace": true,
+          "time": 120.6,
+          "endTime": 120.75,
+          "duration": 0.15
+        },
+        {
+          "text": "feelings",
+          "hasTrailingSpace": true,
+          "time": 120.75,
+          "endTime": 121.2,
+          "duration": 0.45
+        },
+        {
+          "text": "harder",
+          "hasTrailingSpace": false,
+          "time": 121.2,
+          "endTime": 121.71,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 125.64,
+      "endTime": 131.82,
+      "duration": 6.18,
+      "text": "True love shouldn't be this complicated",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 125.64,
+          "endTime": 126.15,
+          "duration": 0.51
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 126.15,
+          "endTime": 128.34,
+          "duration": 2.19
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 128.34,
+          "endTime": 129.24,
+          "duration": 0.9
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 129.24,
+          "endTime": 129.66,
+          "duration": 0.42
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 129.66,
+          "endTime": 129.96,
+          "duration": 0.3
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": false,
+          "time": 129.96,
+          "endTime": 131.82,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 131.85,
+      "endTime": 134.73,
+      "duration": 2.88,
+      "text": "Thought I'd die in your arms",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 131.85,
+          "endTime": 132.39,
+          "duration": 0.54
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 132.39,
+          "endTime": 132.63,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 132.63,
+          "endTime": 133.2,
+          "duration": 0.57
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 133.2,
+          "endTime": 133.47,
+          "duration": 0.27
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 133.47,
+          "endTime": 133.95,
+          "duration": 0.48
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 133.95,
+          "endTime": 134.73,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 134.73,
+      "endTime": 137.1,
+      "duration": 2.37,
+      "text": "I thought I'd die in your —",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 134.73,
+          "endTime": 134.94,
+          "duration": 0.21
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 134.94,
+          "endTime": 135.45,
+          "duration": 0.51
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 135.45,
+          "endTime": 135.66,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 135.66,
+          "endTime": 136.14,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 136.14,
+          "endTime": 136.47,
+          "duration": 0.33
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 136.47,
+          "endTime": 137.07,
+          "duration": 0.6
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 137.07,
+          "endTime": 137.1,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 137.1,
+      "endTime": 143.28,
+      "duration": 6.18,
+      "text": "True love shouldn't be this complicated",
+      "words": [
+        {
+          "text": "True",
+          "hasTrailingSpace": true,
+          "time": 137.1,
+          "endTime": 137.52,
+          "duration": 0.42
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 137.52,
+          "endTime": 139.83,
+          "duration": 2.31
+        },
+        {
+          "text": "shouldn't",
+          "hasTrailingSpace": true,
+          "time": 139.83,
+          "endTime": 140.7,
+          "duration": 0.87
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 140.7,
+          "endTime": 141.12,
+          "duration": 0.42
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 141.12,
+          "endTime": 141.45,
+          "duration": 0.33
+        },
+        {
+          "text": "complicated",
+          "hasTrailingSpace": false,
+          "time": 141.45,
+          "endTime": 143.28,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 143.31,
+      "endTime": 146.16,
+      "duration": 2.85,
+      "text": "Thought I'd die in your arms",
+      "words": [
+        {
+          "text": "Thought",
+          "hasTrailingSpace": true,
+          "time": 143.31,
+          "endTime": 143.82,
+          "duration": 0.51
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 143.82,
+          "endTime": 144.06,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 144.06,
+          "endTime": 144.69,
+          "duration": 0.63
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 144.69,
+          "endTime": 144.9,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 144.9,
+          "endTime": 145.41,
+          "duration": 0.51
+        },
+        {
+          "text": "arms",
+          "hasTrailingSpace": false,
+          "time": 145.41,
+          "endTime": 146.16,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 146.16,
+      "endTime": 148.5,
+      "duration": 2.34,
+      "text": "I thought I'd die in your —",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 146.16,
+          "endTime": 146.34,
+          "duration": 0.18
+        },
+        {
+          "text": "thought",
+          "hasTrailingSpace": true,
+          "time": 146.34,
+          "endTime": 146.88,
+          "duration": 0.54
+        },
+        {
+          "text": "I'd",
+          "hasTrailingSpace": true,
+          "time": 146.88,
+          "endTime": 147.15,
+          "duration": 0.27
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 147.15,
+          "endTime": 147.57,
+          "duration": 0.42
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 147.57,
+          "endTime": 147.87,
+          "duration": 0.3
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": false,
+          "time": 147.87,
+          "endTime": 148.41,
+          "duration": 0.54
+        },
+        {
+          "text": "—",
+          "hasTrailingSpace": false,
+          "time": 148.41,
+          "endTime": 148.5,
+          "duration": 0.09
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "True love shouldn't be this complicated\nThought I'd die in your arms\nI thought I'd die in your —\nTrue love shouldn't be this complicated\nThought I'd die in your arms\nI thought I'd die in your —\nNo hard feelings, but these feelings harder\nWait, when you see the kids? I'll see y'all tomorrow\nWait, when the sun set? I see y'all tomorrow\nWait, when I pick'em up, I feel like they borrowed\nWhen I gotta return them, scan'em like a bar code\nWait, no hard feelings, but these feelings hard though\nWait, who got the kids in those \" What are thos е? \"\nWait, why they can't wear Yeezys with the cargos?\nY'all know Nik е don't like me, y'all take it too far, though\nAt least have'em in some Mike's, he played for Chicago\nI only see three kids, who watchin'Chicago?\nAnd you know all the nannies is Donnie Nesbrasco\nLet the kids dig a tunnel to my house like Chapo\nOnly neighbor in the hood with a door they can knock on\nI leave the light on\nTrue love (Daddy's not gone) shouldn't be this complicated\n(You see the light on)\nThought I'd die in your arms (Daddy's at home)\nI thought I'd die in your — (Tell Gekyume)\nTrue love (Daddy's not gone) shouldn't be this complicated (Tell Gekyume)\nThought I'd die in your arms\nI thought I'd die in your —\nOh, woah, oh, woah, oh, woah\nOh, woah, oh, woah, oh, woah (Love)\nOh, woah, oh, woah, oh, woah\nOh, woah, oh, woah, oh, woah\nNo hard feelings, but these feelings harder\nNo-nohard feelings, but these feelings harder\nNo hard feelings, but these feelings harder\nTrue love shouldn't be this complicated\nThought I'd die in your arms\nI thought I'd die in your —\nTrue love shouldn't be this complicated\nThought I'd die in your arms\nI thought I'd die in your —"
+}

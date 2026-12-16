@@ -1,0 +1,2791 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 40.64,
+      "duration": 40.64,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 40.94,
+      "endTime": 46.31,
+      "duration": 5.37,
+      "text": "She said I'm a crybaby, I can't be up lately",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 40.94,
+          "endTime": 41,
+          "duration": 0.06
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 41,
+          "endTime": 41.51,
+          "duration": 0.51
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 41.51,
+          "endTime": 41.84,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 41.84,
+          "endTime": 41.87,
+          "duration": 0.03
+        },
+        {
+          "text": "crybaby,",
+          "hasTrailingSpace": false,
+          "time": 41.87,
+          "endTime": 43.88,
+          "duration": 2.01
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 43.88,
+          "endTime": 44.15,
+          "duration": 0.27
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 44.15,
+          "endTime": 44.54,
+          "duration": 0.39
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 44.54,
+          "endTime": 44.9,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 44.9,
+          "endTime": 45.14,
+          "duration": 0.24
+        },
+        {
+          "text": "lately",
+          "hasTrailingSpace": false,
+          "time": 45.14,
+          "endTime": 46.31,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 46.34,
+      "endTime": 51.05,
+      "duration": 4.71,
+      "text": "Girl you drive me crazy, AMG Mercedes",
+      "words": [
+        {
+          "text": "Girl",
+          "hasTrailingSpace": true,
+          "time": 46.34,
+          "endTime": 46.76,
+          "duration": 0.42
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 46.76,
+          "endTime": 46.91,
+          "duration": 0.15
+        },
+        {
+          "text": "drive",
+          "hasTrailingSpace": true,
+          "time": 46.91,
+          "endTime": 47.36,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 47.36,
+          "endTime": 47.48,
+          "duration": 0.12
+        },
+        {
+          "text": "crazy,",
+          "hasTrailingSpace": false,
+          "time": 47.48,
+          "endTime": 48.83,
+          "duration": 1.35
+        },
+        {
+          "text": "AMG",
+          "hasTrailingSpace": true,
+          "time": 48.83,
+          "endTime": 49.73,
+          "duration": 0.9
+        },
+        {
+          "text": "Mercedes",
+          "hasTrailingSpace": false,
+          "time": 49.73,
+          "endTime": 51.05,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 51.08,
+      "endTime": 56.24,
+      "duration": 5.16,
+      "text": "Speeding down the highway, looking at the street lights",
+      "words": [
+        {
+          "text": "Speeding",
+          "hasTrailingSpace": true,
+          "time": 51.08,
+          "endTime": 51.86,
+          "duration": 0.78
+        },
+        {
+          "text": "down",
+          "hasTrailingSpace": true,
+          "time": 51.86,
+          "endTime": 52.32,
+          "duration": 0.46
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 52.32,
+          "endTime": 52.49,
+          "duration": 0.17
+        },
+        {
+          "text": "highway,",
+          "hasTrailingSpace": false,
+          "time": 52.49,
+          "endTime": 53.66,
+          "duration": 1.17
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 53.66,
+          "endTime": 54.41,
+          "duration": 0.75
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 54.41,
+          "endTime": 54.65,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 54.65,
+          "endTime": 54.77,
+          "duration": 0.12
+        },
+        {
+          "text": "street",
+          "hasTrailingSpace": true,
+          "time": 54.77,
+          "endTime": 55.55,
+          "duration": 0.78
+        },
+        {
+          "text": "lights",
+          "hasTrailingSpace": false,
+          "time": 55.55,
+          "endTime": 56.24,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 56.24,
+      "endTime": 61.16,
+      "duration": 4.92,
+      "text": "Geeking on a Friday, I can never sleep right",
+      "words": [
+        {
+          "text": "Geeking",
+          "hasTrailingSpace": true,
+          "time": 56.24,
+          "endTime": 56.96,
+          "duration": 0.72
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 56.96,
+          "endTime": 57.23,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 57.23,
+          "endTime": 57.29,
+          "duration": 0.06
+        },
+        {
+          "text": "Friday,",
+          "hasTrailingSpace": false,
+          "time": 57.29,
+          "endTime": 58.73,
+          "duration": 1.44
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 58.73,
+          "endTime": 58.97,
+          "duration": 0.24
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 58.97,
+          "endTime": 59.27,
+          "duration": 0.3
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 59.27,
+          "endTime": 59.72,
+          "duration": 0.45
+        },
+        {
+          "text": "sleep",
+          "hasTrailingSpace": true,
+          "time": 59.72,
+          "endTime": 60.47,
+          "duration": 0.75
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 60.47,
+          "endTime": 61.16,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 61.16,
+      "endTime": 65.99,
+      "duration": 4.83,
+      "text": "Knowing I hurt you, I don't deserve you",
+      "words": [
+        {
+          "text": "Knowing",
+          "hasTrailingSpace": true,
+          "time": 61.16,
+          "endTime": 61.85,
+          "duration": 0.69
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 61.85,
+          "endTime": 62.06,
+          "duration": 0.21
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": true,
+          "time": 62.06,
+          "endTime": 62.66,
+          "duration": 0.6
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 62.66,
+          "endTime": 63.62,
+          "duration": 0.96
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 63.62,
+          "endTime": 64.01,
+          "duration": 0.39
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 64.01,
+          "endTime": 64.31,
+          "duration": 0.3
+        },
+        {
+          "text": "deserve",
+          "hasTrailingSpace": true,
+          "time": 64.31,
+          "endTime": 65.3,
+          "duration": 0.99
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 65.3,
+          "endTime": 65.99,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 66.08,
+      "endTime": 70.49,
+      "duration": 4.41,
+      "text": "I should've curved you, I know I'm the worst boo",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 66.08,
+          "endTime": 66.38,
+          "duration": 0.3
+        },
+        {
+          "text": "should've",
+          "hasTrailingSpace": true,
+          "time": 66.38,
+          "endTime": 66.98,
+          "duration": 0.6
+        },
+        {
+          "text": "curved",
+          "hasTrailingSpace": true,
+          "time": 66.98,
+          "endTime": 67.73,
+          "duration": 0.75
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 67.73,
+          "endTime": 68.24,
+          "duration": 0.51
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 68.24,
+          "endTime": 68.51,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 68.51,
+          "endTime": 69.02,
+          "duration": 0.51
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 69.02,
+          "endTime": 69.23,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 69.23,
+          "endTime": 69.38,
+          "duration": 0.15
+        },
+        {
+          "text": "worst",
+          "hasTrailingSpace": true,
+          "time": 69.38,
+          "endTime": 70.1,
+          "duration": 0.72
+        },
+        {
+          "text": "boo",
+          "hasTrailingSpace": false,
+          "time": 70.1,
+          "endTime": 70.49,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 70.64,
+      "endTime": 75.8,
+      "duration": 5.16,
+      "text": "But I could be cool too, and you got them dance moves",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 70.64,
+          "endTime": 71.06,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 71.06,
+          "endTime": 71.3,
+          "duration": 0.24
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 71.3,
+          "endTime": 71.63,
+          "duration": 0.33
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 71.63,
+          "endTime": 71.87,
+          "duration": 0.24
+        },
+        {
+          "text": "cool",
+          "hasTrailingSpace": true,
+          "time": 71.87,
+          "endTime": 72.44,
+          "duration": 0.57
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 72.44,
+          "endTime": 73.28,
+          "duration": 0.84
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 73.28,
+          "endTime": 73.58,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 73.58,
+          "endTime": 73.79,
+          "duration": 0.21
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 73.79,
+          "endTime": 74.18,
+          "duration": 0.39
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 74.18,
+          "endTime": 74.45,
+          "duration": 0.27
+        },
+        {
+          "text": "dance",
+          "hasTrailingSpace": true,
+          "time": 74.45,
+          "endTime": 75.02,
+          "duration": 0.57
+        },
+        {
+          "text": "moves",
+          "hasTrailingSpace": false,
+          "time": 75.02,
+          "endTime": 75.8,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 75.8,
+      "endTime": 79.91,
+      "duration": 4.11,
+      "text": "And I got this vibe, I swear it's perfect to ride to",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 75.8,
+          "endTime": 76.07,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 76.07,
+          "endTime": 76.28,
+          "duration": 0.21
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 76.28,
+          "endTime": 76.64,
+          "duration": 0.36
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 76.64,
+          "endTime": 76.85,
+          "duration": 0.21
+        },
+        {
+          "text": "vibe,",
+          "hasTrailingSpace": false,
+          "time": 76.85,
+          "endTime": 77.54,
+          "duration": 0.69
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 77.54,
+          "endTime": 77.72,
+          "duration": 0.18
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 77.72,
+          "endTime": 78.26,
+          "duration": 0.54
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 78.26,
+          "endTime": 78.44,
+          "duration": 0.18
+        },
+        {
+          "text": "perfect",
+          "hasTrailingSpace": true,
+          "time": 78.44,
+          "endTime": 79.04,
+          "duration": 0.6
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 79.04,
+          "endTime": 79.34,
+          "duration": 0.3
+        },
+        {
+          "text": "ride",
+          "hasTrailingSpace": true,
+          "time": 79.34,
+          "endTime": 79.76,
+          "duration": 0.42
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": false,
+          "time": 79.76,
+          "endTime": 79.91,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 80.96,
+      "endTime": 85.61,
+      "duration": 4.65,
+      "text": "I wanna die too, we all wanna die too",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 80.96,
+          "endTime": 81.26,
+          "duration": 0.3
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 81.26,
+          "endTime": 81.77,
+          "duration": 0.51
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 81.77,
+          "endTime": 82.43,
+          "duration": 0.66
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 82.43,
+          "endTime": 83.09,
+          "duration": 0.66
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 83.09,
+          "endTime": 83.51,
+          "duration": 0.42
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 83.51,
+          "endTime": 83.75,
+          "duration": 0.24
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 83.75,
+          "endTime": 84.2,
+          "duration": 0.45
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 84.2,
+          "endTime": 84.83,
+          "duration": 0.63
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": false,
+          "time": 84.83,
+          "endTime": 85.61,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 85.91,
+      "endTime": 90.35,
+      "duration": 4.44,
+      "text": "I got this vibe I swear she love getting high to",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 85.91,
+          "endTime": 86.21,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 86.21,
+          "endTime": 86.54,
+          "duration": 0.33
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 86.54,
+          "endTime": 86.75,
+          "duration": 0.21
+        },
+        {
+          "text": "vibe",
+          "hasTrailingSpace": true,
+          "time": 86.75,
+          "endTime": 87.5,
+          "duration": 0.75
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 87.5,
+          "endTime": 87.62,
+          "duration": 0.12
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 87.62,
+          "endTime": 87.98,
+          "duration": 0.36
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 87.98,
+          "endTime": 88.28,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 88.28,
+          "endTime": 88.67,
+          "duration": 0.39
+        },
+        {
+          "text": "getting",
+          "hasTrailingSpace": true,
+          "time": 88.67,
+          "endTime": 89.27,
+          "duration": 0.6
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 89.27,
+          "endTime": 89.78,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": false,
+          "time": 89.78,
+          "endTime": 90.35,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 90.53,
+      "endTime": 95.66,
+      "duration": 5.13,
+      "text": "I love getting high too, I wanna hide you",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 90.53,
+          "endTime": 90.74,
+          "duration": 0.21
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 90.74,
+          "endTime": 91.16,
+          "duration": 0.42
+        },
+        {
+          "text": "getting",
+          "hasTrailingSpace": true,
+          "time": 91.16,
+          "endTime": 91.76,
+          "duration": 0.6
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 91.76,
+          "endTime": 92.21,
+          "duration": 0.45
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 92.21,
+          "endTime": 93.26,
+          "duration": 1.05
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 93.26,
+          "endTime": 93.62,
+          "duration": 0.36
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 93.62,
+          "endTime": 94.16,
+          "duration": 0.54
+        },
+        {
+          "text": "hide",
+          "hasTrailingSpace": true,
+          "time": 94.16,
+          "endTime": 94.85,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 94.85,
+          "endTime": 95.66,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 95.69,
+      "endTime": 98.27,
+      "duration": 2.58,
+      "text": "How did I find you?",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 95.69,
+          "endTime": 96.14,
+          "duration": 0.45
+        },
+        {
+          "text": "did",
+          "hasTrailingSpace": true,
+          "time": 96.14,
+          "endTime": 96.44,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 96.44,
+          "endTime": 96.56,
+          "duration": 0.12
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 96.56,
+          "endTime": 97.31,
+          "duration": 0.75
+        },
+        {
+          "text": "you?",
+          "hasTrailingSpace": false,
+          "time": 97.31,
+          "endTime": 98.27,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 98.27,
+      "endTime": 103.19,
+      "duration": 4.92,
+      "text": "I'll be inside, I'm making music to cry too",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 98.27,
+          "endTime": 98.63,
+          "duration": 0.36
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 98.63,
+          "endTime": 98.96,
+          "duration": 0.33
+        },
+        {
+          "text": "inside,",
+          "hasTrailingSpace": false,
+          "time": 98.96,
+          "endTime": 99.83,
+          "duration": 0.87
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 99.83,
+          "endTime": 100.07,
+          "duration": 0.24
+        },
+        {
+          "text": "making",
+          "hasTrailingSpace": true,
+          "time": 100.07,
+          "endTime": 100.67,
+          "duration": 0.6
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 100.67,
+          "endTime": 101.33,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 101.33,
+          "endTime": 101.57,
+          "duration": 0.24
+        },
+        {
+          "text": "cry",
+          "hasTrailingSpace": true,
+          "time": 101.57,
+          "endTime": 102.14,
+          "duration": 0.57
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": false,
+          "time": 102.14,
+          "endTime": 103.19,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 103.25,
+      "endTime": 108.08,
+      "duration": 4.83,
+      "text": "Oh it's a lonely world, I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 103.25,
+          "endTime": 103.94,
+          "duration": 0.69
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 103.94,
+          "endTime": 104.24,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 104.24,
+          "endTime": 104.33,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 104.33,
+          "endTime": 105.32,
+          "duration": 0.99
+        },
+        {
+          "text": "world,",
+          "hasTrailingSpace": false,
+          "time": 105.32,
+          "endTime": 106.4,
+          "duration": 1.08
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 106.4,
+          "endTime": 106.64,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 106.64,
+          "endTime": 108.08,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 108.08,
+      "endTime": 112.7,
+      "duration": 4.62,
+      "text": "Gon, get a lonely girl, that's for sho",
+      "words": [
+        {
+          "text": "Gon,",
+          "hasTrailingSpace": true,
+          "time": 108.08,
+          "endTime": 108.77,
+          "duration": 0.69
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 108.77,
+          "endTime": 109.19,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 109.19,
+          "endTime": 109.22,
+          "duration": 0.03
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 109.22,
+          "endTime": 110.15,
+          "duration": 0.93
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 110.15,
+          "endTime": 110.93,
+          "duration": 0.78
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 110.93,
+          "endTime": 111.23,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 111.23,
+          "endTime": 111.32,
+          "duration": 0.09
+        },
+        {
+          "text": "sho",
+          "hasTrailingSpace": false,
+          "time": 111.32,
+          "endTime": 112.7,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 113.09,
+      "endTime": 120.44,
+      "duration": 7.35,
+      "text": "Oh I'm a lonely boy, she made a lonely boy, yeah I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 113.09,
+          "endTime": 113.75,
+          "duration": 0.66
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 113.75,
+          "endTime": 114.05,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 114.05,
+          "endTime": 114.17,
+          "duration": 0.12
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 114.17,
+          "endTime": 115.1,
+          "duration": 0.93
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 115.1,
+          "endTime": 115.73,
+          "duration": 0.63
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 115.73,
+          "endTime": 116.09,
+          "duration": 0.36
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 116.09,
+          "endTime": 116.57,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 116.57,
+          "endTime": 116.66,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 116.66,
+          "endTime": 117.65,
+          "duration": 0.99
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 117.65,
+          "endTime": 118.31,
+          "duration": 0.66
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 118.31,
+          "endTime": 118.73,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 118.73,
+          "endTime": 118.94,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 118.94,
+          "endTime": 120.44,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 123.05,
+      "endTime": 127.85,
+      "duration": 4.8,
+      "text": "Oh it's a lonely world, I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 123.05,
+          "endTime": 123.68,
+          "duration": 0.63
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 123.68,
+          "endTime": 124.04,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 124.04,
+          "endTime": 124.13,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 124.13,
+          "endTime": 125.06,
+          "duration": 0.93
+        },
+        {
+          "text": "world,",
+          "hasTrailingSpace": false,
+          "time": 125.06,
+          "endTime": 126.17,
+          "duration": 1.11
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 126.17,
+          "endTime": 126.38,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 126.38,
+          "endTime": 127.85,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 127.85,
+      "endTime": 132.65,
+      "duration": 4.8,
+      "text": "Gon, get a lonely girl, that's for sho",
+      "words": [
+        {
+          "text": "Gon,",
+          "hasTrailingSpace": true,
+          "time": 127.85,
+          "endTime": 128.57,
+          "duration": 0.72
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 128.57,
+          "endTime": 128.99,
+          "duration": 0.42
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 128.99,
+          "endTime": 129.05,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 129.05,
+          "endTime": 129.98,
+          "duration": 0.93
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 129.98,
+          "endTime": 130.76,
+          "duration": 0.78
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 130.76,
+          "endTime": 131.03,
+          "duration": 0.27
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 131.03,
+          "endTime": 131.12,
+          "duration": 0.09
+        },
+        {
+          "text": "sho",
+          "hasTrailingSpace": false,
+          "time": 131.12,
+          "endTime": 132.65,
+          "duration": 1.53
+        }
+      ]
+    },
+    {
+      "time": 132.86,
+      "endTime": 139.64,
+      "duration": 6.78,
+      "text": "Oh I'm a lonely boy, she made a lonely boy, yeah I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 132.86,
+          "endTime": 133.52,
+          "duration": 0.66
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 133.52,
+          "endTime": 133.91,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 133.91,
+          "endTime": 133.97,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 133.97,
+          "endTime": 134.93,
+          "duration": 0.96
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 134.93,
+          "endTime": 135.5,
+          "duration": 0.57
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 135.5,
+          "endTime": 135.89,
+          "duration": 0.39
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 135.89,
+          "endTime": 136.4,
+          "duration": 0.51
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 136.4,
+          "endTime": 136.46,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 136.46,
+          "endTime": 137.54,
+          "duration": 1.08
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 137.54,
+          "endTime": 138.11,
+          "duration": 0.57
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 138.11,
+          "endTime": 138.5,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 138.5,
+          "endTime": 138.74,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 138.74,
+          "endTime": 139.64,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 139.64,
+      "endTime": 145.28,
+      "duration": 5.64,
+      "text": "She say I'm a crybaby, I can't be up lately",
+      "words": [
+        {
+          "text": "She",
+          "hasTrailingSpace": true,
+          "time": 139.64,
+          "endTime": 139.97,
+          "duration": 0.33
+        },
+        {
+          "text": "say",
+          "hasTrailingSpace": true,
+          "time": 139.97,
+          "endTime": 140.48,
+          "duration": 0.51
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 140.48,
+          "endTime": 140.81,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 140.81,
+          "endTime": 140.87,
+          "duration": 0.06
+        },
+        {
+          "text": "crybaby,",
+          "hasTrailingSpace": false,
+          "time": 140.87,
+          "endTime": 142.85,
+          "duration": 1.98
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 142.85,
+          "endTime": 143.12,
+          "duration": 0.27
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 143.12,
+          "endTime": 143.48,
+          "duration": 0.36
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 143.48,
+          "endTime": 143.87,
+          "duration": 0.39
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 143.87,
+          "endTime": 144.11,
+          "duration": 0.24
+        },
+        {
+          "text": "lately",
+          "hasTrailingSpace": false,
+          "time": 144.11,
+          "endTime": 145.28,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 145.34,
+      "endTime": 150.02,
+      "duration": 4.68,
+      "text": "Girl you drive me crazy, AMG Mercedes",
+      "words": [
+        {
+          "text": "Girl",
+          "hasTrailingSpace": true,
+          "time": 145.34,
+          "endTime": 145.73,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 145.73,
+          "endTime": 145.88,
+          "duration": 0.15
+        },
+        {
+          "text": "drive",
+          "hasTrailingSpace": true,
+          "time": 145.88,
+          "endTime": 146.33,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 146.33,
+          "endTime": 146.45,
+          "duration": 0.12
+        },
+        {
+          "text": "crazy,",
+          "hasTrailingSpace": false,
+          "time": 146.45,
+          "endTime": 147.83,
+          "duration": 1.38
+        },
+        {
+          "text": "AMG",
+          "hasTrailingSpace": true,
+          "time": 147.83,
+          "endTime": 148.7,
+          "duration": 0.87
+        },
+        {
+          "text": "Mercedes",
+          "hasTrailingSpace": false,
+          "time": 148.7,
+          "endTime": 150.02,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 150.05,
+      "endTime": 155.18,
+      "duration": 5.13,
+      "text": "Speeding down the high way, looking at the street lights",
+      "words": [
+        {
+          "text": "Speeding",
+          "hasTrailingSpace": true,
+          "time": 150.05,
+          "endTime": 150.83,
+          "duration": 0.78
+        },
+        {
+          "text": "down",
+          "hasTrailingSpace": true,
+          "time": 150.83,
+          "endTime": 151.25,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 151.25,
+          "endTime": 151.34,
+          "duration": 0.09
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 151.34,
+          "endTime": 152.06,
+          "duration": 0.72
+        },
+        {
+          "text": "way,",
+          "hasTrailingSpace": false,
+          "time": 152.06,
+          "endTime": 152.78,
+          "duration": 0.72
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 152.78,
+          "endTime": 153.38,
+          "duration": 0.6
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 153.38,
+          "endTime": 153.62,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 153.62,
+          "endTime": 153.74,
+          "duration": 0.12
+        },
+        {
+          "text": "street",
+          "hasTrailingSpace": true,
+          "time": 153.74,
+          "endTime": 154.52,
+          "duration": 0.78
+        },
+        {
+          "text": "lights",
+          "hasTrailingSpace": false,
+          "time": 154.52,
+          "endTime": 155.18,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 155.18,
+      "endTime": 160.13,
+      "duration": 4.95,
+      "text": "Geeking on a Friday, I can never sleep right",
+      "words": [
+        {
+          "text": "Geeking",
+          "hasTrailingSpace": true,
+          "time": 155.18,
+          "endTime": 155.9,
+          "duration": 0.72
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 155.9,
+          "endTime": 156.2,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 156.2,
+          "endTime": 156.26,
+          "duration": 0.06
+        },
+        {
+          "text": "Friday,",
+          "hasTrailingSpace": false,
+          "time": 156.26,
+          "endTime": 157.73,
+          "duration": 1.47
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 157.73,
+          "endTime": 157.94,
+          "duration": 0.21
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 157.94,
+          "endTime": 158.24,
+          "duration": 0.3
+        },
+        {
+          "text": "never",
+          "hasTrailingSpace": true,
+          "time": 158.24,
+          "endTime": 158.69,
+          "duration": 0.45
+        },
+        {
+          "text": "sleep",
+          "hasTrailingSpace": true,
+          "time": 158.69,
+          "endTime": 159.47,
+          "duration": 0.78
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 159.47,
+          "endTime": 160.13,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 160.13,
+      "endTime": 164.96,
+      "duration": 4.83,
+      "text": "Knowing I hurt you, I don't deserve you",
+      "words": [
+        {
+          "text": "Knowing",
+          "hasTrailingSpace": true,
+          "time": 160.13,
+          "endTime": 160.82,
+          "duration": 0.69
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 160.82,
+          "endTime": 161.03,
+          "duration": 0.21
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": true,
+          "time": 161.03,
+          "endTime": 161.69,
+          "duration": 0.66
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 161.69,
+          "endTime": 162.59,
+          "duration": 0.9
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 162.59,
+          "endTime": 162.98,
+          "duration": 0.39
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 162.98,
+          "endTime": 163.28,
+          "duration": 0.3
+        },
+        {
+          "text": "deserve",
+          "hasTrailingSpace": true,
+          "time": 163.28,
+          "endTime": 164.27,
+          "duration": 0.99
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 164.27,
+          "endTime": 164.96,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 165.05,
+      "endTime": 169.46,
+      "duration": 4.41,
+      "text": "I should've curved you, I know I'm the worst boo",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 165.05,
+          "endTime": 165.35,
+          "duration": 0.3
+        },
+        {
+          "text": "should've",
+          "hasTrailingSpace": true,
+          "time": 165.35,
+          "endTime": 165.95,
+          "duration": 0.6
+        },
+        {
+          "text": "curved",
+          "hasTrailingSpace": true,
+          "time": 165.95,
+          "endTime": 166.7,
+          "duration": 0.75
+        },
+        {
+          "text": "you,",
+          "hasTrailingSpace": false,
+          "time": 166.7,
+          "endTime": 167.21,
+          "duration": 0.51
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 167.21,
+          "endTime": 167.48,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 167.48,
+          "endTime": 167.96,
+          "duration": 0.48
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 167.96,
+          "endTime": 168.2,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 168.2,
+          "endTime": 168.32,
+          "duration": 0.12
+        },
+        {
+          "text": "worst",
+          "hasTrailingSpace": true,
+          "time": 168.32,
+          "endTime": 169.07,
+          "duration": 0.75
+        },
+        {
+          "text": "boo",
+          "hasTrailingSpace": false,
+          "time": 169.07,
+          "endTime": 169.46,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 169.61,
+      "endTime": 174.74,
+      "duration": 5.13,
+      "text": "But I could be cool too, and you got them dance moves",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 169.61,
+          "endTime": 170.03,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 170.03,
+          "endTime": 170.27,
+          "duration": 0.24
+        },
+        {
+          "text": "could",
+          "hasTrailingSpace": true,
+          "time": 170.27,
+          "endTime": 170.6,
+          "duration": 0.33
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 170.6,
+          "endTime": 170.87,
+          "duration": 0.27
+        },
+        {
+          "text": "cool",
+          "hasTrailingSpace": true,
+          "time": 170.87,
+          "endTime": 171.41,
+          "duration": 0.54
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 171.41,
+          "endTime": 172.25,
+          "duration": 0.84
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 172.25,
+          "endTime": 172.52,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 172.52,
+          "endTime": 172.76,
+          "duration": 0.24
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 172.76,
+          "endTime": 173.15,
+          "duration": 0.39
+        },
+        {
+          "text": "them",
+          "hasTrailingSpace": true,
+          "time": 173.15,
+          "endTime": 173.42,
+          "duration": 0.27
+        },
+        {
+          "text": "dance",
+          "hasTrailingSpace": true,
+          "time": 173.42,
+          "endTime": 173.99,
+          "duration": 0.57
+        },
+        {
+          "text": "moves",
+          "hasTrailingSpace": false,
+          "time": 173.99,
+          "endTime": 174.74,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 174.74,
+      "endTime": 179.66,
+      "duration": 4.92,
+      "text": "And I got this vibe, I swear it's perfect to ride to",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 174.74,
+          "endTime": 175.01,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 175.01,
+          "endTime": 175.25,
+          "duration": 0.24
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 175.25,
+          "endTime": 175.61,
+          "duration": 0.36
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 175.61,
+          "endTime": 175.82,
+          "duration": 0.21
+        },
+        {
+          "text": "vibe,",
+          "hasTrailingSpace": false,
+          "time": 175.82,
+          "endTime": 176.51,
+          "duration": 0.69
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 176.51,
+          "endTime": 176.69,
+          "duration": 0.18
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 176.69,
+          "endTime": 177.23,
+          "duration": 0.54
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 177.23,
+          "endTime": 177.38,
+          "duration": 0.15
+        },
+        {
+          "text": "perfect",
+          "hasTrailingSpace": true,
+          "time": 177.38,
+          "endTime": 178.04,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 178.04,
+          "endTime": 178.31,
+          "duration": 0.27
+        },
+        {
+          "text": "ride",
+          "hasTrailingSpace": true,
+          "time": 178.31,
+          "endTime": 178.88,
+          "duration": 0.57
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": false,
+          "time": 178.88,
+          "endTime": 179.66,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 179.93,
+      "endTime": 184.61,
+      "duration": 4.68,
+      "text": "I wanna die too, we all wanna die too",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 179.93,
+          "endTime": 180.23,
+          "duration": 0.3
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 180.23,
+          "endTime": 180.74,
+          "duration": 0.51
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 180.74,
+          "endTime": 181.34,
+          "duration": 0.6
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 181.34,
+          "endTime": 182.06,
+          "duration": 0.72
+        },
+        {
+          "text": "we",
+          "hasTrailingSpace": true,
+          "time": 182.06,
+          "endTime": 182.48,
+          "duration": 0.42
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 182.48,
+          "endTime": 182.72,
+          "duration": 0.24
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 182.72,
+          "endTime": 183.17,
+          "duration": 0.45
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": true,
+          "time": 183.17,
+          "endTime": 183.8,
+          "duration": 0.63
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": false,
+          "time": 183.8,
+          "endTime": 184.61,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 184.88,
+      "endTime": 189.32,
+      "duration": 4.44,
+      "text": "I got this vibe I swear she love getting high to",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 184.88,
+          "endTime": 185.18,
+          "duration": 0.3
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 185.18,
+          "endTime": 185.51,
+          "duration": 0.33
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 185.51,
+          "endTime": 185.72,
+          "duration": 0.21
+        },
+        {
+          "text": "vibe",
+          "hasTrailingSpace": true,
+          "time": 185.72,
+          "endTime": 186.47,
+          "duration": 0.75
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 186.47,
+          "endTime": 186.59,
+          "duration": 0.12
+        },
+        {
+          "text": "swear",
+          "hasTrailingSpace": true,
+          "time": 186.59,
+          "endTime": 186.95,
+          "duration": 0.36
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 186.95,
+          "endTime": 187.25,
+          "duration": 0.3
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 187.25,
+          "endTime": 187.64,
+          "duration": 0.39
+        },
+        {
+          "text": "getting",
+          "hasTrailingSpace": true,
+          "time": 187.64,
+          "endTime": 188.24,
+          "duration": 0.6
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 188.24,
+          "endTime": 188.72,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": false,
+          "time": 188.72,
+          "endTime": 189.32,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 189.5,
+      "endTime": 194.63,
+      "duration": 5.13,
+      "text": "I love getting high too, I wanna hide you",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 189.5,
+          "endTime": 189.71,
+          "duration": 0.21
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 189.71,
+          "endTime": 190.13,
+          "duration": 0.42
+        },
+        {
+          "text": "getting",
+          "hasTrailingSpace": true,
+          "time": 190.13,
+          "endTime": 190.73,
+          "duration": 0.6
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 190.73,
+          "endTime": 191.18,
+          "duration": 0.45
+        },
+        {
+          "text": "too,",
+          "hasTrailingSpace": false,
+          "time": 191.18,
+          "endTime": 192.23,
+          "duration": 1.05
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 192.23,
+          "endTime": 192.59,
+          "duration": 0.36
+        },
+        {
+          "text": "wanna",
+          "hasTrailingSpace": true,
+          "time": 192.59,
+          "endTime": 193.16,
+          "duration": 0.57
+        },
+        {
+          "text": "hide",
+          "hasTrailingSpace": true,
+          "time": 193.16,
+          "endTime": 193.82,
+          "duration": 0.66
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": false,
+          "time": 193.82,
+          "endTime": 194.63,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 194.69,
+      "endTime": 197.24,
+      "duration": 2.55,
+      "text": "How did I find you?",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 194.69,
+          "endTime": 195.08,
+          "duration": 0.39
+        },
+        {
+          "text": "did",
+          "hasTrailingSpace": true,
+          "time": 195.08,
+          "endTime": 195.41,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 195.41,
+          "endTime": 195.53,
+          "duration": 0.12
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 195.53,
+          "endTime": 196.28,
+          "duration": 0.75
+        },
+        {
+          "text": "you?",
+          "hasTrailingSpace": false,
+          "time": 196.28,
+          "endTime": 197.24,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 197.24,
+      "endTime": 202.13,
+      "duration": 4.89,
+      "text": "I'll be inside, I'm making music to cry too",
+      "words": [
+        {
+          "text": "I'll",
+          "hasTrailingSpace": true,
+          "time": 197.24,
+          "endTime": 197.6,
+          "duration": 0.36
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 197.6,
+          "endTime": 197.93,
+          "duration": 0.33
+        },
+        {
+          "text": "inside,",
+          "hasTrailingSpace": false,
+          "time": 197.93,
+          "endTime": 198.8,
+          "duration": 0.87
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 198.8,
+          "endTime": 199.04,
+          "duration": 0.24
+        },
+        {
+          "text": "making",
+          "hasTrailingSpace": true,
+          "time": 199.04,
+          "endTime": 199.64,
+          "duration": 0.6
+        },
+        {
+          "text": "music",
+          "hasTrailingSpace": true,
+          "time": 199.64,
+          "endTime": 200.3,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 200.3,
+          "endTime": 200.51,
+          "duration": 0.21
+        },
+        {
+          "text": "cry",
+          "hasTrailingSpace": true,
+          "time": 200.51,
+          "endTime": 201.11,
+          "duration": 0.6
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": false,
+          "time": 201.11,
+          "endTime": 202.13,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 202.22,
+      "endTime": 207.08,
+      "duration": 4.86,
+      "text": "Oh it's a lonely world, I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 202.22,
+          "endTime": 202.91,
+          "duration": 0.69
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 202.91,
+          "endTime": 203.21,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 203.21,
+          "endTime": 203.3,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 203.3,
+          "endTime": 204.29,
+          "duration": 0.99
+        },
+        {
+          "text": "world,",
+          "hasTrailingSpace": false,
+          "time": 204.29,
+          "endTime": 205.37,
+          "duration": 1.08
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 205.37,
+          "endTime": 205.58,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 205.58,
+          "endTime": 207.08,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 207.08,
+      "endTime": 211.7,
+      "duration": 4.62,
+      "text": "Gon, get a lonely girl, that's for sho",
+      "words": [
+        {
+          "text": "Gon,",
+          "hasTrailingSpace": true,
+          "time": 207.08,
+          "endTime": 207.77,
+          "duration": 0.69
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 207.77,
+          "endTime": 208.16,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 208.16,
+          "endTime": 208.19,
+          "duration": 0.03
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 208.19,
+          "endTime": 209.12,
+          "duration": 0.93
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 209.12,
+          "endTime": 209.9,
+          "duration": 0.78
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 209.9,
+          "endTime": 210.2,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 210.2,
+          "endTime": 210.29,
+          "duration": 0.09
+        },
+        {
+          "text": "sho",
+          "hasTrailingSpace": false,
+          "time": 210.29,
+          "endTime": 211.7,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 212.06,
+      "endTime": 218.42,
+      "duration": 6.36,
+      "text": "Oh I'm a lonely boy, she made a lonely boy, yeah I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 212.06,
+          "endTime": 212.72,
+          "duration": 0.66
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 212.72,
+          "endTime": 213.05,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 213.05,
+          "endTime": 213.11,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 213.11,
+          "endTime": 214.07,
+          "duration": 0.96
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 214.07,
+          "endTime": 214.7,
+          "duration": 0.63
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 214.7,
+          "endTime": 215.06,
+          "duration": 0.36
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 215.06,
+          "endTime": 215.6,
+          "duration": 0.54
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 215.6,
+          "endTime": 215.66,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 215.66,
+          "endTime": 216.62,
+          "duration": 0.96
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 216.62,
+          "endTime": 217.31,
+          "duration": 0.69
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 217.31,
+          "endTime": 217.7,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 217.7,
+          "endTime": 217.91,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 217.91,
+          "endTime": 218.42,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 222.02,
+      "endTime": 226.82,
+      "duration": 4.8,
+      "text": "Oh it's a lonely world, I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 222.02,
+          "endTime": 222.65,
+          "duration": 0.63
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 222.65,
+          "endTime": 223.01,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 223.01,
+          "endTime": 223.1,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 223.1,
+          "endTime": 224.06,
+          "duration": 0.96
+        },
+        {
+          "text": "world,",
+          "hasTrailingSpace": false,
+          "time": 224.06,
+          "endTime": 225.14,
+          "duration": 1.08
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 225.14,
+          "endTime": 225.35,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 225.35,
+          "endTime": 226.82,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 226.82,
+      "endTime": 231.77,
+      "duration": 4.95,
+      "text": "Gon, get a lonely girl, that's for sho",
+      "words": [
+        {
+          "text": "Gon,",
+          "hasTrailingSpace": true,
+          "time": 226.82,
+          "endTime": 227.54,
+          "duration": 0.72
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 227.54,
+          "endTime": 227.93,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 227.93,
+          "endTime": 227.99,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 227.99,
+          "endTime": 228.95,
+          "duration": 0.96
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 228.95,
+          "endTime": 229.7,
+          "duration": 0.75
+        },
+        {
+          "text": "that's",
+          "hasTrailingSpace": true,
+          "time": 229.7,
+          "endTime": 230,
+          "duration": 0.3
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 230,
+          "endTime": 230.09,
+          "duration": 0.09
+        },
+        {
+          "text": "sho",
+          "hasTrailingSpace": false,
+          "time": 230.09,
+          "endTime": 231.77,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 231.86,
+      "endTime": 239.39,
+      "duration": 7.53,
+      "text": "Oh I'm a lonely boy, she made a lonely boy, yeah I know",
+      "words": [
+        {
+          "text": "Oh",
+          "hasTrailingSpace": true,
+          "time": 231.86,
+          "endTime": 232.49,
+          "duration": 0.63
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 232.49,
+          "endTime": 232.88,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 232.88,
+          "endTime": 232.94,
+          "duration": 0.06
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 232.94,
+          "endTime": 233.93,
+          "duration": 0.99
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 233.93,
+          "endTime": 234.47,
+          "duration": 0.54
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 234.47,
+          "endTime": 234.86,
+          "duration": 0.39
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 234.86,
+          "endTime": 235.34,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 235.34,
+          "endTime": 235.43,
+          "duration": 0.09
+        },
+        {
+          "text": "lonely",
+          "hasTrailingSpace": true,
+          "time": 235.43,
+          "endTime": 236.39,
+          "duration": 0.96
+        },
+        {
+          "text": "boy,",
+          "hasTrailingSpace": false,
+          "time": 236.39,
+          "endTime": 237.08,
+          "duration": 0.69
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": true,
+          "time": 237.08,
+          "endTime": 237.47,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 237.47,
+          "endTime": 237.71,
+          "duration": 0.24
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": false,
+          "time": 237.71,
+          "endTime": 239.39,
+          "duration": 1.68
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nShe said I'm a crybaby, I can't be up lately\nGirl you drive me crazy, AMG Mercedes\nSpeeding down the highway, looking at the street lights\nGeeking on a Friday, I can never sleep right\nKnowing I hurt you, I don't deserve you\nI should've curved you, I know I'm the worst boo\nBut I could be cool too, and you got them dance moves\nAnd I got this vibe, I swear it's perfect to ride to\nI wanna die too, we all wanna die too\nI got this vibe I swear she love getting high to\nI love getting high too, I wanna hide you\nHow did I find you?\nI'll be inside, I'm making music to cry too\nOh it's a lonely world, I know\nGon, get a lonely girl, that's for sho\nOh I'm a lonely boy, she made a lonely boy, yeah I know\nOh it's a lonely world, I know\nGon, get a lonely girl, that's for sho\nOh I'm a lonely boy, she made a lonely boy, yeah I know\nShe say I'm a crybaby, I can't be up lately\nGirl you drive me crazy, AMG Mercedes\nSpeeding down the high way, looking at the street lights\nGeeking on a Friday, I can never sleep right\nKnowing I hurt you, I don't deserve you\nI should've curved you, I know I'm the worst boo\nBut I could be cool too, and you got them dance moves\nAnd I got this vibe, I swear it's perfect to ride to\nI wanna die too, we all wanna die too\nI got this vibe I swear she love getting high to\nI love getting high too, I wanna hide you\nHow did I find you?\nI'll be inside, I'm making music to cry too\nOh it's a lonely world, I know\nGon, get a lonely girl, that's for sho\nOh I'm a lonely boy, she made a lonely boy, yeah I know\nOh it's a lonely world, I know\nGon, get a lonely girl, that's for sho\nOh I'm a lonely boy, she made a lonely boy, yeah I know"
+}

@@ -1,0 +1,1926 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 25.11,
+      "duration": 25.11,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 25.41,
+      "endTime": 29.19,
+      "duration": 3.78,
+      "text": "I remember when you used to hold my hand",
+      "words": [
+        {
+          "text": "I",
+          "time": 25.41,
+          "endTime": 25.65,
+          "duration": 0.24
+        },
+        {
+          "text": "remember",
+          "time": 25.65,
+          "endTime": 25.91,
+          "duration": 0.26
+        },
+        {
+          "text": "when",
+          "time": 25.91,
+          "endTime": 26.19,
+          "duration": 0.28
+        },
+        {
+          "text": "you",
+          "time": 26.19,
+          "endTime": 26.42,
+          "duration": 0.23
+        },
+        {
+          "text": "used",
+          "time": 26.42,
+          "endTime": 26.75,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "time": 26.75,
+          "endTime": 26.99,
+          "duration": 0.24
+        },
+        {
+          "text": "hold",
+          "time": 26.99,
+          "endTime": 27.39,
+          "duration": 0.4
+        },
+        {
+          "text": "my",
+          "time": 27.39,
+          "endTime": 27.62,
+          "duration": 0.23
+        },
+        {
+          "text": "hand",
+          "time": 27.62,
+          "endTime": 29.19,
+          "duration": 1.57
+        }
+      ]
+    },
+    {
+      "time": 29.19,
+      "endTime": 31.46,
+      "duration": 2.27,
+      "text": "Now you actin' like a ghost girl",
+      "words": [
+        {
+          "text": "Now",
+          "time": 29.19,
+          "endTime": 29.39,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 29.39,
+          "endTime": 29.6,
+          "duration": 0.21
+        },
+        {
+          "text": "actin'",
+          "time": 29.6,
+          "endTime": 29.81,
+          "duration": 0.21
+        },
+        {
+          "text": "like",
+          "time": 29.81,
+          "endTime": 30.04,
+          "duration": 0.23
+        },
+        {
+          "text": "a",
+          "time": 30.04,
+          "endTime": 30.31,
+          "duration": 0.27
+        },
+        {
+          "text": "ghost",
+          "time": 30.31,
+          "endTime": 30.66,
+          "duration": 0.35
+        },
+        {
+          "text": "girl",
+          "time": 30.66,
+          "endTime": 31.46,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 31.46,
+      "endTime": 34.43,
+      "duration": 2.97,
+      "text": "Live forever with a smile stuck on your face",
+      "words": [
+        {
+          "text": "Live",
+          "time": 31.46,
+          "endTime": 31.68,
+          "duration": 0.22
+        },
+        {
+          "text": "forever",
+          "time": 31.68,
+          "endTime": 32.08,
+          "duration": 0.4
+        },
+        {
+          "text": "with",
+          "time": 32.08,
+          "endTime": 32.32,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 32.32,
+          "endTime": 32.56,
+          "duration": 0.24
+        },
+        {
+          "text": "smile",
+          "time": 32.56,
+          "endTime": 32.88,
+          "duration": 0.32
+        },
+        {
+          "text": "stuck",
+          "time": 32.88,
+          "endTime": 33.25,
+          "duration": 0.37
+        },
+        {
+          "text": "on",
+          "time": 33.25,
+          "endTime": 33.51,
+          "duration": 0.26
+        },
+        {
+          "text": "your",
+          "time": 33.51,
+          "endTime": 33.73,
+          "duration": 0.22
+        },
+        {
+          "text": "face",
+          "time": 33.73,
+          "endTime": 34.43,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 34.43,
+      "endTime": 37.3,
+      "duration": 2.87,
+      "text": "You think he know you but I know you the most girl",
+      "words": [
+        {
+          "text": "You",
+          "time": 34.43,
+          "endTime": 34.64,
+          "duration": 0.21
+        },
+        {
+          "text": "think",
+          "time": 34.64,
+          "endTime": 34.84,
+          "duration": 0.2
+        },
+        {
+          "text": "he",
+          "time": 34.84,
+          "endTime": 35.01,
+          "duration": 0.17
+        },
+        {
+          "text": "know",
+          "time": 35.01,
+          "endTime": 35.22,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 35.22,
+          "endTime": 35.43,
+          "duration": 0.21
+        },
+        {
+          "text": "but",
+          "time": 35.43,
+          "endTime": 35.67,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 35.67,
+          "endTime": 35.86,
+          "duration": 0.19
+        },
+        {
+          "text": "know",
+          "time": 35.86,
+          "endTime": 36.07,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 36.07,
+          "endTime": 36.29,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 36.29,
+          "endTime": 36.51,
+          "duration": 0.22
+        },
+        {
+          "text": "most",
+          "time": 36.51,
+          "endTime": 36.72,
+          "duration": 0.21
+        },
+        {
+          "text": "girl",
+          "time": 36.72,
+          "endTime": 37.3,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 37.3,
+      "endTime": 40.63,
+      "duration": 3.33,
+      "text": "You will never find another one just like me",
+      "words": [
+        {
+          "text": "You",
+          "time": 37.3,
+          "endTime": 37.65,
+          "duration": 0.35
+        },
+        {
+          "text": "will",
+          "time": 37.65,
+          "endTime": 37.91,
+          "duration": 0.26
+        },
+        {
+          "text": "never",
+          "time": 37.91,
+          "endTime": 38.13,
+          "duration": 0.22
+        },
+        {
+          "text": "find",
+          "time": 38.13,
+          "endTime": 38.55,
+          "duration": 0.42
+        },
+        {
+          "text": "another",
+          "time": 38.55,
+          "endTime": 38.8,
+          "duration": 0.25
+        },
+        {
+          "text": "one",
+          "time": 38.8,
+          "endTime": 39.11,
+          "duration": 0.31
+        },
+        {
+          "text": "just",
+          "time": 39.11,
+          "endTime": 39.51,
+          "duration": 0.4
+        },
+        {
+          "text": "like",
+          "time": 39.51,
+          "endTime": 39.81,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "time": 39.81,
+          "endTime": 40.63,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 40.63,
+      "endTime": 43.44,
+      "duration": 2.81,
+      "text": "Long nights gettin' high on the coast girl",
+      "words": [
+        {
+          "text": "Long",
+          "time": 40.63,
+          "endTime": 40.91,
+          "duration": 0.28
+        },
+        {
+          "text": "nights",
+          "time": 40.91,
+          "endTime": 41.28,
+          "duration": 0.37
+        },
+        {
+          "text": "gettin'",
+          "time": 41.28,
+          "endTime": 41.73,
+          "duration": 0.45
+        },
+        {
+          "text": "high",
+          "time": 41.73,
+          "endTime": 42.03,
+          "duration": 0.3
+        },
+        {
+          "text": "on",
+          "time": 42.03,
+          "endTime": 42.32,
+          "duration": 0.29
+        },
+        {
+          "text": "the",
+          "time": 42.32,
+          "endTime": 42.53,
+          "duration": 0.21
+        },
+        {
+          "text": "coast",
+          "time": 42.53,
+          "endTime": 42.75,
+          "duration": 0.22
+        },
+        {
+          "text": "girl",
+          "time": 42.75,
+          "endTime": 43.44,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 43.44,
+      "endTime": 47.22,
+      "duration": 3.78,
+      "text": "Two weeks and I still got the same old jeans on",
+      "words": [
+        {
+          "text": "Two",
+          "time": 43.44,
+          "endTime": 43.84,
+          "duration": 0.4
+        },
+        {
+          "text": "weeks",
+          "time": 43.84,
+          "endTime": 44.29,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 44.29,
+          "endTime": 44.56,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 44.56,
+          "endTime": 44.85,
+          "duration": 0.29
+        },
+        {
+          "text": "still",
+          "time": 44.85,
+          "endTime": 45.14,
+          "duration": 0.29
+        },
+        {
+          "text": "got",
+          "time": 45.14,
+          "endTime": 45.43,
+          "duration": 0.29
+        },
+        {
+          "text": "the",
+          "time": 45.43,
+          "endTime": 45.73,
+          "duration": 0.3
+        },
+        {
+          "text": "same",
+          "time": 45.73,
+          "endTime": 46.02,
+          "duration": 0.29
+        },
+        {
+          "text": "old",
+          "time": 46.02,
+          "endTime": 46.26,
+          "duration": 0.24
+        },
+        {
+          "text": "jeans",
+          "time": 46.26,
+          "endTime": 46.63,
+          "duration": 0.37
+        },
+        {
+          "text": "on",
+          "time": 46.63,
+          "endTime": 47.22,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 47.22,
+      "endTime": 52.87,
+      "duration": 5.65,
+      "text": "Never got a girl when I need one",
+      "words": [
+        {
+          "text": "Never",
+          "time": 47.22,
+          "endTime": 47.44,
+          "duration": 0.22
+        },
+        {
+          "text": "got",
+          "time": 47.44,
+          "endTime": 47.63,
+          "duration": 0.19
+        },
+        {
+          "text": "a",
+          "time": 47.63,
+          "endTime": 47.87,
+          "duration": 0.24
+        },
+        {
+          "text": "girl",
+          "time": 47.87,
+          "endTime": 48.08,
+          "duration": 0.21
+        },
+        {
+          "text": "when",
+          "time": 48.08,
+          "endTime": 48.34,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 48.34,
+          "endTime": 48.63,
+          "duration": 0.29
+        },
+        {
+          "text": "need",
+          "time": 48.63,
+          "endTime": 48.88,
+          "duration": 0.25
+        },
+        {
+          "text": "one",
+          "time": 48.88,
+          "endTime": 52.87,
+          "duration": 3.99
+        }
+      ]
+    },
+    {
+      "time": 52.87,
+      "endTime": 59.03,
+      "duration": 6.16,
+      "text": "I see your face when I look out the window",
+      "words": [
+        {
+          "text": "I",
+          "time": 52.87,
+          "endTime": 53.11,
+          "duration": 0.24
+        },
+        {
+          "text": "see",
+          "time": 53.11,
+          "endTime": 53.31,
+          "duration": 0.2
+        },
+        {
+          "text": "your",
+          "time": 53.31,
+          "endTime": 53.51,
+          "duration": 0.2
+        },
+        {
+          "text": "face",
+          "time": 53.51,
+          "endTime": 53.72,
+          "duration": 0.21
+        },
+        {
+          "text": "when",
+          "time": 53.72,
+          "endTime": 53.94,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 53.94,
+          "endTime": 54.13,
+          "duration": 0.19
+        },
+        {
+          "text": "look",
+          "time": 54.13,
+          "endTime": 54.35,
+          "duration": 0.22
+        },
+        {
+          "text": "out",
+          "time": 54.35,
+          "endTime": 54.55,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 54.55,
+          "endTime": 54.79,
+          "duration": 0.24
+        },
+        {
+          "text": "window",
+          "time": 54.79,
+          "endTime": 59.03,
+          "duration": 4.24
+        }
+      ]
+    },
+    {
+      "time": 59.03,
+      "endTime": 65.38,
+      "duration": 6.35,
+      "text": "I think about her every time that I sniff blow",
+      "words": [
+        {
+          "text": "I",
+          "time": 59.03,
+          "endTime": 59.25,
+          "duration": 0.22
+        },
+        {
+          "text": "think",
+          "time": 59.25,
+          "endTime": 59.44,
+          "duration": 0.19
+        },
+        {
+          "text": "about",
+          "time": 59.44,
+          "endTime": 59.63,
+          "duration": 0.19
+        },
+        {
+          "text": "her",
+          "time": 59.63,
+          "endTime": 59.88,
+          "duration": 0.25
+        },
+        {
+          "text": "every",
+          "time": 59.88,
+          "endTime": 60.13,
+          "duration": 0.25
+        },
+        {
+          "text": "time",
+          "time": 60.13,
+          "endTime": 60.37,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "time": 60.37,
+          "endTime": 60.63,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 60.63,
+          "endTime": 60.9,
+          "duration": 0.27
+        },
+        {
+          "text": "sniff",
+          "time": 60.9,
+          "endTime": 61.11,
+          "duration": 0.21
+        },
+        {
+          "text": "blow",
+          "time": 61.11,
+          "endTime": 65.38,
+          "duration": 4.27
+        }
+      ]
+    },
+    {
+      "time": 65.38,
+      "endTime": 71.47,
+      "duration": 6.09,
+      "text": "If you love me hit me up on the flip phone",
+      "words": [
+        {
+          "text": "If",
+          "time": 65.38,
+          "endTime": 65.57,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 65.57,
+          "endTime": 65.78,
+          "duration": 0.21
+        },
+        {
+          "text": "love",
+          "time": 65.78,
+          "endTime": 65.99,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "time": 65.99,
+          "endTime": 66.18,
+          "duration": 0.19
+        },
+        {
+          "text": "hit",
+          "time": 66.18,
+          "endTime": 66.4,
+          "duration": 0.22
+        },
+        {
+          "text": "me",
+          "time": 66.4,
+          "endTime": 66.61,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "time": 66.61,
+          "endTime": 66.8,
+          "duration": 0.19
+        },
+        {
+          "text": "on",
+          "time": 66.8,
+          "endTime": 67.03,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 67.03,
+          "endTime": 67.22,
+          "duration": 0.19
+        },
+        {
+          "text": "flip",
+          "time": 67.22,
+          "endTime": 67.41,
+          "duration": 0.19
+        },
+        {
+          "text": "phone",
+          "time": 67.41,
+          "endTime": 71.47,
+          "duration": 4.06
+        }
+      ]
+    },
+    {
+      "time": 71.47,
+      "endTime": 90.51,
+      "duration": 19.04,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 71.47,
+          "endTime": 71.67,
+          "duration": 0.2
+        },
+        {
+          "text": "dyin'",
+          "time": 71.67,
+          "endTime": 72.02,
+          "duration": 0.35
+        },
+        {
+          "text": "I",
+          "time": 72.02,
+          "endTime": 72.29,
+          "duration": 0.27
+        },
+        {
+          "text": "don't",
+          "time": 72.29,
+          "endTime": 72.56,
+          "duration": 0.27
+        },
+        {
+          "text": "think",
+          "time": 72.56,
+          "endTime": 72.87,
+          "duration": 0.31
+        },
+        {
+          "text": "that",
+          "time": 72.87,
+          "endTime": 73.09,
+          "duration": 0.22
+        },
+        {
+          "text": "my",
+          "time": 73.09,
+          "endTime": 73.31,
+          "duration": 0.22
+        },
+        {
+          "text": "b***h",
+          "time": 73.31,
+          "endTime": 73.54,
+          "duration": 0.23
+        },
+        {
+          "text": "know",
+          "time": 73.54,
+          "endTime": 90.51,
+          "duration": 16.97
+        }
+      ]
+    },
+    {
+      "time": 90.51,
+      "endTime": 93.29,
+      "duration": 2.78,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 90.51,
+          "endTime": 90.73,
+          "duration": 0.22
+        },
+        {
+          "text": "dyin'",
+          "time": 90.73,
+          "endTime": 90.99,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 90.99,
+          "endTime": 91.23,
+          "duration": 0.24
+        },
+        {
+          "text": "don't",
+          "time": 91.23,
+          "endTime": 91.42,
+          "duration": 0.19
+        },
+        {
+          "text": "think",
+          "time": 91.42,
+          "endTime": 91.63,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "time": 91.63,
+          "endTime": 91.82,
+          "duration": 0.19
+        },
+        {
+          "text": "my",
+          "time": 91.82,
+          "endTime": 92.01,
+          "duration": 0.19
+        },
+        {
+          "text": "b***h",
+          "time": 92.01,
+          "endTime": 92.12,
+          "duration": 0.11
+        },
+        {
+          "text": "know",
+          "time": 92.12,
+          "endTime": 93.29,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 93.29,
+      "endTime": 96.22,
+      "duration": 2.93,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 93.29,
+          "endTime": 93.52,
+          "duration": 0.23
+        },
+        {
+          "text": "dyin'",
+          "time": 93.52,
+          "endTime": 93.82,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 93.82,
+          "endTime": 94.06,
+          "duration": 0.24
+        },
+        {
+          "text": "don't",
+          "time": 94.06,
+          "endTime": 94.27,
+          "duration": 0.21
+        },
+        {
+          "text": "think",
+          "time": 94.27,
+          "endTime": 94.53,
+          "duration": 0.26
+        },
+        {
+          "text": "that",
+          "time": 94.53,
+          "endTime": 94.73,
+          "duration": 0.2
+        },
+        {
+          "text": "my",
+          "time": 94.73,
+          "endTime": 94.94,
+          "duration": 0.21
+        },
+        {
+          "text": "b***h",
+          "time": 94.94,
+          "endTime": 95.15,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "time": 95.15,
+          "endTime": 96.22,
+          "duration": 1.07
+        }
+      ]
+    },
+    {
+      "time": 96.22,
+      "endTime": 99.26,
+      "duration": 3.04,
+      "text": "I'm dyin' yeah yeah",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 96.22,
+          "endTime": 96.46,
+          "duration": 0.24
+        },
+        {
+          "text": "dyin'",
+          "time": 96.46,
+          "endTime": 97.7,
+          "duration": 1.24
+        },
+        {
+          "text": "yeah",
+          "time": 97.7,
+          "endTime": 98.48,
+          "duration": 0.78
+        },
+        {
+          "text": "yeah",
+          "time": 98.48,
+          "endTime": 99.26,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 99.26,
+      "endTime": 102.97,
+      "duration": 3.71,
+      "text": "I remember when you used to hold my hand",
+      "words": [
+        {
+          "text": "I",
+          "time": 99.26,
+          "endTime": 99.45,
+          "duration": 0.19
+        },
+        {
+          "text": "remember",
+          "time": 99.45,
+          "endTime": 99.65,
+          "duration": 0.2
+        },
+        {
+          "text": "when",
+          "time": 99.65,
+          "endTime": 99.92,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "time": 99.92,
+          "endTime": 100.14,
+          "duration": 0.22
+        },
+        {
+          "text": "used",
+          "time": 100.14,
+          "endTime": 100.57,
+          "duration": 0.43
+        },
+        {
+          "text": "to",
+          "time": 100.57,
+          "endTime": 100.78,
+          "duration": 0.21
+        },
+        {
+          "text": "hold",
+          "time": 100.78,
+          "endTime": 101.13,
+          "duration": 0.35
+        },
+        {
+          "text": "my",
+          "time": 101.13,
+          "endTime": 101.41,
+          "duration": 0.28
+        },
+        {
+          "text": "hand",
+          "time": 101.41,
+          "endTime": 102.97,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 102.97,
+      "endTime": 105.34,
+      "duration": 2.37,
+      "text": "Now you actin' like a ghost girl",
+      "words": [
+        {
+          "text": "Now",
+          "time": 102.97,
+          "endTime": 103.2,
+          "duration": 0.23
+        },
+        {
+          "text": "you",
+          "time": 103.2,
+          "endTime": 103.41,
+          "duration": 0.21
+        },
+        {
+          "text": "actin'",
+          "time": 103.41,
+          "endTime": 103.63,
+          "duration": 0.22
+        },
+        {
+          "text": "like",
+          "time": 103.63,
+          "endTime": 103.84,
+          "duration": 0.21
+        },
+        {
+          "text": "a",
+          "time": 103.84,
+          "endTime": 104.05,
+          "duration": 0.21
+        },
+        {
+          "text": "ghost",
+          "time": 104.05,
+          "endTime": 104.45,
+          "duration": 0.4
+        },
+        {
+          "text": "girl",
+          "time": 104.45,
+          "endTime": 105.34,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 105.34,
+      "endTime": 108.32,
+      "duration": 2.98,
+      "text": "Live forever with a smile stuck on your face",
+      "words": [
+        {
+          "text": "Live",
+          "time": 105.34,
+          "endTime": 105.53,
+          "duration": 0.19
+        },
+        {
+          "text": "forever",
+          "time": 105.53,
+          "endTime": 105.76,
+          "duration": 0.23
+        },
+        {
+          "text": "with",
+          "time": 105.76,
+          "endTime": 105.98,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 105.98,
+          "endTime": 106.24,
+          "duration": 0.26
+        },
+        {
+          "text": "smile",
+          "time": 106.24,
+          "endTime": 106.56,
+          "duration": 0.32
+        },
+        {
+          "text": "stuck",
+          "time": 106.56,
+          "endTime": 107.05,
+          "duration": 0.49
+        },
+        {
+          "text": "on",
+          "time": 107.05,
+          "endTime": 107.29,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "time": 107.29,
+          "endTime": 107.53,
+          "duration": 0.24
+        },
+        {
+          "text": "face",
+          "time": 107.53,
+          "endTime": 108.32,
+          "duration": 0.79
+        }
+      ]
+    },
+    {
+      "time": 108.32,
+      "endTime": 111.39,
+      "duration": 3.07,
+      "text": "You think he know you but I know you the most girl",
+      "words": [
+        {
+          "text": "You",
+          "time": 108.32,
+          "endTime": 108.53,
+          "duration": 0.21
+        },
+        {
+          "text": "think",
+          "time": 108.53,
+          "endTime": 108.72,
+          "duration": 0.19
+        },
+        {
+          "text": "he",
+          "time": 108.72,
+          "endTime": 108.9,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "time": 108.9,
+          "endTime": 109.1,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 109.1,
+          "endTime": 109.31,
+          "duration": 0.21
+        },
+        {
+          "text": "but",
+          "time": 109.31,
+          "endTime": 109.49,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "time": 109.49,
+          "endTime": 109.7,
+          "duration": 0.21
+        },
+        {
+          "text": "know",
+          "time": 109.7,
+          "endTime": 109.9,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 109.9,
+          "endTime": 110.09,
+          "duration": 0.19
+        },
+        {
+          "text": "the",
+          "time": 110.09,
+          "endTime": 110.29,
+          "duration": 0.2
+        },
+        {
+          "text": "most",
+          "time": 110.29,
+          "endTime": 110.37,
+          "duration": 0.08
+        },
+        {
+          "text": "girl",
+          "time": 110.37,
+          "endTime": 111.39,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 111.39,
+      "endTime": 114.43,
+      "duration": 3.04,
+      "text": "You will never find another one just like me",
+      "words": [
+        {
+          "text": "You",
+          "time": 111.39,
+          "endTime": 111.6,
+          "duration": 0.21
+        },
+        {
+          "text": "will",
+          "time": 111.6,
+          "endTime": 111.8,
+          "duration": 0.2
+        },
+        {
+          "text": "never",
+          "time": 111.8,
+          "endTime": 112.05,
+          "duration": 0.25
+        },
+        {
+          "text": "find",
+          "time": 112.05,
+          "endTime": 112.35,
+          "duration": 0.3
+        },
+        {
+          "text": "another",
+          "time": 112.35,
+          "endTime": 112.8,
+          "duration": 0.45
+        },
+        {
+          "text": "one",
+          "time": 112.8,
+          "endTime": 113.05,
+          "duration": 0.25
+        },
+        {
+          "text": "just",
+          "time": 113.05,
+          "endTime": 113.47,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "time": 113.47,
+          "endTime": 113.77,
+          "duration": 0.3
+        },
+        {
+          "text": "me",
+          "time": 113.77,
+          "endTime": 114.43,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 114.43,
+      "endTime": 117.26,
+      "duration": 2.83,
+      "text": "Long nights gettin' high on the coast girl",
+      "words": [
+        {
+          "text": "Long",
+          "time": 114.43,
+          "endTime": 114.67,
+          "duration": 0.24
+        },
+        {
+          "text": "nights",
+          "time": 114.67,
+          "endTime": 115.05,
+          "duration": 0.38
+        },
+        {
+          "text": "gettin'",
+          "time": 115.05,
+          "endTime": 115.41,
+          "duration": 0.36
+        },
+        {
+          "text": "high",
+          "time": 115.41,
+          "endTime": 115.76,
+          "duration": 0.35
+        },
+        {
+          "text": "on",
+          "time": 115.76,
+          "endTime": 116.14,
+          "duration": 0.38
+        },
+        {
+          "text": "the",
+          "time": 116.14,
+          "endTime": 116.4,
+          "duration": 0.26
+        },
+        {
+          "text": "coast",
+          "time": 116.4,
+          "endTime": 116.62,
+          "duration": 0.22
+        },
+        {
+          "text": "girl",
+          "time": 116.62,
+          "endTime": 117.26,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 117.26,
+      "endTime": 121.01,
+      "duration": 3.75,
+      "text": "Two weeks and I still got the same old jeans on",
+      "words": [
+        {
+          "text": "Two",
+          "time": 117.26,
+          "endTime": 117.73,
+          "duration": 0.47
+        },
+        {
+          "text": "weeks",
+          "time": 117.73,
+          "endTime": 118.13,
+          "duration": 0.4
+        },
+        {
+          "text": "and",
+          "time": 118.13,
+          "endTime": 118.43,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 118.43,
+          "endTime": 118.69,
+          "duration": 0.26
+        },
+        {
+          "text": "still",
+          "time": 118.69,
+          "endTime": 118.97,
+          "duration": 0.28
+        },
+        {
+          "text": "got",
+          "time": 118.97,
+          "endTime": 119.26,
+          "duration": 0.29
+        },
+        {
+          "text": "the",
+          "time": 119.26,
+          "endTime": 119.56,
+          "duration": 0.3
+        },
+        {
+          "text": "same",
+          "time": 119.56,
+          "endTime": 119.89,
+          "duration": 0.33
+        },
+        {
+          "text": "old",
+          "time": 119.89,
+          "endTime": 120.16,
+          "duration": 0.27
+        },
+        {
+          "text": "jeans",
+          "time": 120.16,
+          "endTime": 120.43,
+          "duration": 0.27
+        },
+        {
+          "text": "on",
+          "time": 120.43,
+          "endTime": 121.01,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 121.01,
+      "endTime": 126.72,
+      "duration": 5.71,
+      "text": "Never got a girl when I need one",
+      "words": [
+        {
+          "text": "Never",
+          "time": 121.01,
+          "endTime": 121.25,
+          "duration": 0.24
+        },
+        {
+          "text": "got",
+          "time": 121.25,
+          "endTime": 121.47,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 121.47,
+          "endTime": 121.71,
+          "duration": 0.24
+        },
+        {
+          "text": "girl",
+          "time": 121.71,
+          "endTime": 121.93,
+          "duration": 0.22
+        },
+        {
+          "text": "when",
+          "time": 121.93,
+          "endTime": 122.27,
+          "duration": 0.34
+        },
+        {
+          "text": "I",
+          "time": 122.27,
+          "endTime": 122.51,
+          "duration": 0.24
+        },
+        {
+          "text": "need",
+          "time": 122.51,
+          "endTime": 122.75,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "time": 122.75,
+          "endTime": 126.72,
+          "duration": 3.97
+        }
+      ]
+    },
+    {
+      "time": 126.72,
+      "endTime": 132.83,
+      "duration": 6.11,
+      "text": "I see your face when I look out the window",
+      "words": [
+        {
+          "text": "I",
+          "time": 126.72,
+          "endTime": 126.92,
+          "duration": 0.2
+        },
+        {
+          "text": "see",
+          "time": 126.92,
+          "endTime": 127.1,
+          "duration": 0.18
+        },
+        {
+          "text": "your",
+          "time": 127.1,
+          "endTime": 127.26,
+          "duration": 0.16
+        },
+        {
+          "text": "face",
+          "time": 127.26,
+          "endTime": 127.42,
+          "duration": 0.16
+        },
+        {
+          "text": "when",
+          "time": 127.42,
+          "endTime": 127.64,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 127.64,
+          "endTime": 127.84,
+          "duration": 0.2
+        },
+        {
+          "text": "look",
+          "time": 127.84,
+          "endTime": 128.03,
+          "duration": 0.19
+        },
+        {
+          "text": "out",
+          "time": 128.03,
+          "endTime": 128.21,
+          "duration": 0.18
+        },
+        {
+          "text": "the",
+          "time": 128.21,
+          "endTime": 128.41,
+          "duration": 0.2
+        },
+        {
+          "text": "window",
+          "time": 128.41,
+          "endTime": 132.83,
+          "duration": 4.42
+        }
+      ]
+    },
+    {
+      "time": 132.83,
+      "endTime": 139.15,
+      "duration": 6.32,
+      "text": "I think about her every time that I sniff blow",
+      "words": [
+        {
+          "text": "I",
+          "time": 132.83,
+          "endTime": 133.05,
+          "duration": 0.22
+        },
+        {
+          "text": "think",
+          "time": 133.05,
+          "endTime": 133.25,
+          "duration": 0.2
+        },
+        {
+          "text": "about",
+          "time": 133.25,
+          "endTime": 133.44,
+          "duration": 0.19
+        },
+        {
+          "text": "her",
+          "time": 133.44,
+          "endTime": 133.63,
+          "duration": 0.19
+        },
+        {
+          "text": "every",
+          "time": 133.63,
+          "endTime": 133.92,
+          "duration": 0.29
+        },
+        {
+          "text": "time",
+          "time": 133.92,
+          "endTime": 134.16,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "time": 134.16,
+          "endTime": 134.35,
+          "duration": 0.19
+        },
+        {
+          "text": "I",
+          "time": 134.35,
+          "endTime": 134.56,
+          "duration": 0.21
+        },
+        {
+          "text": "sniff",
+          "time": 134.56,
+          "endTime": 134.78,
+          "duration": 0.22
+        },
+        {
+          "text": "blow",
+          "time": 134.78,
+          "endTime": 139.15,
+          "duration": 4.37
+        }
+      ]
+    },
+    {
+      "time": 139.15,
+      "endTime": 145.23,
+      "duration": 6.08,
+      "text": "If you love me hit me up on the flip phone",
+      "words": [
+        {
+          "text": "If",
+          "time": 139.15,
+          "endTime": 139.34,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 139.34,
+          "endTime": 139.53,
+          "duration": 0.19
+        },
+        {
+          "text": "love",
+          "time": 139.53,
+          "endTime": 139.74,
+          "duration": 0.21
+        },
+        {
+          "text": "me",
+          "time": 139.74,
+          "endTime": 139.95,
+          "duration": 0.21
+        },
+        {
+          "text": "hit",
+          "time": 139.95,
+          "endTime": 140.17,
+          "duration": 0.22
+        },
+        {
+          "text": "me",
+          "time": 140.17,
+          "endTime": 140.38,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "time": 140.38,
+          "endTime": 140.57,
+          "duration": 0.19
+        },
+        {
+          "text": "on",
+          "time": 140.57,
+          "endTime": 140.77,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 140.77,
+          "endTime": 140.96,
+          "duration": 0.19
+        },
+        {
+          "text": "flip",
+          "time": 140.96,
+          "endTime": 141.13,
+          "duration": 0.17
+        },
+        {
+          "text": "phone",
+          "time": 141.13,
+          "endTime": 145.23,
+          "duration": 4.1
+        }
+      ]
+    },
+    {
+      "time": 145.23,
+      "endTime": 162.48,
+      "duration": 17.25,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 145.23,
+          "endTime": 145.47,
+          "duration": 0.24
+        },
+        {
+          "text": "dyin'",
+          "time": 145.47,
+          "endTime": 145.84,
+          "duration": 0.37
+        },
+        {
+          "text": "I",
+          "time": 145.84,
+          "endTime": 146.08,
+          "duration": 0.24
+        },
+        {
+          "text": "don't",
+          "time": 146.08,
+          "endTime": 146.41,
+          "duration": 0.33
+        },
+        {
+          "text": "think",
+          "time": 146.41,
+          "endTime": 146.69,
+          "duration": 0.28
+        },
+        {
+          "text": "that",
+          "time": 146.69,
+          "endTime": 146.89,
+          "duration": 0.2
+        },
+        {
+          "text": "my",
+          "time": 146.89,
+          "endTime": 147.1,
+          "duration": 0.21
+        },
+        {
+          "text": "b***h",
+          "time": 147.1,
+          "endTime": 147.29,
+          "duration": 0.19
+        },
+        {
+          "text": "know",
+          "time": 147.29,
+          "endTime": 162.48,
+          "duration": 15.19
+        }
+      ]
+    },
+    {
+      "time": 162.48,
+      "endTime": 164.28,
+      "duration": 1.8,
+      "text": "I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I",
+          "time": 162.48,
+          "endTime": 162.68,
+          "duration": 0.2
+        },
+        {
+          "text": "don't",
+          "time": 162.68,
+          "endTime": 162.85,
+          "duration": 0.17
+        },
+        {
+          "text": "think",
+          "time": 162.85,
+          "endTime": 163.06,
+          "duration": 0.21
+        },
+        {
+          "text": "that",
+          "time": 163.06,
+          "endTime": 163.25,
+          "duration": 0.19
+        },
+        {
+          "text": "my",
+          "time": 163.25,
+          "endTime": 163.46,
+          "duration": 0.21
+        },
+        {
+          "text": "b***h",
+          "time": 163.46,
+          "endTime": 163.69,
+          "duration": 0.23
+        },
+        {
+          "text": "know",
+          "time": 163.69,
+          "endTime": 164.28,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 164.28,
+      "endTime": 167.83,
+      "duration": 3.55,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 164.28,
+          "endTime": 164.5,
+          "duration": 0.22
+        },
+        {
+          "text": "dyin'",
+          "time": 164.5,
+          "endTime": 164.98,
+          "duration": 0.48
+        },
+        {
+          "text": "I",
+          "time": 164.98,
+          "endTime": 165.21,
+          "duration": 0.23
+        },
+        {
+          "text": "don't",
+          "time": 165.21,
+          "endTime": 165.4,
+          "duration": 0.19
+        },
+        {
+          "text": "think",
+          "time": 165.4,
+          "endTime": 165.59,
+          "duration": 0.19
+        },
+        {
+          "text": "that",
+          "time": 165.59,
+          "endTime": 165.78,
+          "duration": 0.19
+        },
+        {
+          "text": "my",
+          "time": 165.78,
+          "endTime": 165.97,
+          "duration": 0.19
+        },
+        {
+          "text": "b***h",
+          "time": 165.97,
+          "endTime": 166.05,
+          "duration": 0.08
+        },
+        {
+          "text": "know",
+          "time": 166.03,
+          "endTime": 167.83,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "time": 167.83,
+      "endTime": 170.1,
+      "duration": 2.27,
+      "text": "I'm dyin' I don't think that my b***h know",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 167.83,
+          "endTime": 168.02,
+          "duration": 0.19
+        },
+        {
+          "text": "dyin'",
+          "time": 168.02,
+          "endTime": 168.25,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 168.25,
+          "endTime": 168.47,
+          "duration": 0.22
+        },
+        {
+          "text": "don't",
+          "time": 168.47,
+          "endTime": 168.66,
+          "duration": 0.19
+        },
+        {
+          "text": "think",
+          "time": 168.66,
+          "endTime": 168.83,
+          "duration": 0.17
+        },
+        {
+          "text": "that",
+          "time": 168.83,
+          "endTime": 169,
+          "duration": 0.17
+        },
+        {
+          "text": "my",
+          "time": 169,
+          "endTime": 169.16,
+          "duration": 0.16
+        },
+        {
+          "text": "b***h",
+          "time": 169.16,
+          "endTime": 169.24,
+          "duration": 0.08
+        },
+        {
+          "text": "know",
+          "time": 169.17,
+          "endTime": 170.1,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 170.1,
+      "endTime": 175.16,
+      "duration": 5.06,
+      "text": "I'm dyin' yeah yeah",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 170.1,
+          "endTime": 170.29,
+          "duration": 0.19
+        },
+        {
+          "text": "dyin'",
+          "time": 170.29,
+          "endTime": 171.51,
+          "duration": 1.22
+        },
+        {
+          "text": "yeah",
+          "time": 171.51,
+          "endTime": 172.16,
+          "duration": 0.65
+        },
+        {
+          "text": "yeah",
+          "time": 172.16,
+          "endTime": 175.16,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI remember when you used to hold my hand\nNow you actin' like a ghost girl\nLive forever with a smile stuck on your face\nYou think he know you but I know you the most girl\nYou will never find another one just like me\nLong nights gettin' high on the coast girl\nTwo weeks and I still got the same old jeans on\nNever got a girl when I need one\nI see your face when I look out the window\nI think about her every time that I sniff blow\nIf you love me hit me up on the flip phone\nI'm dyin' I don't think that my b***h know\nI'm dyin' I don't think that my b***h know\nI'm dyin' I don't think that my b***h know\nI'm dyin' yeah yeah\nI remember when you used to hold my hand\nNow you actin' like a ghost girl\nLive forever with a smile stuck on your face\nYou think he know you but I know you the most girl\nYou will never find another one just like me\nLong nights gettin' high on the coast girl\nTwo weeks and I still got the same old jeans on\nNever got a girl when I need one\nI see your face when I look out the window\nI think about her every time that I sniff blow\nIf you love me hit me up on the flip phone\nI'm dyin' I don't think that my b***h know\nI don't think that my b***h know\nI'm dyin' I don't think that my b***h know\nI'm dyin' I don't think that my b***h know\nI'm dyin' yeah yeah"
+}

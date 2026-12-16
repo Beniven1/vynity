@@ -1,0 +1,1632 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 26.91,
+      "duration": 26.91,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 27.21,
+      "endTime": 29.79,
+      "duration": 2.58,
+      "text": "Se oye un grito",
+      "words": [
+        {
+          "text": "Se",
+          "time": 27.21,
+          "endTime": 27.37,
+          "duration": 0.16
+        },
+        {
+          "text": "oye",
+          "time": 27.37,
+          "endTime": 27.55,
+          "duration": 0.18
+        },
+        {
+          "text": "un",
+          "time": 27.55,
+          "endTime": 27.71,
+          "duration": 0.16
+        },
+        {
+          "text": "grito",
+          "time": 27.71,
+          "endTime": 29.79,
+          "duration": 2.08
+        }
+      ]
+    },
+    {
+      "time": 29.79,
+      "endTime": 32.32,
+      "duration": 2.53,
+      "text": "Un lamento",
+      "words": [
+        {
+          "text": "Un",
+          "time": 29.79,
+          "endTime": 30.03,
+          "duration": 0.24
+        },
+        {
+          "text": "lamento",
+          "time": 30.03,
+          "endTime": 32.32,
+          "duration": 2.29
+        }
+      ]
+    },
+    {
+      "time": 32.32,
+      "endTime": 35.14,
+      "duration": 2.82,
+      "text": "Un sollozo",
+      "words": [
+        {
+          "text": "Un",
+          "time": 32.32,
+          "endTime": 32.56,
+          "duration": 0.24
+        },
+        {
+          "text": "sollozo",
+          "time": 32.56,
+          "endTime": 35.14,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 35.14,
+      "endTime": 37.87,
+      "duration": 2.73,
+      "text": "Mucha gente está alarmada",
+      "words": [
+        {
+          "text": "Mucha",
+          "time": 35.14,
+          "endTime": 35.36,
+          "duration": 0.22
+        },
+        {
+          "text": "gente",
+          "time": 35.36,
+          "endTime": 36.07,
+          "duration": 0.71
+        },
+        {
+          "text": "está",
+          "time": 36.07,
+          "endTime": 36.49,
+          "duration": 0.42
+        },
+        {
+          "text": "alarmada",
+          "time": 36.49,
+          "endTime": 37.87,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 37.87,
+      "endTime": 40.27,
+      "duration": 2.4,
+      "text": "Qué ha pasado",
+      "words": [
+        {
+          "text": "Qué",
+          "time": 37.87,
+          "endTime": 38.06,
+          "duration": 0.19
+        },
+        {
+          "text": "ha",
+          "time": 38.06,
+          "endTime": 38.25,
+          "duration": 0.19
+        },
+        {
+          "text": "pasado",
+          "time": 38.25,
+          "endTime": 40.27,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 40.27,
+      "endTime": 42.77,
+      "duration": 2.5,
+      "text": "Se preguntan",
+      "words": [
+        {
+          "text": "Se",
+          "time": 40.27,
+          "endTime": 40.49,
+          "duration": 0.22
+        },
+        {
+          "text": "preguntan",
+          "time": 40.49,
+          "endTime": 42.77,
+          "duration": 2.28
+        }
+      ]
+    },
+    {
+      "time": 42.77,
+      "endTime": 45.55,
+      "duration": 2.78,
+      "text": "Qué ha pasado",
+      "words": [
+        {
+          "text": "Qué",
+          "time": 42.77,
+          "endTime": 42.96,
+          "duration": 0.19
+        },
+        {
+          "text": "ha",
+          "time": 42.96,
+          "endTime": 43.22,
+          "duration": 0.26
+        },
+        {
+          "text": "pasado",
+          "time": 43.22,
+          "endTime": 45.55,
+          "duration": 2.33
+        }
+      ]
+    },
+    {
+      "time": 45.55,
+      "endTime": 58.78,
+      "duration": 13.23,
+      "text": "En el mundo",
+      "words": [
+        {
+          "text": "En",
+          "time": 45.55,
+          "endTime": 45.73,
+          "duration": 0.18
+        },
+        {
+          "text": "el",
+          "time": 45.73,
+          "endTime": 45.9,
+          "duration": 0.17
+        },
+        {
+          "text": "mundo",
+          "time": 45.9,
+          "endTime": 58.78,
+          "duration": 12.88
+        }
+      ]
+    },
+    {
+      "time": 58.78,
+      "endTime": 63.83,
+      "duration": 5.05,
+      "text": "Una joven va gritando",
+      "words": [
+        {
+          "text": "Una",
+          "time": 58.78,
+          "endTime": 58.99,
+          "duration": 0.21
+        },
+        {
+          "text": "joven",
+          "time": 58.99,
+          "endTime": 59.44,
+          "duration": 0.45
+        },
+        {
+          "text": "va",
+          "time": 59.44,
+          "endTime": 59.68,
+          "duration": 0.24
+        },
+        {
+          "text": "gritando",
+          "time": 59.68,
+          "endTime": 63.83,
+          "duration": 4.15
+        }
+      ]
+    },
+    {
+      "time": 63.83,
+      "endTime": 69.21,
+      "duration": 5.38,
+      "text": "Mamá",
+      "words": [
+        {
+          "text": "Mamá",
+          "time": 63.83,
+          "endTime": 69.21,
+          "duration": 5.38
+        }
+      ]
+    },
+    {
+      "time": 69.21,
+      "endTime": 74.07,
+      "duration": 4.86,
+      "text": "Un esposo va buscando",
+      "words": [
+        {
+          "text": "Un",
+          "time": 69.21,
+          "endTime": 69.43,
+          "duration": 0.22
+        },
+        {
+          "text": "esposo",
+          "time": 69.43,
+          "endTime": 69.98,
+          "duration": 0.55
+        },
+        {
+          "text": "va",
+          "time": 69.98,
+          "endTime": 70.23,
+          "duration": 0.25
+        },
+        {
+          "text": "buscando",
+          "time": 70.23,
+          "endTime": 74.07,
+          "duration": 3.84
+        }
+      ]
+    },
+    {
+      "time": 74.07,
+      "endTime": 89.88,
+      "duration": 15.81,
+      "text": "Su familia",
+      "words": [
+        {
+          "text": "Su",
+          "time": 74.07,
+          "endTime": 74.31,
+          "duration": 0.24
+        },
+        {
+          "text": "familia",
+          "time": 74.31,
+          "endTime": 89.88,
+          "duration": 15.57
+        }
+      ]
+    },
+    {
+      "time": 89.88,
+      "endTime": 92.28,
+      "duration": 2.4,
+      "text": "Unos dicen",
+      "words": [
+        {
+          "text": "Unos",
+          "time": 89.88,
+          "endTime": 90.14,
+          "duration": 0.26
+        },
+        {
+          "text": "dicen",
+          "time": 90.14,
+          "endTime": 92.28,
+          "duration": 2.14
+        }
+      ]
+    },
+    {
+      "time": 92.28,
+      "endTime": 95.07,
+      "duration": 2.79,
+      "text": "Que una nave",
+      "words": [
+        {
+          "text": "Que",
+          "time": 92.28,
+          "endTime": 92.49,
+          "duration": 0.21
+        },
+        {
+          "text": "una",
+          "time": 92.49,
+          "endTime": 92.76,
+          "duration": 0.27
+        },
+        {
+          "text": "nave",
+          "time": 92.76,
+          "endTime": 95.07,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 95.07,
+      "endTime": 97.67,
+      "duration": 2.6,
+      "text": "Mucha gente",
+      "words": [
+        {
+          "text": "Mucha",
+          "time": 95.07,
+          "endTime": 95.25,
+          "duration": 0.18
+        },
+        {
+          "text": "gente",
+          "time": 95.25,
+          "endTime": 97.67,
+          "duration": 2.42
+        }
+      ]
+    },
+    {
+      "time": 97.67,
+      "endTime": 100.28,
+      "duration": 2.61,
+      "text": "Se llevó",
+      "words": [
+        {
+          "text": "Se",
+          "time": 97.67,
+          "endTime": 97.95,
+          "duration": 0.28
+        },
+        {
+          "text": "llevó",
+          "time": 97.95,
+          "endTime": 100.28,
+          "duration": 2.33
+        }
+      ]
+    },
+    {
+      "time": 100.28,
+      "endTime": 102.86,
+      "duration": 2.58,
+      "text": "Pero escuchen",
+      "words": [
+        {
+          "text": "Pero",
+          "time": 100.28,
+          "endTime": 100.55,
+          "duration": 0.27
+        },
+        {
+          "text": "escuchen",
+          "time": 100.55,
+          "endTime": 102.86,
+          "duration": 2.31
+        }
+      ]
+    },
+    {
+      "time": 102.86,
+      "endTime": 105.37,
+      "duration": 2.51,
+      "text": "A lo lejos",
+      "words": [
+        {
+          "text": "A",
+          "time": 102.86,
+          "endTime": 103.06,
+          "duration": 0.2
+        },
+        {
+          "text": "lo",
+          "time": 103.06,
+          "endTime": 103.27,
+          "duration": 0.21
+        },
+        {
+          "text": "lejos",
+          "time": 103.27,
+          "endTime": 105.37,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 105.37,
+      "endTime": 108,
+      "duration": 2.63,
+      "text": "Alguien grita",
+      "words": [
+        {
+          "text": "Alguien",
+          "time": 105.37,
+          "endTime": 105.67,
+          "duration": 0.3
+        },
+        {
+          "text": "grita",
+          "time": 105.67,
+          "endTime": 108,
+          "duration": 2.33
+        }
+      ]
+    },
+    {
+      "time": 108,
+      "endTime": 110.82,
+      "duration": 2.82,
+      "text": "Alguien grita",
+      "words": [
+        {
+          "text": "Alguien",
+          "time": 108,
+          "endTime": 108.32,
+          "duration": 0.32
+        },
+        {
+          "text": "grita",
+          "time": 108.32,
+          "endTime": 110.82,
+          "duration": 2.5
+        }
+      ]
+    },
+    {
+      "time": 110.82,
+      "endTime": 113.34,
+      "duration": 2.52,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 110.82,
+          "endTime": 111.09,
+          "duration": 0.27
+        },
+        {
+          "text": "vino",
+          "time": 111.09,
+          "endTime": 113.34,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 113.34,
+      "endTime": 115.84,
+      "duration": 2.5,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 113.34,
+          "endTime": 113.59,
+          "duration": 0.25
+        },
+        {
+          "text": "vino",
+          "time": 113.59,
+          "endTime": 115.84,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 115.84,
+      "endTime": 118.55,
+      "duration": 2.71,
+      "text": "Y su pueblo",
+      "words": [
+        {
+          "text": "Y",
+          "time": 115.84,
+          "endTime": 116.04,
+          "duration": 0.2
+        },
+        {
+          "text": "su",
+          "time": 116.04,
+          "endTime": 116.35,
+          "duration": 0.31
+        },
+        {
+          "text": "pueblo",
+          "time": 116.35,
+          "endTime": 118.55,
+          "duration": 2.2
+        }
+      ]
+    },
+    {
+      "time": 118.55,
+      "endTime": 121.14,
+      "duration": 2.59,
+      "text": "Se llevó",
+      "words": [
+        {
+          "text": "Se",
+          "time": 118.55,
+          "endTime": 118.85,
+          "duration": 0.3
+        },
+        {
+          "text": "llevó",
+          "time": 118.85,
+          "endTime": 121.14,
+          "duration": 2.29
+        }
+      ]
+    },
+    {
+      "time": 121.14,
+      "endTime": 123.74,
+      "duration": 2.6,
+      "text": "No hay remedio",
+      "words": [
+        {
+          "text": "No",
+          "time": 121.14,
+          "endTime": 121.32,
+          "duration": 0.18
+        },
+        {
+          "text": "hay",
+          "time": 121.32,
+          "endTime": 121.57,
+          "duration": 0.25
+        },
+        {
+          "text": "remedio",
+          "time": 121.57,
+          "endTime": 123.74,
+          "duration": 2.17
+        }
+      ]
+    },
+    {
+      "time": 123.74,
+      "endTime": 126.38,
+      "duration": 2.64,
+      "text": "No hay salida",
+      "words": [
+        {
+          "text": "No",
+          "time": 123.74,
+          "endTime": 123.94,
+          "duration": 0.2
+        },
+        {
+          "text": "hay",
+          "time": 123.94,
+          "endTime": 124.21,
+          "duration": 0.27
+        },
+        {
+          "text": "salida",
+          "time": 124.21,
+          "endTime": 126.38,
+          "duration": 2.17
+        }
+      ]
+    },
+    {
+      "time": 126.38,
+      "endTime": 132.08,
+      "duration": 5.7,
+      "text": "Es la gran tribulación",
+      "words": [
+        {
+          "text": "Es",
+          "time": 126.38,
+          "endTime": 126.58,
+          "duration": 0.2
+        },
+        {
+          "text": "la",
+          "time": 126.58,
+          "endTime": 126.92,
+          "duration": 0.34
+        },
+        {
+          "text": "gran",
+          "time": 126.92,
+          "endTime": 128.56,
+          "duration": 1.64
+        },
+        {
+          "text": "tribulación",
+          "time": 128.56,
+          "endTime": 132.08,
+          "duration": 3.52
+        }
+      ]
+    },
+    {
+      "time": 132.08,
+      "endTime": 134.57,
+      "duration": 2.49,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 132.08,
+          "endTime": 132.33,
+          "duration": 0.25
+        },
+        {
+          "text": "vino",
+          "time": 132.33,
+          "endTime": 134.57,
+          "duration": 2.24
+        }
+      ]
+    },
+    {
+      "time": 134.57,
+      "endTime": 137.14,
+      "duration": 2.57,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 134.57,
+          "endTime": 134.9,
+          "duration": 0.33
+        },
+        {
+          "text": "vino",
+          "time": 134.9,
+          "endTime": 137.14,
+          "duration": 2.24
+        }
+      ]
+    },
+    {
+      "time": 137.14,
+      "endTime": 142.42,
+      "duration": 5.28,
+      "text": "Y su pueblo se llevó",
+      "words": [
+        {
+          "text": "Y",
+          "time": 137.14,
+          "endTime": 137.37,
+          "duration": 0.23
+        },
+        {
+          "text": "su",
+          "time": 137.37,
+          "endTime": 137.62,
+          "duration": 0.25
+        },
+        {
+          "text": "pueblo",
+          "time": 137.62,
+          "endTime": 139.52,
+          "duration": 1.9
+        },
+        {
+          "text": "se",
+          "time": 139.52,
+          "endTime": 140.14,
+          "duration": 0.62
+        },
+        {
+          "text": "llevó",
+          "time": 140.14,
+          "endTime": 142.42,
+          "duration": 2.28
+        }
+      ]
+    },
+    {
+      "time": 142.42,
+      "endTime": 145.09,
+      "duration": 2.67,
+      "text": "No hay remedio",
+      "words": [
+        {
+          "text": "No",
+          "time": 142.42,
+          "endTime": 142.59,
+          "duration": 0.17
+        },
+        {
+          "text": "hay",
+          "time": 142.59,
+          "endTime": 142.86,
+          "duration": 0.27
+        },
+        {
+          "text": "remedio",
+          "time": 142.86,
+          "endTime": 145.09,
+          "duration": 2.23
+        }
+      ]
+    },
+    {
+      "time": 145.09,
+      "endTime": 147.93,
+      "duration": 2.84,
+      "text": "No hay salida",
+      "words": [
+        {
+          "text": "No",
+          "time": 145.09,
+          "endTime": 145.26,
+          "duration": 0.17
+        },
+        {
+          "text": "hay",
+          "time": 145.26,
+          "endTime": 145.54,
+          "duration": 0.28
+        },
+        {
+          "text": "salida",
+          "time": 145.54,
+          "endTime": 147.93,
+          "duration": 2.39
+        }
+      ]
+    },
+    {
+      "time": 147.93,
+      "endTime": 176.68,
+      "duration": 28.75,
+      "text": "Es la gran tribulación",
+      "words": [
+        {
+          "text": "Es",
+          "time": 147.93,
+          "endTime": 148.11,
+          "duration": 0.18
+        },
+        {
+          "text": "la",
+          "time": 148.11,
+          "endTime": 148.38,
+          "duration": 0.27
+        },
+        {
+          "text": "gran",
+          "time": 148.38,
+          "endTime": 149.9,
+          "duration": 1.52
+        },
+        {
+          "text": "tribulación",
+          "time": 149.9,
+          "endTime": 176.68,
+          "duration": 26.78
+        }
+      ]
+    },
+    {
+      "time": 176.68,
+      "endTime": 179.48,
+      "duration": 2.8,
+      "text": "Se oye un grito",
+      "words": [
+        {
+          "text": "Se",
+          "time": 176.68,
+          "endTime": 176.85,
+          "duration": 0.17
+        },
+        {
+          "text": "oye",
+          "time": 176.85,
+          "endTime": 177.02,
+          "duration": 0.17
+        },
+        {
+          "text": "un",
+          "time": 177.02,
+          "endTime": 177.19,
+          "duration": 0.17
+        },
+        {
+          "text": "grito",
+          "time": 177.19,
+          "endTime": 179.48,
+          "duration": 2.29
+        }
+      ]
+    },
+    {
+      "time": 179.48,
+      "endTime": 182.16,
+      "duration": 2.68,
+      "text": "Un lamento",
+      "words": [
+        {
+          "text": "Un",
+          "time": 179.48,
+          "endTime": 179.79,
+          "duration": 0.31
+        },
+        {
+          "text": "lamento",
+          "time": 179.79,
+          "endTime": 182.16,
+          "duration": 2.37
+        }
+      ]
+    },
+    {
+      "time": 182.16,
+      "endTime": 184.79,
+      "duration": 2.63,
+      "text": "Un sollozo",
+      "words": [
+        {
+          "text": "Un",
+          "time": 182.16,
+          "endTime": 182.43,
+          "duration": 0.27
+        },
+        {
+          "text": "sollozo",
+          "time": 182.43,
+          "endTime": 184.79,
+          "duration": 2.36
+        }
+      ]
+    },
+    {
+      "time": 184.79,
+      "endTime": 185.65,
+      "duration": 0.86,
+      "text": "Mucha gente",
+      "words": [
+        {
+          "text": "Mucha",
+          "time": 184.79,
+          "endTime": 185.12,
+          "duration": 0.33
+        },
+        {
+          "text": "gente",
+          "time": 185.12,
+          "endTime": 185.65,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 185.65,
+      "endTime": 187.47,
+      "duration": 1.82,
+      "text": "Está alarmada",
+      "words": [
+        {
+          "text": "Está",
+          "time": 185.65,
+          "endTime": 186.05,
+          "duration": 0.4
+        },
+        {
+          "text": "alarmada",
+          "time": 186.05,
+          "endTime": 187.47,
+          "duration": 1.42
+        }
+      ]
+    },
+    {
+      "time": 187.47,
+      "endTime": 189.99,
+      "duration": 2.52,
+      "text": "Qué ha pasado",
+      "words": [
+        {
+          "text": "Qué",
+          "time": 187.47,
+          "endTime": 187.66,
+          "duration": 0.19
+        },
+        {
+          "text": "ha",
+          "time": 187.66,
+          "endTime": 187.87,
+          "duration": 0.21
+        },
+        {
+          "text": "pasado",
+          "time": 187.87,
+          "endTime": 189.99,
+          "duration": 2.12
+        }
+      ]
+    },
+    {
+      "time": 189.99,
+      "endTime": 192.65,
+      "duration": 2.66,
+      "text": "Se preguntan",
+      "words": [
+        {
+          "text": "Se",
+          "time": 189.99,
+          "endTime": 190.25,
+          "duration": 0.26
+        },
+        {
+          "text": "preguntan",
+          "time": 190.25,
+          "endTime": 192.65,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 192.65,
+      "endTime": 195.28,
+      "duration": 2.63,
+      "text": "Qué ha pasado",
+      "words": [
+        {
+          "text": "Qué",
+          "time": 192.65,
+          "endTime": 192.86,
+          "duration": 0.21
+        },
+        {
+          "text": "ha",
+          "time": 192.86,
+          "endTime": 193.09,
+          "duration": 0.23
+        },
+        {
+          "text": "pasado",
+          "time": 193.09,
+          "endTime": 195.28,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 195.28,
+      "endTime": 208.69,
+      "duration": 13.41,
+      "text": "En el mundo",
+      "words": [
+        {
+          "text": "En",
+          "time": 195.28,
+          "endTime": 195.49,
+          "duration": 0.21
+        },
+        {
+          "text": "el",
+          "time": 195.49,
+          "endTime": 195.71,
+          "duration": 0.22
+        },
+        {
+          "text": "mundo",
+          "time": 195.71,
+          "endTime": 208.69,
+          "duration": 12.98
+        }
+      ]
+    },
+    {
+      "time": 208.69,
+      "endTime": 214.03,
+      "duration": 5.34,
+      "text": "Una joven va gritando",
+      "words": [
+        {
+          "text": "Una",
+          "time": 208.69,
+          "endTime": 208.92,
+          "duration": 0.23
+        },
+        {
+          "text": "joven",
+          "time": 208.92,
+          "endTime": 209.34,
+          "duration": 0.42
+        },
+        {
+          "text": "va",
+          "time": 209.34,
+          "endTime": 209.59,
+          "duration": 0.25
+        },
+        {
+          "text": "gritando",
+          "time": 209.59,
+          "endTime": 214.03,
+          "duration": 4.44
+        }
+      ]
+    },
+    {
+      "time": 214.03,
+      "endTime": 219.06,
+      "duration": 5.03,
+      "text": "Mamá",
+      "words": [
+        {
+          "text": "Mamá",
+          "time": 214.03,
+          "endTime": 219.06,
+          "duration": 5.03
+        }
+      ]
+    },
+    {
+      "time": 219.06,
+      "endTime": 224.22,
+      "duration": 5.16,
+      "text": "Un esposo va buscando",
+      "words": [
+        {
+          "text": "Un",
+          "time": 219.06,
+          "endTime": 219.4,
+          "duration": 0.34
+        },
+        {
+          "text": "esposo",
+          "time": 219.4,
+          "endTime": 219.99,
+          "duration": 0.59
+        },
+        {
+          "text": "va",
+          "time": 219.99,
+          "endTime": 220.21,
+          "duration": 0.22
+        },
+        {
+          "text": "buscando",
+          "time": 220.21,
+          "endTime": 224.22,
+          "duration": 4.01
+        }
+      ]
+    },
+    {
+      "time": 224.22,
+      "endTime": 240.2,
+      "duration": 15.98,
+      "text": "Su familia",
+      "words": [
+        {
+          "text": "Su",
+          "time": 224.22,
+          "endTime": 224.48,
+          "duration": 0.26
+        },
+        {
+          "text": "familia",
+          "time": 224.48,
+          "endTime": 240.2,
+          "duration": 15.72
+        }
+      ]
+    },
+    {
+      "time": 240.2,
+      "endTime": 242.69,
+      "duration": 2.49,
+      "text": "Unos dicen",
+      "words": [
+        {
+          "text": "Unos",
+          "time": 240.2,
+          "endTime": 240.44,
+          "duration": 0.24
+        },
+        {
+          "text": "dicen",
+          "time": 240.44,
+          "endTime": 242.69,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 242.69,
+      "endTime": 245.35,
+      "duration": 2.66,
+      "text": "Que una nave",
+      "words": [
+        {
+          "text": "Que",
+          "time": 242.69,
+          "endTime": 242.9,
+          "duration": 0.21
+        },
+        {
+          "text": "una",
+          "time": 242.9,
+          "endTime": 243.09,
+          "duration": 0.19
+        },
+        {
+          "text": "nave",
+          "time": 243.09,
+          "endTime": 245.35,
+          "duration": 2.26
+        }
+      ]
+    },
+    {
+      "time": 245.35,
+      "endTime": 247.77,
+      "duration": 2.42,
+      "text": "Mucha gente",
+      "words": [
+        {
+          "text": "Mucha",
+          "time": 245.35,
+          "endTime": 245.61,
+          "duration": 0.26
+        },
+        {
+          "text": "gente",
+          "time": 245.61,
+          "endTime": 247.77,
+          "duration": 2.16
+        }
+      ]
+    },
+    {
+      "time": 247.77,
+      "endTime": 250.63,
+      "duration": 2.86,
+      "text": "Se llevó",
+      "words": [
+        {
+          "text": "Se",
+          "time": 247.77,
+          "endTime": 248.25,
+          "duration": 0.48
+        },
+        {
+          "text": "llevó",
+          "time": 248.25,
+          "endTime": 250.63,
+          "duration": 2.38
+        }
+      ]
+    },
+    {
+      "time": 250.63,
+      "endTime": 253.28,
+      "duration": 2.65,
+      "text": "Pero escuchen",
+      "words": [
+        {
+          "text": "Pero",
+          "time": 250.63,
+          "endTime": 250.91,
+          "duration": 0.28
+        },
+        {
+          "text": "escuchen",
+          "time": 250.91,
+          "endTime": 253.28,
+          "duration": 2.37
+        }
+      ]
+    },
+    {
+      "time": 253.28,
+      "endTime": 255.88,
+      "duration": 2.6,
+      "text": "A lo lejos",
+      "words": [
+        {
+          "text": "A",
+          "time": 253.28,
+          "endTime": 253.48,
+          "duration": 0.2
+        },
+        {
+          "text": "lo",
+          "time": 253.48,
+          "endTime": 253.67,
+          "duration": 0.19
+        },
+        {
+          "text": "lejos",
+          "time": 253.67,
+          "endTime": 255.88,
+          "duration": 2.21
+        }
+      ]
+    },
+    {
+      "time": 255.88,
+      "endTime": 258.35,
+      "duration": 2.47,
+      "text": "Alguien grita",
+      "words": [
+        {
+          "text": "Alguien",
+          "time": 255.88,
+          "endTime": 256.16,
+          "duration": 0.28
+        },
+        {
+          "text": "grita",
+          "time": 256.16,
+          "endTime": 258.35,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 258.35,
+      "endTime": 261.14,
+      "duration": 2.79,
+      "text": "Alguien grita",
+      "words": [
+        {
+          "text": "Alguien",
+          "time": 258.35,
+          "endTime": 258.7,
+          "duration": 0.35
+        },
+        {
+          "text": "grita",
+          "time": 258.7,
+          "endTime": 261.14,
+          "duration": 2.44
+        }
+      ]
+    },
+    {
+      "time": 261.14,
+      "endTime": 263.62,
+      "duration": 2.48,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 261.14,
+          "endTime": 261.44,
+          "duration": 0.3
+        },
+        {
+          "text": "vino",
+          "time": 261.44,
+          "endTime": 263.62,
+          "duration": 2.18
+        }
+      ]
+    },
+    {
+      "time": 263.62,
+      "endTime": 266.32,
+      "duration": 2.7,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 263.62,
+          "endTime": 263.88,
+          "duration": 0.26
+        },
+        {
+          "text": "vino",
+          "time": 263.88,
+          "endTime": 266.32,
+          "duration": 2.44
+        }
+      ]
+    },
+    {
+      "time": 266.32,
+      "endTime": 268.85,
+      "duration": 2.53,
+      "text": "Y su pueblo",
+      "words": [
+        {
+          "text": "Y",
+          "time": 266.32,
+          "endTime": 266.53,
+          "duration": 0.21
+        },
+        {
+          "text": "su",
+          "time": 266.53,
+          "endTime": 266.84,
+          "duration": 0.31
+        },
+        {
+          "text": "pueblo",
+          "time": 266.84,
+          "endTime": 268.85,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 268.85,
+      "endTime": 271.49,
+      "duration": 2.64,
+      "text": "Se llevó",
+      "words": [
+        {
+          "text": "Se",
+          "time": 268.85,
+          "endTime": 269.43,
+          "duration": 0.58
+        },
+        {
+          "text": "llevó",
+          "time": 269.43,
+          "endTime": 271.49,
+          "duration": 2.06
+        }
+      ]
+    },
+    {
+      "time": 271.49,
+      "endTime": 274.04,
+      "duration": 2.55,
+      "text": "No hay remedio",
+      "words": [
+        {
+          "text": "No",
+          "time": 271.49,
+          "endTime": 271.68,
+          "duration": 0.19
+        },
+        {
+          "text": "hay",
+          "time": 271.68,
+          "endTime": 271.95,
+          "duration": 0.27
+        },
+        {
+          "text": "remedio",
+          "time": 271.95,
+          "endTime": 274.04,
+          "duration": 2.09
+        }
+      ]
+    },
+    {
+      "time": 274.04,
+      "endTime": 276.79,
+      "duration": 2.75,
+      "text": "No hay salida",
+      "words": [
+        {
+          "text": "No",
+          "time": 274.04,
+          "endTime": 274.21,
+          "duration": 0.17
+        },
+        {
+          "text": "hay",
+          "time": 274.21,
+          "endTime": 274.46,
+          "duration": 0.25
+        },
+        {
+          "text": "salida",
+          "time": 274.46,
+          "endTime": 276.79,
+          "duration": 2.33
+        }
+      ]
+    },
+    {
+      "time": 276.79,
+      "endTime": 282.26,
+      "duration": 5.47,
+      "text": "Es la gran tribulación",
+      "words": [
+        {
+          "text": "Es",
+          "time": 276.79,
+          "endTime": 276.98,
+          "duration": 0.19
+        },
+        {
+          "text": "la",
+          "time": 276.98,
+          "endTime": 277.27,
+          "duration": 0.29
+        },
+        {
+          "text": "gran",
+          "time": 277.27,
+          "endTime": 278.87,
+          "duration": 1.6
+        },
+        {
+          "text": "tribulación",
+          "time": 278.87,
+          "endTime": 282.26,
+          "duration": 3.39
+        }
+      ]
+    },
+    {
+      "time": 282.26,
+      "endTime": 284.81,
+      "duration": 2.55,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 282.26,
+          "endTime": 282.56,
+          "duration": 0.3
+        },
+        {
+          "text": "vino",
+          "time": 282.56,
+          "endTime": 284.81,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 284.81,
+      "endTime": 287.33,
+      "duration": 2.52,
+      "text": "Cristo vino",
+      "words": [
+        {
+          "text": "Cristo",
+          "time": 284.81,
+          "endTime": 285.15,
+          "duration": 0.34
+        },
+        {
+          "text": "vino",
+          "time": 285.15,
+          "endTime": 287.33,
+          "duration": 2.18
+        }
+      ]
+    },
+    {
+      "time": 287.33,
+      "endTime": 292.56,
+      "duration": 5.23,
+      "text": "Y su pueblo se llevó",
+      "words": [
+        {
+          "text": "Y",
+          "time": 287.33,
+          "endTime": 287.55,
+          "duration": 0.22
+        },
+        {
+          "text": "su",
+          "time": 287.55,
+          "endTime": 287.84,
+          "duration": 0.29
+        },
+        {
+          "text": "pueblo",
+          "time": 287.84,
+          "endTime": 289.88,
+          "duration": 2.04
+        },
+        {
+          "text": "se",
+          "time": 289.88,
+          "endTime": 290.4,
+          "duration": 0.52
+        },
+        {
+          "text": "llevó",
+          "time": 290.4,
+          "endTime": 292.56,
+          "duration": 2.16
+        }
+      ]
+    },
+    {
+      "time": 292.56,
+      "endTime": 295.19,
+      "duration": 2.63,
+      "text": "No hay remedio",
+      "words": [
+        {
+          "text": "No",
+          "time": 292.56,
+          "endTime": 292.74,
+          "duration": 0.18
+        },
+        {
+          "text": "hay",
+          "time": 292.74,
+          "endTime": 293.04,
+          "duration": 0.3
+        },
+        {
+          "text": "remedio",
+          "time": 293.04,
+          "endTime": 295.19,
+          "duration": 2.15
+        }
+      ]
+    },
+    {
+      "time": 295.19,
+      "endTime": 297.96,
+      "duration": 2.77,
+      "text": "No hay salida",
+      "words": [
+        {
+          "text": "No",
+          "time": 295.19,
+          "endTime": 295.39,
+          "duration": 0.2
+        },
+        {
+          "text": "hay",
+          "time": 295.39,
+          "endTime": 295.68,
+          "duration": 0.29
+        },
+        {
+          "text": "salida",
+          "time": 295.68,
+          "endTime": 297.96,
+          "duration": 2.28
+        }
+      ]
+    },
+    {
+      "time": 297.96,
+      "endTime": 303.19,
+      "duration": 5.23,
+      "text": "Es la gran tribulación",
+      "words": [
+        {
+          "text": "Es",
+          "time": 297.96,
+          "endTime": 298.17,
+          "duration": 0.21
+        },
+        {
+          "text": "la",
+          "time": 298.17,
+          "endTime": 298.41,
+          "duration": 0.24
+        },
+        {
+          "text": "gran",
+          "time": 298.41,
+          "endTime": 300.19,
+          "duration": 1.78
+        },
+        {
+          "text": "tribulación",
+          "time": 300.19,
+          "endTime": 303.19,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nSe oye un grito\nUn lamento\nUn sollozo\nMucha gente está alarmada\nQué ha pasado\nSe preguntan\nQué ha pasado\nEn el mundo\nUna joven va gritando\nMamá\nUn esposo va buscando\nSu familia\nUnos dicen\nQue una nave\nMucha gente\nSe llevó\nPero escuchen\nA lo lejos\nAlguien grita\nAlguien grita\nCristo vino\nCristo vino\nY su pueblo\nSe llevó\nNo hay remedio\nNo hay salida\nEs la gran tribulación\nCristo vino\nCristo vino\nY su pueblo se llevó\nNo hay remedio\nNo hay salida\nEs la gran tribulación\nSe oye un grito\nUn lamento\nUn sollozo\nMucha gente\nEstá alarmada\nQué ha pasado\nSe preguntan\nQué ha pasado\nEn el mundo\nUna joven va gritando\nMamá\nUn esposo va buscando\nSu familia\nUnos dicen\nQue una nave\nMucha gente\nSe llevó\nPero escuchen\nA lo lejos\nAlguien grita\nAlguien grita\nCristo vino\nCristo vino\nY su pueblo\nSe llevó\nNo hay remedio\nNo hay salida\nEs la gran tribulación\nCristo vino\nCristo vino\nY su pueblo se llevó\nNo hay remedio\nNo hay salida\nEs la gran tribulación"
+}

@@ -1,0 +1,3084 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.47,
+      "endTime": 4.65,
+      "duration": 4.18,
+      "text": "I can never let you go, go, go",
+      "words": [
+        {
+          "text": "I",
+          "time": 0.47,
+          "endTime": 0.79,
+          "duration": 0.32
+        },
+        {
+          "text": "can",
+          "time": 0.79,
+          "endTime": 1.3,
+          "duration": 0.51
+        },
+        {
+          "text": "never",
+          "time": 1.3,
+          "endTime": 1.88,
+          "duration": 0.58
+        },
+        {
+          "text": "let",
+          "time": 1.88,
+          "endTime": 2.17,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 2.17,
+          "endTime": 2.46,
+          "duration": 0.29
+        },
+        {
+          "text": "go,",
+          "time": 2.46,
+          "endTime": 3.33,
+          "duration": 0.87
+        },
+        {
+          "text": "go,",
+          "time": 3.33,
+          "endTime": 4.18,
+          "duration": 0.85
+        },
+        {
+          "text": "go",
+          "time": 4.18,
+          "endTime": 4.65,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 4.94,
+      "endTime": 9.36,
+      "duration": 4.42,
+      "text": "I can never let you go, go, go",
+      "words": [
+        {
+          "text": "I",
+          "time": 4.94,
+          "endTime": 5.33,
+          "duration": 0.39
+        },
+        {
+          "text": "can",
+          "time": 5.33,
+          "endTime": 5.87,
+          "duration": 0.54
+        },
+        {
+          "text": "never",
+          "time": 5.87,
+          "endTime": 6.43,
+          "duration": 0.56
+        },
+        {
+          "text": "let",
+          "time": 6.43,
+          "endTime": 6.72,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 6.72,
+          "endTime": 7.02,
+          "duration": 0.3
+        },
+        {
+          "text": "go,",
+          "time": 7.02,
+          "endTime": 7.87,
+          "duration": 0.85
+        },
+        {
+          "text": "go,",
+          "time": 7.87,
+          "endTime": 8.8,
+          "duration": 0.93
+        },
+        {
+          "text": "go",
+          "time": 8.8,
+          "endTime": 9.36,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 9.36,
+      "endTime": 13.98,
+      "duration": 4.62,
+      "text": "I can never let you go, go, go",
+      "words": [
+        {
+          "text": "I",
+          "time": 9.36,
+          "endTime": 9.87,
+          "duration": 0.51
+        },
+        {
+          "text": "can",
+          "time": 9.87,
+          "endTime": 10.46,
+          "duration": 0.59
+        },
+        {
+          "text": "never",
+          "time": 10.46,
+          "endTime": 11.02,
+          "duration": 0.56
+        },
+        {
+          "text": "let",
+          "time": 11.02,
+          "endTime": 11.28,
+          "duration": 0.26
+        },
+        {
+          "text": "you",
+          "time": 11.28,
+          "endTime": 11.59,
+          "duration": 0.31
+        },
+        {
+          "text": "go,",
+          "time": 11.59,
+          "endTime": 12.45,
+          "duration": 0.86
+        },
+        {
+          "text": "go,",
+          "time": 12.45,
+          "endTime": 13.32,
+          "duration": 0.87
+        },
+        {
+          "text": "go",
+          "time": 13.32,
+          "endTime": 13.98,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 13.98,
+      "endTime": 18.32,
+      "duration": 4.34,
+      "text": "I can never let you go, go, go",
+      "words": [
+        {
+          "text": "I",
+          "time": 13.98,
+          "endTime": 14.45,
+          "duration": 0.47
+        },
+        {
+          "text": "can",
+          "time": 14.45,
+          "endTime": 15.05,
+          "duration": 0.6
+        },
+        {
+          "text": "never",
+          "time": 15.05,
+          "endTime": 15.55,
+          "duration": 0.5
+        },
+        {
+          "text": "let",
+          "time": 15.55,
+          "endTime": 15.88,
+          "duration": 0.33
+        },
+        {
+          "text": "you",
+          "time": 15.88,
+          "endTime": 16.16,
+          "duration": 0.28
+        },
+        {
+          "text": "go,",
+          "time": 16.16,
+          "endTime": 17.01,
+          "duration": 0.85
+        },
+        {
+          "text": "go,",
+          "time": 17.01,
+          "endTime": 17.92,
+          "duration": 0.91
+        },
+        {
+          "text": "go",
+          "time": 17.92,
+          "endTime": 18.32,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 19.57,
+      "endTime": 22.71,
+      "duration": 3.14,
+      "text": "Never let me go 'cause I, 'cause I don't know",
+      "words": [
+        {
+          "text": "Never",
+          "time": 19.57,
+          "endTime": 19.86,
+          "duration": 0.29
+        },
+        {
+          "text": "let me",
+          "time": 19.86,
+          "endTime": 20.14,
+          "duration": 0.28
+        },
+        {
+          "text": "go",
+          "time": 20.14,
+          "endTime": 20.42,
+          "duration": 0.28
+        },
+        {
+          "text": "'cause",
+          "time": 20.42,
+          "endTime": 20.65,
+          "duration": 0.23
+        },
+        {
+          "text": "I,",
+          "time": 20.65,
+          "endTime": 21.36,
+          "duration": 0.71
+        },
+        {
+          "text": "'cause",
+          "time": 21.75,
+          "endTime": 21.89,
+          "duration": 0.14
+        },
+        {
+          "text": "I",
+          "time": 21.89,
+          "endTime": 22.12,
+          "duration": 0.23
+        },
+        {
+          "text": "don't",
+          "time": 22.12,
+          "endTime": 22.42,
+          "duration": 0.3
+        },
+        {
+          "text": "know",
+          "time": 22.42,
+          "endTime": 22.71,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 22.71,
+      "endTime": 25.94,
+      "duration": 3.23,
+      "text": "What I would do if you ain't by my side?",
+      "words": [
+        {
+          "text": "What",
+          "time": 22.71,
+          "endTime": 22.88,
+          "duration": 0.17
+        },
+        {
+          "text": "I",
+          "time": 22.88,
+          "endTime": 23.29,
+          "duration": 0.41
+        },
+        {
+          "text": "would",
+          "time": 23.29,
+          "endTime": 23.57,
+          "duration": 0.28
+        },
+        {
+          "text": "do",
+          "time": 23.57,
+          "endTime": 23.82,
+          "duration": 0.25
+        },
+        {
+          "text": "if",
+          "time": 23.82,
+          "endTime": 23.99,
+          "duration": 0.17
+        },
+        {
+          "text": "you",
+          "time": 23.99,
+          "endTime": 24.45,
+          "duration": 0.46
+        },
+        {
+          "text": "ain't",
+          "time": 24.45,
+          "endTime": 24.74,
+          "duration": 0.29
+        },
+        {
+          "text": "by",
+          "time": 24.74,
+          "endTime": 24.99,
+          "duration": 0.25
+        },
+        {
+          "text": "my",
+          "time": 24.99,
+          "endTime": 25.15,
+          "duration": 0.16
+        },
+        {
+          "text": "side?",
+          "time": 25.15,
+          "endTime": 25.94,
+          "duration": 0.79
+        }
+      ]
+    },
+    {
+      "time": 26.38,
+      "endTime": 30.58,
+      "duration": 4.2,
+      "text": "매일 밤 이 빨 리 지 나 가길 했 지",
+      "words": [
+        {
+          "text": "매일",
+          "time": 26.38,
+          "endTime": 27.09,
+          "duration": 0.71
+        },
+        {
+          "text": "밤",
+          "time": 27.3,
+          "endTime": 27.85,
+          "duration": 0.55
+        },
+        {
+          "text": "이",
+          "time": 27.85,
+          "endTime": 28.12,
+          "duration": 0.27
+        },
+        {
+          "text": "빨",
+          "time": 28.12,
+          "endTime": 28.57,
+          "duration": 0.45
+        },
+        {
+          "text": "리",
+          "time": 28.57,
+          "endTime": 28.74,
+          "duration": 0.17
+        },
+        {
+          "text": "지",
+          "time": 28.74,
+          "endTime": 29.11,
+          "duration": 0.37
+        },
+        {
+          "text": "나",
+          "time": 29.11,
+          "endTime": 29.36,
+          "duration": 0.25
+        },
+        {
+          "text": "가길",
+          "time": 29.36,
+          "endTime": 29.77,
+          "duration": 0.41
+        },
+        {
+          "text": "했",
+          "time": 29.77,
+          "endTime": 30.21,
+          "duration": 0.44
+        },
+        {
+          "text": "지",
+          "time": 30.21,
+          "endTime": 30.58,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 30.81,
+      "endTime": 36.55,
+      "duration": 5.74,
+      "text": "혼 자 가 되어 가 니 까 이젠 알 았 으 니 까 Yeah",
+      "words": [
+        {
+          "text": "혼",
+          "time": 30.81,
+          "endTime": 31.03,
+          "duration": 0.22
+        },
+        {
+          "text": "자",
+          "time": 31.03,
+          "endTime": 31.29,
+          "duration": 0.26
+        },
+        {
+          "text": "가",
+          "time": 31.29,
+          "endTime": 31.57,
+          "duration": 0.28
+        },
+        {
+          "text": "되어",
+          "time": 31.57,
+          "endTime": 31.89,
+          "duration": 0.32
+        },
+        {
+          "text": "가",
+          "time": 31.89,
+          "endTime": 32.17,
+          "duration": 0.28
+        },
+        {
+          "text": "니",
+          "time": 32.17,
+          "endTime": 32.63,
+          "duration": 0.46
+        },
+        {
+          "text": "까",
+          "time": 32.63,
+          "endTime": 32.88,
+          "duration": 0.25
+        },
+        {
+          "text": "이젠",
+          "time": 33.05,
+          "endTime": 33.31,
+          "duration": 0.26
+        },
+        {
+          "text": "알",
+          "time": 33.31,
+          "endTime": 33.57,
+          "duration": 0.26
+        },
+        {
+          "text": "았",
+          "time": 33.57,
+          "endTime": 33.86,
+          "duration": 0.29
+        },
+        {
+          "text": "으",
+          "time": 33.86,
+          "endTime": 34.18,
+          "duration": 0.32
+        },
+        {
+          "text": "니",
+          "time": 34.18,
+          "endTime": 34.75,
+          "duration": 0.57
+        },
+        {
+          "text": "까",
+          "time": 34.75,
+          "endTime": 35.63,
+          "duration": 0.88
+        },
+        {
+          "text": "Yeah",
+          "time": 35.9,
+          "endTime": 36.55,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 36.49,
+      "endTime": 38.18,
+      "duration": 1.69,
+      "text": "So where you at when I need you most?",
+      "words": [
+        {
+          "text": "So",
+          "time": 36.49,
+          "endTime": 36.74,
+          "duration": 0.25
+        },
+        {
+          "text": "where you",
+          "time": 36.74,
+          "endTime": 37.01,
+          "duration": 0.27
+        },
+        {
+          "text": "at",
+          "time": 37.01,
+          "endTime": 37.32,
+          "duration": 0.31
+        },
+        {
+          "text": "when I need you",
+          "time": 37.32,
+          "endTime": 37.91,
+          "duration": 0.59
+        },
+        {
+          "text": "most?",
+          "time": 37.91,
+          "endTime": 38.18,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 38.18,
+      "endTime": 39.29,
+      "duration": 1.11,
+      "text": "We should probably raise a toast",
+      "words": [
+        {
+          "text": "We should",
+          "time": 38.18,
+          "endTime": 38.48,
+          "duration": 0.3
+        },
+        {
+          "text": "probably",
+          "time": 38.48,
+          "endTime": 38.75,
+          "duration": 0.27
+        },
+        {
+          "text": "raise a",
+          "time": 38.75,
+          "endTime": 39.02,
+          "duration": 0.27
+        },
+        {
+          "text": "toast",
+          "time": 39.02,
+          "endTime": 39.29,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 39.29,
+      "endTime": 41.32,
+      "duration": 2.03,
+      "text": "For the times that you never called me",
+      "words": [
+        {
+          "text": "For the",
+          "time": 39.29,
+          "endTime": 39.57,
+          "duration": 0.28
+        },
+        {
+          "text": "times",
+          "time": 39.57,
+          "endTime": 39.87,
+          "duration": 0.3
+        },
+        {
+          "text": "that you",
+          "time": 39.87,
+          "endTime": 40.18,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "time": 40.18,
+          "endTime": 40.73,
+          "duration": 0.55
+        },
+        {
+          "text": "called me",
+          "time": 40.73,
+          "endTime": 41.32,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 41.27,
+      "endTime": 44.14,
+      "duration": 2.87,
+      "text": "Baby 아 알아야 해 날 너 없 이 보낸 그 날 들은",
+      "words": [
+        {
+          "text": "Baby",
+          "time": 41.27,
+          "endTime": 41.59,
+          "duration": 0.32
+        },
+        {
+          "text": "아",
+          "time": 41.59,
+          "endTime": 41.87,
+          "duration": 0.28
+        },
+        {
+          "text": "알아야 해",
+          "time": 41.87,
+          "endTime": 42.46,
+          "duration": 0.59
+        },
+        {
+          "text": "날",
+          "time": 42.46,
+          "endTime": 42.76,
+          "duration": 0.3
+        },
+        {
+          "text": "너 없",
+          "time": 42.76,
+          "endTime": 43.02,
+          "duration": 0.26
+        },
+        {
+          "text": "이",
+          "time": 43.02,
+          "endTime": 43.21,
+          "duration": 0.19
+        },
+        {
+          "text": "보낸",
+          "time": 43.21,
+          "endTime": 43.46,
+          "duration": 0.25
+        },
+        {
+          "text": "그",
+          "time": 43.46,
+          "endTime": 43.62,
+          "duration": 0.16
+        },
+        {
+          "text": "날",
+          "time": 43.62,
+          "endTime": 43.94,
+          "duration": 0.32
+        },
+        {
+          "text": "들은",
+          "time": 43.94,
+          "endTime": 44.14,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 44.14,
+      "endTime": 45.83,
+      "duration": 1.69,
+      "text": "다 의미 하나 없 단 걸",
+      "words": [
+        {
+          "text": "다",
+          "time": 44.14,
+          "endTime": 44.45,
+          "duration": 0.31
+        },
+        {
+          "text": "의미",
+          "time": 44.45,
+          "endTime": 44.79,
+          "duration": 0.34
+        },
+        {
+          "text": "하나 없",
+          "time": 44.79,
+          "endTime": 45.32,
+          "duration": 0.53
+        },
+        {
+          "text": "단",
+          "time": 45.32,
+          "endTime": 45.61,
+          "duration": 0.29
+        },
+        {
+          "text": "걸",
+          "time": 45.61,
+          "endTime": 45.83,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 45.83,
+      "endTime": 50.29,
+      "duration": 4.46,
+      "text": "Tell me this ain't right, this ain't right, no, no",
+      "words": [
+        {
+          "text": "Tell",
+          "time": 45.83,
+          "endTime": 46.12,
+          "duration": 0.29
+        },
+        {
+          "text": "me",
+          "time": 46.12,
+          "endTime": 46.4,
+          "duration": 0.28
+        },
+        {
+          "text": "this",
+          "time": 46.4,
+          "endTime": 46.73,
+          "duration": 0.33
+        },
+        {
+          "text": "ain't",
+          "time": 46.73,
+          "endTime": 46.99,
+          "duration": 0.26
+        },
+        {
+          "text": "right,",
+          "time": 46.99,
+          "endTime": 47.58,
+          "duration": 0.59
+        },
+        {
+          "text": "this",
+          "time": 47.58,
+          "endTime": 47.85,
+          "duration": 0.27
+        },
+        {
+          "text": "ain't",
+          "time": 47.85,
+          "endTime": 48.13,
+          "duration": 0.28
+        },
+        {
+          "text": "right,",
+          "time": 48.13,
+          "endTime": 48.6,
+          "duration": 0.47
+        },
+        {
+          "text": "no,",
+          "time": 48.7,
+          "endTime": 49.18,
+          "duration": 0.48
+        },
+        {
+          "text": "no",
+          "time": 49.31,
+          "endTime": 50.29,
+          "duration": 0.98
+        }
+      ]
+    },
+    {
+      "time": 50.41,
+      "endTime": 54.74,
+      "duration": 4.33,
+      "text": "흘러 가듯 이 하 나 둘 씩 놓 치긴 싫 어 I say",
+      "words": [
+        {
+          "text": "흘러",
+          "time": 50.41,
+          "endTime": 51.02,
+          "duration": 0.61
+        },
+        {
+          "text": "가듯",
+          "time": 51.02,
+          "endTime": 51.54,
+          "duration": 0.52
+        },
+        {
+          "text": "이",
+          "time": 51.54,
+          "endTime": 51.95,
+          "duration": 0.41
+        },
+        {
+          "text": "하",
+          "time": 52.07,
+          "endTime": 52.18,
+          "duration": 0.11
+        },
+        {
+          "text": "나",
+          "time": 52.18,
+          "endTime": 52.41,
+          "duration": 0.23
+        },
+        {
+          "text": "둘",
+          "time": 52.41,
+          "endTime": 52.72,
+          "duration": 0.31
+        },
+        {
+          "text": "씩",
+          "time": 52.72,
+          "endTime": 53.17,
+          "duration": 0.45
+        },
+        {
+          "text": "놓",
+          "time": 53.17,
+          "endTime": 53.27,
+          "duration": 0.1
+        },
+        {
+          "text": "치긴",
+          "time": 53.27,
+          "endTime": 53.78,
+          "duration": 0.51
+        },
+        {
+          "text": "싫",
+          "time": 53.78,
+          "endTime": 54.16,
+          "duration": 0.38
+        },
+        {
+          "text": "어 I",
+          "time": 54.16,
+          "endTime": 54.4,
+          "duration": 0.24
+        },
+        {
+          "text": "say",
+          "time": 54.4,
+          "endTime": 54.74,
+          "duration": 0.34
+        }
+      ]
+    },
+    {
+      "time": 54.67,
+      "endTime": 57.9,
+      "duration": 3.23,
+      "text": "It's 2 a.m, you and I",
+      "words": [
+        {
+          "text": "It's",
+          "time": 54.67,
+          "endTime": 55.04,
+          "duration": 0.37
+        },
+        {
+          "text": "2",
+          "time": 55.04,
+          "endTime": 55.53,
+          "duration": 0.49
+        },
+        {
+          "text": "a.m,",
+          "time": 55.53,
+          "endTime": 56.26,
+          "duration": 0.73
+        },
+        {
+          "text": "you",
+          "time": 56.43,
+          "endTime": 56.74,
+          "duration": 0.31
+        },
+        {
+          "text": "and",
+          "time": 56.74,
+          "endTime": 57.03,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 57.03,
+          "endTime": 57.9,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 58.12,
+      "endTime": 59.49,
+      "duration": 1.37,
+      "text": "Used to talk until the morning",
+      "words": [
+        {
+          "text": "Used to",
+          "time": 58.12,
+          "endTime": 58.42,
+          "duration": 0.3
+        },
+        {
+          "text": "talk until the",
+          "time": 58.42,
+          "endTime": 59.05,
+          "duration": 0.63
+        },
+        {
+          "text": "morning",
+          "time": 59.05,
+          "endTime": 59.49,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 59.23,
+      "endTime": 62.49,
+      "duration": 3.26,
+      "text": "It's day and night, hurry now",
+      "words": [
+        {
+          "text": "It's",
+          "time": 59.23,
+          "endTime": 59.61,
+          "duration": 0.38
+        },
+        {
+          "text": "day",
+          "time": 59.61,
+          "endTime": 60.04,
+          "duration": 0.43
+        },
+        {
+          "text": "and",
+          "time": 60.04,
+          "endTime": 60.42,
+          "duration": 0.38
+        },
+        {
+          "text": "night,",
+          "time": 60.42,
+          "endTime": 60.8,
+          "duration": 0.38
+        },
+        {
+          "text": "hurry",
+          "time": 60.98,
+          "endTime": 61.59,
+          "duration": 0.61
+        },
+        {
+          "text": "now",
+          "time": 61.59,
+          "endTime": 62.49,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 62.66,
+      "endTime": 64.69,
+      "duration": 2.03,
+      "text": "Baby, let's just take it slowly today",
+      "words": [
+        {
+          "text": "Baby,",
+          "time": 62.66,
+          "endTime": 63,
+          "duration": 0.34
+        },
+        {
+          "text": "let's just",
+          "time": 63,
+          "endTime": 63.29,
+          "duration": 0.29
+        },
+        {
+          "text": "take it",
+          "time": 63.29,
+          "endTime": 63.55,
+          "duration": 0.26
+        },
+        {
+          "text": "slowly",
+          "time": 63.55,
+          "endTime": 63.87,
+          "duration": 0.32
+        },
+        {
+          "text": "today",
+          "time": 63.87,
+          "endTime": 64.69,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 64.93,
+      "endTime": 66.99,
+      "duration": 2.06,
+      "text": "I don't wanna miss out on much today",
+      "words": [
+        {
+          "text": "I",
+          "time": 64.93,
+          "endTime": 65.11,
+          "duration": 0.18
+        },
+        {
+          "text": "don't",
+          "time": 65.11,
+          "endTime": 65.28,
+          "duration": 0.17
+        },
+        {
+          "text": "wanna",
+          "time": 65.28,
+          "endTime": 65.58,
+          "duration": 0.3
+        },
+        {
+          "text": "miss",
+          "time": 65.58,
+          "endTime": 65.76,
+          "duration": 0.18
+        },
+        {
+          "text": "out",
+          "time": 65.76,
+          "endTime": 66.01,
+          "duration": 0.25
+        },
+        {
+          "text": "on",
+          "time": 66.01,
+          "endTime": 66.11,
+          "duration": 0.1
+        },
+        {
+          "text": "much",
+          "time": 66.11,
+          "endTime": 66.22,
+          "duration": 0.11
+        },
+        {
+          "text": "today",
+          "time": 66.22,
+          "endTime": 66.99,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 67.22,
+      "endTime": 69.27,
+      "duration": 2.05,
+      "text": "I don't wanna live like this all day",
+      "words": [
+        {
+          "text": "I",
+          "time": 67.22,
+          "endTime": 67.41,
+          "duration": 0.19
+        },
+        {
+          "text": "don't",
+          "time": 67.41,
+          "endTime": 67.57,
+          "duration": 0.16
+        },
+        {
+          "text": "wanna",
+          "time": 67.57,
+          "endTime": 67.84,
+          "duration": 0.27
+        },
+        {
+          "text": "live like",
+          "time": 67.84,
+          "endTime": 68.2,
+          "duration": 0.36
+        },
+        {
+          "text": "this",
+          "time": 68.2,
+          "endTime": 68.46,
+          "duration": 0.26
+        },
+        {
+          "text": "all",
+          "time": 68.46,
+          "endTime": 68.79,
+          "duration": 0.33
+        },
+        {
+          "text": "day",
+          "time": 68.79,
+          "endTime": 69.27,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 69.51,
+      "endTime": 71.91,
+      "duration": 2.4,
+      "text": "Take my hand and don't you run away, away",
+      "words": [
+        {
+          "text": "Take my",
+          "time": 69.51,
+          "endTime": 69.85,
+          "duration": 0.34
+        },
+        {
+          "text": "hand and",
+          "time": 69.85,
+          "endTime": 70.15,
+          "duration": 0.3
+        },
+        {
+          "text": "don't you",
+          "time": 70.15,
+          "endTime": 70.41,
+          "duration": 0.26
+        },
+        {
+          "text": "run",
+          "time": 70.41,
+          "endTime": 70.69,
+          "duration": 0.28
+        },
+        {
+          "text": "away,",
+          "time": 70.69,
+          "endTime": 71.27,
+          "duration": 0.58
+        },
+        {
+          "text": "away",
+          "time": 71.27,
+          "endTime": 71.91,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 72.06,
+      "endTime": 74.04,
+      "duration": 1.98,
+      "text": "I'll be on your way",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 72.06,
+          "endTime": 72.48,
+          "duration": 0.42
+        },
+        {
+          "text": "be",
+          "time": 72.48,
+          "endTime": 72.71,
+          "duration": 0.23
+        },
+        {
+          "text": "on",
+          "time": 72.71,
+          "endTime": 72.99,
+          "duration": 0.28
+        },
+        {
+          "text": "your",
+          "time": 72.99,
+          "endTime": 73.31,
+          "duration": 0.32
+        },
+        {
+          "text": "way",
+          "time": 73.31,
+          "endTime": 74.04,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 72.64,
+      "endTime": 73.97,
+      "duration": 1.33,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 72.64,
+          "endTime": 72.95,
+          "duration": 0.31
+        },
+        {
+          "text": "let",
+          "time": 72.95,
+          "endTime": 73.34,
+          "duration": 0.39
+        },
+        {
+          "text": "go",
+          "time": 73.34,
+          "endTime": 73.97,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 75.26,
+      "endTime": 77.06,
+      "duration": 1.8,
+      "text": "You said I'm the only one that you need",
+      "words": [
+        {
+          "text": "You said",
+          "time": 75.26,
+          "endTime": 75.61,
+          "duration": 0.35
+        },
+        {
+          "text": "I'm the only",
+          "time": 75.61,
+          "endTime": 76.14,
+          "duration": 0.53
+        },
+        {
+          "text": "one",
+          "time": 76.14,
+          "endTime": 76.47,
+          "duration": 0.33
+        },
+        {
+          "text": "that you",
+          "time": 76.47,
+          "endTime": 76.8,
+          "duration": 0.33
+        },
+        {
+          "text": "need",
+          "time": 76.8,
+          "endTime": 77.06,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 77.06,
+      "endTime": 79.08,
+      "duration": 2.02,
+      "text": "But why did you go?",
+      "words": [
+        {
+          "text": "But",
+          "time": 77.06,
+          "endTime": 77.38,
+          "duration": 0.32
+        },
+        {
+          "text": "why did",
+          "time": 77.38,
+          "endTime": 77.65,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "time": 77.65,
+          "endTime": 77.99,
+          "duration": 0.34
+        },
+        {
+          "text": "go?",
+          "time": 77.99,
+          "endTime": 79.08,
+          "duration": 1.09
+        }
+      ]
+    },
+    {
+      "time": 79.84,
+      "endTime": 81.87,
+      "duration": 2.03,
+      "text": "I can take you anywhere on a ride but",
+      "words": [
+        {
+          "text": "I",
+          "time": 79.84,
+          "endTime": 80.03,
+          "duration": 0.19
+        },
+        {
+          "text": "can",
+          "time": 80.03,
+          "endTime": 80.18,
+          "duration": 0.15
+        },
+        {
+          "text": "take you",
+          "time": 80.18,
+          "endTime": 80.46,
+          "duration": 0.28
+        },
+        {
+          "text": "anywhere",
+          "time": 80.46,
+          "endTime": 81.04,
+          "duration": 0.58
+        },
+        {
+          "text": "on a",
+          "time": 81.04,
+          "endTime": 81.3,
+          "duration": 0.26
+        },
+        {
+          "text": "ride",
+          "time": 81.3,
+          "endTime": 81.65,
+          "duration": 0.35
+        },
+        {
+          "text": "but",
+          "time": 81.65,
+          "endTime": 81.87,
+          "duration": 0.22
+        }
+      ]
+    },
+    {
+      "time": 81.87,
+      "endTime": 83.1,
+      "duration": 1.23,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 81.87,
+          "endTime": 82.2,
+          "duration": 0.33
+        },
+        {
+          "text": "let",
+          "time": 82.2,
+          "endTime": 82.53,
+          "duration": 0.33
+        },
+        {
+          "text": "go",
+          "time": 82.53,
+          "endTime": 83.1,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 84.37,
+      "endTime": 86.19,
+      "duration": 1.82,
+      "text": "You said I'm the only one that you need",
+      "words": [
+        {
+          "text": "You said",
+          "time": 84.37,
+          "endTime": 84.75,
+          "duration": 0.38
+        },
+        {
+          "text": "I'm the only",
+          "time": 84.75,
+          "endTime": 85.3,
+          "duration": 0.55
+        },
+        {
+          "text": "one",
+          "time": 85.3,
+          "endTime": 85.61,
+          "duration": 0.31
+        },
+        {
+          "text": "that you",
+          "time": 85.61,
+          "endTime": 85.9,
+          "duration": 0.29
+        },
+        {
+          "text": "need",
+          "time": 85.9,
+          "endTime": 86.19,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 86.19,
+      "endTime": 88.22,
+      "duration": 2.03,
+      "text": "But why did you go?",
+      "words": [
+        {
+          "text": "But",
+          "time": 86.19,
+          "endTime": 86.49,
+          "duration": 0.3
+        },
+        {
+          "text": "why did",
+          "time": 86.49,
+          "endTime": 86.77,
+          "duration": 0.28
+        },
+        {
+          "text": "you",
+          "time": 86.77,
+          "endTime": 87.09,
+          "duration": 0.32
+        },
+        {
+          "text": "go?",
+          "time": 87.09,
+          "endTime": 88.22,
+          "duration": 1.13
+        }
+      ]
+    },
+    {
+      "time": 88.93,
+      "endTime": 90.99,
+      "duration": 2.06,
+      "text": "I can take you anywhere on a ride but",
+      "words": [
+        {
+          "text": "I",
+          "time": 88.93,
+          "endTime": 89.18,
+          "duration": 0.25
+        },
+        {
+          "text": "can",
+          "time": 89.18,
+          "endTime": 89.33,
+          "duration": 0.15
+        },
+        {
+          "text": "take you",
+          "time": 89.33,
+          "endTime": 89.62,
+          "duration": 0.29
+        },
+        {
+          "text": "anywhere",
+          "time": 89.62,
+          "endTime": 90.21,
+          "duration": 0.59
+        },
+        {
+          "text": "on a",
+          "time": 90.21,
+          "endTime": 90.47,
+          "duration": 0.26
+        },
+        {
+          "text": "ride",
+          "time": 90.47,
+          "endTime": 90.8,
+          "duration": 0.33
+        },
+        {
+          "text": "but",
+          "time": 90.8,
+          "endTime": 90.99,
+          "duration": 0.19
+        }
+      ]
+    },
+    {
+      "time": 90.99,
+      "endTime": 92.21,
+      "duration": 1.22,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 90.99,
+          "endTime": 91.3,
+          "duration": 0.31
+        },
+        {
+          "text": "let",
+          "time": 91.3,
+          "endTime": 91.64,
+          "duration": 0.34
+        },
+        {
+          "text": "go",
+          "time": 91.64,
+          "endTime": 92.21,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 92.37,
+      "endTime": 94.09,
+      "duration": 1.72,
+      "text": "Yeah, I wanna get a chance",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 92.37,
+          "endTime": 92.92,
+          "duration": 0.55
+        },
+        {
+          "text": "I",
+          "time": 92.92,
+          "endTime": 93.02,
+          "duration": 0.1
+        },
+        {
+          "text": "wanna",
+          "time": 93.02,
+          "endTime": 93.29,
+          "duration": 0.27
+        },
+        {
+          "text": "get a",
+          "time": 93.29,
+          "endTime": 93.56,
+          "duration": 0.27
+        },
+        {
+          "text": "chance",
+          "time": 93.56,
+          "endTime": 94.09,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 94.54,
+      "endTime": 96.25,
+      "duration": 1.71,
+      "text": "넌 내게 항상 Priceless",
+      "words": [
+        {
+          "text": "넌 내게",
+          "time": 94.54,
+          "endTime": 95.02,
+          "duration": 0.48
+        },
+        {
+          "text": "항상",
+          "time": 95.02,
+          "endTime": 95.59,
+          "duration": 0.57
+        },
+        {
+          "text": "Priceless",
+          "time": 95.59,
+          "endTime": 96.25,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 96.38,
+      "endTime": 98.48,
+      "duration": 2.1,
+      "text": "값을 매길 수가 없지 Don't get away",
+      "words": [
+        {
+          "text": "값을",
+          "time": 96.38,
+          "endTime": 96.73,
+          "duration": 0.35
+        },
+        {
+          "text": "매길 수가",
+          "time": 96.73,
+          "endTime": 97.28,
+          "duration": 0.55
+        },
+        {
+          "text": "없지",
+          "time": 97.28,
+          "endTime": 97.65,
+          "duration": 0.37
+        },
+        {
+          "text": "Don't",
+          "time": 97.77,
+          "endTime": 97.88,
+          "duration": 0.11
+        },
+        {
+          "text": "get",
+          "time": 97.88,
+          "endTime": 98.02,
+          "duration": 0.14
+        },
+        {
+          "text": "away",
+          "time": 98.02,
+          "endTime": 98.48,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 98.65,
+      "endTime": 100.73,
+      "duration": 2.08,
+      "text": "영원하길 바라 나 Timeless",
+      "words": [
+        {
+          "text": "영원하길",
+          "time": 98.65,
+          "endTime": 99.28,
+          "duration": 0.63
+        },
+        {
+          "text": "바라",
+          "time": 99.28,
+          "endTime": 99.59,
+          "duration": 0.31
+        },
+        {
+          "text": "나",
+          "time": 99.59,
+          "endTime": 99.93,
+          "duration": 0.34
+        },
+        {
+          "text": "Timeless",
+          "time": 100.16,
+          "endTime": 100.73,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 100.73,
+      "endTime": 102.76,
+      "duration": 2.03,
+      "text": "Never let go, never let go, I never",
+      "words": [
+        {
+          "text": "Never let",
+          "time": 100.73,
+          "endTime": 101.2,
+          "duration": 0.47
+        },
+        {
+          "text": "go,",
+          "time": 101.2,
+          "endTime": 101.47,
+          "duration": 0.27
+        },
+        {
+          "text": "never let",
+          "time": 101.47,
+          "endTime": 101.9,
+          "duration": 0.43
+        },
+        {
+          "text": "go,",
+          "time": 101.9,
+          "endTime": 102.17,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 102.17,
+          "endTime": 102.47,
+          "duration": 0.3
+        },
+        {
+          "text": "never",
+          "time": 102.47,
+          "endTime": 102.76,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 102.81,
+      "endTime": 105.07,
+      "duration": 2.26,
+      "text": "멈 출 수 없어 나는 근데 이미 알아 답을",
+      "words": [
+        {
+          "text": "멈",
+          "time": 102.81,
+          "endTime": 103.04,
+          "duration": 0.23
+        },
+        {
+          "text": "출 수 없어",
+          "time": 103.04,
+          "endTime": 103.61,
+          "duration": 0.57
+        },
+        {
+          "text": "나는",
+          "time": 103.61,
+          "endTime": 103.87,
+          "duration": 0.26
+        },
+        {
+          "text": "근데",
+          "time": 103.87,
+          "endTime": 104.13,
+          "duration": 0.26
+        },
+        {
+          "text": "이미",
+          "time": 104.13,
+          "endTime": 104.4,
+          "duration": 0.27
+        },
+        {
+          "text": "알아",
+          "time": 104.4,
+          "endTime": 104.72,
+          "duration": 0.32
+        },
+        {
+          "text": "답을",
+          "time": 104.72,
+          "endTime": 105.07,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 105.24,
+      "endTime": 107.33,
+      "duration": 2.09,
+      "text": "Take me by my hand, baby, stay right by my side",
+      "words": [
+        {
+          "text": "Take me by my",
+          "time": 105.24,
+          "endTime": 105.86,
+          "duration": 0.62
+        },
+        {
+          "text": "hand,",
+          "time": 105.86,
+          "endTime": 106.2,
+          "duration": 0.34
+        },
+        {
+          "text": "baby,",
+          "time": 106.2,
+          "endTime": 106.42,
+          "duration": 0.22
+        },
+        {
+          "text": "stay right by my",
+          "time": 106.42,
+          "endTime": 106.98,
+          "duration": 0.56
+        },
+        {
+          "text": "side",
+          "time": 106.98,
+          "endTime": 107.33,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 107.41,
+      "endTime": 109.51,
+      "duration": 2.1,
+      "text": "I know you hate me but I always try",
+      "words": [
+        {
+          "text": "I",
+          "time": 107.41,
+          "endTime": 107.61,
+          "duration": 0.2
+        },
+        {
+          "text": "know you",
+          "time": 107.61,
+          "endTime": 107.89,
+          "duration": 0.28
+        },
+        {
+          "text": "hate",
+          "time": 107.89,
+          "endTime": 108.2,
+          "duration": 0.31
+        },
+        {
+          "text": "me",
+          "time": 108.2,
+          "endTime": 108.54,
+          "duration": 0.34
+        },
+        {
+          "text": "but",
+          "time": 108.64,
+          "endTime": 108.77,
+          "duration": 0.13
+        },
+        {
+          "text": "I",
+          "time": 108.77,
+          "endTime": 108.9,
+          "duration": 0.13
+        },
+        {
+          "text": "always",
+          "time": 108.9,
+          "endTime": 109.22,
+          "duration": 0.32
+        },
+        {
+          "text": "try",
+          "time": 109.22,
+          "endTime": 109.51,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 108.33,
+      "endTime": 110.38,
+      "duration": 2.05,
+      "text": "Ah, never let go",
+      "words": [
+        {
+          "text": "Ah,",
+          "time": 108.33,
+          "endTime": 109.28,
+          "duration": 0.95
+        },
+        {
+          "text": "never",
+          "time": 109.28,
+          "endTime": 109.58,
+          "duration": 0.3
+        },
+        {
+          "text": "let",
+          "time": 109.58,
+          "endTime": 109.93,
+          "duration": 0.35
+        },
+        {
+          "text": "go",
+          "time": 109.93,
+          "endTime": 110.38,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 110.44,
+      "endTime": 112.03,
+      "duration": 1.59,
+      "text": "Never let go, I never",
+      "words": [
+        {
+          "text": "Never let",
+          "time": 110.44,
+          "endTime": 111.06,
+          "duration": 0.62
+        },
+        {
+          "text": "go,",
+          "time": 111.06,
+          "endTime": 111.32,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 111.32,
+          "endTime": 111.63,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "time": 111.63,
+          "endTime": 112.03,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 113.81,
+      "endTime": 115.03,
+      "duration": 1.22,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 113.81,
+          "endTime": 114.18,
+          "duration": 0.37
+        },
+        {
+          "text": "let",
+          "time": 114.18,
+          "endTime": 114.49,
+          "duration": 0.31
+        },
+        {
+          "text": "go",
+          "time": 114.49,
+          "endTime": 115.03,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 115.12,
+      "endTime": 116.57,
+      "duration": 1.45,
+      "text": "Never let go, I never",
+      "words": [
+        {
+          "text": "Never let",
+          "time": 115.12,
+          "endTime": 115.65,
+          "duration": 0.53
+        },
+        {
+          "text": "go,",
+          "time": 115.65,
+          "endTime": 115.93,
+          "duration": 0.28
+        },
+        {
+          "text": "I",
+          "time": 115.93,
+          "endTime": 116.16,
+          "duration": 0.23
+        },
+        {
+          "text": "never",
+          "time": 116.16,
+          "endTime": 116.57,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 118.34,
+      "endTime": 119.56,
+      "duration": 1.22,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 118.34,
+          "endTime": 118.73,
+          "duration": 0.39
+        },
+        {
+          "text": "let",
+          "time": 118.73,
+          "endTime": 119.03,
+          "duration": 0.3
+        },
+        {
+          "text": "go",
+          "time": 119.03,
+          "endTime": 119.56,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 119.71,
+      "endTime": 121.23,
+      "duration": 1.52,
+      "text": "Never let go, I never",
+      "words": [
+        {
+          "text": "Never let",
+          "time": 119.71,
+          "endTime": 120.22,
+          "duration": 0.51
+        },
+        {
+          "text": "go,",
+          "time": 120.22,
+          "endTime": 120.48,
+          "duration": 0.26
+        },
+        {
+          "text": "I",
+          "time": 120.48,
+          "endTime": 120.75,
+          "duration": 0.27
+        },
+        {
+          "text": "never",
+          "time": 120.75,
+          "endTime": 121.23,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 122.93,
+      "endTime": 124.13,
+      "duration": 1.2,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 122.93,
+          "endTime": 123.31,
+          "duration": 0.38
+        },
+        {
+          "text": "let",
+          "time": 123.31,
+          "endTime": 123.64,
+          "duration": 0.33
+        },
+        {
+          "text": "go",
+          "time": 123.64,
+          "endTime": 124.13,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 124.25,
+      "endTime": 125.79,
+      "duration": 1.54,
+      "text": "Never let go, I never",
+      "words": [
+        {
+          "text": "Never",
+          "time": 124.25,
+          "endTime": 124.56,
+          "duration": 0.31
+        },
+        {
+          "text": "let",
+          "time": 124.56,
+          "endTime": 124.87,
+          "duration": 0.31
+        },
+        {
+          "text": "go,",
+          "time": 124.87,
+          "endTime": 125.17,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 125.17,
+          "endTime": 125.48,
+          "duration": 0.31
+        },
+        {
+          "text": "never",
+          "time": 125.48,
+          "endTime": 125.79,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 125.52,
+      "endTime": 127.54,
+      "duration": 2.02,
+      "text": "I can take you anywhere on a ride but",
+      "words": [
+        {
+          "text": "I",
+          "time": 125.52,
+          "endTime": 125.75,
+          "duration": 0.23
+        },
+        {
+          "text": "can",
+          "time": 125.75,
+          "endTime": 125.89,
+          "duration": 0.14
+        },
+        {
+          "text": "take you",
+          "time": 125.89,
+          "endTime": 126.16,
+          "duration": 0.27
+        },
+        {
+          "text": "anywhere",
+          "time": 126.16,
+          "endTime": 126.76,
+          "duration": 0.6
+        },
+        {
+          "text": "on a",
+          "time": 126.76,
+          "endTime": 127.04,
+          "duration": 0.28
+        },
+        {
+          "text": "ride",
+          "time": 127.04,
+          "endTime": 127.34,
+          "duration": 0.3
+        },
+        {
+          "text": "but",
+          "time": 127.34,
+          "endTime": 127.54,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 127.54,
+      "endTime": 128.85,
+      "duration": 1.31,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 127.54,
+          "endTime": 127.87,
+          "duration": 0.33
+        },
+        {
+          "text": "let",
+          "time": 127.87,
+          "endTime": 128.18,
+          "duration": 0.31
+        },
+        {
+          "text": "go",
+          "time": 128.18,
+          "endTime": 128.85,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 129.95,
+      "endTime": 133.54,
+      "duration": 3.59,
+      "text": "You say it's fine but I know you lying",
+      "words": [
+        {
+          "text": "You",
+          "time": 129.95,
+          "endTime": 130.32,
+          "duration": 0.37
+        },
+        {
+          "text": "say",
+          "time": 130.32,
+          "endTime": 130.71,
+          "duration": 0.39
+        },
+        {
+          "text": "it's",
+          "time": 130.71,
+          "endTime": 131.2,
+          "duration": 0.49
+        },
+        {
+          "text": "fine",
+          "time": 131.2,
+          "endTime": 131.78,
+          "duration": 0.58
+        },
+        {
+          "text": "but I",
+          "time": 131.88,
+          "endTime": 132.15,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "time": 132.15,
+          "endTime": 132.47,
+          "duration": 0.32
+        },
+        {
+          "text": "you",
+          "time": 132.47,
+          "endTime": 132.65,
+          "duration": 0.18
+        },
+        {
+          "text": "lying",
+          "time": 132.65,
+          "endTime": 133.54,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 134.63,
+      "endTime": 137.98,
+      "duration": 3.35,
+      "text": "마 지 막 이 었 기 를 바 라",
+      "words": [
+        {
+          "text": "마",
+          "time": 134.63,
+          "endTime": 134.99,
+          "duration": 0.36
+        },
+        {
+          "text": "지",
+          "time": 134.99,
+          "endTime": 135.46,
+          "duration": 0.47
+        },
+        {
+          "text": "막",
+          "time": 135.46,
+          "endTime": 135.88,
+          "duration": 0.42
+        },
+        {
+          "text": "이",
+          "time": 135.88,
+          "endTime": 136.44,
+          "duration": 0.56
+        },
+        {
+          "text": "었",
+          "time": 136.44,
+          "endTime": 136.77,
+          "duration": 0.33
+        },
+        {
+          "text": "기",
+          "time": 136.77,
+          "endTime": 137.06,
+          "duration": 0.29
+        },
+        {
+          "text": "를",
+          "time": 137.06,
+          "endTime": 137.22,
+          "duration": 0.16
+        },
+        {
+          "text": "바",
+          "time": 137.22,
+          "endTime": 137.71,
+          "duration": 0.49
+        },
+        {
+          "text": "라",
+          "time": 137.71,
+          "endTime": 137.98,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 138.12,
+      "endTime": 142.66,
+      "duration": 4.54,
+      "text": "아 직 난 너의 곁 이 맞 는 것 같 아",
+      "words": [
+        {
+          "text": "아",
+          "time": 138.12,
+          "endTime": 138.36,
+          "duration": 0.24
+        },
+        {
+          "text": "직",
+          "time": 138.36,
+          "endTime": 138.82,
+          "duration": 0.46
+        },
+        {
+          "text": "난",
+          "time": 138.82,
+          "endTime": 139.06,
+          "duration": 0.24
+        },
+        {
+          "text": "너의",
+          "time": 139.06,
+          "endTime": 139.49,
+          "duration": 0.43
+        },
+        {
+          "text": "곁",
+          "time": 139.49,
+          "endTime": 139.94,
+          "duration": 0.45
+        },
+        {
+          "text": "이",
+          "time": 139.94,
+          "endTime": 140.43,
+          "duration": 0.49
+        },
+        {
+          "text": "맞",
+          "time": 140.74,
+          "endTime": 141.03,
+          "duration": 0.29
+        },
+        {
+          "text": "는",
+          "time": 141.03,
+          "endTime": 141.29,
+          "duration": 0.26
+        },
+        {
+          "text": "것",
+          "time": 141.29,
+          "endTime": 141.64,
+          "duration": 0.35
+        },
+        {
+          "text": "같",
+          "time": 141.64,
+          "endTime": 141.85,
+          "duration": 0.21
+        },
+        {
+          "text": "아",
+          "time": 141.85,
+          "endTime": 142.66,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 142.88,
+      "endTime": 146.36,
+      "duration": 3.48,
+      "text": "Let me go 'cause I'll fly, fly, fly",
+      "words": [
+        {
+          "text": "Let me",
+          "time": 142.88,
+          "endTime": 143.36,
+          "duration": 0.48
+        },
+        {
+          "text": "go",
+          "time": 143.36,
+          "endTime": 143.59,
+          "duration": 0.23
+        },
+        {
+          "text": "'cause I'll",
+          "time": 143.59,
+          "endTime": 144.06,
+          "duration": 0.47
+        },
+        {
+          "text": "fly,",
+          "time": 144.06,
+          "endTime": 144.77,
+          "duration": 0.71
+        },
+        {
+          "text": "fly,",
+          "time": 145.01,
+          "endTime": 145.63,
+          "duration": 0.62
+        },
+        {
+          "text": "fly",
+          "time": 145.83,
+          "endTime": 146.36,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 145.98,
+      "endTime": 149.31,
+      "duration": 3.33,
+      "text": "It's 2 a.m, you and I",
+      "words": [
+        {
+          "text": "It's",
+          "time": 145.98,
+          "endTime": 146.41,
+          "duration": 0.43
+        },
+        {
+          "text": "2",
+          "time": 146.41,
+          "endTime": 146.93,
+          "duration": 0.52
+        },
+        {
+          "text": "a.m,",
+          "time": 146.93,
+          "endTime": 147.61,
+          "duration": 0.68
+        },
+        {
+          "text": "you",
+          "time": 147.85,
+          "endTime": 148.19,
+          "duration": 0.34
+        },
+        {
+          "text": "and",
+          "time": 148.19,
+          "endTime": 148.46,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 148.46,
+          "endTime": 149.31,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 149.49,
+      "endTime": 151.01,
+      "duration": 1.52,
+      "text": "Used to talk until the morning",
+      "words": [
+        {
+          "text": "Used to",
+          "time": 149.49,
+          "endTime": 149.82,
+          "duration": 0.33
+        },
+        {
+          "text": "talk until the",
+          "time": 149.82,
+          "endTime": 150.43,
+          "duration": 0.61
+        },
+        {
+          "text": "morning",
+          "time": 150.43,
+          "endTime": 151.01,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 150.63,
+      "endTime": 153.97,
+      "duration": 3.34,
+      "text": "It's day and night, hurry now",
+      "words": [
+        {
+          "text": "It's",
+          "time": 150.63,
+          "endTime": 151.01,
+          "duration": 0.38
+        },
+        {
+          "text": "day",
+          "time": 151.01,
+          "endTime": 151.45,
+          "duration": 0.44
+        },
+        {
+          "text": "and",
+          "time": 151.45,
+          "endTime": 151.87,
+          "duration": 0.42
+        },
+        {
+          "text": "night,",
+          "time": 151.87,
+          "endTime": 152.28,
+          "duration": 0.41
+        },
+        {
+          "text": "hurry",
+          "time": 152.45,
+          "endTime": 153.02,
+          "duration": 0.57
+        },
+        {
+          "text": "now",
+          "time": 153.02,
+          "endTime": 153.97,
+          "duration": 0.95
+        }
+      ]
+    },
+    {
+      "time": 154.06,
+      "endTime": 156.09,
+      "duration": 2.03,
+      "text": "Baby, let's just take it slowly today",
+      "words": [
+        {
+          "text": "Baby,",
+          "time": 154.06,
+          "endTime": 154.43,
+          "duration": 0.37
+        },
+        {
+          "text": "let's just",
+          "time": 154.43,
+          "endTime": 154.7,
+          "duration": 0.27
+        },
+        {
+          "text": "take it",
+          "time": 154.7,
+          "endTime": 154.96,
+          "duration": 0.26
+        },
+        {
+          "text": "slowly",
+          "time": 154.96,
+          "endTime": 155.28,
+          "duration": 0.32
+        },
+        {
+          "text": "today",
+          "time": 155.28,
+          "endTime": 156.09,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 156.35,
+      "endTime": 158.41,
+      "duration": 2.06,
+      "text": "I don't wanna miss out on much today",
+      "words": [
+        {
+          "text": "I",
+          "time": 156.35,
+          "endTime": 156.52,
+          "duration": 0.17
+        },
+        {
+          "text": "don't",
+          "time": 156.52,
+          "endTime": 156.72,
+          "duration": 0.2
+        },
+        {
+          "text": "wanna",
+          "time": 156.72,
+          "endTime": 156.99,
+          "duration": 0.27
+        },
+        {
+          "text": "miss",
+          "time": 156.99,
+          "endTime": 157.18,
+          "duration": 0.19
+        },
+        {
+          "text": "out",
+          "time": 157.18,
+          "endTime": 157.35,
+          "duration": 0.17
+        },
+        {
+          "text": "on",
+          "time": 157.35,
+          "endTime": 157.5,
+          "duration": 0.15
+        },
+        {
+          "text": "much",
+          "time": 157.5,
+          "endTime": 157.62,
+          "duration": 0.12
+        },
+        {
+          "text": "today",
+          "time": 157.62,
+          "endTime": 158.41,
+          "duration": 0.79
+        }
+      ]
+    },
+    {
+      "time": 158.58,
+      "endTime": 160.63,
+      "duration": 2.05,
+      "text": "I don't wanna live like this all day",
+      "words": [
+        {
+          "text": "I",
+          "time": 158.58,
+          "endTime": 158.8,
+          "duration": 0.22
+        },
+        {
+          "text": "don't",
+          "time": 158.8,
+          "endTime": 158.95,
+          "duration": 0.15
+        },
+        {
+          "text": "wanna",
+          "time": 158.95,
+          "endTime": 159.23,
+          "duration": 0.28
+        },
+        {
+          "text": "live like",
+          "time": 159.23,
+          "endTime": 159.63,
+          "duration": 0.4
+        },
+        {
+          "text": "this",
+          "time": 159.63,
+          "endTime": 159.89,
+          "duration": 0.26
+        },
+        {
+          "text": "all",
+          "time": 159.89,
+          "endTime": 160.17,
+          "duration": 0.28
+        },
+        {
+          "text": "day",
+          "time": 160.17,
+          "endTime": 160.63,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 160.92,
+      "endTime": 163.32,
+      "duration": 2.4,
+      "text": "Take my hand and don't you run away, away",
+      "words": [
+        {
+          "text": "Take my",
+          "time": 160.92,
+          "endTime": 161.27,
+          "duration": 0.35
+        },
+        {
+          "text": "hand and",
+          "time": 161.27,
+          "endTime": 161.59,
+          "duration": 0.32
+        },
+        {
+          "text": "don't you",
+          "time": 161.59,
+          "endTime": 161.89,
+          "duration": 0.3
+        },
+        {
+          "text": "run",
+          "time": 161.89,
+          "endTime": 162.16,
+          "duration": 0.27
+        },
+        {
+          "text": "away,",
+          "time": 162.16,
+          "endTime": 162.79,
+          "duration": 0.63
+        },
+        {
+          "text": "away",
+          "time": 162.79,
+          "endTime": 163.32,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 163.53,
+      "endTime": 165.52,
+      "duration": 1.99,
+      "text": "I'll be on your way",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 163.53,
+          "endTime": 163.95,
+          "duration": 0.42
+        },
+        {
+          "text": "be",
+          "time": 163.95,
+          "endTime": 164.19,
+          "duration": 0.24
+        },
+        {
+          "text": "on",
+          "time": 164.19,
+          "endTime": 164.47,
+          "duration": 0.28
+        },
+        {
+          "text": "your",
+          "time": 164.47,
+          "endTime": 164.74,
+          "duration": 0.27
+        },
+        {
+          "text": "way",
+          "time": 164.74,
+          "endTime": 165.52,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 164.1,
+      "endTime": 165.31,
+      "duration": 1.21,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 164.1,
+          "endTime": 164.46,
+          "duration": 0.36
+        },
+        {
+          "text": "let",
+          "time": 164.46,
+          "endTime": 164.76,
+          "duration": 0.3
+        },
+        {
+          "text": "go",
+          "time": 164.76,
+          "endTime": 165.31,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 166.7,
+      "endTime": 168.41,
+      "duration": 1.71,
+      "text": "You said I'm the only one that you need",
+      "words": [
+        {
+          "text": "You said",
+          "time": 166.7,
+          "endTime": 167.05,
+          "duration": 0.35
+        },
+        {
+          "text": "I'm the only",
+          "time": 167.05,
+          "endTime": 167.61,
+          "duration": 0.56
+        },
+        {
+          "text": "one",
+          "time": 167.61,
+          "endTime": 167.92,
+          "duration": 0.31
+        },
+        {
+          "text": "that you",
+          "time": 167.92,
+          "endTime": 168.17,
+          "duration": 0.25
+        },
+        {
+          "text": "need",
+          "time": 168.17,
+          "endTime": 168.41,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 168.41,
+      "endTime": 170.44,
+      "duration": 2.03,
+      "text": "But why did you go?",
+      "words": [
+        {
+          "text": "But",
+          "time": 168.41,
+          "endTime": 168.71,
+          "duration": 0.3
+        },
+        {
+          "text": "why did",
+          "time": 168.71,
+          "endTime": 169,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 169,
+          "endTime": 169.33,
+          "duration": 0.33
+        },
+        {
+          "text": "go?",
+          "time": 169.33,
+          "endTime": 170.44,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 171.26,
+      "endTime": 173.21,
+      "duration": 1.95,
+      "text": "I can take you anywhere on a ride but",
+      "words": [
+        {
+          "text": "I",
+          "time": 171.26,
+          "endTime": 171.47,
+          "duration": 0.21
+        },
+        {
+          "text": "can",
+          "time": 171.47,
+          "endTime": 171.62,
+          "duration": 0.15
+        },
+        {
+          "text": "take you",
+          "time": 171.62,
+          "endTime": 171.91,
+          "duration": 0.29
+        },
+        {
+          "text": "anywhere",
+          "time": 171.91,
+          "endTime": 172.48,
+          "duration": 0.57
+        },
+        {
+          "text": "on a",
+          "time": 172.48,
+          "endTime": 172.76,
+          "duration": 0.28
+        },
+        {
+          "text": "ride",
+          "time": 172.76,
+          "endTime": 173.03,
+          "duration": 0.27
+        },
+        {
+          "text": "but",
+          "time": 173.03,
+          "endTime": 173.21,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 173.21,
+      "endTime": 174.41,
+      "duration": 1.2,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 173.21,
+          "endTime": 173.58,
+          "duration": 0.37
+        },
+        {
+          "text": "let",
+          "time": 173.58,
+          "endTime": 173.89,
+          "duration": 0.31
+        },
+        {
+          "text": "go",
+          "time": 173.89,
+          "endTime": 174.41,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 175.81,
+      "endTime": 177.54,
+      "duration": 1.73,
+      "text": "You said I'm the only one that you need",
+      "words": [
+        {
+          "text": "You said",
+          "time": 175.81,
+          "endTime": 176.19,
+          "duration": 0.38
+        },
+        {
+          "text": "I'm the only",
+          "time": 176.19,
+          "endTime": 176.74,
+          "duration": 0.55
+        },
+        {
+          "text": "one",
+          "time": 176.74,
+          "endTime": 177.05,
+          "duration": 0.31
+        },
+        {
+          "text": "that you",
+          "time": 177.05,
+          "endTime": 177.34,
+          "duration": 0.29
+        },
+        {
+          "text": "need",
+          "time": 177.34,
+          "endTime": 177.54,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "time": 177.54,
+      "endTime": 178.9,
+      "duration": 1.36,
+      "text": "But why did you go?",
+      "words": [
+        {
+          "text": "But",
+          "time": 177.54,
+          "endTime": 177.84,
+          "duration": 0.3
+        },
+        {
+          "text": "why did",
+          "time": 177.84,
+          "endTime": 178.12,
+          "duration": 0.28
+        },
+        {
+          "text": "you",
+          "time": 178.12,
+          "endTime": 178.44,
+          "duration": 0.32
+        },
+        {
+          "text": "go?",
+          "time": 178.44,
+          "endTime": 178.9,
+          "duration": 0.46
+        }
+      ]
+    },
+    {
+      "time": 180.34,
+      "endTime": 182.35,
+      "duration": 2.01,
+      "text": "I can take you anywhere on a ride but",
+      "words": [
+        {
+          "text": "I",
+          "time": 180.34,
+          "endTime": 180.57,
+          "duration": 0.23
+        },
+        {
+          "text": "can",
+          "time": 180.57,
+          "endTime": 180.75,
+          "duration": 0.18
+        },
+        {
+          "text": "take you",
+          "time": 180.75,
+          "endTime": 181,
+          "duration": 0.25
+        },
+        {
+          "text": "anywhere",
+          "time": 181,
+          "endTime": 181.59,
+          "duration": 0.59
+        },
+        {
+          "text": "on a",
+          "time": 181.59,
+          "endTime": 181.88,
+          "duration": 0.29
+        },
+        {
+          "text": "ride",
+          "time": 181.88,
+          "endTime": 182.21,
+          "duration": 0.33
+        },
+        {
+          "text": "but",
+          "time": 182.21,
+          "endTime": 182.35,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "time": 182.35,
+      "endTime": 183.52,
+      "duration": 1.17,
+      "text": "Never let go",
+      "words": [
+        {
+          "text": "Never",
+          "time": 182.35,
+          "endTime": 182.64,
+          "duration": 0.29
+        },
+        {
+          "text": "let",
+          "time": 182.64,
+          "endTime": 182.98,
+          "duration": 0.34
+        },
+        {
+          "text": "go",
+          "time": 182.98,
+          "endTime": 183.52,
+          "duration": 0.54
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "I can never let you go, go, go\nI can never let you go, go, go\nI can never let you go, go, go\nI can never let you go, go, go\nNever let me go 'cause I, 'cause I don't know\nWhat I would do if you ain't by my side?\n매일 밤 이 빨 리 지 나 가길 했 지\n혼 자 가 되어 가 니 까 이젠 알 았 으 니 까 Yeah\nSo where you at when I need you most?\nWe should probably raise a toast\nFor the times that you never called me\nBaby 아 알아야 해 날 너 없 이 보낸 그 날 들은\n다 의미 하나 없 단 걸\nTell me this ain't right, this ain't right, no, no\n흘러 가듯 이 하 나 둘 씩 놓 치긴 싫 어 I say\nIt's 2 a.m, you and I\nUsed to talk until the morning\nIt's day and night, hurry now\nBaby, let's just take it slowly today\nI don't wanna miss out on much today\nI don't wanna live like this all day\nTake my hand and don't you run away, away\nI'll be on your way\nNever let go\nYou said I'm the only one that you need\nBut why did you go?\nI can take you anywhere on a ride but\nNever let go\nYou said I'm the only one that you need\nBut why did you go?\nI can take you anywhere on a ride but\nNever let go\nYeah, I wanna get a chance\n넌 내게 항상 Priceless\n값을 매길 수가 없지 Don't get away\n영원하길 바라 나 Timeless\nNever let go, never let go, I never\n멈 출 수 없어 나는 근데 이미 알아 답을\nTake me by my hand, baby, stay right by my side\nI know you hate me but I always try\nAh, never let go\nNever let go, I never\nNever let go\nNever let go, I never\nNever let go\nNever let go, I never\nNever let go\nNever let go, I never\nI can take you anywhere on a ride but\nNever let go\nYou say it's fine but I know you lying\n마 지 막 이 었 기 를 바 라\n아 직 난 너의 곁 이 맞 는 것 같 아\nLet me go 'cause I'll fly, fly, fly\nIt's 2 a.m, you and I\nUsed to talk until the morning\nIt's day and night, hurry now\nBaby, let's just take it slowly today\nI don't wanna miss out on much today\nI don't wanna live like this all day\nTake my hand and don't you run away, away\nI'll be on your way\nNever let go\nYou said I'm the only one that you need\nBut why did you go?\nI can take you anywhere on a ride but\nNever let go\nYou said I'm the only one that you need\nBut why did you go?\nI can take you anywhere on a ride but\nNever let go"
+}

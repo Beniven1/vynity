@@ -1,0 +1,25 @@
+# Vynity Music Search Engine Directives
+User-agent: *
+Allow: /
+Allow: /search
+Allow: /artist/
+Allow: /album/
+Allow: /playlist/
+Allow: /track/
+
+# Disallow internal audio proxies, player mechanics, and background API streams
+# Keeps crawlers focused on metadata, prevents bandwidth waste, and protects stream signatures
+Disallow: /api/audiomack/stream
+Disallow: /api/audiomack/play-by-id
+Disallow: /api/stream-audio
+Disallow: /api/download-audio
+Disallow: /api/download-track
+Disallow: /api/yt-resolve
+Disallow: /api/yt-search
+Disallow: /api/vocal-align
+Disallow: /api/ml-transcribe
+Disallow: /api/speech-boundaries
+Disallow: /api/identify-audio
+Disallow: /api/jam/
+
+Sitemap: https://vynity.app/sitemap.xml

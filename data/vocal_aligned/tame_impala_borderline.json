@@ -1,0 +1,2861 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 4.92,
+      "duration": 4.92,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 5.22,
+      "endTime": 7.77,
+      "duration": 2.55,
+      "text": "Gone a little far",
+      "words": [
+        {
+          "text": "Gone",
+          "hasTrailingSpace": true,
+          "time": 5.22,
+          "endTime": 5.61,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 5.61,
+          "endTime": 5.7,
+          "duration": 0.09
+        },
+        {
+          "text": "little",
+          "hasTrailingSpace": true,
+          "time": 5.7,
+          "endTime": 6.18,
+          "duration": 0.48
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 6.18,
+          "endTime": 7.77,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 7.77,
+      "endTime": 13.86,
+      "duration": 6.09,
+      "text": "Gone a little far this time with something",
+      "words": [
+        {
+          "text": "Gone",
+          "hasTrailingSpace": true,
+          "time": 7.77,
+          "endTime": 8.1,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 8.1,
+          "endTime": 8.13,
+          "duration": 0.03
+        },
+        {
+          "text": "little",
+          "hasTrailingSpace": true,
+          "time": 8.13,
+          "endTime": 8.64,
+          "duration": 0.51
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": true,
+          "time": 8.64,
+          "endTime": 9.72,
+          "duration": 1.08
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 9.72,
+          "endTime": 9.99,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 9.99,
+          "endTime": 10.98,
+          "duration": 0.99
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 10.98,
+          "endTime": 11.13,
+          "duration": 0.15
+        },
+        {
+          "text": "something",
+          "hasTrailingSpace": false,
+          "time": 11.13,
+          "endTime": 13.86,
+          "duration": 2.73
+        }
+      ]
+    },
+    {
+      "time": 14.97,
+      "endTime": 17.49,
+      "duration": 2.52,
+      "text": "How was I to know?",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 14.97,
+          "endTime": 15.33,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 15.33,
+          "endTime": 15.6,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 15.6,
+          "endTime": 15.75,
+          "duration": 0.15
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 15.75,
+          "endTime": 15.99,
+          "duration": 0.24
+        },
+        {
+          "text": "know?",
+          "hasTrailingSpace": false,
+          "time": 15.99,
+          "endTime": 17.49,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 17.49,
+      "endTime": 24.51,
+      "duration": 7.02,
+      "text": "How wasI to knowthis high came rushing?",
+      "words": [
+        {
+          "text": "How",
+          "hasTrailingSpace": true,
+          "time": 17.49,
+          "endTime": 17.7,
+          "duration": 0.21
+        },
+        {
+          "text": "wasI",
+          "hasTrailingSpace": true,
+          "time": 17.7,
+          "endTime": 18.18,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 18.18,
+          "endTime": 18.45,
+          "duration": 0.27
+        },
+        {
+          "text": "knowthis",
+          "hasTrailingSpace": true,
+          "time": 18.45,
+          "endTime": 19.8,
+          "duration": 1.35
+        },
+        {
+          "text": "high",
+          "hasTrailingSpace": true,
+          "time": 19.8,
+          "endTime": 20.61,
+          "duration": 0.81
+        },
+        {
+          "text": "came",
+          "hasTrailingSpace": true,
+          "time": 20.61,
+          "endTime": 21.06,
+          "duration": 0.45
+        },
+        {
+          "text": "rushing?",
+          "hasTrailingSpace": false,
+          "time": 21.06,
+          "endTime": 24.51,
+          "duration": 3.45
+        }
+      ]
+    },
+    {
+      "time": 24.51,
+      "endTime": 27.24,
+      "duration": 2.73,
+      "text": "We're on the borderline",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 24.51,
+          "endTime": 24.96,
+          "duration": 0.45
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 24.96,
+          "endTime": 25.2,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 25.2,
+          "endTime": 25.32,
+          "duration": 0.12
+        },
+        {
+          "text": "borderline",
+          "hasTrailingSpace": false,
+          "time": 25.32,
+          "endTime": 27.24,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 27.27,
+      "endTime": 31.35,
+      "duration": 4.08,
+      "text": "Dangerously fine and all forgiven",
+      "words": [
+        {
+          "text": "Dangerously",
+          "hasTrailingSpace": true,
+          "time": 27.27,
+          "endTime": 28.26,
+          "duration": 0.99
+        },
+        {
+          "text": "fine",
+          "hasTrailingSpace": true,
+          "time": 28.26,
+          "endTime": 29.22,
+          "duration": 0.96
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 29.22,
+          "endTime": 29.64,
+          "duration": 0.42
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 29.64,
+          "endTime": 30.48,
+          "duration": 0.84
+        },
+        {
+          "text": "forgiven",
+          "hasTrailingSpace": false,
+          "time": 30.48,
+          "endTime": 31.35,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 34.65,
+      "endTime": 37.02,
+      "duration": 2.37,
+      "text": "Possibly a sign",
+      "words": [
+        {
+          "text": "Possibly",
+          "hasTrailingSpace": true,
+          "time": 34.65,
+          "endTime": 35.43,
+          "duration": 0.78
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 35.43,
+          "endTime": 35.55,
+          "duration": 0.12
+        },
+        {
+          "text": "sign",
+          "hasTrailingSpace": false,
+          "time": 35.55,
+          "endTime": 37.02,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 37.02,
+      "endTime": 42.42,
+      "duration": 5.4,
+      "text": "I'm gonna have the strangest night on Sunday",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 37.02,
+          "endTime": 37.11,
+          "duration": 0.09
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 37.11,
+          "endTime": 37.5,
+          "duration": 0.39
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": true,
+          "time": 37.5,
+          "endTime": 37.92,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 37.92,
+          "endTime": 38.01,
+          "duration": 0.09
+        },
+        {
+          "text": "strangest",
+          "hasTrailingSpace": true,
+          "time": 38.01,
+          "endTime": 39.39,
+          "duration": 1.38
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": true,
+          "time": 39.39,
+          "endTime": 40.38,
+          "duration": 0.99
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 40.38,
+          "endTime": 40.56,
+          "duration": 0.18
+        },
+        {
+          "text": "Sunday",
+          "hasTrailingSpace": false,
+          "time": 40.56,
+          "endTime": 42.42,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 46.17,
+      "endTime": 48.15,
+      "duration": 1.98,
+      "text": "Here I go",
+      "words": [
+        {
+          "text": "Here",
+          "hasTrailingSpace": true,
+          "time": 46.17,
+          "endTime": 46.53,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 46.53,
+          "endTime": 46.68,
+          "duration": 0.15
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": false,
+          "time": 46.68,
+          "endTime": 48.15,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 48.6,
+      "endTime": 53.64,
+      "duration": 5.04,
+      "text": "Quite a show for a loner in L. A. ​",
+      "words": [
+        {
+          "text": "Quite",
+          "hasTrailingSpace": true,
+          "time": 48.6,
+          "endTime": 48.99,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 48.99,
+          "endTime": 49.02,
+          "duration": 0.03
+        },
+        {
+          "text": "show",
+          "hasTrailingSpace": true,
+          "time": 49.02,
+          "endTime": 49.89,
+          "duration": 0.87
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 49.89,
+          "endTime": 50.19,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 50.19,
+          "endTime": 50.28,
+          "duration": 0.09
+        },
+        {
+          "text": "loner",
+          "hasTrailingSpace": true,
+          "time": 50.28,
+          "endTime": 51.12,
+          "duration": 0.84
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 51.12,
+          "endTime": 51.24,
+          "duration": 0.12
+        },
+        {
+          "text": "L.",
+          "hasTrailingSpace": false,
+          "time": 51.24,
+          "endTime": 51.39,
+          "duration": 0.15
+        },
+        {
+          "text": "A.",
+          "hasTrailingSpace": false,
+          "time": 51.39,
+          "endTime": 53.61,
+          "duration": 2.22
+        },
+        {
+          "text": "​",
+          "hasTrailingSpace": false,
+          "time": 53.61,
+          "endTime": 53.64,
+          "duration": 0.03
+        }
+      ]
+    },
+    {
+      "time": 54.06,
+      "endTime": 60.9,
+      "duration": 6.84,
+      "text": "I wonder how I managed to end up in this place",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 54.06,
+          "endTime": 54.24,
+          "duration": 0.18
+        },
+        {
+          "text": "wonder",
+          "hasTrailingSpace": true,
+          "time": 54.24,
+          "endTime": 54.81,
+          "duration": 0.57
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 54.81,
+          "endTime": 55.23,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 55.23,
+          "endTime": 55.38,
+          "duration": 0.15
+        },
+        {
+          "text": "managed",
+          "hasTrailingSpace": true,
+          "time": 55.38,
+          "endTime": 56.1,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 56.1,
+          "endTime": 56.43,
+          "duration": 0.33
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 56.43,
+          "endTime": 56.79,
+          "duration": 0.36
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": true,
+          "time": 56.79,
+          "endTime": 58.5,
+          "duration": 1.71
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 58.5,
+          "endTime": 58.71,
+          "duration": 0.21
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 58.71,
+          "endTime": 58.92,
+          "duration": 0.21
+        },
+        {
+          "text": "place",
+          "hasTrailingSpace": false,
+          "time": 58.92,
+          "endTime": 60.9,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 60.93,
+      "endTime": 64.05,
+      "duration": 3.12,
+      "text": "Where I couldn't get away",
+      "words": [
+        {
+          "text": "Where",
+          "hasTrailingSpace": true,
+          "time": 60.93,
+          "endTime": 61.23,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 61.23,
+          "endTime": 61.35,
+          "duration": 0.12
+        },
+        {
+          "text": "couldn't",
+          "hasTrailingSpace": true,
+          "time": 61.35,
+          "endTime": 62.19,
+          "duration": 0.84
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 62.19,
+          "endTime": 62.46,
+          "duration": 0.27
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 62.46,
+          "endTime": 64.05,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 64.05,
+      "endTime": 66.72,
+      "duration": 2.67,
+      "text": "We're on the borderline (Ooh)",
+      "words": [
+        {
+          "text": "We're",
+          "hasTrailingSpace": true,
+          "time": 64.05,
+          "endTime": 64.29,
+          "duration": 0.24
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 64.29,
+          "endTime": 64.38,
+          "duration": 0.09
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 64.38,
+          "endTime": 64.47,
+          "duration": 0.09
+        },
+        {
+          "text": "borderline",
+          "hasTrailingSpace": true,
+          "time": 64.47,
+          "endTime": 66.45,
+          "duration": 1.98
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 66.45,
+          "endTime": 66.54,
+          "duration": 0.09
+        },
+        {
+          "text": "Ooh)",
+          "hasTrailingSpace": false,
+          "time": 66.54,
+          "endTime": 66.72,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 66.72,
+      "endTime": 73.29,
+      "duration": 6.57,
+      "text": "Caught between the tides of pain and rapture",
+      "words": [
+        {
+          "text": "Caught",
+          "hasTrailingSpace": true,
+          "time": 66.72,
+          "endTime": 66.81,
+          "duration": 0.09
+        },
+        {
+          "text": "between",
+          "hasTrailingSpace": true,
+          "time": 66.81,
+          "endTime": 67.29,
+          "duration": 0.48
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 67.29,
+          "endTime": 67.44,
+          "duration": 0.15
+        },
+        {
+          "text": "tides",
+          "hasTrailingSpace": true,
+          "time": 67.44,
+          "endTime": 68.58,
+          "duration": 1.14
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 68.58,
+          "endTime": 68.73,
+          "duration": 0.15
+        },
+        {
+          "text": "pain",
+          "hasTrailingSpace": true,
+          "time": 68.73,
+          "endTime": 69.81,
+          "duration": 1.08
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 69.81,
+          "endTime": 69.99,
+          "duration": 0.18
+        },
+        {
+          "text": "rapture",
+          "hasTrailingSpace": false,
+          "time": 69.99,
+          "endTime": 73.29,
+          "duration": 3.3
+        }
+      ]
+    },
+    {
+      "time": 73.86,
+      "endTime": 76.05,
+      "duration": 2.19,
+      "text": "Then I saw the time",
+      "words": [
+        {
+          "text": "Then",
+          "hasTrailingSpace": true,
+          "time": 73.86,
+          "endTime": 74.16,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 74.16,
+          "endTime": 74.19,
+          "duration": 0.03
+        },
+        {
+          "text": "saw",
+          "hasTrailingSpace": true,
+          "time": 74.19,
+          "endTime": 74.64,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 74.64,
+          "endTime": 74.82,
+          "duration": 0.18
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 74.82,
+          "endTime": 76.05,
+          "duration": 1.23
+        }
+      ]
+    },
+    {
+      "time": 76.08,
+      "endTime": 80.34,
+      "duration": 4.26,
+      "text": "Watched it speedin'by like a train",
+      "words": [
+        {
+          "text": "Watched",
+          "hasTrailingSpace": true,
+          "time": 76.08,
+          "endTime": 76.5,
+          "duration": 0.42
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 76.5,
+          "endTime": 76.59,
+          "duration": 0.09
+        },
+        {
+          "text": "speedin'by",
+          "hasTrailingSpace": true,
+          "time": 76.59,
+          "endTime": 77.52,
+          "duration": 0.93
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 77.52,
+          "endTime": 78.36,
+          "duration": 0.84
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 78.36,
+          "endTime": 78.48,
+          "duration": 0.12
+        },
+        {
+          "text": "train",
+          "hasTrailingSpace": false,
+          "time": 78.48,
+          "endTime": 80.34,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 80.37,
+      "endTime": 89.61,
+      "duration": 9.24,
+      "text": "Like a train",
+      "words": [
+        {
+          "text": "Like",
+          "hasTrailingSpace": true,
+          "time": 80.37,
+          "endTime": 81.27,
+          "duration": 0.9
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 81.27,
+          "endTime": 87.39,
+          "duration": 6.12
+        },
+        {
+          "text": "train",
+          "hasTrailingSpace": false,
+          "time": 87.39,
+          "endTime": 89.61,
+          "duration": 2.22
+        }
+      ]
+    },
+    {
+      "time": 90.39,
+      "endTime": 92.82,
+      "duration": 2.43,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 90.39,
+          "endTime": 90.6,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 90.6,
+          "endTime": 90.75,
+          "duration": 0.15
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 90.75,
+          "endTime": 91.56,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 91.56,
+          "endTime": 91.98,
+          "duration": 0.42
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 91.98,
+          "endTime": 92.07,
+          "duration": 0.09
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 92.07,
+          "endTime": 92.82,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 92.82,
+      "endTime": 95.19,
+      "duration": 2.37,
+      "text": "Is there one that I trust?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 92.82,
+          "endTime": 93,
+          "duration": 0.18
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 93,
+          "endTime": 93.24,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 93.24,
+          "endTime": 93.99,
+          "duration": 0.75
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 93.99,
+          "endTime": 94.38,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 94.38,
+          "endTime": 94.41,
+          "duration": 0.03
+        },
+        {
+          "text": "trust?",
+          "hasTrailingSpace": false,
+          "time": 94.41,
+          "endTime": 95.19,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 95.19,
+      "endTime": 97.71,
+      "duration": 2.52,
+      "text": "Starting to sober up",
+      "words": [
+        {
+          "text": "Starting",
+          "hasTrailingSpace": true,
+          "time": 95.19,
+          "endTime": 95.67,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 95.67,
+          "endTime": 96.36,
+          "duration": 0.69
+        },
+        {
+          "text": "sober",
+          "hasTrailingSpace": true,
+          "time": 96.36,
+          "endTime": 97.05,
+          "duration": 0.69
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 97.05,
+          "endTime": 97.71,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 97.71,
+      "endTime": 100.23,
+      "duration": 2.52,
+      "text": "Has it been long enough?",
+      "words": [
+        {
+          "text": "Has",
+          "hasTrailingSpace": true,
+          "time": 97.71,
+          "endTime": 98.01,
+          "duration": 0.3
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 98.01,
+          "endTime": 98.13,
+          "duration": 0.12
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 98.13,
+          "endTime": 98.91,
+          "duration": 0.78
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 98.91,
+          "endTime": 99.27,
+          "duration": 0.36
+        },
+        {
+          "text": "enough?",
+          "hasTrailingSpace": false,
+          "time": 99.27,
+          "endTime": 100.23,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 100.23,
+      "endTime": 102.66,
+      "duration": 2.43,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 100.23,
+          "endTime": 100.41,
+          "duration": 0.18
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 100.41,
+          "endTime": 100.56,
+          "duration": 0.15
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 100.56,
+          "endTime": 101.37,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 101.37,
+          "endTime": 101.76,
+          "duration": 0.39
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 101.76,
+          "endTime": 101.85,
+          "duration": 0.09
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 101.85,
+          "endTime": 102.66,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 102.66,
+      "endTime": 105.12,
+      "duration": 2.46,
+      "text": "Little closer, close enough",
+      "words": [
+        {
+          "text": "Little",
+          "hasTrailingSpace": true,
+          "time": 102.66,
+          "endTime": 102.99,
+          "duration": 0.33
+        },
+        {
+          "text": "closer,",
+          "hasTrailingSpace": false,
+          "time": 102.99,
+          "endTime": 103.77,
+          "duration": 0.78
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 103.77,
+          "endTime": 104.19,
+          "duration": 0.42
+        },
+        {
+          "text": "enough",
+          "hasTrailingSpace": false,
+          "time": 104.19,
+          "endTime": 105.12,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 105.12,
+      "endTime": 107.37,
+      "duration": 2.25,
+      "text": "I'm a loser, loosen up",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 105.12,
+          "endTime": 105.6,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 105.6,
+          "endTime": 105.63,
+          "duration": 0.03
+        },
+        {
+          "text": "loser,",
+          "hasTrailingSpace": false,
+          "time": 105.63,
+          "endTime": 106.29,
+          "duration": 0.66
+        },
+        {
+          "text": "loosen",
+          "hasTrailingSpace": true,
+          "time": 106.29,
+          "endTime": 106.83,
+          "duration": 0.54
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 106.83,
+          "endTime": 107.37,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 107.37,
+      "endTime": 109.95,
+      "duration": 2.58,
+      "text": "Set it free, must be tough",
+      "words": [
+        {
+          "text": "Set",
+          "hasTrailingSpace": true,
+          "time": 107.37,
+          "endTime": 107.76,
+          "duration": 0.39
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 107.76,
+          "endTime": 107.94,
+          "duration": 0.18
+        },
+        {
+          "text": "free,",
+          "hasTrailingSpace": false,
+          "time": 107.94,
+          "endTime": 108.72,
+          "duration": 0.78
+        },
+        {
+          "text": "must",
+          "hasTrailingSpace": true,
+          "time": 108.72,
+          "endTime": 109.05,
+          "duration": 0.33
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 109.05,
+          "endTime": 109.14,
+          "duration": 0.09
+        },
+        {
+          "text": "tough",
+          "hasTrailingSpace": false,
+          "time": 109.14,
+          "endTime": 109.95,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 109.95,
+      "endTime": 112.41,
+      "duration": 2.46,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 109.95,
+          "endTime": 110.16,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 110.16,
+          "endTime": 110.34,
+          "duration": 0.18
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 110.34,
+          "endTime": 111.15,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 111.15,
+          "endTime": 111.57,
+          "duration": 0.42
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 111.57,
+          "endTime": 111.66,
+          "duration": 0.09
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 111.66,
+          "endTime": 112.41,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 112.41,
+      "endTime": 114.78,
+      "duration": 2.37,
+      "text": "Is there one that I trust?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 112.41,
+          "endTime": 112.59,
+          "duration": 0.18
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 112.59,
+          "endTime": 112.83,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 112.83,
+          "endTime": 113.58,
+          "duration": 0.75
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 113.58,
+          "endTime": 114,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 114,
+          "endTime": 114.03,
+          "duration": 0.03
+        },
+        {
+          "text": "trust?",
+          "hasTrailingSpace": false,
+          "time": 114.03,
+          "endTime": 114.78,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 114.78,
+      "endTime": 117.27,
+      "duration": 2.49,
+      "text": "Starting to sober up",
+      "words": [
+        {
+          "text": "Starting",
+          "hasTrailingSpace": true,
+          "time": 114.78,
+          "endTime": 115.26,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 115.26,
+          "endTime": 115.92,
+          "duration": 0.66
+        },
+        {
+          "text": "sober",
+          "hasTrailingSpace": true,
+          "time": 115.92,
+          "endTime": 116.61,
+          "duration": 0.69
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 116.61,
+          "endTime": 117.27,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 117.27,
+      "endTime": 119.76,
+      "duration": 2.49,
+      "text": "Has it been long enough?",
+      "words": [
+        {
+          "text": "Has",
+          "hasTrailingSpace": true,
+          "time": 117.27,
+          "endTime": 117.57,
+          "duration": 0.3
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 117.57,
+          "endTime": 117.72,
+          "duration": 0.15
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 117.72,
+          "endTime": 118.5,
+          "duration": 0.78
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 118.5,
+          "endTime": 118.89,
+          "duration": 0.39
+        },
+        {
+          "text": "enough?",
+          "hasTrailingSpace": false,
+          "time": 118.89,
+          "endTime": 119.76,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 119.76,
+      "endTime": 122.16,
+      "duration": 2.4,
+      "text": "Will I be so in love?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 119.76,
+          "endTime": 120,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 120,
+          "endTime": 120.12,
+          "duration": 0.12
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 120.12,
+          "endTime": 120.87,
+          "duration": 0.75
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 120.87,
+          "endTime": 121.32,
+          "duration": 0.45
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 121.32,
+          "endTime": 121.41,
+          "duration": 0.09
+        },
+        {
+          "text": "love?",
+          "hasTrailingSpace": false,
+          "time": 121.41,
+          "endTime": 122.16,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 122.16,
+      "endTime": 124.47,
+      "duration": 2.31,
+      "text": "Gettin'closer, close enough",
+      "words": [
+        {
+          "text": "Gettin'closer,",
+          "hasTrailingSpace": false,
+          "time": 122.16,
+          "endTime": 123.36,
+          "duration": 1.2
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 123.36,
+          "endTime": 123.78,
+          "duration": 0.42
+        },
+        {
+          "text": "enough",
+          "hasTrailingSpace": false,
+          "time": 123.78,
+          "endTime": 124.47,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 124.5,
+      "endTime": 126.9,
+      "duration": 2.4,
+      "text": "Shout out to what is done",
+      "words": [
+        {
+          "text": "Shout",
+          "hasTrailingSpace": true,
+          "time": 124.5,
+          "endTime": 124.92,
+          "duration": 0.42
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 124.92,
+          "endTime": 125.1,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 125.1,
+          "endTime": 125.85,
+          "duration": 0.75
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 125.85,
+          "endTime": 126.15,
+          "duration": 0.3
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 126.15,
+          "endTime": 126.33,
+          "duration": 0.18
+        },
+        {
+          "text": "done",
+          "hasTrailingSpace": false,
+          "time": 126.33,
+          "endTime": 126.9,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 126.9,
+      "endTime": 138.09,
+      "duration": 11.19,
+      "text": "R. I. P., here comes the sun",
+      "words": [
+        {
+          "text": "R.",
+          "hasTrailingSpace": false,
+          "time": 126.9,
+          "endTime": 127.11,
+          "duration": 0.21
+        },
+        {
+          "text": "I.",
+          "hasTrailingSpace": false,
+          "time": 127.11,
+          "endTime": 127.5,
+          "duration": 0.39
+        },
+        {
+          "text": "P.,",
+          "hasTrailingSpace": false,
+          "time": 127.5,
+          "endTime": 128.1,
+          "duration": 0.6
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 128.1,
+          "endTime": 128.34,
+          "duration": 0.24
+        },
+        {
+          "text": "comes",
+          "hasTrailingSpace": true,
+          "time": 128.34,
+          "endTime": 128.67,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 128.67,
+          "endTime": 128.76,
+          "duration": 0.09
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 128.76,
+          "endTime": 138.09,
+          "duration": 9.33
+        }
+      ]
+    },
+    {
+      "time": 138.09,
+      "endTime": 140.01,
+      "duration": 1.92,
+      "text": "(Comes the sun)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 138.09,
+          "endTime": 138.09,
+          "duration": 0
+        },
+        {
+          "text": "Comes",
+          "hasTrailingSpace": true,
+          "time": 138.09,
+          "endTime": 138.45,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 138.45,
+          "endTime": 138.54,
+          "duration": 0.09
+        },
+        {
+          "text": "sun)",
+          "hasTrailingSpace": false,
+          "time": 138.54,
+          "endTime": 140.01,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 140.01,
+      "endTime": 142.5,
+      "duration": 2.49,
+      "text": "Gone a little far",
+      "words": [
+        {
+          "text": "Gone",
+          "hasTrailingSpace": true,
+          "time": 140.01,
+          "endTime": 140.34,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 140.34,
+          "endTime": 140.4,
+          "duration": 0.06
+        },
+        {
+          "text": "little",
+          "hasTrailingSpace": true,
+          "time": 140.4,
+          "endTime": 140.88,
+          "duration": 0.48
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": false,
+          "time": 140.88,
+          "endTime": 142.5,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 142.5,
+      "endTime": 147.93,
+      "duration": 5.43,
+      "text": "Gone a little far this time with something",
+      "words": [
+        {
+          "text": "Gone",
+          "hasTrailingSpace": true,
+          "time": 142.5,
+          "endTime": 142.77,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 142.77,
+          "endTime": 142.83,
+          "duration": 0.06
+        },
+        {
+          "text": "little",
+          "hasTrailingSpace": true,
+          "time": 142.83,
+          "endTime": 143.37,
+          "duration": 0.54
+        },
+        {
+          "text": "far",
+          "hasTrailingSpace": true,
+          "time": 143.37,
+          "endTime": 144.39,
+          "duration": 1.02
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 144.39,
+          "endTime": 144.66,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 144.66,
+          "endTime": 145.68,
+          "duration": 1.02
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 145.68,
+          "endTime": 145.8,
+          "duration": 0.12
+        },
+        {
+          "text": "something",
+          "hasTrailingSpace": false,
+          "time": 145.8,
+          "endTime": 147.93,
+          "duration": 2.13
+        }
+      ]
+    },
+    {
+      "time": 149.79,
+      "endTime": 151.8,
+      "duration": 2.01,
+      "text": "Who'd have said it's fine",
+      "words": [
+        {
+          "text": "Who'd",
+          "hasTrailingSpace": true,
+          "time": 149.79,
+          "endTime": 150.19,
+          "duration": 0.4
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": true,
+          "time": 150.19,
+          "endTime": 150.59,
+          "duration": 0.4
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 150.59,
+          "endTime": 151,
+          "duration": 0.4
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 151,
+          "endTime": 151.4,
+          "duration": 0.4
+        },
+        {
+          "text": "fine",
+          "hasTrailingSpace": false,
+          "time": 151.4,
+          "endTime": 151.8,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 151.98,
+      "endTime": 159,
+      "duration": 7.02,
+      "text": "They used to do this all the time in college (If you and I get comfortable)",
+      "words": [
+        {
+          "text": "They",
+          "hasTrailingSpace": true,
+          "time": 151.98,
+          "endTime": 152.22,
+          "duration": 0.24
+        },
+        {
+          "text": "used",
+          "hasTrailingSpace": true,
+          "time": 152.22,
+          "endTime": 152.55,
+          "duration": 0.33
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 152.55,
+          "endTime": 152.64,
+          "duration": 0.09
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 152.64,
+          "endTime": 152.94,
+          "duration": 0.3
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 152.94,
+          "endTime": 153.3,
+          "duration": 0.36
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 153.3,
+          "endTime": 154.2,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 154.2,
+          "endTime": 154.41,
+          "duration": 0.21
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 154.41,
+          "endTime": 155.49,
+          "duration": 1.08
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 155.49,
+          "endTime": 155.7,
+          "duration": 0.21
+        },
+        {
+          "text": "college",
+          "hasTrailingSpace": true,
+          "time": 155.7,
+          "endTime": 157.2,
+          "duration": 1.5
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 157.2,
+          "endTime": 157.2,
+          "duration": 0
+        },
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 157.2,
+          "endTime": 157.29,
+          "duration": 0.09
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 157.29,
+          "endTime": 157.5,
+          "duration": 0.21
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 157.5,
+          "endTime": 157.8,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 157.8,
+          "endTime": 158.01,
+          "duration": 0.21
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 158.01,
+          "endTime": 158.28,
+          "duration": 0.27
+        },
+        {
+          "text": "comfortable)",
+          "hasTrailingSpace": false,
+          "time": 158.28,
+          "endTime": 159,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 159,
+      "endTime": 162.06,
+      "duration": 3.06,
+      "text": "And we're on the borderline (Ooh)",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 159,
+          "endTime": 159.24,
+          "duration": 0.24
+        },
+        {
+          "text": "we're",
+          "hasTrailingSpace": true,
+          "time": 159.24,
+          "endTime": 159.57,
+          "duration": 0.33
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 159.57,
+          "endTime": 159.63,
+          "duration": 0.06
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 159.63,
+          "endTime": 159.96,
+          "duration": 0.33
+        },
+        {
+          "text": "borderline",
+          "hasTrailingSpace": true,
+          "time": 159.96,
+          "endTime": 161.46,
+          "duration": 1.5
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 161.46,
+          "endTime": 161.49,
+          "duration": 0.03
+        },
+        {
+          "text": "Ooh)",
+          "hasTrailingSpace": false,
+          "time": 161.49,
+          "endTime": 162.06,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 162.06,
+      "endTime": 168.15,
+      "duration": 6.09,
+      "text": "Caught between the tides of pain and rapture",
+      "words": [
+        {
+          "text": "Caught",
+          "hasTrailingSpace": true,
+          "time": 162.06,
+          "endTime": 162.27,
+          "duration": 0.21
+        },
+        {
+          "text": "between",
+          "hasTrailingSpace": true,
+          "time": 162.27,
+          "endTime": 162.9,
+          "duration": 0.63
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 162.9,
+          "endTime": 162.96,
+          "duration": 0.06
+        },
+        {
+          "text": "tides",
+          "hasTrailingSpace": true,
+          "time": 162.96,
+          "endTime": 164.07,
+          "duration": 1.11
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 164.07,
+          "endTime": 164.22,
+          "duration": 0.15
+        },
+        {
+          "text": "pain",
+          "hasTrailingSpace": true,
+          "time": 164.22,
+          "endTime": 165.3,
+          "duration": 1.08
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 165.3,
+          "endTime": 165.48,
+          "duration": 0.18
+        },
+        {
+          "text": "rapture",
+          "hasTrailingSpace": false,
+          "time": 165.48,
+          "endTime": 168.15,
+          "duration": 2.67
+        }
+      ]
+    },
+    {
+      "time": 168.15,
+      "endTime": 171.63,
+      "duration": 3.48,
+      "text": "Then I saw the time",
+      "words": [
+        {
+          "text": "Then",
+          "hasTrailingSpace": true,
+          "time": 168.15,
+          "endTime": 169.44,
+          "duration": 1.29
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 169.44,
+          "endTime": 169.68,
+          "duration": 0.24
+        },
+        {
+          "text": "saw",
+          "hasTrailingSpace": true,
+          "time": 169.68,
+          "endTime": 170.04,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 170.04,
+          "endTime": 170.31,
+          "duration": 0.27
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 170.31,
+          "endTime": 171.63,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 171.63,
+      "endTime": 176.13,
+      "duration": 4.5,
+      "text": "Watched it speedin'by like a train",
+      "words": [
+        {
+          "text": "Watched",
+          "hasTrailingSpace": true,
+          "time": 171.63,
+          "endTime": 172.02,
+          "duration": 0.39
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 172.02,
+          "endTime": 172.11,
+          "duration": 0.09
+        },
+        {
+          "text": "speedin'by",
+          "hasTrailingSpace": true,
+          "time": 172.11,
+          "endTime": 173.01,
+          "duration": 0.9
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 173.01,
+          "endTime": 173.85,
+          "duration": 0.84
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 173.85,
+          "endTime": 173.97,
+          "duration": 0.12
+        },
+        {
+          "text": "train",
+          "hasTrailingSpace": false,
+          "time": 173.97,
+          "endTime": 176.13,
+          "duration": 2.16
+        }
+      ]
+    },
+    {
+      "time": 176.13,
+      "endTime": 178.53,
+      "duration": 2.4,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 176.13,
+          "endTime": 176.25,
+          "duration": 0.12
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 176.25,
+          "endTime": 176.46,
+          "duration": 0.21
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 176.46,
+          "endTime": 177.27,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 177.27,
+          "endTime": 177.87,
+          "duration": 0.6
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 177.87,
+          "endTime": 177.99,
+          "duration": 0.12
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 177.99,
+          "endTime": 178.53,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 178.53,
+      "endTime": 180.87,
+      "duration": 2.34,
+      "text": "Is there one that I trust?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 178.53,
+          "endTime": 178.71,
+          "duration": 0.18
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 178.71,
+          "endTime": 178.95,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 178.95,
+          "endTime": 179.7,
+          "duration": 0.75
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 179.7,
+          "endTime": 179.97,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 179.97,
+          "endTime": 180.12,
+          "duration": 0.15
+        },
+        {
+          "text": "trust?",
+          "hasTrailingSpace": false,
+          "time": 180.12,
+          "endTime": 180.87,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 180.87,
+      "endTime": 183.42,
+      "duration": 2.55,
+      "text": "Starting to sober up",
+      "words": [
+        {
+          "text": "Starting",
+          "hasTrailingSpace": true,
+          "time": 180.87,
+          "endTime": 181.38,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 181.38,
+          "endTime": 182.04,
+          "duration": 0.66
+        },
+        {
+          "text": "sober",
+          "hasTrailingSpace": true,
+          "time": 182.04,
+          "endTime": 182.76,
+          "duration": 0.72
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 182.76,
+          "endTime": 183.42,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 183.42,
+      "endTime": 185.91,
+      "duration": 2.49,
+      "text": "Has it been long enough?",
+      "words": [
+        {
+          "text": "Has",
+          "hasTrailingSpace": true,
+          "time": 183.42,
+          "endTime": 183.69,
+          "duration": 0.27
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 183.69,
+          "endTime": 183.84,
+          "duration": 0.15
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 183.84,
+          "endTime": 184.65,
+          "duration": 0.81
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 184.65,
+          "endTime": 185.01,
+          "duration": 0.36
+        },
+        {
+          "text": "enough?",
+          "hasTrailingSpace": false,
+          "time": 185.01,
+          "endTime": 185.91,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 185.91,
+      "endTime": 188.4,
+      "duration": 2.49,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 185.91,
+          "endTime": 186.12,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 186.12,
+          "endTime": 186.27,
+          "duration": 0.15
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 186.27,
+          "endTime": 187.08,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 187.08,
+          "endTime": 187.65,
+          "duration": 0.57
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 187.65,
+          "endTime": 187.77,
+          "duration": 0.12
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 187.77,
+          "endTime": 188.4,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 188.4,
+      "endTime": 190.83,
+      "duration": 2.43,
+      "text": "Little closer, close enough",
+      "words": [
+        {
+          "text": "Little",
+          "hasTrailingSpace": true,
+          "time": 188.4,
+          "endTime": 188.7,
+          "duration": 0.3
+        },
+        {
+          "text": "closer,",
+          "hasTrailingSpace": false,
+          "time": 188.7,
+          "endTime": 189.51,
+          "duration": 0.81
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 189.51,
+          "endTime": 189.93,
+          "duration": 0.42
+        },
+        {
+          "text": "enough",
+          "hasTrailingSpace": false,
+          "time": 189.93,
+          "endTime": 190.83,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 190.83,
+      "endTime": 193.11,
+      "duration": 2.28,
+      "text": "I'm a loser, loosen up",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 190.83,
+          "endTime": 191.31,
+          "duration": 0.48
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 191.31,
+          "endTime": 191.43,
+          "duration": 0.12
+        },
+        {
+          "text": "loser,",
+          "hasTrailingSpace": false,
+          "time": 191.43,
+          "endTime": 192,
+          "duration": 0.57
+        },
+        {
+          "text": "loosen",
+          "hasTrailingSpace": true,
+          "time": 192,
+          "endTime": 192.54,
+          "duration": 0.54
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 192.54,
+          "endTime": 193.11,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 193.11,
+      "endTime": 195.69,
+      "duration": 2.58,
+      "text": "Set it free, must be tough",
+      "words": [
+        {
+          "text": "Set",
+          "hasTrailingSpace": true,
+          "time": 193.11,
+          "endTime": 193.56,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 193.56,
+          "endTime": 193.65,
+          "duration": 0.09
+        },
+        {
+          "text": "free,",
+          "hasTrailingSpace": false,
+          "time": 193.65,
+          "endTime": 194.4,
+          "duration": 0.75
+        },
+        {
+          "text": "must",
+          "hasTrailingSpace": true,
+          "time": 194.4,
+          "endTime": 194.76,
+          "duration": 0.36
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 194.76,
+          "endTime": 194.85,
+          "duration": 0.09
+        },
+        {
+          "text": "tough",
+          "hasTrailingSpace": false,
+          "time": 194.85,
+          "endTime": 195.69,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 195.69,
+      "endTime": 198.12,
+      "duration": 2.43,
+      "text": "Will I be known and loved?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 195.69,
+          "endTime": 195.9,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 195.9,
+          "endTime": 196.05,
+          "duration": 0.15
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 196.05,
+          "endTime": 196.86,
+          "duration": 0.81
+        },
+        {
+          "text": "known",
+          "hasTrailingSpace": true,
+          "time": 196.86,
+          "endTime": 197.28,
+          "duration": 0.42
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 197.28,
+          "endTime": 197.37,
+          "duration": 0.09
+        },
+        {
+          "text": "loved?",
+          "hasTrailingSpace": false,
+          "time": 197.37,
+          "endTime": 198.12,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 198.12,
+      "endTime": 200.49,
+      "duration": 2.37,
+      "text": "Is there one that I trust?",
+      "words": [
+        {
+          "text": "Is",
+          "hasTrailingSpace": true,
+          "time": 198.12,
+          "endTime": 198.3,
+          "duration": 0.18
+        },
+        {
+          "text": "there",
+          "hasTrailingSpace": true,
+          "time": 198.3,
+          "endTime": 198.54,
+          "duration": 0.24
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 198.54,
+          "endTime": 199.29,
+          "duration": 0.75
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 199.29,
+          "endTime": 199.71,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 199.71,
+          "endTime": 199.74,
+          "duration": 0.03
+        },
+        {
+          "text": "trust?",
+          "hasTrailingSpace": false,
+          "time": 199.74,
+          "endTime": 200.49,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 200.49,
+      "endTime": 202.98,
+      "duration": 2.49,
+      "text": "Starting to sober up",
+      "words": [
+        {
+          "text": "Starting",
+          "hasTrailingSpace": true,
+          "time": 200.49,
+          "endTime": 200.97,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 200.97,
+          "endTime": 201.63,
+          "duration": 0.66
+        },
+        {
+          "text": "sober",
+          "hasTrailingSpace": true,
+          "time": 201.63,
+          "endTime": 202.32,
+          "duration": 0.69
+        },
+        {
+          "text": "up",
+          "hasTrailingSpace": false,
+          "time": 202.32,
+          "endTime": 202.98,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 202.98,
+      "endTime": 205.47,
+      "duration": 2.49,
+      "text": "Has it been long enough?",
+      "words": [
+        {
+          "text": "Has",
+          "hasTrailingSpace": true,
+          "time": 202.98,
+          "endTime": 203.28,
+          "duration": 0.3
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 203.28,
+          "endTime": 203.43,
+          "duration": 0.15
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 203.43,
+          "endTime": 204.21,
+          "duration": 0.78
+        },
+        {
+          "text": "long",
+          "hasTrailingSpace": true,
+          "time": 204.21,
+          "endTime": 204.6,
+          "duration": 0.39
+        },
+        {
+          "text": "enough?",
+          "hasTrailingSpace": false,
+          "time": 204.6,
+          "endTime": 205.47,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 205.47,
+      "endTime": 207.9,
+      "duration": 2.43,
+      "text": "Will I be so in love?",
+      "words": [
+        {
+          "text": "Will",
+          "hasTrailingSpace": true,
+          "time": 205.47,
+          "endTime": 205.71,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 205.71,
+          "endTime": 205.86,
+          "duration": 0.15
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 205.86,
+          "endTime": 206.58,
+          "duration": 0.72
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 206.58,
+          "endTime": 207.06,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 207.06,
+          "endTime": 207.12,
+          "duration": 0.06
+        },
+        {
+          "text": "love?",
+          "hasTrailingSpace": false,
+          "time": 207.12,
+          "endTime": 207.9,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 207.9,
+      "endTime": 210.18,
+      "duration": 2.28,
+      "text": "Gettin'closer, close enough",
+      "words": [
+        {
+          "text": "Gettin'closer,",
+          "hasTrailingSpace": false,
+          "time": 207.9,
+          "endTime": 209.07,
+          "duration": 1.17
+        },
+        {
+          "text": "close",
+          "hasTrailingSpace": true,
+          "time": 209.07,
+          "endTime": 209.49,
+          "duration": 0.42
+        },
+        {
+          "text": "enough",
+          "hasTrailingSpace": false,
+          "time": 209.49,
+          "endTime": 210.18,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 210.21,
+      "endTime": 212.76,
+      "duration": 2.55,
+      "text": "Shout out to what is done",
+      "words": [
+        {
+          "text": "Shout",
+          "hasTrailingSpace": true,
+          "time": 210.21,
+          "endTime": 210.63,
+          "duration": 0.42
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 210.63,
+          "endTime": 210.81,
+          "duration": 0.18
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 210.81,
+          "endTime": 211.53,
+          "duration": 0.72
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 211.53,
+          "endTime": 211.86,
+          "duration": 0.33
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 211.86,
+          "endTime": 212.04,
+          "duration": 0.18
+        },
+        {
+          "text": "done",
+          "hasTrailingSpace": false,
+          "time": 212.04,
+          "endTime": 212.76,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 212.82,
+      "endTime": 222.9,
+      "duration": 10.08,
+      "text": "R. I. P., here comes the sun",
+      "words": [
+        {
+          "text": "R.",
+          "hasTrailingSpace": false,
+          "time": 212.82,
+          "endTime": 213.09,
+          "duration": 0.27
+        },
+        {
+          "text": "I.",
+          "hasTrailingSpace": false,
+          "time": 213.09,
+          "endTime": 213.21,
+          "duration": 0.12
+        },
+        {
+          "text": "P.,",
+          "hasTrailingSpace": false,
+          "time": 213.21,
+          "endTime": 213.81,
+          "duration": 0.6
+        },
+        {
+          "text": "here",
+          "hasTrailingSpace": true,
+          "time": 213.81,
+          "endTime": 214.05,
+          "duration": 0.24
+        },
+        {
+          "text": "comes",
+          "hasTrailingSpace": true,
+          "time": 214.05,
+          "endTime": 214.38,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 214.38,
+          "endTime": 214.47,
+          "duration": 0.09
+        },
+        {
+          "text": "sun",
+          "hasTrailingSpace": false,
+          "time": 214.47,
+          "endTime": 222.9,
+          "duration": 8.43
+        }
+      ]
+    },
+    {
+      "time": 222.9,
+      "endTime": 237.8,
+      "duration": 14.9,
+      "text": "(Comes the sun)",
+      "words": [
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 222.9,
+          "endTime": 223.8,
+          "duration": 0.9
+        },
+        {
+          "text": "Comes",
+          "hasTrailingSpace": true,
+          "time": 223.8,
+          "endTime": 224.16,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 224.16,
+          "endTime": 224.22,
+          "duration": 0.06
+        },
+        {
+          "text": "sun)",
+          "hasTrailingSpace": false,
+          "time": 224.22,
+          "endTime": 237.8,
+          "duration": 13.58
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nGone a little far\nGone a little far this time with something\nHow was I to know?\nHow wasI to knowthis high came rushing?\nWe're on the borderline\nDangerously fine and all forgiven\nPossibly a sign\nI'm gonna have the strangest night on Sunday\nHere I go\nQuite a show for a loner in L. A. ​\nI wonder how I managed to end up in this place\nWhere I couldn't get away\nWe're on the borderline (Ooh)\nCaught between the tides of pain and rapture\nThen I saw the time\nWatched it speedin'by like a train\nLike a train\nWill I be known and loved?\nIs there one that I trust?\nStarting to sober up\nHas it been long enough?\nWill I be known and loved?\nLittle closer, close enough\nI'm a loser, loosen up\nSet it free, must be tough\nWill I be known and loved?\nIs there one that I trust?\nStarting to sober up\nHas it been long enough?\nWill I be so in love?\nGettin'closer, close enough\nShout out to what is done\nR. I. P., here comes the sun\n(Comes the sun)\nGone a little far\nGone a little far this time with something\nWho'd have said it's fine\nThey used to do this all the time in college (If you and I get comfortable)\nAnd we're on the borderline (Ooh)\nCaught between the tides of pain and rapture\nThen I saw the time\nWatched it speedin'by like a train\nWill I be known and loved?\nIs there one that I trust?\nStarting to sober up\nHas it been long enough?\nWill I be known and loved?\nLittle closer, close enough\nI'm a loser, loosen up\nSet it free, must be tough\nWill I be known and loved?\nIs there one that I trust?\nStarting to sober up\nHas it been long enough?\nWill I be so in love?\nGettin'closer, close enough\nShout out to what is done\nR. I. P., here comes the sun\n(Comes the sun)"
+}

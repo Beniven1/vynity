@@ -1,0 +1,1075 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 65.46,
+      "duration": 65.46,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 65.76,
+      "endTime": 67.44,
+      "duration": 1.68,
+      "text": "Doing it right",
+      "words": [
+        {
+          "text": "Doing",
+          "hasTrailingSpace": true,
+          "time": 65.76,
+          "endTime": 66.36,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 66.36,
+          "endTime": 66.72,
+          "duration": 0.36
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 66.72,
+          "endTime": 67.44,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 68.07,
+      "endTime": 72.06,
+      "duration": 3.99,
+      "text": "Everybody will be dancing and will",
+      "words": [
+        {
+          "text": "Everybody",
+          "hasTrailingSpace": true,
+          "time": 68.07,
+          "endTime": 68.74,
+          "duration": 0.67
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 68.74,
+          "endTime": 69.4,
+          "duration": 0.67
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 69.4,
+          "endTime": 70.07,
+          "duration": 0.67
+        },
+        {
+          "text": "dancing",
+          "hasTrailingSpace": true,
+          "time": 70.07,
+          "endTime": 70.73,
+          "duration": 0.67
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 70.73,
+          "endTime": 71.4,
+          "duration": 0.67
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": false,
+          "time": 71.4,
+          "endTime": 72.06,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 72.09,
+      "endTime": 73.92,
+      "duration": 1.83,
+      "text": "Feeling it right",
+      "words": [
+        {
+          "text": "Feeling",
+          "hasTrailingSpace": true,
+          "time": 72.09,
+          "endTime": 73.41,
+          "duration": 1.32
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 73.41,
+          "endTime": 73.74,
+          "duration": 0.33
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 73.74,
+          "endTime": 73.92,
+          "duration": 0.18
+        }
+      ]
+    },
+    {
+      "time": 73.92,
+      "endTime": 76.71,
+      "duration": 2.79,
+      "text": "Everybody will be dancing and be",
+      "words": [
+        {
+          "text": "Everybody",
+          "hasTrailingSpace": true,
+          "time": 73.92,
+          "endTime": 74.39,
+          "duration": 0.47
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 74.39,
+          "endTime": 74.85,
+          "duration": 0.47
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 74.85,
+          "endTime": 75.32,
+          "duration": 0.47
+        },
+        {
+          "text": "dancing",
+          "hasTrailingSpace": true,
+          "time": 75.32,
+          "endTime": 75.78,
+          "duration": 0.47
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 75.78,
+          "endTime": 76.25,
+          "duration": 0.47
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": false,
+          "time": 76.25,
+          "endTime": 76.71,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 76.71,
+      "endTime": 78.24,
+      "duration": 1.53,
+      "text": "Doing it right",
+      "words": [
+        {
+          "text": "Doing",
+          "hasTrailingSpace": true,
+          "time": 76.71,
+          "endTime": 77.16,
+          "duration": 0.45
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 77.16,
+          "endTime": 77.49,
+          "duration": 0.33
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 77.49,
+          "endTime": 78.24,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 78.33,
+      "endTime": 82.86,
+      "duration": 4.53,
+      "text": "Everybody will be dancing and we'll be",
+      "words": [
+        {
+          "text": "Everybody",
+          "hasTrailingSpace": true,
+          "time": 78.33,
+          "endTime": 78.98,
+          "duration": 0.65
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 78.98,
+          "endTime": 79.62,
+          "duration": 0.65
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 79.62,
+          "endTime": 80.27,
+          "duration": 0.65
+        },
+        {
+          "text": "dancing",
+          "hasTrailingSpace": true,
+          "time": 80.27,
+          "endTime": 80.92,
+          "duration": 0.65
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 80.92,
+          "endTime": 81.57,
+          "duration": 0.65
+        },
+        {
+          "text": "we'll",
+          "hasTrailingSpace": true,
+          "time": 81.57,
+          "endTime": 82.21,
+          "duration": 0.65
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": false,
+          "time": 82.21,
+          "endTime": 82.86,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 82.92,
+      "endTime": 86.31,
+      "duration": 3.39,
+      "text": "Feeling all right",
+      "words": [
+        {
+          "text": "Feeling",
+          "hasTrailingSpace": true,
+          "time": 82.92,
+          "endTime": 83.7,
+          "duration": 0.78
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 83.7,
+          "endTime": 85.56,
+          "duration": 1.86
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 85.56,
+          "endTime": 86.31,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 86.34,
+      "endTime": 107.88,
+      "duration": 21.54,
+      "text": "Everybody will be dancing to the-(x6)",
+      "words": [
+        {
+          "text": "Everybody",
+          "hasTrailingSpace": true,
+          "time": 86.34,
+          "endTime": 89.01,
+          "duration": 2.67
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 89.01,
+          "endTime": 89.64,
+          "duration": 0.63
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 89.64,
+          "endTime": 89.73,
+          "duration": 0.09
+        },
+        {
+          "text": "dancing",
+          "hasTrailingSpace": true,
+          "time": 89.73,
+          "endTime": 92.43,
+          "duration": 2.7
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 92.43,
+          "endTime": 93.78,
+          "duration": 1.35
+        },
+        {
+          "text": "the-(",
+          "hasTrailingSpace": true,
+          "time": 93.78,
+          "endTime": 95.76,
+          "duration": 1.98
+        },
+        {
+          "text": "x6)",
+          "hasTrailingSpace": false,
+          "time": 95.76,
+          "endTime": 107.88,
+          "duration": 12.12
+        }
+      ]
+    },
+    {
+      "time": 107.88,
+      "endTime": 110.58,
+      "duration": 2.7,
+      "text": "If you do it right",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 107.88,
+          "endTime": 108.45,
+          "duration": 0.57
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 108.45,
+          "endTime": 108.87,
+          "duration": 0.42
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 108.87,
+          "endTime": 109.47,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 109.47,
+          "endTime": 109.86,
+          "duration": 0.39
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 109.86,
+          "endTime": 110.58,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 110.58,
+      "endTime": 113.16,
+      "duration": 2.58,
+      "text": "Let it go all night",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 110.58,
+          "endTime": 111.21,
+          "duration": 0.63
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 111.21,
+          "endTime": 111.54,
+          "duration": 0.33
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 111.54,
+          "endTime": 112.11,
+          "duration": 0.57
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 112.11,
+          "endTime": 112.59,
+          "duration": 0.48
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 112.59,
+          "endTime": 113.16,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 113.16,
+      "endTime": 116.04,
+      "duration": 2.88,
+      "text": "Shadows on you break",
+      "words": [
+        {
+          "text": "Shadows",
+          "hasTrailingSpace": true,
+          "time": 113.16,
+          "endTime": 114.33,
+          "duration": 1.17
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 114.33,
+          "endTime": 114.84,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 114.84,
+          "endTime": 115.14,
+          "duration": 0.3
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": false,
+          "time": 115.14,
+          "endTime": 116.04,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 116.04,
+      "endTime": 118.68,
+      "duration": 2.64,
+      "text": "Out into the light",
+      "words": [
+        {
+          "text": "Out",
+          "hasTrailingSpace": true,
+          "time": 116.04,
+          "endTime": 116.58,
+          "duration": 0.54
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 116.58,
+          "endTime": 117.48,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 117.48,
+          "endTime": 117.9,
+          "duration": 0.42
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": false,
+          "time": 117.9,
+          "endTime": 118.68,
+          "duration": 0.78
+        }
+      ]
+    },
+    {
+      "time": 118.74,
+      "endTime": 121.38,
+      "duration": 2.64,
+      "text": "If you do it right",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 118.74,
+          "endTime": 119.25,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 119.25,
+          "endTime": 119.64,
+          "duration": 0.39
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 119.64,
+          "endTime": 120.27,
+          "duration": 0.63
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 120.27,
+          "endTime": 120.63,
+          "duration": 0.36
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 120.63,
+          "endTime": 121.38,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 121.38,
+      "endTime": 123.96,
+      "duration": 2.58,
+      "text": "Let it go all night",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 121.38,
+          "endTime": 121.98,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 121.98,
+          "endTime": 122.34,
+          "duration": 0.36
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 122.34,
+          "endTime": 122.88,
+          "duration": 0.54
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 122.88,
+          "endTime": 123.36,
+          "duration": 0.48
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 123.36,
+          "endTime": 123.96,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 123.96,
+      "endTime": 126.81,
+      "duration": 2.85,
+      "text": "Shadows on you break",
+      "words": [
+        {
+          "text": "Shadows",
+          "hasTrailingSpace": true,
+          "time": 123.96,
+          "endTime": 125.1,
+          "duration": 1.14
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 125.1,
+          "endTime": 125.61,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 125.61,
+          "endTime": 125.94,
+          "duration": 0.33
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": false,
+          "time": 125.94,
+          "endTime": 126.81,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 126.81,
+      "endTime": 129.42,
+      "duration": 2.61,
+      "text": "Out into the light",
+      "words": [
+        {
+          "text": "Out",
+          "hasTrailingSpace": true,
+          "time": 126.81,
+          "endTime": 127.38,
+          "duration": 0.57
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 127.38,
+          "endTime": 128.28,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 128.28,
+          "endTime": 128.7,
+          "duration": 0.42
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": false,
+          "time": 128.7,
+          "endTime": 129.42,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 140.22,
+      "endTime": 144.93,
+      "duration": 4.71,
+      "text": "If you lose your way tonight",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 140.22,
+          "endTime": 140.91,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 140.91,
+          "endTime": 141.54,
+          "duration": 0.63
+        },
+        {
+          "text": "lose",
+          "hasTrailingSpace": true,
+          "time": 141.54,
+          "endTime": 142.29,
+          "duration": 0.75
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 142.29,
+          "endTime": 142.89,
+          "duration": 0.6
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 142.89,
+          "endTime": 143.55,
+          "duration": 0.66
+        },
+        {
+          "text": "tonight",
+          "hasTrailingSpace": false,
+          "time": 143.55,
+          "endTime": 144.93,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 144.96,
+      "endTime": 150.54,
+      "duration": 5.58,
+      "text": "That's how you know the magic's right",
+      "words": [
+        {
+          "text": "That's",
+          "hasTrailingSpace": true,
+          "time": 144.96,
+          "endTime": 145.68,
+          "duration": 0.72
+        },
+        {
+          "text": "how",
+          "hasTrailingSpace": true,
+          "time": 145.68,
+          "endTime": 146.37,
+          "duration": 0.69
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 146.37,
+          "endTime": 146.94,
+          "duration": 0.57
+        },
+        {
+          "text": "know",
+          "hasTrailingSpace": true,
+          "time": 146.94,
+          "endTime": 147.69,
+          "duration": 0.75
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 147.69,
+          "endTime": 148.29,
+          "duration": 0.6
+        },
+        {
+          "text": "magic's",
+          "hasTrailingSpace": true,
+          "time": 148.29,
+          "endTime": 149.7,
+          "duration": 1.41
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 149.7,
+          "endTime": 150.54,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 161.82,
+      "endTime": 164.49,
+      "duration": 2.67,
+      "text": "If you do it right",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 161.82,
+          "endTime": 162.36,
+          "duration": 0.54
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 162.36,
+          "endTime": 162.75,
+          "duration": 0.39
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 162.75,
+          "endTime": 163.41,
+          "duration": 0.66
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 163.41,
+          "endTime": 163.74,
+          "duration": 0.33
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 163.74,
+          "endTime": 164.49,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 164.49,
+      "endTime": 167.07,
+      "duration": 2.58,
+      "text": "Let it go all night",
+      "words": [
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 164.49,
+          "endTime": 165.09,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 165.09,
+          "endTime": 165.48,
+          "duration": 0.39
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 165.48,
+          "endTime": 166.02,
+          "duration": 0.54
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 166.02,
+          "endTime": 166.5,
+          "duration": 0.48
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 166.5,
+          "endTime": 167.07,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 167.07,
+      "endTime": 169.95,
+      "duration": 2.88,
+      "text": "Shadows on you break",
+      "words": [
+        {
+          "text": "Shadows",
+          "hasTrailingSpace": true,
+          "time": 167.07,
+          "endTime": 168.21,
+          "duration": 1.14
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 168.21,
+          "endTime": 168.72,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 168.72,
+          "endTime": 169.05,
+          "duration": 0.33
+        },
+        {
+          "text": "break",
+          "hasTrailingSpace": false,
+          "time": 169.05,
+          "endTime": 169.95,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 169.95,
+      "endTime": 172.68,
+      "duration": 2.73,
+      "text": "Out into the light",
+      "words": [
+        {
+          "text": "Out",
+          "hasTrailingSpace": true,
+          "time": 169.95,
+          "endTime": 170.46,
+          "duration": 0.51
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 170.46,
+          "endTime": 171.39,
+          "duration": 0.93
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 171.39,
+          "endTime": 171.78,
+          "duration": 0.39
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": false,
+          "time": 171.78,
+          "endTime": 172.68,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 172.68,
+      "endTime": 251.29,
+      "duration": 78.61,
+      "text": "If you do it right, Let it go all night, Shadows on you break, Out into the light. (x6)",
+      "words": [
+        {
+          "text": "If",
+          "hasTrailingSpace": true,
+          "time": 172.68,
+          "endTime": 173.13,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 173.13,
+          "endTime": 173.55,
+          "duration": 0.42
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 173.55,
+          "endTime": 174.18,
+          "duration": 0.63
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 174.18,
+          "endTime": 174.54,
+          "duration": 0.36
+        },
+        {
+          "text": "right,",
+          "hasTrailingSpace": false,
+          "time": 174.54,
+          "endTime": 175.26,
+          "duration": 0.72
+        },
+        {
+          "text": "Let",
+          "hasTrailingSpace": true,
+          "time": 175.26,
+          "endTime": 175.89,
+          "duration": 0.63
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 175.89,
+          "endTime": 176.25,
+          "duration": 0.36
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 176.25,
+          "endTime": 176.82,
+          "duration": 0.57
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 176.82,
+          "endTime": 177.27,
+          "duration": 0.45
+        },
+        {
+          "text": "night,",
+          "hasTrailingSpace": false,
+          "time": 177.27,
+          "endTime": 177.87,
+          "duration": 0.6
+        },
+        {
+          "text": "Shadows",
+          "hasTrailingSpace": true,
+          "time": 177.87,
+          "endTime": 179.01,
+          "duration": 1.14
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 179.01,
+          "endTime": 179.52,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 179.52,
+          "endTime": 179.82,
+          "duration": 0.3
+        },
+        {
+          "text": "break,",
+          "hasTrailingSpace": false,
+          "time": 179.82,
+          "endTime": 180.72,
+          "duration": 0.9
+        },
+        {
+          "text": "Out",
+          "hasTrailingSpace": true,
+          "time": 180.72,
+          "endTime": 181.26,
+          "duration": 0.54
+        },
+        {
+          "text": "into",
+          "hasTrailingSpace": true,
+          "time": 181.26,
+          "endTime": 182.16,
+          "duration": 0.9
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 182.16,
+          "endTime": 182.58,
+          "duration": 0.42
+        },
+        {
+          "text": "light.",
+          "hasTrailingSpace": false,
+          "time": 182.58,
+          "endTime": 183.39,
+          "duration": 0.81
+        },
+        {
+          "text": "(",
+          "hasTrailingSpace": false,
+          "time": 183.39,
+          "endTime": 183.39,
+          "duration": 0
+        },
+        {
+          "text": "x6)",
+          "hasTrailingSpace": false,
+          "time": 183.39,
+          "endTime": 251.29,
+          "duration": 67.9
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nDoing it right\nEverybody will be dancing and will\nFeeling it right\nEverybody will be dancing and be\nDoing it right\nEverybody will be dancing and we'll be\nFeeling all right\nEverybody will be dancing to the-(x6)\nIf you do it right\nLet it go all night\nShadows on you break\nOut into the light\nIf you do it right\nLet it go all night\nShadows on you break\nOut into the light\nIf you lose your way tonight\nThat's how you know the magic's right\nIf you do it right\nLet it go all night\nShadows on you break\nOut into the light\nIf you do it right, Let it go all night, Shadows on you break, Out into the light. (x6)"
+}

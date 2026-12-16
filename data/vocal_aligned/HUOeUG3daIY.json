@@ -1,0 +1,2016 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 13.29,
+      "duration": 13.29,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 13.59,
+      "endTime": 16.9,
+      "duration": 3.31,
+      "text": "I can't lie, I was born this way",
+      "words": [
+        {
+          "text": "I",
+          "time": 13.59,
+          "endTime": 13.86,
+          "duration": 0.27
+        },
+        {
+          "text": "can't",
+          "time": 13.86,
+          "endTime": 14.44,
+          "duration": 0.58
+        },
+        {
+          "text": "lie,",
+          "time": 14.44,
+          "endTime": 14.91,
+          "duration": 0.47
+        },
+        {
+          "text": "I",
+          "time": 14.91,
+          "endTime": 15.06,
+          "duration": 0.15
+        },
+        {
+          "text": "was",
+          "time": 15.06,
+          "endTime": 15.34,
+          "duration": 0.28
+        },
+        {
+          "text": "born",
+          "time": 15.34,
+          "endTime": 15.82,
+          "duration": 0.48
+        },
+        {
+          "text": "this",
+          "time": 15.82,
+          "endTime": 16.17,
+          "duration": 0.35
+        },
+        {
+          "text": "way",
+          "time": 16.17,
+          "endTime": 16.9,
+          "duration": 0.73
+        }
+      ]
+    },
+    {
+      "time": 16.9,
+      "endTime": 19.98,
+      "duration": 3.08,
+      "text": "Stubborn girl with a heart untamed",
+      "words": [
+        {
+          "text": "Stubborn",
+          "time": 16.9,
+          "endTime": 17.81,
+          "duration": 0.91
+        },
+        {
+          "text": "girl",
+          "time": 17.81,
+          "endTime": 18.27,
+          "duration": 0.46
+        },
+        {
+          "text": "with",
+          "time": 18.27,
+          "endTime": 18.57,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "time": 18.57,
+          "endTime": 18.7,
+          "duration": 0.13
+        },
+        {
+          "text": "heart",
+          "time": 18.7,
+          "endTime": 19.16,
+          "duration": 0.46
+        },
+        {
+          "text": "untamed",
+          "time": 19.16,
+          "endTime": 19.98,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 19.98,
+      "endTime": 21.67,
+      "duration": 1.69,
+      "text": "If you're askin'",
+      "words": [
+        {
+          "text": "If",
+          "time": 19.98,
+          "endTime": 20.15,
+          "duration": 0.17
+        },
+        {
+          "text": "you're",
+          "time": 20.15,
+          "endTime": 20.4,
+          "duration": 0.25
+        },
+        {
+          "text": "askin'",
+          "time": 20.4,
+          "endTime": 21.67,
+          "duration": 1.27
+        }
+      ]
+    },
+    {
+      "time": 23.23,
+      "endTime": 24.92,
+      "duration": 1.69,
+      "text": "Askin' 'bout me",
+      "words": [
+        {
+          "text": "Askin'",
+          "time": 23.23,
+          "endTime": 23.66,
+          "duration": 0.43
+        },
+        {
+          "text": "'bout",
+          "time": 23.66,
+          "endTime": 24.26,
+          "duration": 0.6
+        },
+        {
+          "text": "me",
+          "time": 24.26,
+          "endTime": 24.92,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 26.76,
+      "endTime": 30.3,
+      "duration": 3.54,
+      "text": "But there I was, out of place",
+      "words": [
+        {
+          "text": "But",
+          "time": 26.76,
+          "endTime": 27,
+          "duration": 0.24
+        },
+        {
+          "text": "there",
+          "time": 27,
+          "endTime": 27.61,
+          "duration": 0.61
+        },
+        {
+          "text": "I",
+          "time": 27.61,
+          "endTime": 27.88,
+          "duration": 0.27
+        },
+        {
+          "text": "was,",
+          "time": 27.88,
+          "endTime": 28.7,
+          "duration": 0.82
+        },
+        {
+          "text": "out",
+          "time": 28.7,
+          "endTime": 29.25,
+          "duration": 0.55
+        },
+        {
+          "text": "of",
+          "time": 29.25,
+          "endTime": 29.51,
+          "duration": 0.26
+        },
+        {
+          "text": "place",
+          "time": 29.51,
+          "endTime": 30.3,
+          "duration": 0.79
+        }
+      ]
+    },
+    {
+      "time": 30.38,
+      "endTime": 33.34,
+      "duration": 2.96,
+      "text": "2 a.m. in a southern state",
+      "words": [
+        {
+          "text": "2",
+          "time": 30.38,
+          "endTime": 30.85,
+          "duration": 0.47
+        },
+        {
+          "text": "a.m.",
+          "time": 30.85,
+          "endTime": 31.72,
+          "duration": 0.87
+        },
+        {
+          "text": "in",
+          "time": 31.72,
+          "endTime": 31.9,
+          "duration": 0.18
+        },
+        {
+          "text": "a",
+          "time": 31.9,
+          "endTime": 32.02,
+          "duration": 0.12
+        },
+        {
+          "text": "southern",
+          "time": 32.02,
+          "endTime": 32.75,
+          "duration": 0.73
+        },
+        {
+          "text": "state",
+          "time": 32.75,
+          "endTime": 33.34,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 33.34,
+      "endTime": 35.04,
+      "duration": 1.7,
+      "text": "When you found me",
+      "words": [
+        {
+          "text": "When",
+          "time": 33.34,
+          "endTime": 33.55,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 33.55,
+          "endTime": 33.7,
+          "duration": 0.15
+        },
+        {
+          "text": "found",
+          "time": 33.7,
+          "endTime": 34.46,
+          "duration": 0.76
+        },
+        {
+          "text": "me",
+          "time": 34.46,
+          "endTime": 35.04,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 36.65,
+      "endTime": 38.17,
+      "duration": 1.52,
+      "text": "When you found me",
+      "words": [
+        {
+          "text": "When",
+          "time": 36.65,
+          "endTime": 36.84,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 36.84,
+          "endTime": 37.03,
+          "duration": 0.19
+        },
+        {
+          "text": "found",
+          "time": 37.03,
+          "endTime": 37.76,
+          "duration": 0.73
+        },
+        {
+          "text": "me",
+          "time": 37.76,
+          "endTime": 38.17,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 38.73,
+      "endTime": 43.02,
+      "duration": 4.29,
+      "text": "Oh, I was a wild horse built for runnin'",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 38.73,
+          "endTime": 39.81,
+          "duration": 1.08
+        },
+        {
+          "text": "I",
+          "time": 39.81,
+          "endTime": 40.05,
+          "duration": 0.24
+        },
+        {
+          "text": "was",
+          "time": 40.05,
+          "endTime": 40.36,
+          "duration": 0.31
+        },
+        {
+          "text": "a",
+          "time": 40.36,
+          "endTime": 40.49,
+          "duration": 0.13
+        },
+        {
+          "text": "wild",
+          "time": 40.49,
+          "endTime": 41.06,
+          "duration": 0.57
+        },
+        {
+          "text": "horse",
+          "time": 41.06,
+          "endTime": 41.5,
+          "duration": 0.44
+        },
+        {
+          "text": "built",
+          "time": 41.5,
+          "endTime": 41.82,
+          "duration": 0.32
+        },
+        {
+          "text": "for",
+          "time": 41.82,
+          "endTime": 42.27,
+          "duration": 0.45
+        },
+        {
+          "text": "runnin'",
+          "time": 42.27,
+          "endTime": 43.02,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 43.02,
+      "endTime": 46.4,
+      "duration": 3.38,
+      "text": "Didn't see those blue eyes comin'",
+      "words": [
+        {
+          "text": "Didn't",
+          "time": 43.02,
+          "endTime": 43.72,
+          "duration": 0.7
+        },
+        {
+          "text": "see",
+          "time": 43.72,
+          "endTime": 44.41,
+          "duration": 0.69
+        },
+        {
+          "text": "those",
+          "time": 44.41,
+          "endTime": 44.89,
+          "duration": 0.48
+        },
+        {
+          "text": "blue",
+          "time": 44.89,
+          "endTime": 45.36,
+          "duration": 0.47
+        },
+        {
+          "text": "eyes",
+          "time": 45.36,
+          "endTime": 45.75,
+          "duration": 0.39
+        },
+        {
+          "text": "comin'",
+          "time": 45.75,
+          "endTime": 46.4,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 46.4,
+      "endTime": 52.31,
+      "duration": 5.91,
+      "text": "This was never supposed to be nothin' but a little somethin' to do",
+      "words": [
+        {
+          "text": "This",
+          "time": 46.4,
+          "endTime": 46.81,
+          "duration": 0.41
+        },
+        {
+          "text": "was",
+          "time": 46.81,
+          "endTime": 47.23,
+          "duration": 0.42
+        },
+        {
+          "text": "never",
+          "time": 47.23,
+          "endTime": 47.73,
+          "duration": 0.5
+        },
+        {
+          "text": "supposed",
+          "time": 47.73,
+          "endTime": 48.14,
+          "duration": 0.41
+        },
+        {
+          "text": "to",
+          "time": 48.14,
+          "endTime": 48.34,
+          "duration": 0.2
+        },
+        {
+          "text": "be",
+          "time": 48.34,
+          "endTime": 48.54,
+          "duration": 0.2
+        },
+        {
+          "text": "nothin'",
+          "time": 48.54,
+          "endTime": 49.03,
+          "duration": 0.49
+        },
+        {
+          "text": "but",
+          "time": 49.03,
+          "endTime": 49.27,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 49.27,
+          "endTime": 49.41,
+          "duration": 0.14
+        },
+        {
+          "text": "little",
+          "time": 49.41,
+          "endTime": 49.81,
+          "duration": 0.4
+        },
+        {
+          "text": "somethin'",
+          "time": 49.81,
+          "endTime": 50.32,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "time": 50.32,
+          "endTime": 50.55,
+          "duration": 0.23
+        },
+        {
+          "text": "do",
+          "time": 50.55,
+          "endTime": 52.31,
+          "duration": 1.76
+        }
+      ]
+    },
+    {
+      "time": 53.19,
+      "endTime": 58.7,
+      "duration": 5.51,
+      "text": "I got good at bein' lonely till you showed me I was better with you",
+      "words": [
+        {
+          "text": "I",
+          "time": 53.19,
+          "endTime": 53.45,
+          "duration": 0.26
+        },
+        {
+          "text": "got",
+          "time": 53.45,
+          "endTime": 53.93,
+          "duration": 0.48
+        },
+        {
+          "text": "good",
+          "time": 53.93,
+          "endTime": 54.38,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "time": 54.38,
+          "endTime": 54.57,
+          "duration": 0.19
+        },
+        {
+          "text": "bein'",
+          "time": 54.57,
+          "endTime": 54.96,
+          "duration": 0.39
+        },
+        {
+          "text": "lonely",
+          "time": 54.96,
+          "endTime": 55.39,
+          "duration": 0.43
+        },
+        {
+          "text": "till",
+          "time": 55.39,
+          "endTime": 55.61,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 55.61,
+          "endTime": 55.78,
+          "duration": 0.17
+        },
+        {
+          "text": "showed",
+          "time": 55.78,
+          "endTime": 56.03,
+          "duration": 0.25
+        },
+        {
+          "text": "me",
+          "time": 56.03,
+          "endTime": 56.18,
+          "duration": 0.15
+        },
+        {
+          "text": "I",
+          "time": 56.18,
+          "endTime": 56.38,
+          "duration": 0.2
+        },
+        {
+          "text": "was",
+          "time": 56.38,
+          "endTime": 56.58,
+          "duration": 0.2
+        },
+        {
+          "text": "better",
+          "time": 56.58,
+          "endTime": 57.06,
+          "duration": 0.48
+        },
+        {
+          "text": "with",
+          "time": 57.06,
+          "endTime": 57.27,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 57.27,
+          "endTime": 58.7,
+          "duration": 1.43
+        }
+      ]
+    },
+    {
+      "time": 59.06,
+      "endTime": 65.43,
+      "duration": 6.37,
+      "text": "Now I got somethin' to lose, lose",
+      "words": [
+        {
+          "text": "Now",
+          "time": 59.06,
+          "endTime": 59.44,
+          "duration": 0.38
+        },
+        {
+          "text": "I",
+          "time": 59.44,
+          "endTime": 59.59,
+          "duration": 0.15
+        },
+        {
+          "text": "got",
+          "time": 59.59,
+          "endTime": 59.9,
+          "duration": 0.31
+        },
+        {
+          "text": "somethin'",
+          "time": 59.9,
+          "endTime": 60.39,
+          "duration": 0.49
+        },
+        {
+          "text": "to",
+          "time": 60.39,
+          "endTime": 60.62,
+          "duration": 0.23
+        },
+        {
+          "text": "lose,",
+          "time": 60.62,
+          "endTime": 62.97,
+          "duration": 2.35
+        },
+        {
+          "text": "lose",
+          "time": 63.23,
+          "endTime": 65.43,
+          "duration": 2.2
+        }
+      ]
+    },
+    {
+      "time": 65.72,
+      "endTime": 68.93,
+      "duration": 3.21,
+      "text": "Now I got somethin' that keeps me up",
+      "words": [
+        {
+          "text": "Now",
+          "time": 65.72,
+          "endTime": 66.08,
+          "duration": 0.36
+        },
+        {
+          "text": "I",
+          "time": 66.08,
+          "endTime": 66.24,
+          "duration": 0.16
+        },
+        {
+          "text": "got",
+          "time": 66.24,
+          "endTime": 66.55,
+          "duration": 0.31
+        },
+        {
+          "text": "somethin'",
+          "time": 66.55,
+          "endTime": 67.12,
+          "duration": 0.57
+        },
+        {
+          "text": "that",
+          "time": 67.12,
+          "endTime": 67.35,
+          "duration": 0.23
+        },
+        {
+          "text": "keeps",
+          "time": 67.35,
+          "endTime": 67.75,
+          "duration": 0.4
+        },
+        {
+          "text": "me",
+          "time": 67.75,
+          "endTime": 68.16,
+          "duration": 0.41
+        },
+        {
+          "text": "up",
+          "time": 68.16,
+          "endTime": 68.93,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 69.01,
+      "endTime": 70.6,
+      "duration": 1.59,
+      "text": "Drives me wild",
+      "words": [
+        {
+          "text": "Drives",
+          "time": 69.01,
+          "endTime": 69.46,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "time": 69.46,
+          "endTime": 69.8,
+          "duration": 0.34
+        },
+        {
+          "text": "wild",
+          "time": 69.8,
+          "endTime": 70.6,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 70.6,
+      "endTime": 75.25,
+      "duration": 4.65,
+      "text": "Just one touch makes me smile the whole day",
+      "words": [
+        {
+          "text": "Just",
+          "time": 70.6,
+          "endTime": 71.1,
+          "duration": 0.5
+        },
+        {
+          "text": "one",
+          "time": 71.1,
+          "endTime": 71.48,
+          "duration": 0.38
+        },
+        {
+          "text": "touch",
+          "time": 71.48,
+          "endTime": 72.24,
+          "duration": 0.76
+        },
+        {
+          "text": "makes",
+          "time": 72.24,
+          "endTime": 72.8,
+          "duration": 0.56
+        },
+        {
+          "text": "me",
+          "time": 72.8,
+          "endTime": 73.07,
+          "duration": 0.27
+        },
+        {
+          "text": "smile",
+          "time": 73.07,
+          "endTime": 73.78,
+          "duration": 0.71
+        },
+        {
+          "text": "the",
+          "time": 73.78,
+          "endTime": 74.05,
+          "duration": 0.27
+        },
+        {
+          "text": "whole",
+          "time": 74.05,
+          "endTime": 74.6,
+          "duration": 0.55
+        },
+        {
+          "text": "day",
+          "time": 74.6,
+          "endTime": 75.25,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 77.14,
+      "endTime": 78.71,
+      "duration": 1.57,
+      "text": "The whole day",
+      "words": [
+        {
+          "text": "The",
+          "time": 77.14,
+          "endTime": 77.37,
+          "duration": 0.23
+        },
+        {
+          "text": "whole",
+          "time": 77.37,
+          "endTime": 78.05,
+          "duration": 0.68
+        },
+        {
+          "text": "day",
+          "time": 78.05,
+          "endTime": 78.71,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 80.47,
+      "endTime": 83.66,
+      "duration": 3.19,
+      "text": "It wasn't love I was trying to find",
+      "words": [
+        {
+          "text": "It",
+          "time": 80.47,
+          "endTime": 80.68,
+          "duration": 0.21
+        },
+        {
+          "text": "wasn't",
+          "time": 80.68,
+          "endTime": 81.47,
+          "duration": 0.79
+        },
+        {
+          "text": "love",
+          "time": 81.47,
+          "endTime": 82.03,
+          "duration": 0.56
+        },
+        {
+          "text": "I",
+          "time": 82.03,
+          "endTime": 82.2,
+          "duration": 0.17
+        },
+        {
+          "text": "was",
+          "time": 82.2,
+          "endTime": 82.45,
+          "duration": 0.25
+        },
+        {
+          "text": "trying",
+          "time": 82.45,
+          "endTime": 82.85,
+          "duration": 0.4
+        },
+        {
+          "text": "to",
+          "time": 82.85,
+          "endTime": 83.1,
+          "duration": 0.25
+        },
+        {
+          "text": "find",
+          "time": 83.1,
+          "endTime": 83.66,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "time": 83.66,
+      "endTime": 88.48,
+      "duration": 4.82,
+      "text": "But I feel it every time when you hold me",
+      "words": [
+        {
+          "text": "But",
+          "time": 83.66,
+          "endTime": 83.9,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "time": 83.9,
+          "endTime": 84,
+          "duration": 0.1
+        },
+        {
+          "text": "feel",
+          "time": 84,
+          "endTime": 84.76,
+          "duration": 0.76
+        },
+        {
+          "text": "it",
+          "time": 84.76,
+          "endTime": 85.28,
+          "duration": 0.52
+        },
+        {
+          "text": "every",
+          "time": 85.84,
+          "endTime": 86.6,
+          "duration": 0.76
+        },
+        {
+          "text": "time",
+          "time": 86.6,
+          "endTime": 87.09,
+          "duration": 0.49
+        },
+        {
+          "text": "when",
+          "time": 87.09,
+          "endTime": 87.31,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 87.31,
+          "endTime": 87.46,
+          "duration": 0.15
+        },
+        {
+          "text": "hold",
+          "time": 87.46,
+          "endTime": 88.1,
+          "duration": 0.64
+        },
+        {
+          "text": "me",
+          "time": 88.1,
+          "endTime": 88.48,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 90.35,
+      "endTime": 91.87,
+      "duration": 1.52,
+      "text": "When you hold me",
+      "words": [
+        {
+          "text": "When",
+          "time": 90.35,
+          "endTime": 90.62,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "time": 90.62,
+          "endTime": 90.82,
+          "duration": 0.2
+        },
+        {
+          "text": "hold",
+          "time": 90.82,
+          "endTime": 91.47,
+          "duration": 0.65
+        },
+        {
+          "text": "me",
+          "time": 91.47,
+          "endTime": 91.87,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 92.51,
+      "endTime": 96.68,
+      "duration": 4.17,
+      "text": "Oh, I was a wild horse built for runnin'",
+      "words": [
+        {
+          "text": "Oh,",
+          "time": 92.51,
+          "endTime": 93.42,
+          "duration": 0.91
+        },
+        {
+          "text": "I",
+          "time": 93.42,
+          "endTime": 93.66,
+          "duration": 0.24
+        },
+        {
+          "text": "was",
+          "time": 93.66,
+          "endTime": 93.98,
+          "duration": 0.32
+        },
+        {
+          "text": "a",
+          "time": 93.98,
+          "endTime": 94.17,
+          "duration": 0.19
+        },
+        {
+          "text": "wild",
+          "time": 94.17,
+          "endTime": 94.77,
+          "duration": 0.6
+        },
+        {
+          "text": "horse",
+          "time": 94.77,
+          "endTime": 95.2,
+          "duration": 0.43
+        },
+        {
+          "text": "built",
+          "time": 95.2,
+          "endTime": 95.66,
+          "duration": 0.46
+        },
+        {
+          "text": "for",
+          "time": 95.66,
+          "endTime": 96.04,
+          "duration": 0.38
+        },
+        {
+          "text": "runnin'",
+          "time": 96.04,
+          "endTime": 96.68,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 96.84,
+      "endTime": 99.98,
+      "duration": 3.14,
+      "text": "Didn't see those blue eyes comin'",
+      "words": [
+        {
+          "text": "Didn't",
+          "time": 96.84,
+          "endTime": 97.4,
+          "duration": 0.56
+        },
+        {
+          "text": "see",
+          "time": 97.4,
+          "endTime": 98.04,
+          "duration": 0.64
+        },
+        {
+          "text": "those",
+          "time": 98.04,
+          "endTime": 98.56,
+          "duration": 0.52
+        },
+        {
+          "text": "blue",
+          "time": 98.56,
+          "endTime": 99,
+          "duration": 0.44
+        },
+        {
+          "text": "eyes",
+          "time": 99,
+          "endTime": 99.38,
+          "duration": 0.38
+        },
+        {
+          "text": "comin'",
+          "time": 99.38,
+          "endTime": 99.98,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 100.09,
+      "endTime": 106.08,
+      "duration": 5.99,
+      "text": "This was never supposed to be nothin' but a little somethin' to do",
+      "words": [
+        {
+          "text": "This",
+          "time": 100.09,
+          "endTime": 100.42,
+          "duration": 0.33
+        },
+        {
+          "text": "was",
+          "time": 100.42,
+          "endTime": 100.91,
+          "duration": 0.49
+        },
+        {
+          "text": "never",
+          "time": 100.91,
+          "endTime": 101.32,
+          "duration": 0.41
+        },
+        {
+          "text": "supposed",
+          "time": 101.32,
+          "endTime": 101.7,
+          "duration": 0.38
+        },
+        {
+          "text": "to",
+          "time": 101.7,
+          "endTime": 101.84,
+          "duration": 0.14
+        },
+        {
+          "text": "be",
+          "time": 101.84,
+          "endTime": 102.34,
+          "duration": 0.5
+        },
+        {
+          "text": "nothin'",
+          "time": 102.34,
+          "endTime": 102.79,
+          "duration": 0.45
+        },
+        {
+          "text": "but",
+          "time": 102.79,
+          "endTime": 103.03,
+          "duration": 0.24
+        },
+        {
+          "text": "a",
+          "time": 103.03,
+          "endTime": 103.18,
+          "duration": 0.15
+        },
+        {
+          "text": "little",
+          "time": 103.18,
+          "endTime": 103.55,
+          "duration": 0.37
+        },
+        {
+          "text": "somethin'",
+          "time": 103.55,
+          "endTime": 104.1,
+          "duration": 0.55
+        },
+        {
+          "text": "to",
+          "time": 104.1,
+          "endTime": 104.27,
+          "duration": 0.17
+        },
+        {
+          "text": "do",
+          "time": 104.27,
+          "endTime": 106.08,
+          "duration": 1.81
+        }
+      ]
+    },
+    {
+      "time": 106.87,
+      "endTime": 112.32,
+      "duration": 5.45,
+      "text": "I got good at bein' lonely till you showed me I was better with you",
+      "words": [
+        {
+          "text": "I",
+          "time": 106.87,
+          "endTime": 107.07,
+          "duration": 0.2
+        },
+        {
+          "text": "got",
+          "time": 107.07,
+          "endTime": 107.55,
+          "duration": 0.48
+        },
+        {
+          "text": "good",
+          "time": 107.55,
+          "endTime": 108,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "time": 108,
+          "endTime": 108.19,
+          "duration": 0.19
+        },
+        {
+          "text": "bein'",
+          "time": 108.19,
+          "endTime": 108.58,
+          "duration": 0.39
+        },
+        {
+          "text": "lonely",
+          "time": 108.58,
+          "endTime": 109.01,
+          "duration": 0.43
+        },
+        {
+          "text": "till",
+          "time": 109.01,
+          "endTime": 109.23,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 109.23,
+          "endTime": 109.39,
+          "duration": 0.16
+        },
+        {
+          "text": "showed",
+          "time": 109.39,
+          "endTime": 109.65,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 109.65,
+          "endTime": 109.88,
+          "duration": 0.23
+        },
+        {
+          "text": "I",
+          "time": 109.88,
+          "endTime": 110.04,
+          "duration": 0.16
+        },
+        {
+          "text": "was",
+          "time": 110.04,
+          "endTime": 110.33,
+          "duration": 0.29
+        },
+        {
+          "text": "better",
+          "time": 110.33,
+          "endTime": 110.68,
+          "duration": 0.35
+        },
+        {
+          "text": "with",
+          "time": 110.68,
+          "endTime": 110.92,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "time": 110.92,
+          "endTime": 112.32,
+          "duration": 1.4
+        }
+      ]
+    },
+    {
+      "time": 112.8,
+      "endTime": 115.38,
+      "duration": 2.58,
+      "text": "Now I got somethin' to lose",
+      "words": [
+        {
+          "text": "Now",
+          "time": 112.8,
+          "endTime": 113.07,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "time": 113.07,
+          "endTime": 113.24,
+          "duration": 0.17
+        },
+        {
+          "text": "got",
+          "time": 113.24,
+          "endTime": 113.53,
+          "duration": 0.29
+        },
+        {
+          "text": "somethin'",
+          "time": 113.53,
+          "endTime": 114.08,
+          "duration": 0.55
+        },
+        {
+          "text": "to",
+          "time": 114.08,
+          "endTime": 114.3,
+          "duration": 0.22
+        },
+        {
+          "text": "lose",
+          "time": 114.3,
+          "endTime": 115.38,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 115.38,
+      "endTime": 118.59,
+      "duration": 3.21,
+      "text": "My fear of falling's gone",
+      "words": [
+        {
+          "text": "My",
+          "time": 115.38,
+          "endTime": 115.91,
+          "duration": 0.53
+        },
+        {
+          "text": "fear",
+          "time": 116.02,
+          "endTime": 116.63,
+          "duration": 0.61
+        },
+        {
+          "text": "of",
+          "time": 116.63,
+          "endTime": 116.89,
+          "duration": 0.26
+        },
+        {
+          "text": "falling's",
+          "time": 116.89,
+          "endTime": 117.88,
+          "duration": 0.99
+        },
+        {
+          "text": "gone",
+          "time": 117.88,
+          "endTime": 118.59,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 118.69,
+      "endTime": 121.96,
+      "duration": 3.27,
+      "text": "I never stayed this long",
+      "words": [
+        {
+          "text": "I",
+          "time": 118.69,
+          "endTime": 119.38,
+          "duration": 0.69
+        },
+        {
+          "text": "never",
+          "time": 119.38,
+          "endTime": 120.16,
+          "duration": 0.78
+        },
+        {
+          "text": "stayed",
+          "time": 120.16,
+          "endTime": 120.76,
+          "duration": 0.6
+        },
+        {
+          "text": "this",
+          "time": 120.76,
+          "endTime": 121.16,
+          "duration": 0.4
+        },
+        {
+          "text": "long",
+          "time": 121.16,
+          "endTime": 121.96,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 122.13,
+      "endTime": 126.02,
+      "duration": 3.89,
+      "text": "But I want to with you",
+      "words": [
+        {
+          "text": "But",
+          "time": 122.13,
+          "endTime": 122.43,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "time": 122.43,
+          "endTime": 122.62,
+          "duration": 0.19
+        },
+        {
+          "text": "want",
+          "time": 122.62,
+          "endTime": 123.26,
+          "duration": 0.64
+        },
+        {
+          "text": "to",
+          "time": 123.26,
+          "endTime": 123.71,
+          "duration": 0.45
+        },
+        {
+          "text": "with",
+          "time": 123.71,
+          "endTime": 124.14,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 124.14,
+          "endTime": 126.02,
+          "duration": 1.88
+        }
+      ]
+    },
+    {
+      "time": 126.87,
+      "endTime": 130.26,
+      "duration": 3.39,
+      "text": "'Cause I was a wild horse built for runnin'",
+      "words": [
+        {
+          "text": "'Cause",
+          "time": 126.87,
+          "endTime": 127.12,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 127.12,
+          "endTime": 127.31,
+          "duration": 0.19
+        },
+        {
+          "text": "was",
+          "time": 127.31,
+          "endTime": 127.67,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "time": 127.67,
+          "endTime": 127.81,
+          "duration": 0.14
+        },
+        {
+          "text": "wild",
+          "time": 127.81,
+          "endTime": 128.35,
+          "duration": 0.54
+        },
+        {
+          "text": "horse",
+          "time": 128.35,
+          "endTime": 128.74,
+          "duration": 0.39
+        },
+        {
+          "text": "built",
+          "time": 128.74,
+          "endTime": 129.13,
+          "duration": 0.39
+        },
+        {
+          "text": "for",
+          "time": 129.13,
+          "endTime": 129.51,
+          "duration": 0.38
+        },
+        {
+          "text": "runnin'",
+          "time": 129.51,
+          "endTime": 130.26,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 130.35,
+      "endTime": 133.6,
+      "duration": 3.25,
+      "text": "Didn't see those blue eyes comin'",
+      "words": [
+        {
+          "text": "Didn't",
+          "time": 130.35,
+          "endTime": 131,
+          "duration": 0.65
+        },
+        {
+          "text": "see",
+          "time": 131,
+          "endTime": 131.68,
+          "duration": 0.68
+        },
+        {
+          "text": "those",
+          "time": 131.68,
+          "endTime": 132.12,
+          "duration": 0.44
+        },
+        {
+          "text": "blue",
+          "time": 132.12,
+          "endTime": 132.6,
+          "duration": 0.48
+        },
+        {
+          "text": "eyes",
+          "time": 132.6,
+          "endTime": 132.97,
+          "duration": 0.37
+        },
+        {
+          "text": "comin'",
+          "time": 132.97,
+          "endTime": 133.6,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 133.68,
+      "endTime": 140.37,
+      "duration": 6.69,
+      "text": "This was never supposed to be nothin' but a little somethin' to do",
+      "words": [
+        {
+          "text": "This",
+          "time": 133.68,
+          "endTime": 134,
+          "duration": 0.32
+        },
+        {
+          "text": "was",
+          "time": 134,
+          "endTime": 134.43,
+          "duration": 0.43
+        },
+        {
+          "text": "never",
+          "time": 134.43,
+          "endTime": 134.91,
+          "duration": 0.48
+        },
+        {
+          "text": "supposed",
+          "time": 134.91,
+          "endTime": 135.36,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "time": 135.36,
+          "endTime": 135.49,
+          "duration": 0.13
+        },
+        {
+          "text": "be",
+          "time": 135.49,
+          "endTime": 135.9,
+          "duration": 0.41
+        },
+        {
+          "text": "nothin'",
+          "time": 135.9,
+          "endTime": 136.43,
+          "duration": 0.53
+        },
+        {
+          "text": "but",
+          "time": 136.43,
+          "endTime": 136.65,
+          "duration": 0.22
+        },
+        {
+          "text": "a",
+          "time": 136.65,
+          "endTime": 136.75,
+          "duration": 0.1
+        },
+        {
+          "text": "little",
+          "time": 136.75,
+          "endTime": 137.11,
+          "duration": 0.36
+        },
+        {
+          "text": "somethin'",
+          "time": 137.11,
+          "endTime": 137.57,
+          "duration": 0.46
+        },
+        {
+          "text": "to",
+          "time": 137.57,
+          "endTime": 137.74,
+          "duration": 0.17
+        },
+        {
+          "text": "do",
+          "time": 137.74,
+          "endTime": 140.37,
+          "duration": 2.63
+        }
+      ]
+    },
+    {
+      "time": 140.43,
+      "endTime": 143.67,
+      "duration": 3.24,
+      "text": "I was a wild horse built for runnin'",
+      "words": [
+        {
+          "text": "I",
+          "time": 140.43,
+          "endTime": 140.65,
+          "duration": 0.22
+        },
+        {
+          "text": "was",
+          "time": 140.65,
+          "endTime": 141.04,
+          "duration": 0.39
+        },
+        {
+          "text": "a",
+          "time": 141.04,
+          "endTime": 141.23,
+          "duration": 0.19
+        },
+        {
+          "text": "wild",
+          "time": 141.23,
+          "endTime": 141.85,
+          "duration": 0.62
+        },
+        {
+          "text": "horse",
+          "time": 141.85,
+          "endTime": 142.27,
+          "duration": 0.42
+        },
+        {
+          "text": "built",
+          "time": 142.27,
+          "endTime": 142.6,
+          "duration": 0.33
+        },
+        {
+          "text": "for",
+          "time": 142.6,
+          "endTime": 142.97,
+          "duration": 0.37
+        },
+        {
+          "text": "runnin'",
+          "time": 142.97,
+          "endTime": 143.67,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 143.79,
+      "endTime": 147.03,
+      "duration": 3.24,
+      "text": "Didn't see those blue eyes comin'",
+      "words": [
+        {
+          "text": "Didn't",
+          "time": 143.79,
+          "endTime": 144.54,
+          "duration": 0.75
+        },
+        {
+          "text": "see",
+          "time": 144.54,
+          "endTime": 145.08,
+          "duration": 0.54
+        },
+        {
+          "text": "those",
+          "time": 145.08,
+          "endTime": 145.54,
+          "duration": 0.46
+        },
+        {
+          "text": "blue",
+          "time": 145.54,
+          "endTime": 145.99,
+          "duration": 0.45
+        },
+        {
+          "text": "eyes",
+          "time": 145.99,
+          "endTime": 146.34,
+          "duration": 0.35
+        },
+        {
+          "text": "comin'",
+          "time": 146.34,
+          "endTime": 147.03,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 147.14,
+      "endTime": 152.99,
+      "duration": 5.85,
+      "text": "This was never supposed to be nothin' but a little somethin' to do",
+      "words": [
+        {
+          "text": "This",
+          "time": 147.14,
+          "endTime": 147.49,
+          "duration": 0.35
+        },
+        {
+          "text": "was",
+          "time": 147.49,
+          "endTime": 147.83,
+          "duration": 0.34
+        },
+        {
+          "text": "never",
+          "time": 147.83,
+          "endTime": 148.34,
+          "duration": 0.51
+        },
+        {
+          "text": "supposed",
+          "time": 148.34,
+          "endTime": 148.68,
+          "duration": 0.34
+        },
+        {
+          "text": "to",
+          "time": 148.68,
+          "endTime": 148.82,
+          "duration": 0.14
+        },
+        {
+          "text": "be",
+          "time": 148.82,
+          "endTime": 149.26,
+          "duration": 0.44
+        },
+        {
+          "text": "nothin'",
+          "time": 149.26,
+          "endTime": 149.78,
+          "duration": 0.52
+        },
+        {
+          "text": "but",
+          "time": 149.78,
+          "endTime": 150.01,
+          "duration": 0.23
+        },
+        {
+          "text": "a",
+          "time": 150.01,
+          "endTime": 150.18,
+          "duration": 0.17
+        },
+        {
+          "text": "little",
+          "time": 150.18,
+          "endTime": 150.54,
+          "duration": 0.36
+        },
+        {
+          "text": "somethin'",
+          "time": 150.54,
+          "endTime": 151.05,
+          "duration": 0.51
+        },
+        {
+          "text": "to",
+          "time": 151.05,
+          "endTime": 151.23,
+          "duration": 0.18
+        },
+        {
+          "text": "do",
+          "time": 151.23,
+          "endTime": 152.99,
+          "duration": 1.76
+        }
+      ]
+    },
+    {
+      "time": 153.88,
+      "endTime": 159.32,
+      "duration": 5.44,
+      "text": "I got good at bein' lonely till you showed me I was better with you",
+      "words": [
+        {
+          "text": "I",
+          "time": 153.88,
+          "endTime": 154.13,
+          "duration": 0.25
+        },
+        {
+          "text": "got",
+          "time": 154.13,
+          "endTime": 154.55,
+          "duration": 0.42
+        },
+        {
+          "text": "good",
+          "time": 154.55,
+          "endTime": 155,
+          "duration": 0.45
+        },
+        {
+          "text": "at",
+          "time": 155,
+          "endTime": 155.2,
+          "duration": 0.2
+        },
+        {
+          "text": "bein'",
+          "time": 155.2,
+          "endTime": 155.58,
+          "duration": 0.38
+        },
+        {
+          "text": "lonely",
+          "time": 155.58,
+          "endTime": 156.01,
+          "duration": 0.43
+        },
+        {
+          "text": "till",
+          "time": 156.01,
+          "endTime": 156.21,
+          "duration": 0.2
+        },
+        {
+          "text": "you",
+          "time": 156.21,
+          "endTime": 156.4,
+          "duration": 0.19
+        },
+        {
+          "text": "showed",
+          "time": 156.4,
+          "endTime": 156.65,
+          "duration": 0.25
+        },
+        {
+          "text": "me",
+          "time": 156.65,
+          "endTime": 156.86,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "time": 156.86,
+          "endTime": 157,
+          "duration": 0.14
+        },
+        {
+          "text": "was",
+          "time": 157,
+          "endTime": 157.23,
+          "duration": 0.23
+        },
+        {
+          "text": "better",
+          "time": 157.23,
+          "endTime": 157.68,
+          "duration": 0.45
+        },
+        {
+          "text": "with",
+          "time": 157.68,
+          "endTime": 157.89,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 157.89,
+          "endTime": 159.32,
+          "duration": 1.43
+        }
+      ]
+    },
+    {
+      "time": 159.59,
+      "endTime": 166.3,
+      "duration": 6.71,
+      "text": "Now I got somethin' to lose, lose",
+      "words": [
+        {
+          "text": "Now",
+          "time": 159.59,
+          "endTime": 160.13,
+          "duration": 0.54
+        },
+        {
+          "text": "I",
+          "time": 160.13,
+          "endTime": 160.29,
+          "duration": 0.16
+        },
+        {
+          "text": "got",
+          "time": 160.29,
+          "endTime": 160.61,
+          "duration": 0.32
+        },
+        {
+          "text": "somethin'",
+          "time": 160.61,
+          "endTime": 161.14,
+          "duration": 0.53
+        },
+        {
+          "text": "to",
+          "time": 161.14,
+          "endTime": 161.32,
+          "duration": 0.18
+        },
+        {
+          "text": "lose,",
+          "time": 161.32,
+          "endTime": 163.53,
+          "duration": 2.21
+        },
+        {
+          "text": "lose",
+          "time": 163.84,
+          "endTime": 166.3,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 166.41,
+      "endTime": 168.97,
+      "duration": 2.56,
+      "text": "Now I got somethin' to lose",
+      "words": [
+        {
+          "text": "Now",
+          "time": 166.41,
+          "endTime": 166.84,
+          "duration": 0.43
+        },
+        {
+          "text": "I",
+          "time": 166.84,
+          "endTime": 166.98,
+          "duration": 0.14
+        },
+        {
+          "text": "got",
+          "time": 166.98,
+          "endTime": 167.34,
+          "duration": 0.36
+        },
+        {
+          "text": "somethin'",
+          "time": 167.34,
+          "endTime": 167.84,
+          "duration": 0.5
+        },
+        {
+          "text": "to",
+          "time": 167.84,
+          "endTime": 167.99,
+          "duration": 0.15
+        },
+        {
+          "text": "lose",
+          "time": 167.99,
+          "endTime": 168.97,
+          "duration": 0.98
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI can't lie, I was born this way\nStubborn girl with a heart untamed\nIf you're askin'\nAskin' 'bout me\nBut there I was, out of place\n2 a.m. in a southern state\nWhen you found me\nWhen you found me\nOh, I was a wild horse built for runnin'\nDidn't see those blue eyes comin'\nThis was never supposed to be nothin' but a little somethin' to do\nI got good at bein' lonely till you showed me I was better with you\nNow I got somethin' to lose, lose\nNow I got somethin' that keeps me up\nDrives me wild\nJust one touch makes me smile the whole day\nThe whole day\nIt wasn't love I was trying to find\nBut I feel it every time when you hold me\nWhen you hold me\nOh, I was a wild horse built for runnin'\nDidn't see those blue eyes comin'\nThis was never supposed to be nothin' but a little somethin' to do\nI got good at bein' lonely till you showed me I was better with you\nNow I got somethin' to lose\nMy fear of falling's gone\nI never stayed this long\nBut I want to with you\n'Cause I was a wild horse built for runnin'\nDidn't see those blue eyes comin'\nThis was never supposed to be nothin' but a little somethin' to do\nI was a wild horse built for runnin'\nDidn't see those blue eyes comin'\nThis was never supposed to be nothin' but a little somethin' to do\nI got good at bein' lonely till you showed me I was better with you\nNow I got somethin' to lose, lose\nNow I got somethin' to lose"
+}

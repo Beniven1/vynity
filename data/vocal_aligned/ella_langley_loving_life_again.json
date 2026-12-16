@@ -1,0 +1,2104 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 16.71,
+      "duration": 16.71,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 17.01,
+      "endTime": 21.79,
+      "duration": 4.78,
+      "text": "Seasons come like seasons go I guess",
+      "words": [
+        {
+          "text": "Seasons",
+          "time": 17.01,
+          "endTime": 17.99,
+          "duration": 0.98
+        },
+        {
+          "text": "come",
+          "time": 17.99,
+          "endTime": 18.47,
+          "duration": 0.48
+        },
+        {
+          "text": "like",
+          "time": 18.47,
+          "endTime": 19.14,
+          "duration": 0.67
+        },
+        {
+          "text": "seasons",
+          "time": 19.43,
+          "endTime": 20.36,
+          "duration": 0.93
+        },
+        {
+          "text": "go",
+          "time": 20.36,
+          "endTime": 20.83,
+          "duration": 0.47
+        },
+        {
+          "text": "I",
+          "time": 20.83,
+          "endTime": 21.22,
+          "duration": 0.39
+        },
+        {
+          "text": "guess",
+          "time": 21.22,
+          "endTime": 21.79,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 21.86,
+      "endTime": 26.73,
+      "duration": 4.87,
+      "text": "Ain't it just like me, making all this mess",
+      "words": [
+        {
+          "text": "Ain't",
+          "time": 21.86,
+          "endTime": 22.41,
+          "duration": 0.55
+        },
+        {
+          "text": "it",
+          "time": 22.41,
+          "endTime": 22.76,
+          "duration": 0.35
+        },
+        {
+          "text": "just",
+          "time": 22.76,
+          "endTime": 23.26,
+          "duration": 0.5
+        },
+        {
+          "text": "like",
+          "time": 23.26,
+          "endTime": 23.72,
+          "duration": 0.46
+        },
+        {
+          "text": "me,",
+          "time": 23.72,
+          "endTime": 24.15,
+          "duration": 0.43
+        },
+        {
+          "text": "making",
+          "time": 24.31,
+          "endTime": 25.17,
+          "duration": 0.86
+        },
+        {
+          "text": "all",
+          "time": 25.17,
+          "endTime": 25.61,
+          "duration": 0.44
+        },
+        {
+          "text": "this",
+          "time": 25.61,
+          "endTime": 26.07,
+          "duration": 0.46
+        },
+        {
+          "text": "mess",
+          "time": 26.07,
+          "endTime": 26.73,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 29.94,
+      "endTime": 31.5,
+      "duration": 1.56,
+      "text": "Of my head again?",
+      "words": [
+        {
+          "text": "Of",
+          "time": 29.94,
+          "endTime": 30.26,
+          "duration": 0.32
+        },
+        {
+          "text": "my",
+          "time": 30.26,
+          "endTime": 30.51,
+          "duration": 0.25
+        },
+        {
+          "text": "head",
+          "time": 30.51,
+          "endTime": 30.83,
+          "duration": 0.32
+        },
+        {
+          "text": "again?",
+          "time": 30.83,
+          "endTime": 31.5,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 31.5,
+      "endTime": 36.19,
+      "duration": 4.69,
+      "text": "I got memories I like to think of",
+      "words": [
+        {
+          "text": "I",
+          "time": 31.5,
+          "endTime": 31.93,
+          "duration": 0.43
+        },
+        {
+          "text": "got",
+          "time": 31.93,
+          "endTime": 32.45,
+          "duration": 0.52
+        },
+        {
+          "text": "memories",
+          "time": 32.45,
+          "endTime": 33.57,
+          "duration": 1.12
+        },
+        {
+          "text": "I",
+          "time": 33.94,
+          "endTime": 34.31,
+          "duration": 0.37
+        },
+        {
+          "text": "like",
+          "time": 34.31,
+          "endTime": 34.81,
+          "duration": 0.5
+        },
+        {
+          "text": "to",
+          "time": 34.81,
+          "endTime": 35.21,
+          "duration": 0.4
+        },
+        {
+          "text": "think",
+          "time": 35.21,
+          "endTime": 35.69,
+          "duration": 0.48
+        },
+        {
+          "text": "of",
+          "time": 35.69,
+          "endTime": 36.19,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 36.29,
+      "endTime": 41.17,
+      "duration": 4.88,
+      "text": "When this big old world gets a bit too much",
+      "words": [
+        {
+          "text": "When",
+          "time": 36.29,
+          "endTime": 36.79,
+          "duration": 0.5
+        },
+        {
+          "text": "this",
+          "time": 36.79,
+          "endTime": 37.17,
+          "duration": 0.38
+        },
+        {
+          "text": "big",
+          "time": 37.17,
+          "endTime": 37.6,
+          "duration": 0.43
+        },
+        {
+          "text": "old",
+          "time": 37.6,
+          "endTime": 38.09,
+          "duration": 0.49
+        },
+        {
+          "text": "world",
+          "time": 38.09,
+          "endTime": 38.52,
+          "duration": 0.43
+        },
+        {
+          "text": "gets",
+          "time": 38.7,
+          "endTime": 39.17,
+          "duration": 0.47
+        },
+        {
+          "text": "a",
+          "time": 39.17,
+          "endTime": 39.59,
+          "duration": 0.42
+        },
+        {
+          "text": "bit",
+          "time": 39.59,
+          "endTime": 40.02,
+          "duration": 0.43
+        },
+        {
+          "text": "too",
+          "time": 40.02,
+          "endTime": 40.45,
+          "duration": 0.43
+        },
+        {
+          "text": "much",
+          "time": 40.45,
+          "endTime": 41.17,
+          "duration": 0.72
+        }
+      ]
+    },
+    {
+      "time": 42.81,
+      "endTime": 45.32,
+      "duration": 2.51,
+      "text": "When days are long, I drift away",
+      "words": [
+        {
+          "text": "When",
+          "time": 42.81,
+          "endTime": 43.21,
+          "duration": 0.4
+        },
+        {
+          "text": "days",
+          "time": 43.21,
+          "endTime": 43.52,
+          "duration": 0.31
+        },
+        {
+          "text": "are",
+          "time": 43.52,
+          "endTime": 43.71,
+          "duration": 0.19
+        },
+        {
+          "text": "long,",
+          "time": 43.71,
+          "endTime": 44.13,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "time": 44.13,
+          "endTime": 44.42,
+          "duration": 0.29
+        },
+        {
+          "text": "drift",
+          "time": 44.42,
+          "endTime": 44.78,
+          "duration": 0.36
+        },
+        {
+          "text": "away",
+          "time": 44.78,
+          "endTime": 45.32,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 45.32,
+      "endTime": 47.73,
+      "duration": 2.41,
+      "text": "I play that song I used to play",
+      "words": [
+        {
+          "text": "I",
+          "time": 45.32,
+          "endTime": 45.57,
+          "duration": 0.25
+        },
+        {
+          "text": "play",
+          "time": 45.57,
+          "endTime": 45.89,
+          "duration": 0.32
+        },
+        {
+          "text": "that",
+          "time": 45.89,
+          "endTime": 46.19,
+          "duration": 0.3
+        },
+        {
+          "text": "song",
+          "time": 46.19,
+          "endTime": 46.51,
+          "duration": 0.32
+        },
+        {
+          "text": "I",
+          "time": 46.51,
+          "endTime": 46.79,
+          "duration": 0.28
+        },
+        {
+          "text": "used",
+          "time": 46.79,
+          "endTime": 47.11,
+          "duration": 0.32
+        },
+        {
+          "text": "to",
+          "time": 47.11,
+          "endTime": 47.29,
+          "duration": 0.18
+        },
+        {
+          "text": "play",
+          "time": 47.29,
+          "endTime": 47.73,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 47.73,
+      "endTime": 51.48,
+      "duration": 3.75,
+      "text": "When skies are always summertime blue",
+      "words": [
+        {
+          "text": "When",
+          "time": 47.73,
+          "endTime": 48.01,
+          "duration": 0.28
+        },
+        {
+          "text": "skies",
+          "time": 48.01,
+          "endTime": 48.29,
+          "duration": 0.28
+        },
+        {
+          "text": "are",
+          "time": 48.29,
+          "endTime": 48.48,
+          "duration": 0.19
+        },
+        {
+          "text": "always",
+          "time": 48.48,
+          "endTime": 49.18,
+          "duration": 0.7
+        },
+        {
+          "text": "summertime",
+          "time": 49.18,
+          "endTime": 50.05,
+          "duration": 0.87
+        },
+        {
+          "text": "blue",
+          "time": 50.05,
+          "endTime": 51.48,
+          "duration": 1.43
+        }
+      ]
+    },
+    {
+      "time": 52.7,
+      "endTime": 58.21,
+      "duration": 5.51,
+      "text": "Just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "Just",
+          "time": 52.7,
+          "endTime": 53.41,
+          "duration": 0.71
+        },
+        {
+          "text": "like",
+          "time": 53.41,
+          "endTime": 54.04,
+          "duration": 0.63
+        },
+        {
+          "text": "that,",
+          "time": 54.04,
+          "endTime": 54.59,
+          "duration": 0.55
+        },
+        {
+          "text": "I'm",
+          "time": 54.59,
+          "endTime": 55.21,
+          "duration": 0.62
+        },
+        {
+          "text": "back",
+          "time": 55.21,
+          "endTime": 55.82,
+          "duration": 0.61
+        },
+        {
+          "text": "to",
+          "time": 55.82,
+          "endTime": 56.41,
+          "duration": 0.59
+        },
+        {
+          "text": "loving",
+          "time": 56.41,
+          "endTime": 56.84,
+          "duration": 0.43
+        },
+        {
+          "text": "life",
+          "time": 56.84,
+          "endTime": 57.19,
+          "duration": 0.35
+        },
+        {
+          "text": "again",
+          "time": 57.19,
+          "endTime": 58.21,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 59.92,
+      "endTime": 66.04,
+      "duration": 6.12,
+      "text": "Dreaming dreams about back home riding on the wind",
+      "words": [
+        {
+          "text": "Dreaming",
+          "time": 59.92,
+          "endTime": 61.2,
+          "duration": 1.28
+        },
+        {
+          "text": "dreams",
+          "time": 61.2,
+          "endTime": 61.8,
+          "duration": 0.6
+        },
+        {
+          "text": "about",
+          "time": 61.8,
+          "endTime": 62.39,
+          "duration": 0.59
+        },
+        {
+          "text": "back",
+          "time": 62.39,
+          "endTime": 63,
+          "duration": 0.61
+        },
+        {
+          "text": "home",
+          "time": 63,
+          "endTime": 63.6,
+          "duration": 0.6
+        },
+        {
+          "text": "riding",
+          "time": 63.6,
+          "endTime": 64.04,
+          "duration": 0.44
+        },
+        {
+          "text": "on",
+          "time": 64.04,
+          "endTime": 64.34,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "time": 64.34,
+          "endTime": 64.5,
+          "duration": 0.16
+        },
+        {
+          "text": "wind",
+          "time": 64.5,
+          "endTime": 66.04,
+          "duration": 1.54
+        }
+      ]
+    },
+    {
+      "time": 66.52,
+      "endTime": 73.85,
+      "duration": 7.33,
+      "text": "When I close my eyes, I find some peace in the back of my mind",
+      "words": [
+        {
+          "text": "When",
+          "time": 66.52,
+          "endTime": 66.85,
+          "duration": 0.33
+        },
+        {
+          "text": "I",
+          "time": 66.85,
+          "endTime": 67.23,
+          "duration": 0.38
+        },
+        {
+          "text": "close",
+          "time": 67.23,
+          "endTime": 68.13,
+          "duration": 0.9
+        },
+        {
+          "text": "my",
+          "time": 68.13,
+          "endTime": 68.41,
+          "duration": 0.28
+        },
+        {
+          "text": "eyes,",
+          "time": 68.41,
+          "endTime": 69.32,
+          "duration": 0.91
+        },
+        {
+          "text": "I",
+          "time": 69.53,
+          "endTime": 69.88,
+          "duration": 0.35
+        },
+        {
+          "text": "find",
+          "time": 69.88,
+          "endTime": 70.38,
+          "duration": 0.5
+        },
+        {
+          "text": "some",
+          "time": 70.38,
+          "endTime": 70.73,
+          "duration": 0.35
+        },
+        {
+          "text": "peace",
+          "time": 70.73,
+          "endTime": 71.16,
+          "duration": 0.43
+        },
+        {
+          "text": "in",
+          "time": 71.16,
+          "endTime": 71.6,
+          "duration": 0.44
+        },
+        {
+          "text": "the",
+          "time": 71.6,
+          "endTime": 71.96,
+          "duration": 0.36
+        },
+        {
+          "text": "back",
+          "time": 71.96,
+          "endTime": 72.36,
+          "duration": 0.4
+        },
+        {
+          "text": "of",
+          "time": 72.36,
+          "endTime": 72.78,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "time": 72.78,
+          "endTime": 73.18,
+          "duration": 0.4
+        },
+        {
+          "text": "mind",
+          "time": 73.18,
+          "endTime": 73.85,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 74.33,
+      "endTime": 80.26,
+      "duration": 5.93,
+      "text": "In between them pines where I'm jumping on that quarter horse, and then",
+      "words": [
+        {
+          "text": "In",
+          "time": 74.33,
+          "endTime": 74.69,
+          "duration": 0.36
+        },
+        {
+          "text": "between",
+          "time": 74.69,
+          "endTime": 75.25,
+          "duration": 0.56
+        },
+        {
+          "text": "them",
+          "time": 75.25,
+          "endTime": 75.57,
+          "duration": 0.32
+        },
+        {
+          "text": "pines",
+          "time": 75.57,
+          "endTime": 76.04,
+          "duration": 0.47
+        },
+        {
+          "text": "where",
+          "time": 76.04,
+          "endTime": 76.5,
+          "duration": 0.46
+        },
+        {
+          "text": "I'm",
+          "time": 76.5,
+          "endTime": 76.8,
+          "duration": 0.3
+        },
+        {
+          "text": "jumping",
+          "time": 76.8,
+          "endTime": 77.27,
+          "duration": 0.47
+        },
+        {
+          "text": "on",
+          "time": 77.27,
+          "endTime": 77.65,
+          "duration": 0.38
+        },
+        {
+          "text": "that",
+          "time": 77.65,
+          "endTime": 77.97,
+          "duration": 0.32
+        },
+        {
+          "text": "quarter",
+          "time": 77.97,
+          "endTime": 78.45,
+          "duration": 0.48
+        },
+        {
+          "text": "horse,",
+          "time": 78.45,
+          "endTime": 78.9,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 78.9,
+          "endTime": 79.2,
+          "duration": 0.3
+        },
+        {
+          "text": "then",
+          "time": 79.2,
+          "endTime": 80.26,
+          "duration": 1.06
+        }
+      ]
+    },
+    {
+      "time": 81.52,
+      "endTime": 86.91,
+      "duration": 5.39,
+      "text": "Just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "Just",
+          "time": 81.52,
+          "endTime": 82.18,
+          "duration": 0.66
+        },
+        {
+          "text": "like",
+          "time": 82.18,
+          "endTime": 82.78,
+          "duration": 0.6
+        },
+        {
+          "text": "that,",
+          "time": 82.78,
+          "endTime": 83.4,
+          "duration": 0.62
+        },
+        {
+          "text": "I'm",
+          "time": 83.4,
+          "endTime": 83.98,
+          "duration": 0.58
+        },
+        {
+          "text": "back",
+          "time": 83.98,
+          "endTime": 84.58,
+          "duration": 0.6
+        },
+        {
+          "text": "to",
+          "time": 84.58,
+          "endTime": 85.17,
+          "duration": 0.59
+        },
+        {
+          "text": "loving",
+          "time": 85.17,
+          "endTime": 85.65,
+          "duration": 0.48
+        },
+        {
+          "text": "life",
+          "time": 85.65,
+          "endTime": 86.04,
+          "duration": 0.39
+        },
+        {
+          "text": "again",
+          "time": 86.04,
+          "endTime": 86.91,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 91.37,
+      "endTime": 96.3,
+      "duration": 4.93,
+      "text": "See that red dirt, hear that front porch swing",
+      "words": [
+        {
+          "text": "See",
+          "time": 91.37,
+          "endTime": 91.94,
+          "duration": 0.57
+        },
+        {
+          "text": "that",
+          "time": 91.94,
+          "endTime": 92.41,
+          "duration": 0.47
+        },
+        {
+          "text": "red",
+          "time": 92.41,
+          "endTime": 92.91,
+          "duration": 0.5
+        },
+        {
+          "text": "dirt,",
+          "time": 92.91,
+          "endTime": 93.35,
+          "duration": 0.44
+        },
+        {
+          "text": "hear",
+          "time": 93.92,
+          "endTime": 94.37,
+          "duration": 0.45
+        },
+        {
+          "text": "that",
+          "time": 94.37,
+          "endTime": 94.76,
+          "duration": 0.39
+        },
+        {
+          "text": "front",
+          "time": 94.76,
+          "endTime": 95.23,
+          "duration": 0.47
+        },
+        {
+          "text": "porch",
+          "time": 95.23,
+          "endTime": 95.69,
+          "duration": 0.46
+        },
+        {
+          "text": "swing",
+          "time": 95.69,
+          "endTime": 96.3,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 96.3,
+      "endTime": 100.99,
+      "duration": 4.69,
+      "text": "Is that Grandma? I think she's calling me",
+      "words": [
+        {
+          "text": "Is",
+          "time": 96.3,
+          "endTime": 96.71,
+          "duration": 0.41
+        },
+        {
+          "text": "that",
+          "time": 96.71,
+          "endTime": 97.21,
+          "duration": 0.5
+        },
+        {
+          "text": "Grandma?",
+          "time": 97.21,
+          "endTime": 98.1,
+          "duration": 0.89
+        },
+        {
+          "text": "I",
+          "time": 98.1,
+          "endTime": 98.5,
+          "duration": 0.4
+        },
+        {
+          "text": "think",
+          "time": 98.69,
+          "endTime": 99.19,
+          "duration": 0.5
+        },
+        {
+          "text": "she's",
+          "time": 99.19,
+          "endTime": 99.6,
+          "duration": 0.41
+        },
+        {
+          "text": "calling",
+          "time": 99.6,
+          "endTime": 100.49,
+          "duration": 0.89
+        },
+        {
+          "text": "me",
+          "time": 100.49,
+          "endTime": 100.99,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 102.85,
+      "endTime": 105.32,
+      "duration": 2.47,
+      "text": "When days are long, I drift away",
+      "words": [
+        {
+          "text": "When",
+          "time": 102.85,
+          "endTime": 103.24,
+          "duration": 0.39
+        },
+        {
+          "text": "days",
+          "time": 103.24,
+          "endTime": 103.52,
+          "duration": 0.28
+        },
+        {
+          "text": "are",
+          "time": 103.52,
+          "endTime": 103.72,
+          "duration": 0.2
+        },
+        {
+          "text": "long,",
+          "time": 103.72,
+          "endTime": 104.12,
+          "duration": 0.4
+        },
+        {
+          "text": "I",
+          "time": 104.12,
+          "endTime": 104.41,
+          "duration": 0.29
+        },
+        {
+          "text": "drift",
+          "time": 104.41,
+          "endTime": 104.73,
+          "duration": 0.32
+        },
+        {
+          "text": "away",
+          "time": 104.73,
+          "endTime": 105.32,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 105.32,
+      "endTime": 107.67,
+      "duration": 2.35,
+      "text": "I sing that sweet Amazing Grace",
+      "words": [
+        {
+          "text": "I",
+          "time": 105.32,
+          "endTime": 105.54,
+          "duration": 0.22
+        },
+        {
+          "text": "sing",
+          "time": 105.54,
+          "endTime": 105.87,
+          "duration": 0.33
+        },
+        {
+          "text": "that",
+          "time": 105.87,
+          "endTime": 106.17,
+          "duration": 0.3
+        },
+        {
+          "text": "sweet",
+          "time": 106.17,
+          "endTime": 106.68,
+          "duration": 0.51
+        },
+        {
+          "text": "Amazing",
+          "time": 106.68,
+          "endTime": 107.23,
+          "duration": 0.55
+        },
+        {
+          "text": "Grace",
+          "time": 107.23,
+          "endTime": 107.67,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 107.67,
+      "endTime": 112,
+      "duration": 4.33,
+      "text": "And I'm right there where skies are always summertime blue",
+      "words": [
+        {
+          "text": "And",
+          "time": 107.67,
+          "endTime": 107.9,
+          "duration": 0.23
+        },
+        {
+          "text": "I'm",
+          "time": 107.9,
+          "endTime": 108.09,
+          "duration": 0.19
+        },
+        {
+          "text": "right",
+          "time": 108.09,
+          "endTime": 108.37,
+          "duration": 0.28
+        },
+        {
+          "text": "there",
+          "time": 108.37,
+          "endTime": 108.77,
+          "duration": 0.4
+        },
+        {
+          "text": "where",
+          "time": 108.91,
+          "endTime": 109.22,
+          "duration": 0.31
+        },
+        {
+          "text": "skies",
+          "time": 109.22,
+          "endTime": 109.52,
+          "duration": 0.3
+        },
+        {
+          "text": "are",
+          "time": 109.52,
+          "endTime": 109.74,
+          "duration": 0.22
+        },
+        {
+          "text": "always",
+          "time": 109.74,
+          "endTime": 110.37,
+          "duration": 0.63
+        },
+        {
+          "text": "summertime",
+          "time": 110.37,
+          "endTime": 111.31,
+          "duration": 0.94
+        },
+        {
+          "text": "blue",
+          "time": 111.31,
+          "endTime": 112,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 112.18,
+      "endTime": 118.21,
+      "duration": 6.03,
+      "text": "And just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "And",
+          "time": 112.18,
+          "endTime": 112.83,
+          "duration": 0.65
+        },
+        {
+          "text": "just",
+          "time": 112.83,
+          "endTime": 113.4,
+          "duration": 0.57
+        },
+        {
+          "text": "like",
+          "time": 113.4,
+          "endTime": 114,
+          "duration": 0.6
+        },
+        {
+          "text": "that,",
+          "time": 114,
+          "endTime": 114.57,
+          "duration": 0.57
+        },
+        {
+          "text": "I'm",
+          "time": 114.57,
+          "endTime": 115.17,
+          "duration": 0.6
+        },
+        {
+          "text": "back",
+          "time": 115.17,
+          "endTime": 115.8,
+          "duration": 0.63
+        },
+        {
+          "text": "to",
+          "time": 115.8,
+          "endTime": 116.38,
+          "duration": 0.58
+        },
+        {
+          "text": "loving",
+          "time": 116.38,
+          "endTime": 116.81,
+          "duration": 0.43
+        },
+        {
+          "text": "life",
+          "time": 116.81,
+          "endTime": 117.2,
+          "duration": 0.39
+        },
+        {
+          "text": "again",
+          "time": 117.2,
+          "endTime": 118.21,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 119.91,
+      "endTime": 126.09,
+      "duration": 6.18,
+      "text": "Dreaming dreams about back home riding on the wind",
+      "words": [
+        {
+          "text": "Dreaming",
+          "time": 119.91,
+          "endTime": 121.17,
+          "duration": 1.26
+        },
+        {
+          "text": "dreams",
+          "time": 121.17,
+          "endTime": 121.78,
+          "duration": 0.61
+        },
+        {
+          "text": "about",
+          "time": 121.78,
+          "endTime": 122.35,
+          "duration": 0.57
+        },
+        {
+          "text": "back",
+          "time": 122.35,
+          "endTime": 122.93,
+          "duration": 0.58
+        },
+        {
+          "text": "home",
+          "time": 122.93,
+          "endTime": 123.52,
+          "duration": 0.59
+        },
+        {
+          "text": "riding",
+          "time": 123.52,
+          "endTime": 124,
+          "duration": 0.48
+        },
+        {
+          "text": "on",
+          "time": 124,
+          "endTime": 124.35,
+          "duration": 0.35
+        },
+        {
+          "text": "the",
+          "time": 124.35,
+          "endTime": 124.57,
+          "duration": 0.22
+        },
+        {
+          "text": "wind",
+          "time": 124.57,
+          "endTime": 126.09,
+          "duration": 1.52
+        }
+      ]
+    },
+    {
+      "time": 126.54,
+      "endTime": 133.88,
+      "duration": 7.34,
+      "text": "When I close my eyes, I find some peace in the back of my mind",
+      "words": [
+        {
+          "text": "When",
+          "time": 126.54,
+          "endTime": 127.01,
+          "duration": 0.47
+        },
+        {
+          "text": "I",
+          "time": 127.01,
+          "endTime": 127.28,
+          "duration": 0.27
+        },
+        {
+          "text": "close",
+          "time": 127.28,
+          "endTime": 128.14,
+          "duration": 0.86
+        },
+        {
+          "text": "my",
+          "time": 128.14,
+          "endTime": 128.48,
+          "duration": 0.34
+        },
+        {
+          "text": "eyes,",
+          "time": 128.48,
+          "endTime": 129.4,
+          "duration": 0.92
+        },
+        {
+          "text": "I",
+          "time": 129.61,
+          "endTime": 129.94,
+          "duration": 0.33
+        },
+        {
+          "text": "find",
+          "time": 129.94,
+          "endTime": 130.41,
+          "duration": 0.47
+        },
+        {
+          "text": "some",
+          "time": 130.41,
+          "endTime": 130.79,
+          "duration": 0.38
+        },
+        {
+          "text": "peace",
+          "time": 130.79,
+          "endTime": 131.23,
+          "duration": 0.44
+        },
+        {
+          "text": "in",
+          "time": 131.23,
+          "endTime": 131.63,
+          "duration": 0.4
+        },
+        {
+          "text": "the",
+          "time": 131.63,
+          "endTime": 131.96,
+          "duration": 0.33
+        },
+        {
+          "text": "back",
+          "time": 131.96,
+          "endTime": 132.41,
+          "duration": 0.45
+        },
+        {
+          "text": "of",
+          "time": 132.41,
+          "endTime": 132.82,
+          "duration": 0.41
+        },
+        {
+          "text": "my",
+          "time": 132.82,
+          "endTime": 133.19,
+          "duration": 0.37
+        },
+        {
+          "text": "mind",
+          "time": 133.19,
+          "endTime": 133.88,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 134.36,
+      "endTime": 140.31,
+      "duration": 5.95,
+      "text": "In between them pines where I'm jumping on that quarter horse, and then",
+      "words": [
+        {
+          "text": "In",
+          "time": 134.36,
+          "endTime": 134.66,
+          "duration": 0.3
+        },
+        {
+          "text": "between",
+          "time": 134.66,
+          "endTime": 135.24,
+          "duration": 0.58
+        },
+        {
+          "text": "them",
+          "time": 135.24,
+          "endTime": 135.57,
+          "duration": 0.33
+        },
+        {
+          "text": "pines",
+          "time": 135.57,
+          "endTime": 136.01,
+          "duration": 0.44
+        },
+        {
+          "text": "where",
+          "time": 136.01,
+          "endTime": 136.52,
+          "duration": 0.51
+        },
+        {
+          "text": "I'm",
+          "time": 136.52,
+          "endTime": 136.82,
+          "duration": 0.3
+        },
+        {
+          "text": "jumping",
+          "time": 136.82,
+          "endTime": 137.26,
+          "duration": 0.44
+        },
+        {
+          "text": "on",
+          "time": 137.26,
+          "endTime": 137.66,
+          "duration": 0.4
+        },
+        {
+          "text": "that",
+          "time": 137.66,
+          "endTime": 137.97,
+          "duration": 0.31
+        },
+        {
+          "text": "quarter",
+          "time": 137.97,
+          "endTime": 138.39,
+          "duration": 0.42
+        },
+        {
+          "text": "horse,",
+          "time": 138.39,
+          "endTime": 138.88,
+          "duration": 0.49
+        },
+        {
+          "text": "and",
+          "time": 138.88,
+          "endTime": 139.21,
+          "duration": 0.33
+        },
+        {
+          "text": "then",
+          "time": 139.21,
+          "endTime": 140.31,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "time": 141.53,
+      "endTime": 146.96,
+      "duration": 5.43,
+      "text": "Just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "Just",
+          "time": 141.53,
+          "endTime": 142.16,
+          "duration": 0.63
+        },
+        {
+          "text": "like",
+          "time": 142.16,
+          "endTime": 142.81,
+          "duration": 0.65
+        },
+        {
+          "text": "that,",
+          "time": 142.81,
+          "endTime": 143.39,
+          "duration": 0.58
+        },
+        {
+          "text": "I'm",
+          "time": 143.39,
+          "endTime": 143.98,
+          "duration": 0.59
+        },
+        {
+          "text": "back",
+          "time": 143.98,
+          "endTime": 144.59,
+          "duration": 0.61
+        },
+        {
+          "text": "to",
+          "time": 144.59,
+          "endTime": 145.19,
+          "duration": 0.6
+        },
+        {
+          "text": "loving",
+          "time": 145.19,
+          "endTime": 145.61,
+          "duration": 0.42
+        },
+        {
+          "text": "life",
+          "time": 145.61,
+          "endTime": 145.99,
+          "duration": 0.38
+        },
+        {
+          "text": "again",
+          "time": 145.99,
+          "endTime": 146.96,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 155.8,
+      "endTime": 160.68,
+      "duration": 4.88,
+      "text": "I know I ain't the only one who thinks about that setting sun",
+      "words": [
+        {
+          "text": "I",
+          "time": 155.8,
+          "endTime": 155.96,
+          "duration": 0.16
+        },
+        {
+          "text": "know",
+          "time": 155.96,
+          "endTime": 156.21,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 156.21,
+          "endTime": 156.68,
+          "duration": 0.47
+        },
+        {
+          "text": "ain't",
+          "time": 156.68,
+          "endTime": 157.05,
+          "duration": 0.37
+        },
+        {
+          "text": "the",
+          "time": 157.05,
+          "endTime": 157.28,
+          "duration": 0.23
+        },
+        {
+          "text": "only",
+          "time": 157.28,
+          "endTime": 157.67,
+          "duration": 0.39
+        },
+        {
+          "text": "one",
+          "time": 157.67,
+          "endTime": 158.1,
+          "duration": 0.43
+        },
+        {
+          "text": "who",
+          "time": 158.1,
+          "endTime": 158.43,
+          "duration": 0.33
+        },
+        {
+          "text": "thinks",
+          "time": 158.43,
+          "endTime": 158.8,
+          "duration": 0.37
+        },
+        {
+          "text": "about",
+          "time": 158.8,
+          "endTime": 159.26,
+          "duration": 0.46
+        },
+        {
+          "text": "that",
+          "time": 159.26,
+          "endTime": 159.6,
+          "duration": 0.34
+        },
+        {
+          "text": "setting",
+          "time": 159.6,
+          "endTime": 160.03,
+          "duration": 0.43
+        },
+        {
+          "text": "sun",
+          "time": 160.03,
+          "endTime": 160.68,
+          "duration": 0.65
+        }
+      ]
+    },
+    {
+      "time": 160.68,
+      "endTime": 167.45,
+      "duration": 6.77,
+      "text": "Settling on down into the night and puts it on rewind",
+      "words": [
+        {
+          "text": "Settling",
+          "time": 160.68,
+          "endTime": 161.62,
+          "duration": 0.94
+        },
+        {
+          "text": "on",
+          "time": 161.62,
+          "endTime": 161.98,
+          "duration": 0.36
+        },
+        {
+          "text": "down",
+          "time": 161.98,
+          "endTime": 162.4,
+          "duration": 0.42
+        },
+        {
+          "text": "into",
+          "time": 162.4,
+          "endTime": 163.07,
+          "duration": 0.67
+        },
+        {
+          "text": "the",
+          "time": 163.07,
+          "endTime": 163.34,
+          "duration": 0.27
+        },
+        {
+          "text": "night",
+          "time": 163.34,
+          "endTime": 163.83,
+          "duration": 0.49
+        },
+        {
+          "text": "and",
+          "time": 164.09,
+          "endTime": 164.39,
+          "duration": 0.3
+        },
+        {
+          "text": "puts",
+          "time": 164.39,
+          "endTime": 164.62,
+          "duration": 0.23
+        },
+        {
+          "text": "it",
+          "time": 164.62,
+          "endTime": 164.84,
+          "duration": 0.22
+        },
+        {
+          "text": "on",
+          "time": 164.84,
+          "endTime": 165.25,
+          "duration": 0.41
+        },
+        {
+          "text": "rewind",
+          "time": 165.25,
+          "endTime": 167.45,
+          "duration": 2.2
+        }
+      ]
+    },
+    {
+      "time": 167.88,
+      "endTime": 174.11,
+      "duration": 6.23,
+      "text": "Just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "Just",
+          "time": 167.88,
+          "endTime": 168.55,
+          "duration": 0.67
+        },
+        {
+          "text": "like",
+          "time": 168.55,
+          "endTime": 169.2,
+          "duration": 0.65
+        },
+        {
+          "text": "that,",
+          "time": 169.2,
+          "endTime": 169.78,
+          "duration": 0.58
+        },
+        {
+          "text": "I'm",
+          "time": 169.78,
+          "endTime": 170.36,
+          "duration": 0.58
+        },
+        {
+          "text": "back",
+          "time": 170.36,
+          "endTime": 171.03,
+          "duration": 0.67
+        },
+        {
+          "text": "to",
+          "time": 171.03,
+          "endTime": 171.62,
+          "duration": 0.59
+        },
+        {
+          "text": "loving",
+          "time": 171.62,
+          "endTime": 172.07,
+          "duration": 0.45
+        },
+        {
+          "text": "life",
+          "time": 172.07,
+          "endTime": 172.43,
+          "duration": 0.36
+        },
+        {
+          "text": "again",
+          "time": 172.43,
+          "endTime": 174.11,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 175.11,
+      "endTime": 181.4,
+      "duration": 6.29,
+      "text": "Dreaming dreams about back home riding on the wind",
+      "words": [
+        {
+          "text": "Dreaming",
+          "time": 175.11,
+          "endTime": 176.43,
+          "duration": 1.32
+        },
+        {
+          "text": "dreams",
+          "time": 176.43,
+          "endTime": 177.01,
+          "duration": 0.58
+        },
+        {
+          "text": "about",
+          "time": 177.01,
+          "endTime": 177.58,
+          "duration": 0.57
+        },
+        {
+          "text": "back",
+          "time": 177.58,
+          "endTime": 178.15,
+          "duration": 0.57
+        },
+        {
+          "text": "home",
+          "time": 178.15,
+          "endTime": 178.73,
+          "duration": 0.58
+        },
+        {
+          "text": "riding",
+          "time": 178.73,
+          "endTime": 179.2,
+          "duration": 0.47
+        },
+        {
+          "text": "on",
+          "time": 179.2,
+          "endTime": 179.5,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "time": 179.5,
+          "endTime": 179.73,
+          "duration": 0.23
+        },
+        {
+          "text": "wind",
+          "time": 179.73,
+          "endTime": 181.4,
+          "duration": 1.67
+        }
+      ]
+    },
+    {
+      "time": 181.65,
+      "endTime": 189.04,
+      "duration": 7.39,
+      "text": "When I close my eyes, I find some peace in the back of my mind",
+      "words": [
+        {
+          "text": "When",
+          "time": 181.65,
+          "endTime": 182.02,
+          "duration": 0.37
+        },
+        {
+          "text": "I",
+          "time": 182.02,
+          "endTime": 182.36,
+          "duration": 0.34
+        },
+        {
+          "text": "close",
+          "time": 182.36,
+          "endTime": 183.31,
+          "duration": 0.95
+        },
+        {
+          "text": "my",
+          "time": 183.31,
+          "endTime": 183.64,
+          "duration": 0.33
+        },
+        {
+          "text": "eyes,",
+          "time": 183.64,
+          "endTime": 184.64,
+          "duration": 1
+        },
+        {
+          "text": "I",
+          "time": 184.84,
+          "endTime": 185.2,
+          "duration": 0.36
+        },
+        {
+          "text": "find",
+          "time": 185.2,
+          "endTime": 185.63,
+          "duration": 0.43
+        },
+        {
+          "text": "some",
+          "time": 185.63,
+          "endTime": 186.01,
+          "duration": 0.38
+        },
+        {
+          "text": "peace",
+          "time": 186.01,
+          "endTime": 186.4,
+          "duration": 0.39
+        },
+        {
+          "text": "in",
+          "time": 186.4,
+          "endTime": 186.84,
+          "duration": 0.44
+        },
+        {
+          "text": "the",
+          "time": 186.84,
+          "endTime": 187.16,
+          "duration": 0.32
+        },
+        {
+          "text": "back",
+          "time": 187.16,
+          "endTime": 187.6,
+          "duration": 0.44
+        },
+        {
+          "text": "of",
+          "time": 187.6,
+          "endTime": 188.04,
+          "duration": 0.44
+        },
+        {
+          "text": "my",
+          "time": 188.04,
+          "endTime": 188.38,
+          "duration": 0.34
+        },
+        {
+          "text": "mind",
+          "time": 188.38,
+          "endTime": 189.04,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 189.53,
+      "endTime": 195.64,
+      "duration": 6.11,
+      "text": "In between them pines where I'm jumping on that quarter horse, and then",
+      "words": [
+        {
+          "text": "In",
+          "time": 189.53,
+          "endTime": 189.89,
+          "duration": 0.36
+        },
+        {
+          "text": "between",
+          "time": 189.89,
+          "endTime": 190.45,
+          "duration": 0.56
+        },
+        {
+          "text": "them",
+          "time": 190.45,
+          "endTime": 190.77,
+          "duration": 0.32
+        },
+        {
+          "text": "pines",
+          "time": 190.77,
+          "endTime": 191.22,
+          "duration": 0.45
+        },
+        {
+          "text": "where",
+          "time": 191.22,
+          "endTime": 191.69,
+          "duration": 0.47
+        },
+        {
+          "text": "I'm",
+          "time": 191.69,
+          "endTime": 192,
+          "duration": 0.31
+        },
+        {
+          "text": "jumping",
+          "time": 192,
+          "endTime": 192.44,
+          "duration": 0.44
+        },
+        {
+          "text": "on",
+          "time": 192.44,
+          "endTime": 192.94,
+          "duration": 0.5
+        },
+        {
+          "text": "that",
+          "time": 192.94,
+          "endTime": 193.24,
+          "duration": 0.3
+        },
+        {
+          "text": "quarter",
+          "time": 193.24,
+          "endTime": 193.67,
+          "duration": 0.43
+        },
+        {
+          "text": "horse,",
+          "time": 193.67,
+          "endTime": 194.14,
+          "duration": 0.47
+        },
+        {
+          "text": "and",
+          "time": 194.14,
+          "endTime": 194.44,
+          "duration": 0.3
+        },
+        {
+          "text": "then",
+          "time": 194.44,
+          "endTime": 195.64,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 196.74,
+      "endTime": 199.86,
+      "duration": 3.12,
+      "text": "Just like that, I'm back",
+      "words": [
+        {
+          "text": "Just",
+          "time": 196.74,
+          "endTime": 197.38,
+          "duration": 0.64
+        },
+        {
+          "text": "like",
+          "time": 197.38,
+          "endTime": 197.97,
+          "duration": 0.59
+        },
+        {
+          "text": "that,",
+          "time": 197.97,
+          "endTime": 198.62,
+          "duration": 0.65
+        },
+        {
+          "text": "I'm",
+          "time": 198.62,
+          "endTime": 199.19,
+          "duration": 0.57
+        },
+        {
+          "text": "back",
+          "time": 199.19,
+          "endTime": 199.86,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 200.65,
+      "endTime": 207.25,
+      "duration": 6.6,
+      "text": "Yeah, just like that, I'm back to loving life again",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 200.65,
+          "endTime": 201.57,
+          "duration": 0.92
+        },
+        {
+          "text": "just",
+          "time": 201.57,
+          "endTime": 202.15,
+          "duration": 0.58
+        },
+        {
+          "text": "like",
+          "time": 202.15,
+          "endTime": 202.79,
+          "duration": 0.64
+        },
+        {
+          "text": "that,",
+          "time": 202.79,
+          "endTime": 203.32,
+          "duration": 0.53
+        },
+        {
+          "text": "I'm",
+          "time": 203.32,
+          "endTime": 203.97,
+          "duration": 0.65
+        },
+        {
+          "text": "back",
+          "time": 203.97,
+          "endTime": 204.71,
+          "duration": 0.74
+        },
+        {
+          "text": "to",
+          "time": 205.02,
+          "endTime": 205.26,
+          "duration": 0.24
+        },
+        {
+          "text": "loving",
+          "time": 205.26,
+          "endTime": 205.64,
+          "duration": 0.38
+        },
+        {
+          "text": "life",
+          "time": 205.64,
+          "endTime": 206.01,
+          "duration": 0.37
+        },
+        {
+          "text": "again",
+          "time": 206.01,
+          "endTime": 207.25,
+          "duration": 1.24
+        }
+      ]
+    },
+    {
+      "time": 209.86,
+      "endTime": 213.59,
+      "duration": 3.73,
+      "text": "Loving life again",
+      "words": [
+        {
+          "text": "Loving",
+          "time": 209.86,
+          "endTime": 210.44,
+          "duration": 0.58
+        },
+        {
+          "text": "life",
+          "time": 210.44,
+          "endTime": 210.89,
+          "duration": 0.45
+        },
+        {
+          "text": "again",
+          "time": 210.89,
+          "endTime": 213.59,
+          "duration": 2.7
+        }
+      ]
+    },
+    {
+      "time": 213.79,
+      "endTime": 216.97,
+      "duration": 3.18,
+      "text": "I'm back to loving life again",
+      "words": [
+        {
+          "text": "I'm",
+          "time": 213.79,
+          "endTime": 214.15,
+          "duration": 0.36
+        },
+        {
+          "text": "back",
+          "time": 214.15,
+          "endTime": 214.67,
+          "duration": 0.52
+        },
+        {
+          "text": "to",
+          "time": 214.67,
+          "endTime": 214.84,
+          "duration": 0.17
+        },
+        {
+          "text": "loving",
+          "time": 214.84,
+          "endTime": 215.21,
+          "duration": 0.37
+        },
+        {
+          "text": "life",
+          "time": 215.21,
+          "endTime": 215.61,
+          "duration": 0.4
+        },
+        {
+          "text": "again",
+          "time": 215.61,
+          "endTime": 216.97,
+          "duration": 1.36
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nSeasons come like seasons go I guess\nAin't it just like me, making all this mess\nOf my head again?\nI got memories I like to think of\nWhen this big old world gets a bit too much\nWhen days are long, I drift away\nI play that song I used to play\nWhen skies are always summertime blue\nJust like that, I'm back to loving life again\nDreaming dreams about back home riding on the wind\nWhen I close my eyes, I find some peace in the back of my mind\nIn between them pines where I'm jumping on that quarter horse, and then\nJust like that, I'm back to loving life again\nSee that red dirt, hear that front porch swing\nIs that Grandma? I think she's calling me\nWhen days are long, I drift away\nI sing that sweet Amazing Grace\nAnd I'm right there where skies are always summertime blue\nAnd just like that, I'm back to loving life again\nDreaming dreams about back home riding on the wind\nWhen I close my eyes, I find some peace in the back of my mind\nIn between them pines where I'm jumping on that quarter horse, and then\nJust like that, I'm back to loving life again\nI know I ain't the only one who thinks about that setting sun\nSettling on down into the night and puts it on rewind\nJust like that, I'm back to loving life again\nDreaming dreams about back home riding on the wind\nWhen I close my eyes, I find some peace in the back of my mind\nIn between them pines where I'm jumping on that quarter horse, and then\nJust like that, I'm back\nYeah, just like that, I'm back to loving life again\nLoving life again\nI'm back to loving life again"
+}

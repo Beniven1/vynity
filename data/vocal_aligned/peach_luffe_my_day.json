@@ -1,0 +1,978 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 10.49,
+      "duration": 10.49,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 10.79,
+      "endTime": 15.91,
+      "duration": 5.12,
+      "text": "I wait for you to come home",
+      "words": [
+        {
+          "text": "I",
+          "time": 10.79,
+          "endTime": 11.13,
+          "duration": 0.34
+        },
+        {
+          "text": "wait",
+          "time": 11.13,
+          "endTime": 12.11,
+          "duration": 0.98
+        },
+        {
+          "text": "for",
+          "time": 12.11,
+          "endTime": 13.76,
+          "duration": 1.65
+        },
+        {
+          "text": "you",
+          "time": 13.76,
+          "endTime": 14.13,
+          "duration": 0.37
+        },
+        {
+          "text": "to",
+          "time": 14.13,
+          "endTime": 14.47,
+          "duration": 0.34
+        },
+        {
+          "text": "come",
+          "time": 14.47,
+          "endTime": 14.83,
+          "duration": 0.36
+        },
+        {
+          "text": "home",
+          "time": 14.83,
+          "endTime": 15.91,
+          "duration": 1.08
+        }
+      ]
+    },
+    {
+      "time": 15.91,
+      "endTime": 18.73,
+      "duration": 2.82,
+      "text": "Counting down the clock",
+      "words": [
+        {
+          "text": "Counting",
+          "time": 15.91,
+          "endTime": 16.52,
+          "duration": 0.61
+        },
+        {
+          "text": "down",
+          "time": 16.52,
+          "endTime": 17.2,
+          "duration": 0.68
+        },
+        {
+          "text": "the",
+          "time": 17.2,
+          "endTime": 17.55,
+          "duration": 0.35
+        },
+        {
+          "text": "clock",
+          "time": 17.55,
+          "endTime": 18.73,
+          "duration": 1.18
+        }
+      ]
+    },
+    {
+      "time": 18.73,
+      "endTime": 22.03,
+      "duration": 3.3,
+      "text": "I'll walk to your stop",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 18.73,
+          "endTime": 19.03,
+          "duration": 0.3
+        },
+        {
+          "text": "walk",
+          "time": 19.03,
+          "endTime": 19.68,
+          "duration": 0.65
+        },
+        {
+          "text": "to",
+          "time": 19.68,
+          "endTime": 20,
+          "duration": 0.32
+        },
+        {
+          "text": "your",
+          "time": 20,
+          "endTime": 20.3,
+          "duration": 0.3
+        },
+        {
+          "text": "stop",
+          "time": 20.3,
+          "endTime": 22.03,
+          "duration": 1.73
+        }
+      ]
+    },
+    {
+      "time": 22.03,
+      "endTime": 26.84,
+      "duration": 4.81,
+      "text": "Do you wanna go on a date",
+      "words": [
+        {
+          "text": "Do",
+          "time": 22.03,
+          "endTime": 23.08,
+          "duration": 1.05
+        },
+        {
+          "text": "you",
+          "time": 23.08,
+          "endTime": 24.04,
+          "duration": 0.96
+        },
+        {
+          "text": "wanna",
+          "time": 24.04,
+          "endTime": 24.7,
+          "duration": 0.66
+        },
+        {
+          "text": "go",
+          "time": 24.7,
+          "endTime": 25.04,
+          "duration": 0.34
+        },
+        {
+          "text": "on",
+          "time": 25.04,
+          "endTime": 25.39,
+          "duration": 0.35
+        },
+        {
+          "text": "a",
+          "time": 25.39,
+          "endTime": 25.71,
+          "duration": 0.32
+        },
+        {
+          "text": "date",
+          "time": 25.71,
+          "endTime": 26.84,
+          "duration": 1.13
+        }
+      ]
+    },
+    {
+      "time": 26.84,
+      "endTime": 29.69,
+      "duration": 2.85,
+      "text": "Or just stay inside?",
+      "words": [
+        {
+          "text": "Or",
+          "time": 26.84,
+          "endTime": 27.15,
+          "duration": 0.31
+        },
+        {
+          "text": "just",
+          "time": 27.15,
+          "endTime": 27.77,
+          "duration": 0.62
+        },
+        {
+          "text": "stay",
+          "time": 27.77,
+          "endTime": 28.15,
+          "duration": 0.38
+        },
+        {
+          "text": "inside?",
+          "time": 28.15,
+          "endTime": 29.69,
+          "duration": 1.54
+        }
+      ]
+    },
+    {
+      "time": 29.69,
+      "endTime": 32.24,
+      "duration": 2.55,
+      "text": "Let's do what you like",
+      "words": [
+        {
+          "text": "Let's",
+          "time": 29.69,
+          "endTime": 29.95,
+          "duration": 0.26
+        },
+        {
+          "text": "do",
+          "time": 29.95,
+          "endTime": 30.57,
+          "duration": 0.62
+        },
+        {
+          "text": "what",
+          "time": 30.57,
+          "endTime": 30.91,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 30.91,
+          "endTime": 31.25,
+          "duration": 0.34
+        },
+        {
+          "text": "like",
+          "time": 31.25,
+          "endTime": 32.24,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 32.24,
+      "endTime": 36.87,
+      "duration": 4.63,
+      "text": "My day will always be shaped",
+      "words": [
+        {
+          "text": "My",
+          "time": 32.24,
+          "endTime": 32.56,
+          "duration": 0.32
+        },
+        {
+          "text": "day",
+          "time": 32.56,
+          "endTime": 34.22,
+          "duration": 1.66
+        },
+        {
+          "text": "will",
+          "time": 34.22,
+          "endTime": 34.61,
+          "duration": 0.39
+        },
+        {
+          "text": "always",
+          "time": 34.61,
+          "endTime": 34.98,
+          "duration": 0.37
+        },
+        {
+          "text": "be",
+          "time": 34.98,
+          "endTime": 35.32,
+          "duration": 0.34
+        },
+        {
+          "text": "shaped",
+          "time": 35.32,
+          "endTime": 36.87,
+          "duration": 1.55
+        }
+      ]
+    },
+    {
+      "time": 36.87,
+      "endTime": 43.1,
+      "duration": 6.23,
+      "text": "Shaded by whether your skies were grey",
+      "words": [
+        {
+          "text": "Shaded",
+          "time": 36.87,
+          "endTime": 37.65,
+          "duration": 0.78
+        },
+        {
+          "text": "by",
+          "time": 37.65,
+          "endTime": 38.02,
+          "duration": 0.37
+        },
+        {
+          "text": "whether",
+          "time": 38.02,
+          "endTime": 39.19,
+          "duration": 1.17
+        },
+        {
+          "text": "your",
+          "time": 39.19,
+          "endTime": 39.64,
+          "duration": 0.45
+        },
+        {
+          "text": "skies",
+          "time": 39.64,
+          "endTime": 40.38,
+          "duration": 0.74
+        },
+        {
+          "text": "were",
+          "time": 40.38,
+          "endTime": 41.09,
+          "duration": 0.71
+        },
+        {
+          "text": "grey",
+          "time": 41.09,
+          "endTime": 43.1,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 43.1,
+      "endTime": 50.62,
+      "duration": 7.52,
+      "text": "My heart will always belong to you",
+      "words": [
+        {
+          "text": "My",
+          "time": 43.1,
+          "endTime": 43.45,
+          "duration": 0.35
+        },
+        {
+          "text": "heart",
+          "time": 43.45,
+          "endTime": 44.8,
+          "duration": 1.35
+        },
+        {
+          "text": "will",
+          "time": 44.8,
+          "endTime": 45.14,
+          "duration": 0.34
+        },
+        {
+          "text": "always",
+          "time": 45.14,
+          "endTime": 45.85,
+          "duration": 0.71
+        },
+        {
+          "text": "belong",
+          "time": 45.85,
+          "endTime": 48.52,
+          "duration": 2.67
+        },
+        {
+          "text": "to",
+          "time": 48.52,
+          "endTime": 48.91,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "time": 48.91,
+          "endTime": 50.62,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 50.62,
+      "endTime": 55.93,
+      "duration": 5.31,
+      "text": "Even if you paint me in blue",
+      "words": [
+        {
+          "text": "Even",
+          "time": 50.62,
+          "endTime": 51.34,
+          "duration": 0.72
+        },
+        {
+          "text": "if",
+          "time": 51.34,
+          "endTime": 51.68,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 51.68,
+          "endTime": 52.4,
+          "duration": 0.72
+        },
+        {
+          "text": "paint",
+          "time": 52.4,
+          "endTime": 53.07,
+          "duration": 0.67
+        },
+        {
+          "text": "me",
+          "time": 53.07,
+          "endTime": 53.74,
+          "duration": 0.67
+        },
+        {
+          "text": "in",
+          "time": 53.74,
+          "endTime": 54.35,
+          "duration": 0.61
+        },
+        {
+          "text": "blue",
+          "time": 54.35,
+          "endTime": 55.93,
+          "duration": 1.58
+        }
+      ]
+    },
+    {
+      "time": 55.93,
+      "endTime": 60.95,
+      "duration": 5.02,
+      "text": "I move with you",
+      "words": [
+        {
+          "text": "I",
+          "time": 55.93,
+          "endTime": 57.45,
+          "duration": 1.52
+        },
+        {
+          "text": "move",
+          "time": 57.45,
+          "endTime": 58.74,
+          "duration": 1.29
+        },
+        {
+          "text": "with",
+          "time": 58.74,
+          "endTime": 60.11,
+          "duration": 1.37
+        },
+        {
+          "text": "you",
+          "time": 60.11,
+          "endTime": 60.95,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 60.95,
+      "endTime": 64.95,
+      "duration": 4,
+      "text": "You look tired again",
+      "words": [
+        {
+          "text": "You",
+          "time": 60.95,
+          "endTime": 61.3,
+          "duration": 0.35
+        },
+        {
+          "text": "look",
+          "time": 61.3,
+          "endTime": 62.85,
+          "duration": 1.55
+        },
+        {
+          "text": "tired",
+          "time": 62.85,
+          "endTime": 63.68,
+          "duration": 0.83
+        },
+        {
+          "text": "again",
+          "time": 63.68,
+          "endTime": 64.95,
+          "duration": 1.27
+        }
+      ]
+    },
+    {
+      "time": 64.95,
+      "endTime": 68,
+      "duration": 3.05,
+      "text": "And it never ends",
+      "words": [
+        {
+          "text": "And",
+          "time": 64.95,
+          "endTime": 65.32,
+          "duration": 0.37
+        },
+        {
+          "text": "it",
+          "time": 65.32,
+          "endTime": 65.99,
+          "duration": 0.67
+        },
+        {
+          "text": "never",
+          "time": 65.99,
+          "endTime": 66.64,
+          "duration": 0.65
+        },
+        {
+          "text": "ends",
+          "time": 66.64,
+          "endTime": 68,
+          "duration": 1.36
+        }
+      ]
+    },
+    {
+      "time": 68,
+      "endTime": 71.08,
+      "duration": 3.08,
+      "text": "Hope that you know that",
+      "words": [
+        {
+          "text": "Hope",
+          "time": 68,
+          "endTime": 68.74,
+          "duration": 0.74
+        },
+        {
+          "text": "that",
+          "time": 68.74,
+          "endTime": 69.09,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 69.09,
+          "endTime": 69.43,
+          "duration": 0.34
+        },
+        {
+          "text": "know",
+          "time": 69.43,
+          "endTime": 70.11,
+          "duration": 0.68
+        },
+        {
+          "text": "that",
+          "time": 70.11,
+          "endTime": 71.08,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 71.08,
+      "endTime": 75.88,
+      "duration": 4.8,
+      "text": "I'll be here in your corner",
+      "words": [
+        {
+          "text": "I'll",
+          "time": 71.08,
+          "endTime": 72.16,
+          "duration": 1.08
+        },
+        {
+          "text": "be",
+          "time": 72.16,
+          "endTime": 73.75,
+          "duration": 1.59
+        },
+        {
+          "text": "here",
+          "time": 73.75,
+          "endTime": 74.08,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "time": 74.08,
+          "endTime": 74.46,
+          "duration": 0.38
+        },
+        {
+          "text": "your",
+          "time": 74.46,
+          "endTime": 74.82,
+          "duration": 0.36
+        },
+        {
+          "text": "corner",
+          "time": 74.82,
+          "endTime": 75.88,
+          "duration": 1.06
+        }
+      ]
+    },
+    {
+      "time": 75.88,
+      "endTime": 78.75,
+      "duration": 2.87,
+      "text": "It kills me inside",
+      "words": [
+        {
+          "text": "It",
+          "time": 75.88,
+          "endTime": 76.22,
+          "duration": 0.34
+        },
+        {
+          "text": "kills",
+          "time": 76.22,
+          "endTime": 76.88,
+          "duration": 0.66
+        },
+        {
+          "text": "me",
+          "time": 76.88,
+          "endTime": 77.27,
+          "duration": 0.39
+        },
+        {
+          "text": "inside",
+          "time": 77.27,
+          "endTime": 78.75,
+          "duration": 1.48
+        }
+      ]
+    },
+    {
+      "time": 78.75,
+      "endTime": 81.29,
+      "duration": 2.54,
+      "text": "When you're not alright",
+      "words": [
+        {
+          "text": "When",
+          "time": 78.75,
+          "endTime": 79.02,
+          "duration": 0.27
+        },
+        {
+          "text": "you're",
+          "time": 79.02,
+          "endTime": 79.6,
+          "duration": 0.58
+        },
+        {
+          "text": "not",
+          "time": 79.6,
+          "endTime": 79.98,
+          "duration": 0.38
+        },
+        {
+          "text": "alright",
+          "time": 79.98,
+          "endTime": 81.29,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 81.29,
+      "endTime": 86.03,
+      "duration": 4.74,
+      "text": "My day will always be shaped",
+      "words": [
+        {
+          "text": "My",
+          "time": 81.29,
+          "endTime": 81.64,
+          "duration": 0.35
+        },
+        {
+          "text": "day",
+          "time": 81.64,
+          "endTime": 83.25,
+          "duration": 1.61
+        },
+        {
+          "text": "will",
+          "time": 83.25,
+          "endTime": 83.51,
+          "duration": 0.26
+        },
+        {
+          "text": "always",
+          "time": 83.51,
+          "endTime": 84.05,
+          "duration": 0.54
+        },
+        {
+          "text": "be",
+          "time": 84.05,
+          "endTime": 84.4,
+          "duration": 0.35
+        },
+        {
+          "text": "shaped",
+          "time": 84.4,
+          "endTime": 86.03,
+          "duration": 1.63
+        }
+      ]
+    },
+    {
+      "time": 86.03,
+      "endTime": 92.22,
+      "duration": 6.19,
+      "text": "Shaded by whether your skies werе grey",
+      "words": [
+        {
+          "text": "Shaded",
+          "time": 86.03,
+          "endTime": 86.73,
+          "duration": 0.7
+        },
+        {
+          "text": "by",
+          "time": 86.73,
+          "endTime": 87.11,
+          "duration": 0.38
+        },
+        {
+          "text": "whether",
+          "time": 87.11,
+          "endTime": 88.09,
+          "duration": 0.98
+        },
+        {
+          "text": "your",
+          "time": 88.09,
+          "endTime": 88.77,
+          "duration": 0.68
+        },
+        {
+          "text": "skies",
+          "time": 88.77,
+          "endTime": 89.5,
+          "duration": 0.73
+        },
+        {
+          "text": "werе",
+          "time": 89.5,
+          "endTime": 90.15,
+          "duration": 0.65
+        },
+        {
+          "text": "grey",
+          "time": 90.15,
+          "endTime": 92.22,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 92.22,
+      "endTime": 99.69,
+      "duration": 7.47,
+      "text": "My heart will always belong to you",
+      "words": [
+        {
+          "text": "My",
+          "time": 92.22,
+          "endTime": 92.55,
+          "duration": 0.33
+        },
+        {
+          "text": "heart",
+          "time": 92.55,
+          "endTime": 93.95,
+          "duration": 1.4
+        },
+        {
+          "text": "will",
+          "time": 93.95,
+          "endTime": 94.26,
+          "duration": 0.31
+        },
+        {
+          "text": "always",
+          "time": 94.26,
+          "endTime": 94.94,
+          "duration": 0.68
+        },
+        {
+          "text": "belong",
+          "time": 94.94,
+          "endTime": 97.58,
+          "duration": 2.64
+        },
+        {
+          "text": "to",
+          "time": 97.58,
+          "endTime": 97.93,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 97.93,
+          "endTime": 99.69,
+          "duration": 1.76
+        }
+      ]
+    },
+    {
+      "time": 99.69,
+      "endTime": 105.16,
+      "duration": 5.47,
+      "text": "Even if you paint me in blue",
+      "words": [
+        {
+          "text": "Even",
+          "time": 99.69,
+          "endTime": 100.38,
+          "duration": 0.69
+        },
+        {
+          "text": "if",
+          "time": 100.38,
+          "endTime": 100.73,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 100.73,
+          "endTime": 101.42,
+          "duration": 0.69
+        },
+        {
+          "text": "paint",
+          "time": 101.42,
+          "endTime": 102.13,
+          "duration": 0.71
+        },
+        {
+          "text": "me",
+          "time": 102.13,
+          "endTime": 102.84,
+          "duration": 0.71
+        },
+        {
+          "text": "in",
+          "time": 102.84,
+          "endTime": 103.43,
+          "duration": 0.59
+        },
+        {
+          "text": "blue",
+          "time": 103.43,
+          "endTime": 105.16,
+          "duration": 1.73
+        }
+      ]
+    },
+    {
+      "time": 105.16,
+      "endTime": 114.73,
+      "duration": 9.57,
+      "text": "I move with you ooh",
+      "words": [
+        {
+          "text": "I",
+          "time": 105.16,
+          "endTime": 106.25,
+          "duration": 1.09
+        },
+        {
+          "text": "move",
+          "time": 106.25,
+          "endTime": 107.61,
+          "duration": 1.36
+        },
+        {
+          "text": "with",
+          "time": 107.61,
+          "endTime": 109.01,
+          "duration": 1.4
+        },
+        {
+          "text": "you",
+          "time": 109.01,
+          "endTime": 111.14,
+          "duration": 2.13
+        },
+        {
+          "text": "ooh",
+          "time": 111.14,
+          "endTime": 114.73,
+          "duration": 3.59
+        }
+      ]
+    },
+    {
+      "time": 114.73,
+      "endTime": 119.52,
+      "duration": 4.79,
+      "text": "Ooh",
+      "words": [
+        {
+          "text": "Ooh",
+          "time": 114.73,
+          "endTime": 119.52,
+          "duration": 4.79
+        }
+      ]
+    },
+    {
+      "time": 119.52,
+      "endTime": 125.62,
+      "duration": 6.1,
+      "text": "With you ooh",
+      "words": [
+        {
+          "text": "With",
+          "time": 119.52,
+          "endTime": 119.83,
+          "duration": 0.31
+        },
+        {
+          "text": "you",
+          "time": 119.83,
+          "endTime": 122.31,
+          "duration": 2.48
+        },
+        {
+          "text": "ooh",
+          "time": 122.31,
+          "endTime": 125.62,
+          "duration": 3.31
+        }
+      ]
+    },
+    {
+      "time": 125.62,
+      "endTime": 128.62,
+      "duration": 3,
+      "text": "Ooh",
+      "words": [
+        {
+          "text": "Ooh",
+          "time": 125.62,
+          "endTime": 128.62,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI wait for you to come home\nCounting down the clock\nI'll walk to your stop\nDo you wanna go on a date\nOr just stay inside?\nLet's do what you like\nMy day will always be shaped\nShaded by whether your skies were grey\nMy heart will always belong to you\nEven if you paint me in blue\nI move with you\nYou look tired again\nAnd it never ends\nHope that you know that\nI'll be here in your corner\nIt kills me inside\nWhen you're not alright\nMy day will always be shaped\nShaded by whether your skies werе grey\nMy heart will always belong to you\nEven if you paint me in blue\nI move with you ooh\nOoh\nWith you ooh\nOoh"
+}

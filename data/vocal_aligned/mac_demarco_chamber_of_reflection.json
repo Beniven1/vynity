@@ -1,0 +1,662 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 37.24,
+      "duration": 37.24,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 37.54,
+      "endTime": 40.37,
+      "duration": 2.83,
+      "text": "Spend some time away",
+      "words": [
+        {
+          "text": "Spend",
+          "time": 37.54,
+          "endTime": 38.01,
+          "duration": 0.47
+        },
+        {
+          "text": "some",
+          "time": 38.01,
+          "endTime": 38.46,
+          "duration": 0.45
+        },
+        {
+          "text": "time",
+          "time": 38.46,
+          "endTime": 38.96,
+          "duration": 0.5
+        },
+        {
+          "text": "away",
+          "time": 38.96,
+          "endTime": 40.37,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 41.36,
+      "endTime": 44.53,
+      "duration": 3.17,
+      "text": "Getting ready for the day",
+      "words": [
+        {
+          "text": "Getting",
+          "time": 41.36,
+          "endTime": 42,
+          "duration": 0.64
+        },
+        {
+          "text": "ready",
+          "time": 42,
+          "endTime": 42.95,
+          "duration": 0.95
+        },
+        {
+          "text": "for",
+          "time": 42.95,
+          "endTime": 43.6,
+          "duration": 0.65
+        },
+        {
+          "text": "the",
+          "time": 43.6,
+          "endTime": 43.82,
+          "duration": 0.22
+        },
+        {
+          "text": "day",
+          "time": 43.82,
+          "endTime": 44.53,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 44.53,
+      "endTime": 47.39,
+      "duration": 2.86,
+      "text": "You're born again",
+      "words": [
+        {
+          "text": "You're",
+          "time": 44.53,
+          "endTime": 44.71,
+          "duration": 0.18
+        },
+        {
+          "text": "born",
+          "time": 44.71,
+          "endTime": 45.47,
+          "duration": 0.76
+        },
+        {
+          "text": "again",
+          "time": 45.47,
+          "endTime": 47.39,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 52.29,
+      "endTime": 55.06,
+      "duration": 2.77,
+      "text": "Spend some time alone",
+      "words": [
+        {
+          "text": "Spend",
+          "time": 52.29,
+          "endTime": 52.72,
+          "duration": 0.43
+        },
+        {
+          "text": "some",
+          "time": 52.72,
+          "endTime": 53.22,
+          "duration": 0.5
+        },
+        {
+          "text": "time",
+          "time": 53.22,
+          "endTime": 53.72,
+          "duration": 0.5
+        },
+        {
+          "text": "alone",
+          "time": 53.72,
+          "endTime": 55.06,
+          "duration": 1.34
+        }
+      ]
+    },
+    {
+      "time": 55.94,
+      "endTime": 58.25,
+      "duration": 2.31,
+      "text": "Understand that soon",
+      "words": [
+        {
+          "text": "Understand",
+          "time": 55.94,
+          "endTime": 57.34,
+          "duration": 1.4
+        },
+        {
+          "text": "that",
+          "time": 57.34,
+          "endTime": 57.57,
+          "duration": 0.23
+        },
+        {
+          "text": "soon",
+          "time": 57.57,
+          "endTime": 58.25,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 58.25,
+      "endTime": 61.43,
+      "duration": 3.18,
+      "text": "You'll run with better men",
+      "words": [
+        {
+          "text": "You'll",
+          "time": 58.25,
+          "endTime": 58.45,
+          "duration": 0.2
+        },
+        {
+          "text": "run",
+          "time": 58.45,
+          "endTime": 59.19,
+          "duration": 0.74
+        },
+        {
+          "text": "with",
+          "time": 59.19,
+          "endTime": 59.42,
+          "duration": 0.23
+        },
+        {
+          "text": "better",
+          "time": 59.42,
+          "endTime": 59.95,
+          "duration": 0.53
+        },
+        {
+          "text": "men",
+          "time": 59.95,
+          "endTime": 61.43,
+          "duration": 1.48
+        }
+      ]
+    },
+    {
+      "time": 61.94,
+      "endTime": 65.17,
+      "duration": 3.23,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 61.94,
+          "endTime": 63.15,
+          "duration": 1.21
+        },
+        {
+          "text": "again",
+          "time": 63.15,
+          "endTime": 65.17,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 65.62,
+      "endTime": 69.01,
+      "duration": 3.39,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 65.62,
+          "endTime": 66.76,
+          "duration": 1.14
+        },
+        {
+          "text": "again",
+          "time": 66.76,
+          "endTime": 69.01,
+          "duration": 2.25
+        }
+      ]
+    },
+    {
+      "time": 69.26,
+      "endTime": 72.49,
+      "duration": 3.23,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 69.26,
+          "endTime": 70.38,
+          "duration": 1.12
+        },
+        {
+          "text": "again",
+          "time": 70.38,
+          "endTime": 72.49,
+          "duration": 2.11
+        }
+      ]
+    },
+    {
+      "time": 72.92,
+      "endTime": 75.99,
+      "duration": 3.07,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 72.92,
+          "endTime": 74.02,
+          "duration": 1.1
+        },
+        {
+          "text": "again",
+          "time": 74.02,
+          "endTime": 75.99,
+          "duration": 1.97
+        }
+      ]
+    },
+    {
+      "time": 76.63,
+      "endTime": 78.59,
+      "duration": 1.96,
+      "text": "Alone",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 76.63,
+          "endTime": 78.59,
+          "duration": 1.96
+        }
+      ]
+    },
+    {
+      "time": 110.91,
+      "endTime": 113.64,
+      "duration": 2.73,
+      "text": "No use looking out",
+      "words": [
+        {
+          "text": "No",
+          "time": 110.91,
+          "endTime": 111.37,
+          "duration": 0.46
+        },
+        {
+          "text": "use",
+          "time": 111.37,
+          "endTime": 111.86,
+          "duration": 0.49
+        },
+        {
+          "text": "looking",
+          "time": 111.86,
+          "endTime": 112.27,
+          "duration": 0.41
+        },
+        {
+          "text": "out",
+          "time": 112.27,
+          "endTime": 113.64,
+          "duration": 1.37
+        }
+      ]
+    },
+    {
+      "time": 114.57,
+      "endTime": 117.3,
+      "duration": 2.73,
+      "text": "It's within that brings that",
+      "words": [
+        {
+          "text": "It's",
+          "time": 114.57,
+          "endTime": 114.98,
+          "duration": 0.41
+        },
+        {
+          "text": "within",
+          "time": 114.98,
+          "endTime": 115.92,
+          "duration": 0.94
+        },
+        {
+          "text": "that",
+          "time": 115.92,
+          "endTime": 116.15,
+          "duration": 0.23
+        },
+        {
+          "text": "brings",
+          "time": 116.15,
+          "endTime": 116.8,
+          "duration": 0.65
+        },
+        {
+          "text": "that",
+          "time": 116.8,
+          "endTime": 117.3,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 117.3,
+      "endTime": 120.75,
+      "duration": 3.45,
+      "text": "Lonely feeling",
+      "words": [
+        {
+          "text": "Lonely",
+          "time": 117.3,
+          "endTime": 118.71,
+          "duration": 1.41
+        },
+        {
+          "text": "feeling",
+          "time": 118.71,
+          "endTime": 120.75,
+          "duration": 2.04
+        }
+      ]
+    },
+    {
+      "time": 125.58,
+      "endTime": 129.47,
+      "duration": 3.89,
+      "text": "Understand that when you leave here",
+      "words": [
+        {
+          "text": "Understand",
+          "time": 125.58,
+          "endTime": 126.93,
+          "duration": 1.35
+        },
+        {
+          "text": "that",
+          "time": 126.93,
+          "endTime": 127.18,
+          "duration": 0.25
+        },
+        {
+          "text": "when",
+          "time": 127.18,
+          "endTime": 127.85,
+          "duration": 0.67
+        },
+        {
+          "text": "you",
+          "time": 127.85,
+          "endTime": 128.1,
+          "duration": 0.25
+        },
+        {
+          "text": "leave",
+          "time": 128.1,
+          "endTime": 128.54,
+          "duration": 0.44
+        },
+        {
+          "text": "here",
+          "time": 128.54,
+          "endTime": 129.47,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 129.7,
+      "endTime": 131.18,
+      "duration": 1.48,
+      "text": "You'll be clear",
+      "words": [
+        {
+          "text": "You'll",
+          "time": 129.7,
+          "endTime": 129.91,
+          "duration": 0.21
+        },
+        {
+          "text": "be",
+          "time": 129.91,
+          "endTime": 130.38,
+          "duration": 0.47
+        },
+        {
+          "text": "clear",
+          "time": 130.38,
+          "endTime": 131.18,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 131.53,
+      "endTime": 134.83,
+      "duration": 3.3,
+      "text": "Among the better men",
+      "words": [
+        {
+          "text": "Among",
+          "time": 131.53,
+          "endTime": 132.4,
+          "duration": 0.87
+        },
+        {
+          "text": "the",
+          "time": 132.4,
+          "endTime": 132.65,
+          "duration": 0.25
+        },
+        {
+          "text": "better",
+          "time": 132.65,
+          "endTime": 133.15,
+          "duration": 0.5
+        },
+        {
+          "text": "men",
+          "time": 133.15,
+          "endTime": 134.83,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 135.18,
+      "endTime": 138.66,
+      "duration": 3.48,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 135.18,
+          "endTime": 136.31,
+          "duration": 1.13
+        },
+        {
+          "text": "again",
+          "time": 136.31,
+          "endTime": 138.66,
+          "duration": 2.35
+        }
+      ]
+    },
+    {
+      "time": 138.86,
+      "endTime": 142.19,
+      "duration": 3.33,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 138.86,
+          "endTime": 139.97,
+          "duration": 1.11
+        },
+        {
+          "text": "again",
+          "time": 139.97,
+          "endTime": 142.19,
+          "duration": 2.22
+        }
+      ]
+    },
+    {
+      "time": 142.53,
+      "endTime": 145.83,
+      "duration": 3.3,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 142.53,
+          "endTime": 143.64,
+          "duration": 1.11
+        },
+        {
+          "text": "again",
+          "time": 143.64,
+          "endTime": 145.83,
+          "duration": 2.19
+        }
+      ]
+    },
+    {
+      "time": 146.17,
+      "endTime": 149.04,
+      "duration": 2.87,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 146.17,
+          "endTime": 147.27,
+          "duration": 1.1
+        },
+        {
+          "text": "again",
+          "time": 147.27,
+          "endTime": 149.04,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 149.84,
+      "endTime": 151.72,
+      "duration": 1.88,
+      "text": "Alone",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 149.84,
+          "endTime": 151.72,
+          "duration": 1.88
+        }
+      ]
+    },
+    {
+      "time": 153.53,
+      "endTime": 156.73,
+      "duration": 3.2,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 153.53,
+          "endTime": 154.9,
+          "duration": 1.37
+        },
+        {
+          "text": "again",
+          "time": 154.9,
+          "endTime": 156.73,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 157.21,
+      "endTime": 160.43,
+      "duration": 3.22,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 157.21,
+          "endTime": 158.34,
+          "duration": 1.13
+        },
+        {
+          "text": "again",
+          "time": 158.34,
+          "endTime": 160.43,
+          "duration": 2.09
+        }
+      ]
+    },
+    {
+      "time": 160.82,
+      "endTime": 163.6,
+      "duration": 2.78,
+      "text": "Alone again",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 160.82,
+          "endTime": 161.94,
+          "duration": 1.12
+        },
+        {
+          "text": "again",
+          "time": 161.94,
+          "endTime": 163.6,
+          "duration": 1.66
+        }
+      ]
+    },
+    {
+      "time": 164.5,
+      "endTime": 166.61,
+      "duration": 2.11,
+      "text": "Alone",
+      "words": [
+        {
+          "text": "Alone",
+          "time": 164.5,
+          "endTime": 166.61,
+          "duration": 2.11
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nSpend some time away\nGetting ready for the day\nYou're born again\nSpend some time alone\nUnderstand that soon\nYou'll run with better men\nAlone again\nAlone again\nAlone again\nAlone again\nAlone\nNo use looking out\nIt's within that brings that\nLonely feeling\nUnderstand that when you leave here\nYou'll be clear\nAmong the better men\nAlone again\nAlone again\nAlone again\nAlone again\nAlone\nAlone again\nAlone again\nAlone again\nAlone"
+}

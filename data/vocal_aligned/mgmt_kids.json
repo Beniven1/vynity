@@ -1,0 +1,1884 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 53.95,
+      "duration": 53.95,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 54.25,
+      "endTime": 56.17,
+      "duration": 1.92,
+      "text": "You were a child,",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 54.25,
+          "endTime": 54.61,
+          "duration": 0.36
+        },
+        {
+          "text": "were",
+          "hasTrailingSpace": true,
+          "time": 54.61,
+          "endTime": 54.94,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 54.94,
+          "endTime": 55,
+          "duration": 0.06
+        },
+        {
+          "text": "child,",
+          "hasTrailingSpace": false,
+          "time": 55,
+          "endTime": 56.17,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 56.17,
+      "endTime": 61.63,
+      "duration": 5.46,
+      "text": "crawlin'on your knees toward it.",
+      "words": [
+        {
+          "text": "crawlin'on",
+          "hasTrailingSpace": true,
+          "time": 56.17,
+          "endTime": 57.1,
+          "duration": 0.93
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 57.1,
+          "endTime": 57.25,
+          "duration": 0.15
+        },
+        {
+          "text": "knees",
+          "hasTrailingSpace": true,
+          "time": 57.25,
+          "endTime": 58.24,
+          "duration": 0.99
+        },
+        {
+          "text": "toward",
+          "hasTrailingSpace": true,
+          "time": 58.24,
+          "endTime": 58.75,
+          "duration": 0.51
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 58.75,
+          "endTime": 61.63,
+          "duration": 2.88
+        }
+      ]
+    },
+    {
+      "time": 61.63,
+      "endTime": 65.53,
+      "duration": 3.9,
+      "text": "Makin'mama so proud,",
+      "words": [
+        {
+          "text": "Makin'mama",
+          "hasTrailingSpace": true,
+          "time": 61.63,
+          "endTime": 62.53,
+          "duration": 0.9
+        },
+        {
+          "text": "so",
+          "hasTrailingSpace": true,
+          "time": 62.53,
+          "endTime": 63.07,
+          "duration": 0.54
+        },
+        {
+          "text": "proud,",
+          "hasTrailingSpace": false,
+          "time": 63.07,
+          "endTime": 65.53,
+          "duration": 2.46
+        }
+      ]
+    },
+    {
+      "time": 65.53,
+      "endTime": 71.47,
+      "duration": 5.94,
+      "text": "but your voice was too loud.",
+      "words": [
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 65.53,
+          "endTime": 65.82,
+          "duration": 0.29
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 65.82,
+          "endTime": 66.03,
+          "duration": 0.21
+        },
+        {
+          "text": "voice",
+          "hasTrailingSpace": true,
+          "time": 66.03,
+          "endTime": 66.43,
+          "duration": 0.4
+        },
+        {
+          "text": "was",
+          "hasTrailingSpace": true,
+          "time": 66.43,
+          "endTime": 66.58,
+          "duration": 0.15
+        },
+        {
+          "text": "too",
+          "hasTrailingSpace": true,
+          "time": 66.58,
+          "endTime": 67,
+          "duration": 0.42
+        },
+        {
+          "text": "loud.",
+          "hasTrailingSpace": false,
+          "time": 67,
+          "endTime": 71.47,
+          "duration": 4.47
+        }
+      ]
+    },
+    {
+      "time": 71.47,
+      "endTime": 76.99,
+      "duration": 5.52,
+      "text": "We like to watch you laughing.",
+      "words": [
+        {
+          "text": "We",
+          "hasTrailingSpace": true,
+          "time": 71.47,
+          "endTime": 71.86,
+          "duration": 0.39
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 71.86,
+          "endTime": 72.16,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 72.16,
+          "endTime": 72.4,
+          "duration": 0.24
+        },
+        {
+          "text": "watch",
+          "hasTrailingSpace": true,
+          "time": 72.4,
+          "endTime": 72.91,
+          "duration": 0.51
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 72.91,
+          "endTime": 73.84,
+          "duration": 0.93
+        },
+        {
+          "text": "laughing.",
+          "hasTrailingSpace": false,
+          "time": 73.84,
+          "endTime": 76.99,
+          "duration": 3.15
+        }
+      ]
+    },
+    {
+      "time": 76.99,
+      "endTime": 80.77,
+      "duration": 3.78,
+      "text": "You pick the insects off plants.",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 76.99,
+          "endTime": 77.17,
+          "duration": 0.18
+        },
+        {
+          "text": "pick",
+          "hasTrailingSpace": true,
+          "time": 77.17,
+          "endTime": 77.56,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 77.56,
+          "endTime": 77.71,
+          "duration": 0.15
+        },
+        {
+          "text": "insects",
+          "hasTrailingSpace": true,
+          "time": 77.71,
+          "endTime": 78.34,
+          "duration": 0.63
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": true,
+          "time": 78.34,
+          "endTime": 78.73,
+          "duration": 0.39
+        },
+        {
+          "text": "plants.",
+          "hasTrailingSpace": false,
+          "time": 78.73,
+          "endTime": 80.77,
+          "duration": 2.04
+        }
+      ]
+    },
+    {
+      "time": 80.77,
+      "endTime": 85.27,
+      "duration": 4.5,
+      "text": "No time to think of consequences.",
+      "words": [
+        {
+          "text": "No",
+          "hasTrailingSpace": true,
+          "time": 80.77,
+          "endTime": 81.13,
+          "duration": 0.36
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": true,
+          "time": 81.13,
+          "endTime": 81.48,
+          "duration": 0.35
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 81.48,
+          "endTime": 81.6,
+          "duration": 0.12
+        },
+        {
+          "text": "think",
+          "hasTrailingSpace": true,
+          "time": 81.6,
+          "endTime": 81.97,
+          "duration": 0.37
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 81.97,
+          "endTime": 82.12,
+          "duration": 0.15
+        },
+        {
+          "text": "consequences.",
+          "hasTrailingSpace": false,
+          "time": 82.12,
+          "endTime": 85.27,
+          "duration": 3.15
+        }
+      ]
+    },
+    {
+      "time": 85.27,
+      "endTime": 87.25,
+      "duration": 1.98,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 85.27,
+          "endTime": 85.84,
+          "duration": 0.57
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 85.84,
+          "endTime": 87.25,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 87.25,
+      "endTime": 93.16,
+      "duration": 5.91,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 87.25,
+          "endTime": 87.61,
+          "duration": 0.36
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 87.61,
+          "endTime": 88.03,
+          "duration": 0.42
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 88.03,
+          "endTime": 88.3,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 88.3,
+          "endTime": 88.54,
+          "duration": 0.24
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 88.54,
+          "endTime": 89.44,
+          "duration": 0.9
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 89.44,
+          "endTime": 89.92,
+          "duration": 0.48
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 89.92,
+          "endTime": 93.16,
+          "duration": 3.24
+        }
+      ]
+    },
+    {
+      "time": 93.16,
+      "endTime": 96.4,
+      "duration": 3.24,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 93.16,
+          "endTime": 93.25,
+          "duration": 0.09
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 93.25,
+          "endTime": 93.97,
+          "duration": 0.72
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 93.97,
+          "endTime": 94.33,
+          "duration": 0.36
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 94.33,
+          "endTime": 95.35,
+          "duration": 1.02
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 95.35,
+          "endTime": 96.4,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 96.4,
+      "endTime": 100.96,
+      "duration": 4.56,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 96.4,
+          "endTime": 96.85,
+          "duration": 0.45
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 96.85,
+          "endTime": 97.24,
+          "duration": 0.39
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 97.24,
+          "endTime": 100.96,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 100.96,
+      "endTime": 102.85,
+      "duration": 1.89,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 100.96,
+          "endTime": 101.44,
+          "duration": 0.48
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 101.44,
+          "endTime": 102.85,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 102.85,
+      "endTime": 108.76,
+      "duration": 5.91,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 102.85,
+          "endTime": 103.21,
+          "duration": 0.36
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 103.21,
+          "endTime": 103.69,
+          "duration": 0.48
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 103.69,
+          "endTime": 103.9,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 103.9,
+          "endTime": 104.11,
+          "duration": 0.21
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 104.11,
+          "endTime": 104.95,
+          "duration": 0.84
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 104.95,
+          "endTime": 105.46,
+          "duration": 0.51
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 105.46,
+          "endTime": 108.76,
+          "duration": 3.3
+        }
+      ]
+    },
+    {
+      "time": 108.76,
+      "endTime": 111.55,
+      "duration": 2.79,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 108.76,
+          "endTime": 108.88,
+          "duration": 0.12
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 108.88,
+          "endTime": 109.57,
+          "duration": 0.69
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 109.57,
+          "endTime": 109.9,
+          "duration": 0.33
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 109.9,
+          "endTime": 110.98,
+          "duration": 1.08
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 110.98,
+          "endTime": 111.55,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 111.55,
+      "endTime": 116.5,
+      "duration": 4.95,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 111.55,
+          "endTime": 112.42,
+          "duration": 0.87
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 112.42,
+          "endTime": 112.84,
+          "duration": 0.42
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 112.84,
+          "endTime": 116.5,
+          "duration": 3.66
+        }
+      ]
+    },
+    {
+      "time": 116.5,
+      "endTime": 118.69,
+      "duration": 2.19,
+      "text": "The water is warm,",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 116.5,
+          "endTime": 116.71,
+          "duration": 0.21
+        },
+        {
+          "text": "water",
+          "hasTrailingSpace": true,
+          "time": 116.71,
+          "endTime": 117.31,
+          "duration": 0.6
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 117.31,
+          "endTime": 117.55,
+          "duration": 0.24
+        },
+        {
+          "text": "warm,",
+          "hasTrailingSpace": false,
+          "time": 117.55,
+          "endTime": 118.69,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 118.69,
+      "endTime": 124.36,
+      "duration": 5.67,
+      "text": "but it's sending me shivers.",
+      "words": [
+        {
+          "text": "but",
+          "hasTrailingSpace": true,
+          "time": 118.69,
+          "endTime": 119.08,
+          "duration": 0.39
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 119.08,
+          "endTime": 119.2,
+          "duration": 0.12
+        },
+        {
+          "text": "sending",
+          "hasTrailingSpace": true,
+          "time": 119.2,
+          "endTime": 119.68,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 119.68,
+          "endTime": 120.49,
+          "duration": 0.81
+        },
+        {
+          "text": "shivers.",
+          "hasTrailingSpace": false,
+          "time": 120.49,
+          "endTime": 124.36,
+          "duration": 3.87
+        }
+      ]
+    },
+    {
+      "time": 124.36,
+      "endTime": 127.9,
+      "duration": 3.54,
+      "text": "A baby is born,",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 124.36,
+          "endTime": 124.51,
+          "duration": 0.15
+        },
+        {
+          "text": "baby",
+          "hasTrailingSpace": true,
+          "time": 124.51,
+          "endTime": 125.14,
+          "duration": 0.63
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 125.14,
+          "endTime": 125.35,
+          "duration": 0.21
+        },
+        {
+          "text": "born,",
+          "hasTrailingSpace": false,
+          "time": 125.35,
+          "endTime": 127.9,
+          "duration": 2.55
+        }
+      ]
+    },
+    {
+      "time": 127.9,
+      "endTime": 132.13,
+      "duration": 4.23,
+      "text": "crying out for attention.",
+      "words": [
+        {
+          "text": "crying",
+          "hasTrailingSpace": true,
+          "time": 127.9,
+          "endTime": 128.62,
+          "duration": 0.72
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 128.62,
+          "endTime": 128.95,
+          "duration": 0.33
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 128.95,
+          "endTime": 129.37,
+          "duration": 0.42
+        },
+        {
+          "text": "attention.",
+          "hasTrailingSpace": false,
+          "time": 129.37,
+          "endTime": 132.13,
+          "duration": 2.76
+        }
+      ]
+    },
+    {
+      "time": 132.13,
+      "endTime": 134.02,
+      "duration": 1.89,
+      "text": "Memories fade,",
+      "words": [
+        {
+          "text": "Memories",
+          "hasTrailingSpace": true,
+          "time": 132.13,
+          "endTime": 133.06,
+          "duration": 0.93
+        },
+        {
+          "text": "fade,",
+          "hasTrailingSpace": false,
+          "time": 133.06,
+          "endTime": 134.02,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 134.02,
+      "endTime": 138.04,
+      "duration": 4.02,
+      "text": "like looking through a fogged mirror",
+      "words": [
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 134.02,
+          "endTime": 134.35,
+          "duration": 0.33
+        },
+        {
+          "text": "looking",
+          "hasTrailingSpace": true,
+          "time": 134.35,
+          "endTime": 134.8,
+          "duration": 0.45
+        },
+        {
+          "text": "through",
+          "hasTrailingSpace": true,
+          "time": 134.8,
+          "endTime": 135.13,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 135.13,
+          "endTime": 135.25,
+          "duration": 0.12
+        },
+        {
+          "text": "fogged",
+          "hasTrailingSpace": true,
+          "time": 135.25,
+          "endTime": 136.33,
+          "duration": 1.08
+        },
+        {
+          "text": "mirror",
+          "hasTrailingSpace": false,
+          "time": 136.33,
+          "endTime": 138.04,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 138.94,
+      "endTime": 142.45,
+      "duration": 3.51,
+      "text": "Decision to decisions are made and not bought",
+      "words": [
+        {
+          "text": "Decision",
+          "hasTrailingSpace": true,
+          "time": 138.94,
+          "endTime": 139.69,
+          "duration": 0.75
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 139.69,
+          "endTime": 139.96,
+          "duration": 0.27
+        },
+        {
+          "text": "decisions",
+          "hasTrailingSpace": true,
+          "time": 139.96,
+          "endTime": 140.77,
+          "duration": 0.81
+        },
+        {
+          "text": "are",
+          "hasTrailingSpace": true,
+          "time": 140.77,
+          "endTime": 141.1,
+          "duration": 0.33
+        },
+        {
+          "text": "made",
+          "hasTrailingSpace": true,
+          "time": 141.1,
+          "endTime": 141.49,
+          "duration": 0.39
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 141.49,
+          "endTime": 141.61,
+          "duration": 0.12
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 141.61,
+          "endTime": 142.09,
+          "duration": 0.48
+        },
+        {
+          "text": "bought",
+          "hasTrailingSpace": false,
+          "time": 142.09,
+          "endTime": 142.45,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 142.45,
+      "endTime": 143.86,
+      "duration": 1.41,
+      "text": "But I thought,",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 142.45,
+          "endTime": 142.72,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 142.72,
+          "endTime": 142.96,
+          "duration": 0.24
+        },
+        {
+          "text": "thought,",
+          "hasTrailingSpace": false,
+          "time": 142.96,
+          "endTime": 143.86,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 143.86,
+      "endTime": 145.39,
+      "duration": 1.53,
+      "text": "this wouldn't hurt a lot.",
+      "words": [
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 143.86,
+          "endTime": 144.13,
+          "duration": 0.27
+        },
+        {
+          "text": "wouldn't",
+          "hasTrailingSpace": true,
+          "time": 144.13,
+          "endTime": 144.55,
+          "duration": 0.42
+        },
+        {
+          "text": "hurt",
+          "hasTrailingSpace": true,
+          "time": 144.55,
+          "endTime": 144.88,
+          "duration": 0.33
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 144.88,
+          "endTime": 144.97,
+          "duration": 0.09
+        },
+        {
+          "text": "lot.",
+          "hasTrailingSpace": false,
+          "time": 144.97,
+          "endTime": 145.39,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 145.39,
+      "endTime": 147.58,
+      "duration": 2.19,
+      "text": "I guess not.",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 145.39,
+          "endTime": 145.48,
+          "duration": 0.09
+        },
+        {
+          "text": "guess",
+          "hasTrailingSpace": true,
+          "time": 145.48,
+          "endTime": 146.02,
+          "duration": 0.54
+        },
+        {
+          "text": "not.",
+          "hasTrailingSpace": false,
+          "time": 146.02,
+          "endTime": 147.58,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 147.58,
+      "endTime": 149.71,
+      "duration": 2.13,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 147.58,
+          "endTime": 148.3,
+          "duration": 0.72
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 148.3,
+          "endTime": 149.71,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 149.71,
+      "endTime": 151.99,
+      "duration": 2.28,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 149.71,
+          "endTime": 150.04,
+          "duration": 0.33
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 150.04,
+          "endTime": 150.46,
+          "duration": 0.42
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 150.46,
+          "endTime": 150.73,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 150.73,
+          "endTime": 151,
+          "duration": 0.27
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 151,
+          "endTime": 151.75,
+          "duration": 0.75
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 151.75,
+          "endTime": 151.84,
+          "duration": 0.09
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 151.84,
+          "endTime": 151.99,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 151.99,
+      "endTime": 158.38,
+      "duration": 6.39,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 151.99,
+          "endTime": 155.83,
+          "duration": 3.84
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 155.83,
+          "endTime": 156.4,
+          "duration": 0.57
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 156.4,
+          "endTime": 156.76,
+          "duration": 0.36
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 156.76,
+          "endTime": 157.78,
+          "duration": 1.02
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 157.78,
+          "endTime": 158.38,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 158.38,
+      "endTime": 163.21,
+      "duration": 4.83,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 158.38,
+          "endTime": 159.28,
+          "duration": 0.9
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 159.28,
+          "endTime": 159.67,
+          "duration": 0.39
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 159.67,
+          "endTime": 163.21,
+          "duration": 3.54
+        }
+      ]
+    },
+    {
+      "time": 163.21,
+      "endTime": 165.28,
+      "duration": 2.07,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 163.21,
+          "endTime": 163.9,
+          "duration": 0.69
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 163.9,
+          "endTime": 165.28,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 165.28,
+      "endTime": 167.59,
+      "duration": 2.31,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 165.28,
+          "endTime": 165.67,
+          "duration": 0.39
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 165.67,
+          "endTime": 166.09,
+          "duration": 0.42
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 166.09,
+          "endTime": 166.33,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 166.33,
+          "endTime": 166.6,
+          "duration": 0.27
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 166.6,
+          "endTime": 167.35,
+          "duration": 0.75
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 167.35,
+          "endTime": 167.44,
+          "duration": 0.09
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 167.44,
+          "endTime": 167.59,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 167.59,
+      "endTime": 174.01,
+      "duration": 6.42,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 167.59,
+          "endTime": 171.4,
+          "duration": 3.81
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 171.4,
+          "endTime": 172,
+          "duration": 0.6
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 172,
+          "endTime": 172.36,
+          "duration": 0.36
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 172.36,
+          "endTime": 173.38,
+          "duration": 1.02
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 173.38,
+          "endTime": 174.01,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 174.01,
+      "endTime": 233.65,
+      "duration": 59.64,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 174.01,
+          "endTime": 174.88,
+          "duration": 0.87
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 174.88,
+          "endTime": 175.27,
+          "duration": 0.39
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 175.27,
+          "endTime": 233.65,
+          "duration": 58.38
+        }
+      ]
+    },
+    {
+      "time": 233.65,
+      "endTime": 235.54,
+      "duration": 1.89,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 233.65,
+          "endTime": 234.16,
+          "duration": 0.51
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 234.16,
+          "endTime": 235.54,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 235.54,
+      "endTime": 241.45,
+      "duration": 5.91,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 235.54,
+          "endTime": 235.9,
+          "duration": 0.36
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 235.9,
+          "endTime": 236.32,
+          "duration": 0.42
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 236.32,
+          "endTime": 236.59,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 236.59,
+          "endTime": 236.8,
+          "duration": 0.21
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 236.8,
+          "endTime": 237.7,
+          "duration": 0.9
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 237.7,
+          "endTime": 238.24,
+          "duration": 0.54
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 238.24,
+          "endTime": 241.45,
+          "duration": 3.21
+        }
+      ]
+    },
+    {
+      "time": 241.45,
+      "endTime": 244.21,
+      "duration": 2.76,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 241.45,
+          "endTime": 241.57,
+          "duration": 0.12
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 241.57,
+          "endTime": 242.26,
+          "duration": 0.69
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 242.26,
+          "endTime": 242.65,
+          "duration": 0.39
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 242.65,
+          "endTime": 243.61,
+          "duration": 0.96
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 243.61,
+          "endTime": 244.21,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 244.21,
+      "endTime": 249.28,
+      "duration": 5.07,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 244.21,
+          "endTime": 245.14,
+          "duration": 0.93
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 245.14,
+          "endTime": 245.5,
+          "duration": 0.36
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 245.5,
+          "endTime": 249.28,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 249.28,
+      "endTime": 251.14,
+      "duration": 1.86,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 249.28,
+          "endTime": 249.9,
+          "duration": 0.62
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 249.9,
+          "endTime": 251.14,
+          "duration": 1.24
+        }
+      ]
+    },
+    {
+      "time": 251.14,
+      "endTime": 257.08,
+      "duration": 5.94,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 251.14,
+          "endTime": 251.5,
+          "duration": 0.36
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 251.5,
+          "endTime": 251.95,
+          "duration": 0.45
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 251.95,
+          "endTime": 252.22,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 252.22,
+          "endTime": 252.4,
+          "duration": 0.18
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 252.4,
+          "endTime": 253.3,
+          "duration": 0.9
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 253.3,
+          "endTime": 253.81,
+          "duration": 0.51
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 253.81,
+          "endTime": 257.08,
+          "duration": 3.27
+        }
+      ]
+    },
+    {
+      "time": 257.08,
+      "endTime": 259.84,
+      "duration": 2.76,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 257.08,
+          "endTime": 257.17,
+          "duration": 0.09
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 257.17,
+          "endTime": 257.86,
+          "duration": 0.69
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 257.86,
+          "endTime": 258.19,
+          "duration": 0.33
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 258.19,
+          "endTime": 259.27,
+          "duration": 1.08
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 259.27,
+          "endTime": 259.84,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 259.84,
+      "endTime": 264.88,
+      "duration": 5.04,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 259.84,
+          "endTime": 260.74,
+          "duration": 0.9
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 260.74,
+          "endTime": 261.1,
+          "duration": 0.36
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 261.1,
+          "endTime": 264.88,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 264.88,
+      "endTime": 266.77,
+      "duration": 1.89,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 264.88,
+          "endTime": 265.36,
+          "duration": 0.48
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 265.36,
+          "endTime": 266.77,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 266.77,
+      "endTime": 269.08,
+      "duration": 2.31,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 266.77,
+          "endTime": 267.13,
+          "duration": 0.36
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 267.13,
+          "endTime": 267.55,
+          "duration": 0.42
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 267.55,
+          "endTime": 267.82,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 267.82,
+          "endTime": 268.03,
+          "duration": 0.21
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 268.03,
+          "endTime": 268.84,
+          "duration": 0.81
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 268.84,
+          "endTime": 268.93,
+          "duration": 0.09
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 268.93,
+          "endTime": 269.08,
+          "duration": 0.15
+        }
+      ]
+    },
+    {
+      "time": 269.08,
+      "endTime": 275.5,
+      "duration": 6.42,
+      "text": "A family of trees wantin',",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 269.08,
+          "endTime": 272.92,
+          "duration": 3.84
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 272.92,
+          "endTime": 273.46,
+          "duration": 0.54
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 273.46,
+          "endTime": 273.82,
+          "duration": 0.36
+        },
+        {
+          "text": "trees",
+          "hasTrailingSpace": true,
+          "time": 273.82,
+          "endTime": 274.87,
+          "duration": 1.05
+        },
+        {
+          "text": "wantin',",
+          "hasTrailingSpace": false,
+          "time": 274.87,
+          "endTime": 275.5,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 275.5,
+      "endTime": 280.48,
+      "duration": 4.98,
+      "text": "To be haunted.",
+      "words": [
+        {
+          "text": "To",
+          "hasTrailingSpace": true,
+          "time": 275.5,
+          "endTime": 276.34,
+          "duration": 0.84
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 276.34,
+          "endTime": 276.76,
+          "duration": 0.42
+        },
+        {
+          "text": "haunted.",
+          "hasTrailingSpace": false,
+          "time": 276.76,
+          "endTime": 280.48,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 280.48,
+      "endTime": 282.34,
+      "duration": 1.86,
+      "text": "Control yourself.",
+      "words": [
+        {
+          "text": "Control",
+          "hasTrailingSpace": true,
+          "time": 280.48,
+          "endTime": 280.99,
+          "duration": 0.51
+        },
+        {
+          "text": "yourself.",
+          "hasTrailingSpace": false,
+          "time": 280.99,
+          "endTime": 282.34,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 282.34,
+      "endTime": 288.28,
+      "duration": 5.94,
+      "text": "Take only what you need from it.",
+      "words": [
+        {
+          "text": "Take",
+          "hasTrailingSpace": true,
+          "time": 282.34,
+          "endTime": 282.73,
+          "duration": 0.39
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 282.73,
+          "endTime": 283.18,
+          "duration": 0.45
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 283.18,
+          "endTime": 283.42,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 283.42,
+          "endTime": 283.6,
+          "duration": 0.18
+        },
+        {
+          "text": "need",
+          "hasTrailingSpace": true,
+          "time": 283.6,
+          "endTime": 284.41,
+          "duration": 0.81
+        },
+        {
+          "text": "from",
+          "hasTrailingSpace": true,
+          "time": 284.41,
+          "endTime": 284.5,
+          "duration": 0.09
+        },
+        {
+          "text": "it.",
+          "hasTrailingSpace": false,
+          "time": 284.5,
+          "endTime": 288.28,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 288.28,
+      "endTime": 302.84,
+      "duration": 14.56,
+      "text": "A family of treeeeees...",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 288.28,
+          "endTime": 288.4,
+          "duration": 0.12
+        },
+        {
+          "text": "family",
+          "hasTrailingSpace": true,
+          "time": 288.4,
+          "endTime": 302.56,
+          "duration": 14.16
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 302.56,
+          "endTime": 302.65,
+          "duration": 0.09
+        },
+        {
+          "text": "treeeeees...",
+          "hasTrailingSpace": false,
+          "time": 302.65,
+          "endTime": 302.84,
+          "duration": 0.19
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nYou were a child,\ncrawlin'on your knees toward it.\nMakin'mama so proud,\nbut your voice was too loud.\nWe like to watch you laughing.\nYou pick the insects off plants.\nNo time to think of consequences.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nThe water is warm,\nbut it's sending me shivers.\nA baby is born,\ncrying out for attention.\nMemories fade,\nlike looking through a fogged mirror\nDecision to decisions are made and not bought\nBut I thought,\nthis wouldn't hurt a lot.\nI guess not.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of trees wantin',\nTo be haunted.\nControl yourself.\nTake only what you need from it.\nA family of treeeeees..."
+}

@@ -1,0 +1,759 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0.09,
+      "endTime": 4.89,
+      "duration": 4.8,
+      "text": "In My Room-The Beach Boys",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 0.09,
+          "endTime": 0.78,
+          "duration": 0.69
+        },
+        {
+          "text": "My",
+          "hasTrailingSpace": true,
+          "time": 0.78,
+          "endTime": 1.46,
+          "duration": 0.69
+        },
+        {
+          "text": "Room-The",
+          "hasTrailingSpace": true,
+          "time": 1.46,
+          "endTime": 3.52,
+          "duration": 2.06
+        },
+        {
+          "text": "Beach",
+          "hasTrailingSpace": true,
+          "time": 3.52,
+          "endTime": 4.2,
+          "duration": 0.69
+        },
+        {
+          "text": "Boys",
+          "hasTrailingSpace": false,
+          "time": 4.2,
+          "endTime": 4.89,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 8.58,
+      "endTime": 12.12,
+      "duration": 3.54,
+      "text": "There's a world where",
+      "words": [
+        {
+          "text": "There's",
+          "hasTrailingSpace": true,
+          "time": 8.58,
+          "endTime": 9.63,
+          "duration": 1.05
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 9.63,
+          "endTime": 10.32,
+          "duration": 0.69
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 10.32,
+          "endTime": 11.16,
+          "duration": 0.84
+        },
+        {
+          "text": "where",
+          "hasTrailingSpace": false,
+          "time": 11.16,
+          "endTime": 12.12,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 12.12,
+      "endTime": 20.58,
+      "duration": 8.46,
+      "text": "I can go and tell my secrets to",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 12.12,
+          "endTime": 12.78,
+          "duration": 0.66
+        },
+        {
+          "text": "can",
+          "hasTrailingSpace": true,
+          "time": 12.78,
+          "endTime": 13.71,
+          "duration": 0.93
+        },
+        {
+          "text": "go",
+          "hasTrailingSpace": true,
+          "time": 13.71,
+          "endTime": 14.67,
+          "duration": 0.96
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 14.67,
+          "endTime": 15.36,
+          "duration": 0.69
+        },
+        {
+          "text": "tell",
+          "hasTrailingSpace": true,
+          "time": 15.36,
+          "endTime": 16.26,
+          "duration": 0.9
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 16.26,
+          "endTime": 17.01,
+          "duration": 0.75
+        },
+        {
+          "text": "secrets",
+          "hasTrailingSpace": true,
+          "time": 17.01,
+          "endTime": 18.87,
+          "duration": 1.86
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": false,
+          "time": 18.87,
+          "endTime": 20.58,
+          "duration": 1.71
+        }
+      ]
+    },
+    {
+      "time": 21,
+      "endTime": 34.35,
+      "duration": 13.35,
+      "text": "In my room, in my room",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 21,
+          "endTime": 21.63,
+          "duration": 0.63
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 21.63,
+          "endTime": 22.17,
+          "duration": 0.54
+        },
+        {
+          "text": "room,",
+          "hasTrailingSpace": true,
+          "time": 22.17,
+          "endTime": 22.77,
+          "duration": 0.6
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 22.77,
+          "endTime": 31.71,
+          "duration": 8.94
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 31.71,
+          "endTime": 32.67,
+          "duration": 0.96
+        },
+        {
+          "text": "room",
+          "hasTrailingSpace": false,
+          "time": 32.67,
+          "endTime": 34.35,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 35.97,
+      "endTime": 41.16,
+      "duration": 5.19,
+      "text": "In this world i lock out",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 35.97,
+          "endTime": 36.9,
+          "duration": 0.93
+        },
+        {
+          "text": "this",
+          "hasTrailingSpace": true,
+          "time": 36.9,
+          "endTime": 37.74,
+          "duration": 0.84
+        },
+        {
+          "text": "world",
+          "hasTrailingSpace": true,
+          "time": 37.74,
+          "endTime": 38.67,
+          "duration": 0.93
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": true,
+          "time": 38.67,
+          "endTime": 39.36,
+          "duration": 0.69
+        },
+        {
+          "text": "lock",
+          "hasTrailingSpace": true,
+          "time": 39.36,
+          "endTime": 40.32,
+          "duration": 0.96
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 40.32,
+          "endTime": 41.16,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 41.16,
+      "endTime": 48.21,
+      "duration": 7.05,
+      "text": "All my worries and my fears",
+      "words": [
+        {
+          "text": "All",
+          "hasTrailingSpace": true,
+          "time": 41.16,
+          "endTime": 41.97,
+          "duration": 0.81
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 41.97,
+          "endTime": 42.75,
+          "duration": 0.78
+        },
+        {
+          "text": "worries",
+          "hasTrailingSpace": true,
+          "time": 42.75,
+          "endTime": 44.7,
+          "duration": 1.95
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 44.7,
+          "endTime": 45.51,
+          "duration": 0.81
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 45.51,
+          "endTime": 46.29,
+          "duration": 0.78
+        },
+        {
+          "text": "fears",
+          "hasTrailingSpace": false,
+          "time": 46.29,
+          "endTime": 48.21,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 48.54,
+      "endTime": 57.06,
+      "duration": 8.52,
+      "text": "In my room, in my room",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 48.54,
+          "endTime": 49.23,
+          "duration": 0.69
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 49.23,
+          "endTime": 49.83,
+          "duration": 0.6
+        },
+        {
+          "text": "room,",
+          "hasTrailingSpace": true,
+          "time": 49.83,
+          "endTime": 50.4,
+          "duration": 0.57
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 50.4,
+          "endTime": 56.07,
+          "duration": 5.67
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 56.07,
+          "endTime": 56.7,
+          "duration": 0.63
+        },
+        {
+          "text": "room",
+          "hasTrailingSpace": false,
+          "time": 56.7,
+          "endTime": 57.06,
+          "duration": 0.36
+        }
+      ]
+    },
+    {
+      "time": 63.6,
+      "endTime": 70.23,
+      "duration": 6.63,
+      "text": "Do my dreaming and my scheming",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 63.6,
+          "endTime": 64.53,
+          "duration": 0.93
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 64.53,
+          "endTime": 65.4,
+          "duration": 0.87
+        },
+        {
+          "text": "dreaming",
+          "hasTrailingSpace": true,
+          "time": 65.4,
+          "endTime": 67.23,
+          "duration": 1.83
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 67.23,
+          "endTime": 67.98,
+          "duration": 0.75
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 67.98,
+          "endTime": 68.64,
+          "duration": 0.66
+        },
+        {
+          "text": "scheming",
+          "hasTrailingSpace": false,
+          "time": 68.64,
+          "endTime": 70.23,
+          "duration": 1.59
+        }
+      ]
+    },
+    {
+      "time": 70.47,
+      "endTime": 76.71,
+      "duration": 6.24,
+      "text": "Lie awake and pray",
+      "words": [
+        {
+          "text": "Lie",
+          "hasTrailingSpace": true,
+          "time": 70.47,
+          "endTime": 71.49,
+          "duration": 1.02
+        },
+        {
+          "text": "awake",
+          "hasTrailingSpace": true,
+          "time": 71.49,
+          "endTime": 73.2,
+          "duration": 1.71
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 73.2,
+          "endTime": 73.95,
+          "duration": 0.75
+        },
+        {
+          "text": "pray",
+          "hasTrailingSpace": false,
+          "time": 73.95,
+          "endTime": 76.71,
+          "duration": 2.76
+        }
+      ]
+    },
+    {
+      "time": 77.37,
+      "endTime": 84.03,
+      "duration": 6.66,
+      "text": "Do my crying and my sighing",
+      "words": [
+        {
+          "text": "Do",
+          "hasTrailingSpace": true,
+          "time": 77.37,
+          "endTime": 78.3,
+          "duration": 0.93
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 78.3,
+          "endTime": 79.17,
+          "duration": 0.87
+        },
+        {
+          "text": "crying",
+          "hasTrailingSpace": true,
+          "time": 79.17,
+          "endTime": 81.09,
+          "duration": 1.92
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 81.09,
+          "endTime": 81.81,
+          "duration": 0.72
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 81.81,
+          "endTime": 82.59,
+          "duration": 0.78
+        },
+        {
+          "text": "sighing",
+          "hasTrailingSpace": false,
+          "time": 82.59,
+          "endTime": 84.03,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 84.39,
+      "endTime": 90.99,
+      "duration": 6.6,
+      "text": "Laugh at yesterday",
+      "words": [
+        {
+          "text": "Laugh",
+          "hasTrailingSpace": true,
+          "time": 84.39,
+          "endTime": 85.44,
+          "duration": 1.05
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 85.44,
+          "endTime": 86.22,
+          "duration": 0.78
+        },
+        {
+          "text": "yesterday",
+          "hasTrailingSpace": false,
+          "time": 86.22,
+          "endTime": 90.99,
+          "duration": 4.77
+        }
+      ]
+    },
+    {
+      "time": 91.38,
+      "endTime": 97.62,
+      "duration": 6.24,
+      "text": "Now it's dark and i'm alone",
+      "words": [
+        {
+          "text": "Now",
+          "hasTrailingSpace": true,
+          "time": 91.38,
+          "endTime": 92.52,
+          "duration": 1.14
+        },
+        {
+          "text": "it's",
+          "hasTrailingSpace": true,
+          "time": 92.52,
+          "endTime": 93.21,
+          "duration": 0.69
+        },
+        {
+          "text": "dark",
+          "hasTrailingSpace": true,
+          "time": 93.21,
+          "endTime": 94.2,
+          "duration": 0.99
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 94.2,
+          "endTime": 95.07,
+          "duration": 0.87
+        },
+        {
+          "text": "i'm",
+          "hasTrailingSpace": true,
+          "time": 95.07,
+          "endTime": 96,
+          "duration": 0.93
+        },
+        {
+          "text": "alone",
+          "hasTrailingSpace": false,
+          "time": 96,
+          "endTime": 97.62,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 97.62,
+      "endTime": 103.86,
+      "duration": 6.24,
+      "text": "But i won't be afraid",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 97.62,
+          "endTime": 98.49,
+          "duration": 0.87
+        },
+        {
+          "text": "i",
+          "hasTrailingSpace": true,
+          "time": 98.49,
+          "endTime": 99.39,
+          "duration": 0.9
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 99.39,
+          "endTime": 100.2,
+          "duration": 0.81
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 100.2,
+          "endTime": 101.19,
+          "duration": 0.99
+        },
+        {
+          "text": "afraid",
+          "hasTrailingSpace": false,
+          "time": 101.19,
+          "endTime": 103.86,
+          "duration": 2.67
+        }
+      ]
+    },
+    {
+      "time": 104.25,
+      "endTime": 110.55,
+      "duration": 6.3,
+      "text": "In my room, in my room",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 104.25,
+          "endTime": 104.94,
+          "duration": 0.69
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 104.94,
+          "endTime": 105.48,
+          "duration": 0.54
+        },
+        {
+          "text": "room,",
+          "hasTrailingSpace": true,
+          "time": 105.48,
+          "endTime": 106.38,
+          "duration": 0.9
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 106.38,
+          "endTime": 106.44,
+          "duration": 0.06
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 106.44,
+          "endTime": 109.05,
+          "duration": 2.61
+        },
+        {
+          "text": "room",
+          "hasTrailingSpace": false,
+          "time": 109.05,
+          "endTime": 110.55,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 111.27,
+      "endTime": 121.41,
+      "duration": 10.14,
+      "text": "In my room, in my room",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 111.27,
+          "endTime": 111.87,
+          "duration": 0.6
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 111.87,
+          "endTime": 112.47,
+          "duration": 0.6
+        },
+        {
+          "text": "room,",
+          "hasTrailingSpace": true,
+          "time": 112.47,
+          "endTime": 112.56,
+          "duration": 0.09
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 112.56,
+          "endTime": 118.65,
+          "duration": 6.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 118.65,
+          "endTime": 119.55,
+          "duration": 0.9
+        },
+        {
+          "text": "room",
+          "hasTrailingSpace": false,
+          "time": 119.55,
+          "endTime": 121.41,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 121.41,
+      "endTime": 129.03,
+      "duration": 7.62,
+      "text": "In my room, in my room",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 121.41,
+          "endTime": 122.13,
+          "duration": 0.72
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 122.13,
+          "endTime": 123.33,
+          "duration": 1.2
+        },
+        {
+          "text": "room,",
+          "hasTrailingSpace": true,
+          "time": 123.33,
+          "endTime": 124.89,
+          "duration": 1.56
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 124.89,
+          "endTime": 125.64,
+          "duration": 0.75
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 125.64,
+          "endTime": 126.6,
+          "duration": 0.96
+        },
+        {
+          "text": "room",
+          "hasTrailingSpace": false,
+          "time": 126.6,
+          "endTime": 129.03,
+          "duration": 2.43
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "In My Room-The Beach Boys\nThere's a world where\nI can go and tell my secrets to\nIn my room, in my room\nIn this world i lock out\nAll my worries and my fears\nIn my room, in my room\nDo my dreaming and my scheming\nLie awake and pray\nDo my crying and my sighing\nLaugh at yesterday\nNow it's dark and i'm alone\nBut i won't be afraid\nIn my room, in my room\nIn my room, in my room\nIn my room, in my room"
+}

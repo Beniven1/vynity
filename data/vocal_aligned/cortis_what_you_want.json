@@ -1,0 +1,1762 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 10.76,
+      "duration": 10.76,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 11.06,
+      "endTime": 14.37,
+      "duration": 3.31,
+      "text": "Crash, smash, rock, mash up",
+      "words": [
+        {
+          "text": "Crash,",
+          "time": 11.06,
+          "endTime": 11.65,
+          "duration": 0.59
+        },
+        {
+          "text": "smash,",
+          "time": 11.75,
+          "endTime": 12.39,
+          "duration": 0.64
+        },
+        {
+          "text": "rock,",
+          "time": 12.54,
+          "endTime": 13,
+          "duration": 0.46
+        },
+        {
+          "text": "mash",
+          "time": 13.25,
+          "endTime": 13.69,
+          "duration": 0.44
+        },
+        {
+          "text": "up",
+          "time": 13.98,
+          "endTime": 14.37,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 14.37,
+      "endTime": 16.85,
+      "duration": 2.48,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 14.37,
+          "endTime": 15.06,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 15.06,
+          "endTime": 15.4,
+          "duration": 0.34
+        },
+        {
+          "text": "what",
+          "time": 15.4,
+          "endTime": 15.75,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 15.75,
+          "endTime": 16.1,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 16.1,
+          "endTime": 16.85,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 16.85,
+      "endTime": 19.99,
+      "duration": 3.14,
+      "text": "돈 멋 명예 Love and what?",
+      "words": [
+        {
+          "text": "돈",
+          "time": 16.85,
+          "endTime": 17.21,
+          "duration": 0.36
+        },
+        {
+          "text": "멋",
+          "time": 17.42,
+          "endTime": 17.85,
+          "duration": 0.43
+        },
+        {
+          "text": "명예",
+          "time": 18.12,
+          "endTime": 18.56,
+          "duration": 0.44
+        },
+        {
+          "text": "Love",
+          "time": 18.85,
+          "endTime": 19.16,
+          "duration": 0.31
+        },
+        {
+          "text": "and",
+          "time": 19.16,
+          "endTime": 19.34,
+          "duration": 0.18
+        },
+        {
+          "text": "what?",
+          "time": 19.51,
+          "endTime": 19.99,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 19.99,
+      "endTime": 22.47,
+      "duration": 2.48,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 19.99,
+          "endTime": 20.68,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 20.68,
+          "endTime": 21.02,
+          "duration": 0.34
+        },
+        {
+          "text": "what",
+          "time": 21.02,
+          "endTime": 21.36,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 21.36,
+          "endTime": 21.71,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 21.71,
+          "endTime": 22.47,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 22.45,
+      "endTime": 26.92,
+      "duration": 4.47,
+      "text": "Life's too fast 뭘 더 참아 이젠 됐 어",
+      "words": [
+        {
+          "text": "Life's",
+          "time": 22.45,
+          "endTime": 22.82,
+          "duration": 0.37
+        },
+        {
+          "text": "too",
+          "time": 22.82,
+          "endTime": 23.16,
+          "duration": 0.34
+        },
+        {
+          "text": "fast",
+          "time": 23.16,
+          "endTime": 23.48,
+          "duration": 0.32
+        },
+        {
+          "text": "뭘 더",
+          "time": 23.48,
+          "endTime": 23.84,
+          "duration": 0.36
+        },
+        {
+          "text": "참아",
+          "time": 23.84,
+          "endTime": 24.23,
+          "duration": 0.39
+        },
+        {
+          "text": "이젠",
+          "time": 24.23,
+          "endTime": 24.5,
+          "duration": 0.27
+        },
+        {
+          "text": "됐",
+          "time": 24.5,
+          "endTime": 24.82,
+          "duration": 0.32
+        },
+        {
+          "text": "어",
+          "time": 24.82,
+          "endTime": 26.92,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 27.59,
+      "endTime": 29.08,
+      "duration": 1.49,
+      "text": "I want to see the whole world",
+      "words": [
+        {
+          "text": "I",
+          "time": 27.59,
+          "endTime": 27.76,
+          "duration": 0.17
+        },
+        {
+          "text": "want to",
+          "time": 27.76,
+          "endTime": 27.99,
+          "duration": 0.23
+        },
+        {
+          "text": "see the",
+          "time": 27.99,
+          "endTime": 28.43,
+          "duration": 0.44
+        },
+        {
+          "text": "whole",
+          "time": 28.43,
+          "endTime": 28.71,
+          "duration": 0.28
+        },
+        {
+          "text": "world",
+          "time": 28.71,
+          "endTime": 29.08,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 29.08,
+      "endTime": 32.6,
+      "duration": 3.52,
+      "text": "도장 찍어 나의 Passport",
+      "words": [
+        {
+          "text": "도장",
+          "time": 29.08,
+          "endTime": 29.46,
+          "duration": 0.38
+        },
+        {
+          "text": "찍어",
+          "time": 29.46,
+          "endTime": 29.78,
+          "duration": 0.32
+        },
+        {
+          "text": "나의",
+          "time": 29.78,
+          "endTime": 30.07,
+          "duration": 0.29
+        },
+        {
+          "text": "Passport",
+          "time": 30.07,
+          "endTime": 32.6,
+          "duration": 2.53
+        }
+      ]
+    },
+    {
+      "time": 32.49,
+      "endTime": 38.21,
+      "duration": 5.72,
+      "text": "Well 이마에 피도 안 말랐을 때 계획한 행 보",
+      "words": [
+        {
+          "text": "Well",
+          "time": 32.49,
+          "endTime": 33.27,
+          "duration": 0.78
+        },
+        {
+          "text": "이마에",
+          "time": 33.27,
+          "endTime": 33.69,
+          "duration": 0.42
+        },
+        {
+          "text": "피도",
+          "time": 33.69,
+          "endTime": 33.99,
+          "duration": 0.3
+        },
+        {
+          "text": "안",
+          "time": 33.99,
+          "endTime": 34.23,
+          "duration": 0.24
+        },
+        {
+          "text": "말랐을",
+          "time": 34.23,
+          "endTime": 34.7,
+          "duration": 0.47
+        },
+        {
+          "text": "때",
+          "time": 34.7,
+          "endTime": 35.02,
+          "duration": 0.32
+        },
+        {
+          "text": "계획한",
+          "time": 35.02,
+          "endTime": 35.68,
+          "duration": 0.66
+        },
+        {
+          "text": "행",
+          "time": 35.68,
+          "endTime": 36.11,
+          "duration": 0.43
+        },
+        {
+          "text": "보",
+          "time": 36.11,
+          "endTime": 38.21,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 38.72,
+      "endTime": 44.87,
+      "duration": 6.15,
+      "text": "바라던 걸 찾아 집을 떠나 What we came for",
+      "words": [
+        {
+          "text": "바라던",
+          "time": 38.72,
+          "endTime": 39.26,
+          "duration": 0.54
+        },
+        {
+          "text": "걸",
+          "time": 39.26,
+          "endTime": 39.58,
+          "duration": 0.32
+        },
+        {
+          "text": "찾아",
+          "time": 39.58,
+          "endTime": 40.32,
+          "duration": 0.74
+        },
+        {
+          "text": "집을",
+          "time": 40.32,
+          "endTime": 40.69,
+          "duration": 0.37
+        },
+        {
+          "text": "떠나",
+          "time": 40.69,
+          "endTime": 41.03,
+          "duration": 0.34
+        },
+        {
+          "text": "What we",
+          "time": 41.03,
+          "endTime": 41.33,
+          "duration": 0.3
+        },
+        {
+          "text": "came",
+          "time": 41.33,
+          "endTime": 41.69,
+          "duration": 0.36
+        },
+        {
+          "text": "for",
+          "time": 41.69,
+          "endTime": 44.87,
+          "duration": 3.18
+        }
+      ]
+    },
+    {
+      "time": 44.87,
+      "endTime": 48.18,
+      "duration": 3.31,
+      "text": "Crash, smash, rock, mash up",
+      "words": [
+        {
+          "text": "Crash,",
+          "time": 44.87,
+          "endTime": 45.46,
+          "duration": 0.59
+        },
+        {
+          "text": "smash,",
+          "time": 45.56,
+          "endTime": 46.19,
+          "duration": 0.63
+        },
+        {
+          "text": "rock,",
+          "time": 46.34,
+          "endTime": 46.8,
+          "duration": 0.46
+        },
+        {
+          "text": "mash",
+          "time": 46.97,
+          "endTime": 47.5,
+          "duration": 0.53
+        },
+        {
+          "text": "up",
+          "time": 47.78,
+          "endTime": 48.18,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 48.03,
+      "endTime": 50.51,
+      "duration": 2.48,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 48.03,
+          "endTime": 48.72,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 48.72,
+          "endTime": 49.06,
+          "duration": 0.34
+        },
+        {
+          "text": "what",
+          "time": 49.06,
+          "endTime": 49.4,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 49.4,
+          "endTime": 49.75,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 49.75,
+          "endTime": 50.51,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 50.45,
+      "endTime": 53.59,
+      "duration": 3.14,
+      "text": "돈 멋 명예 Love and what?",
+      "words": [
+        {
+          "text": "돈",
+          "time": 50.45,
+          "endTime": 50.81,
+          "duration": 0.36
+        },
+        {
+          "text": "멋",
+          "time": 51.02,
+          "endTime": 51.46,
+          "duration": 0.44
+        },
+        {
+          "text": "명예",
+          "time": 51.72,
+          "endTime": 52.17,
+          "duration": 0.45
+        },
+        {
+          "text": "Love",
+          "time": 52.45,
+          "endTime": 52.77,
+          "duration": 0.32
+        },
+        {
+          "text": "and",
+          "time": 52.77,
+          "endTime": 52.95,
+          "duration": 0.18
+        },
+        {
+          "text": "what?",
+          "time": 53.11,
+          "endTime": 53.59,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 53.64,
+      "endTime": 56.12,
+      "duration": 2.48,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 53.64,
+          "endTime": 54.33,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 54.33,
+          "endTime": 54.67,
+          "duration": 0.34
+        },
+        {
+          "text": "what",
+          "time": 54.67,
+          "endTime": 55.02,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 55.02,
+          "endTime": 55.37,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 55.37,
+          "endTime": 56.12,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 56.73,
+      "endTime": 58.87,
+      "duration": 2.14,
+      "text": "적당히론 배가 차지 않아",
+      "words": [
+        {
+          "text": "적당히론",
+          "time": 56.73,
+          "endTime": 57.45,
+          "duration": 0.72
+        },
+        {
+          "text": "배가",
+          "time": 57.45,
+          "endTime": 57.78,
+          "duration": 0.33
+        },
+        {
+          "text": "차지",
+          "time": 57.78,
+          "endTime": 58.16,
+          "duration": 0.38
+        },
+        {
+          "text": "않아",
+          "time": 58.16,
+          "endTime": 58.87,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 59.57,
+      "endTime": 61.65,
+      "duration": 2.08,
+      "text": "들이켜 Yuh 마치 하마",
+      "words": [
+        {
+          "text": "들이켜",
+          "time": 59.57,
+          "endTime": 60.15,
+          "duration": 0.58
+        },
+        {
+          "text": "Yuh",
+          "time": 60.26,
+          "endTime": 60.63,
+          "duration": 0.37
+        },
+        {
+          "text": "마치",
+          "time": 60.63,
+          "endTime": 61.01,
+          "duration": 0.38
+        },
+        {
+          "text": "하마",
+          "time": 61.01,
+          "endTime": 61.65,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 62.33,
+      "endTime": 64.47,
+      "duration": 2.14,
+      "text": "Smelling like a teen 마치 Nirvana",
+      "words": [
+        {
+          "text": "Smelling",
+          "time": 62.33,
+          "endTime": 62.77,
+          "duration": 0.44
+        },
+        {
+          "text": "like a",
+          "time": 62.77,
+          "endTime": 63.08,
+          "duration": 0.31
+        },
+        {
+          "text": "teen",
+          "time": 63.08,
+          "endTime": 63.31,
+          "duration": 0.23
+        },
+        {
+          "text": "마치",
+          "time": 63.31,
+          "endTime": 63.59,
+          "duration": 0.28
+        },
+        {
+          "text": "Nirvana",
+          "time": 63.59,
+          "endTime": 64.47,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 65.05,
+      "endTime": 67.32,
+      "duration": 2.27,
+      "text": "소리쳐 Yuh, 'cause we wanna",
+      "words": [
+        {
+          "text": "소리쳐",
+          "time": 65.05,
+          "endTime": 65.76,
+          "duration": 0.71
+        },
+        {
+          "text": "Yuh,",
+          "time": 65.76,
+          "endTime": 66.25,
+          "duration": 0.49
+        },
+        {
+          "text": "'cause we",
+          "time": 66.25,
+          "endTime": 66.56,
+          "duration": 0.31
+        },
+        {
+          "text": "wanna",
+          "time": 66.56,
+          "endTime": 67.32,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 66.96,
+      "endTime": 72.49,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 66.96,
+          "endTime": 67.35,
+          "duration": 0.39
+        },
+        {
+          "text": "what",
+          "time": 67.35,
+          "endTime": 67.64,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 67.64,
+          "endTime": 68.02,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 68.02,
+          "endTime": 68.42,
+          "duration": 0.4
+        },
+        {
+          "text": "looking",
+          "time": 68.71,
+          "endTime": 69.75,
+          "duration": 1.04
+        },
+        {
+          "text": "for",
+          "time": 69.75,
+          "endTime": 72.49,
+          "duration": 2.74
+        }
+      ]
+    },
+    {
+      "time": 72.55,
+      "endTime": 78.08,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 72.55,
+          "endTime": 72.93,
+          "duration": 0.38
+        },
+        {
+          "text": "what",
+          "time": 72.93,
+          "endTime": 73.23,
+          "duration": 0.3
+        },
+        {
+          "text": "we",
+          "time": 73.23,
+          "endTime": 73.61,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 73.61,
+          "endTime": 74,
+          "duration": 0.39
+        },
+        {
+          "text": "looking",
+          "time": 74.29,
+          "endTime": 75.33,
+          "duration": 1.04
+        },
+        {
+          "text": "for",
+          "time": 75.33,
+          "endTime": 78.08,
+          "duration": 2.75
+        }
+      ]
+    },
+    {
+      "time": 78.22,
+      "endTime": 83.75,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 78.22,
+          "endTime": 78.61,
+          "duration": 0.39
+        },
+        {
+          "text": "what",
+          "time": 78.61,
+          "endTime": 78.9,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 78.9,
+          "endTime": 79.28,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 79.28,
+          "endTime": 79.68,
+          "duration": 0.4
+        },
+        {
+          "text": "looking",
+          "time": 79.97,
+          "endTime": 81.01,
+          "duration": 1.04
+        },
+        {
+          "text": "for",
+          "time": 81.01,
+          "endTime": 83.75,
+          "duration": 2.74
+        }
+      ]
+    },
+    {
+      "time": 83.63,
+      "endTime": 85.54,
+      "duration": 1.91,
+      "text": "That's what we all looking-",
+      "words": [
+        {
+          "text": "That's what",
+          "time": 83.63,
+          "endTime": 83.98,
+          "duration": 0.35
+        },
+        {
+          "text": "we",
+          "time": 83.98,
+          "endTime": 84.1,
+          "duration": 0.12
+        },
+        {
+          "text": "all",
+          "time": 84.1,
+          "endTime": 84.8,
+          "duration": 0.7
+        },
+        {
+          "text": "looking-",
+          "time": 84.8,
+          "endTime": 85.54,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 85.54,
+      "endTime": 89.52,
+      "duration": 3.98,
+      "text": "For",
+      "words": [
+        {
+          "text": "For",
+          "time": 86.78,
+          "endTime": 89.52,
+          "duration": 2.74
+        }
+      ]
+    },
+    {
+      "time": 89.2,
+      "endTime": 94.33,
+      "duration": 5.13,
+      "text": "난 걍 돌아갈 바엔 바로 넘어버려 담 장",
+      "words": [
+        {
+          "text": "난",
+          "time": 89.2,
+          "endTime": 89.46,
+          "duration": 0.26
+        },
+        {
+          "text": "걍",
+          "time": 89.46,
+          "endTime": 89.67,
+          "duration": 0.21
+        },
+        {
+          "text": "돌아갈",
+          "time": 89.67,
+          "endTime": 90.44,
+          "duration": 0.77
+        },
+        {
+          "text": "바엔",
+          "time": 90.44,
+          "endTime": 90.83,
+          "duration": 0.39
+        },
+        {
+          "text": "바로",
+          "time": 90.83,
+          "endTime": 91.15,
+          "duration": 0.32
+        },
+        {
+          "text": "넘어버려",
+          "time": 91.15,
+          "endTime": 91.85,
+          "duration": 0.7
+        },
+        {
+          "text": "담",
+          "time": 91.85,
+          "endTime": 92.29,
+          "duration": 0.44
+        },
+        {
+          "text": "장",
+          "time": 92.29,
+          "endTime": 94.33,
+          "duration": 2.04
+        }
+      ]
+    },
+    {
+      "time": 94.84,
+      "endTime": 99.85,
+      "duration": 5.01,
+      "text": "난 원해 다시 뛰게 할 무언갈 나의 심 장",
+      "words": [
+        {
+          "text": "난 원해",
+          "time": 94.84,
+          "endTime": 95.44,
+          "duration": 0.6
+        },
+        {
+          "text": "다시",
+          "time": 95.44,
+          "endTime": 95.75,
+          "duration": 0.31
+        },
+        {
+          "text": "뛰게",
+          "time": 95.75,
+          "endTime": 96.14,
+          "duration": 0.39
+        },
+        {
+          "text": "할",
+          "time": 96.14,
+          "endTime": 96.42,
+          "duration": 0.28
+        },
+        {
+          "text": "무언갈",
+          "time": 96.42,
+          "endTime": 97.18,
+          "duration": 0.76
+        },
+        {
+          "text": "나의",
+          "time": 97.18,
+          "endTime": 97.51,
+          "duration": 0.33
+        },
+        {
+          "text": "심",
+          "time": 97.51,
+          "endTime": 97.84,
+          "duration": 0.33
+        },
+        {
+          "text": "장",
+          "time": 97.84,
+          "endTime": 99.85,
+          "duration": 2.01
+        }
+      ]
+    },
+    {
+      "time": 100.47,
+      "endTime": 105.49,
+      "duration": 5.02,
+      "text": "야밤 새벽 배송 같은 Fresh song, I need that",
+      "words": [
+        {
+          "text": "야밤",
+          "time": 100.47,
+          "endTime": 101,
+          "duration": 0.53
+        },
+        {
+          "text": "새벽",
+          "time": 101,
+          "endTime": 101.39,
+          "duration": 0.39
+        },
+        {
+          "text": "배송",
+          "time": 101.39,
+          "endTime": 101.64,
+          "duration": 0.25
+        },
+        {
+          "text": "같은",
+          "time": 101.64,
+          "endTime": 102.21,
+          "duration": 0.57
+        },
+        {
+          "text": "Fresh",
+          "time": 102.21,
+          "endTime": 102.63,
+          "duration": 0.42
+        },
+        {
+          "text": "song,",
+          "time": 102.63,
+          "endTime": 102.94,
+          "duration": 0.31
+        },
+        {
+          "text": "I",
+          "time": 102.94,
+          "endTime": 103.13,
+          "duration": 0.19
+        },
+        {
+          "text": "need",
+          "time": 103.13,
+          "endTime": 103.42,
+          "duration": 0.29
+        },
+        {
+          "text": "that",
+          "time": 103.42,
+          "endTime": 105.49,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 106.13,
+      "endTime": 111.35,
+      "duration": 5.22,
+      "text": "I want the whole world to wake up and realize",
+      "words": [
+        {
+          "text": "I",
+          "time": 106.13,
+          "endTime": 106.34,
+          "duration": 0.21
+        },
+        {
+          "text": "want the",
+          "time": 106.34,
+          "endTime": 106.67,
+          "duration": 0.33
+        },
+        {
+          "text": "whole",
+          "time": 106.67,
+          "endTime": 107.04,
+          "duration": 0.37
+        },
+        {
+          "text": "world",
+          "time": 107.04,
+          "endTime": 107.7,
+          "duration": 0.66
+        },
+        {
+          "text": "to",
+          "time": 107.7,
+          "endTime": 107.83,
+          "duration": 0.13
+        },
+        {
+          "text": "wake",
+          "time": 107.83,
+          "endTime": 108.15,
+          "duration": 0.32
+        },
+        {
+          "text": "up",
+          "time": 108.15,
+          "endTime": 108.5,
+          "duration": 0.35
+        },
+        {
+          "text": "and",
+          "time": 108.5,
+          "endTime": 108.68,
+          "duration": 0.18
+        },
+        {
+          "text": "realize",
+          "time": 108.68,
+          "endTime": 111.35,
+          "duration": 2.67
+        }
+      ]
+    },
+    {
+      "time": 111.35,
+      "endTime": 112.26,
+      "duration": 0.91,
+      "text": "Some people want",
+      "words": [
+        {
+          "text": "Some people",
+          "time": 111.35,
+          "endTime": 111.84,
+          "duration": 0.49
+        },
+        {
+          "text": "want",
+          "time": 111.84,
+          "endTime": 112.26,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 112.75,
+      "endTime": 113.57,
+      "duration": 0.82,
+      "text": "Some people want",
+      "words": [
+        {
+          "text": "Some people",
+          "time": 112.75,
+          "endTime": 113.2,
+          "duration": 0.45
+        },
+        {
+          "text": "want",
+          "time": 113.2,
+          "endTime": 113.57,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 114.08,
+      "endTime": 116.87,
+      "duration": 2.79,
+      "text": "나도 똑같아 17년 평생",
+      "words": [
+        {
+          "text": "나도",
+          "time": 114.08,
+          "endTime": 114.45,
+          "duration": 0.37
+        },
+        {
+          "text": "똑같아",
+          "time": 114.45,
+          "endTime": 115.64,
+          "duration": 1.19
+        },
+        {
+          "text": "17년",
+          "time": 115.64,
+          "endTime": 116.1,
+          "duration": 0.46
+        },
+        {
+          "text": "평생",
+          "time": 116.1,
+          "endTime": 116.87,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 116.9,
+      "endTime": 118.22,
+      "duration": 1.32,
+      "text": "쫓았었던 Love",
+      "words": [
+        {
+          "text": "쫓았었던",
+          "time": 116.9,
+          "endTime": 117.78,
+          "duration": 0.88
+        },
+        {
+          "text": "Love",
+          "time": 117.78,
+          "endTime": 118.22,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 118.46,
+      "endTime": 119.83,
+      "duration": 1.37,
+      "text": "쫓았었던 Fame",
+      "words": [
+        {
+          "text": "쫓았었던",
+          "time": 118.46,
+          "endTime": 119.24,
+          "duration": 0.78
+        },
+        {
+          "text": "Fame",
+          "time": 119.24,
+          "endTime": 119.83,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 119.83,
+      "endTime": 127.57,
+      "duration": 7.74,
+      "text": "So now I want the whole world to know my name",
+      "words": [
+        {
+          "text": "So",
+          "time": 119.83,
+          "endTime": 120.03,
+          "duration": 0.2
+        },
+        {
+          "text": "now I",
+          "time": 120.03,
+          "endTime": 120.4,
+          "duration": 0.37
+        },
+        {
+          "text": "want the",
+          "time": 120.4,
+          "endTime": 120.71,
+          "duration": 0.31
+        },
+        {
+          "text": "whole",
+          "time": 120.71,
+          "endTime": 121.29,
+          "duration": 0.58
+        },
+        {
+          "text": "world",
+          "time": 121.29,
+          "endTime": 121.73,
+          "duration": 0.44
+        },
+        {
+          "text": "to know",
+          "time": 121.73,
+          "endTime": 122.21,
+          "duration": 0.48
+        },
+        {
+          "text": "my",
+          "time": 122.21,
+          "endTime": 122.54,
+          "duration": 0.33
+        },
+        {
+          "text": "name",
+          "time": 122.54,
+          "endTime": 127.57,
+          "duration": 5.03
+        }
+      ]
+    },
+    {
+      "time": 123.38,
+      "endTime": 126.69,
+      "duration": 3.31,
+      "text": "Crash, smash, rock, mash up",
+      "words": [
+        {
+          "text": "Crash,",
+          "time": 123.38,
+          "endTime": 123.97,
+          "duration": 0.59
+        },
+        {
+          "text": "smash,",
+          "time": 124.07,
+          "endTime": 124.7,
+          "duration": 0.63
+        },
+        {
+          "text": "rock,",
+          "time": 124.85,
+          "endTime": 125.31,
+          "duration": 0.46
+        },
+        {
+          "text": "mash",
+          "time": 125.56,
+          "endTime": 126.01,
+          "duration": 0.45
+        },
+        {
+          "text": "up",
+          "time": 126.29,
+          "endTime": 126.69,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 126.61,
+      "endTime": 129.09,
+      "duration": 2.48,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 126.61,
+          "endTime": 127.3,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 127.3,
+          "endTime": 127.64,
+          "duration": 0.34
+        },
+        {
+          "text": "what",
+          "time": 127.64,
+          "endTime": 127.98,
+          "duration": 0.34
+        },
+        {
+          "text": "you",
+          "time": 127.98,
+          "endTime": 128.33,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 128.33,
+          "endTime": 129.09,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 129.03,
+      "endTime": 132.17,
+      "duration": 3.14,
+      "text": "돈 멋 명예 Love and what?",
+      "words": [
+        {
+          "text": "돈",
+          "time": 129.03,
+          "endTime": 129.39,
+          "duration": 0.36
+        },
+        {
+          "text": "멋",
+          "time": 129.6,
+          "endTime": 130.04,
+          "duration": 0.44
+        },
+        {
+          "text": "명예",
+          "time": 130.3,
+          "endTime": 130.75,
+          "duration": 0.45
+        },
+        {
+          "text": "Love",
+          "time": 131.03,
+          "endTime": 131.35,
+          "duration": 0.32
+        },
+        {
+          "text": "and",
+          "time": 131.35,
+          "endTime": 131.53,
+          "duration": 0.18
+        },
+        {
+          "text": "what?",
+          "time": 131.69,
+          "endTime": 132.17,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 132.26,
+      "endTime": 134.73,
+      "duration": 2.47,
+      "text": "Ooh, take what you want",
+      "words": [
+        {
+          "text": "Ooh,",
+          "time": 132.26,
+          "endTime": 132.95,
+          "duration": 0.69
+        },
+        {
+          "text": "take",
+          "time": 132.95,
+          "endTime": 133.28,
+          "duration": 0.33
+        },
+        {
+          "text": "what",
+          "time": 133.28,
+          "endTime": 133.63,
+          "duration": 0.35
+        },
+        {
+          "text": "you",
+          "time": 133.63,
+          "endTime": 133.98,
+          "duration": 0.35
+        },
+        {
+          "text": "want",
+          "time": 133.98,
+          "endTime": 134.73,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 135.35,
+      "endTime": 137.49,
+      "duration": 2.14,
+      "text": "적당히론 배가 차지 않아",
+      "words": [
+        {
+          "text": "적당히론",
+          "time": 135.35,
+          "endTime": 136.07,
+          "duration": 0.72
+        },
+        {
+          "text": "배가",
+          "time": 136.07,
+          "endTime": 136.4,
+          "duration": 0.33
+        },
+        {
+          "text": "차지",
+          "time": 136.4,
+          "endTime": 136.78,
+          "duration": 0.38
+        },
+        {
+          "text": "않아",
+          "time": 136.78,
+          "endTime": 137.49,
+          "duration": 0.71
+        }
+      ]
+    },
+    {
+      "time": 138.12,
+      "endTime": 140.2,
+      "duration": 2.08,
+      "text": "들이켜 Yuh 마치 하마",
+      "words": [
+        {
+          "text": "들이켜",
+          "time": 138.12,
+          "endTime": 138.71,
+          "duration": 0.59
+        },
+        {
+          "text": "Yuh",
+          "time": 138.82,
+          "endTime": 139.19,
+          "duration": 0.37
+        },
+        {
+          "text": "마치",
+          "time": 139.19,
+          "endTime": 139.56,
+          "duration": 0.37
+        },
+        {
+          "text": "하마",
+          "time": 139.56,
+          "endTime": 140.2,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 140.93,
+      "endTime": 143.06,
+      "duration": 2.13,
+      "text": "Smelling like a teen 마치 Nirvana",
+      "words": [
+        {
+          "text": "Smelling",
+          "time": 140.93,
+          "endTime": 141.37,
+          "duration": 0.44
+        },
+        {
+          "text": "like a",
+          "time": 141.37,
+          "endTime": 141.68,
+          "duration": 0.31
+        },
+        {
+          "text": "teen",
+          "time": 141.68,
+          "endTime": 141.91,
+          "duration": 0.23
+        },
+        {
+          "text": "마치",
+          "time": 141.91,
+          "endTime": 142.18,
+          "duration": 0.27
+        },
+        {
+          "text": "Nirvana",
+          "time": 142.18,
+          "endTime": 143.06,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 143.67,
+      "endTime": 145.94,
+      "duration": 2.27,
+      "text": "소리쳐 Yuh, 'cause we wanna",
+      "words": [
+        {
+          "text": "소리쳐",
+          "time": 143.67,
+          "endTime": 144.38,
+          "duration": 0.71
+        },
+        {
+          "text": "Yuh,",
+          "time": 144.38,
+          "endTime": 144.87,
+          "duration": 0.49
+        },
+        {
+          "text": "'cause we",
+          "time": 144.87,
+          "endTime": 145.17,
+          "duration": 0.3
+        },
+        {
+          "text": "wanna",
+          "time": 145.17,
+          "endTime": 145.94,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 145.49,
+      "endTime": 151.02,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 145.49,
+          "endTime": 145.88,
+          "duration": 0.39
+        },
+        {
+          "text": "what",
+          "time": 145.88,
+          "endTime": 146.17,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 146.17,
+          "endTime": 146.55,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 146.55,
+          "endTime": 146.94,
+          "duration": 0.39
+        },
+        {
+          "text": "looking",
+          "time": 147.23,
+          "endTime": 148.28,
+          "duration": 1.05
+        },
+        {
+          "text": "for",
+          "time": 148.28,
+          "endTime": 151.02,
+          "duration": 2.74
+        }
+      ]
+    },
+    {
+      "time": 151.12,
+      "endTime": 156.65,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 151.12,
+          "endTime": 151.51,
+          "duration": 0.39
+        },
+        {
+          "text": "what",
+          "time": 151.51,
+          "endTime": 151.8,
+          "duration": 0.29
+        },
+        {
+          "text": "we",
+          "time": 151.8,
+          "endTime": 152.18,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 152.18,
+          "endTime": 152.57,
+          "duration": 0.39
+        },
+        {
+          "text": "looking",
+          "time": 152.86,
+          "endTime": 153.91,
+          "duration": 1.05
+        },
+        {
+          "text": "for",
+          "time": 153.91,
+          "endTime": 156.65,
+          "duration": 2.74
+        }
+      ]
+    },
+    {
+      "time": 160.04,
+      "endTime": 165.57,
+      "duration": 5.53,
+      "text": "That's what we all looking for",
+      "words": [
+        {
+          "text": "That's",
+          "time": 160.04,
+          "endTime": 160.42,
+          "duration": 0.38
+        },
+        {
+          "text": "what",
+          "time": 160.42,
+          "endTime": 160.72,
+          "duration": 0.3
+        },
+        {
+          "text": "we",
+          "time": 160.72,
+          "endTime": 161.1,
+          "duration": 0.38
+        },
+        {
+          "text": "all",
+          "time": 161.1,
+          "endTime": 161.49,
+          "duration": 0.39
+        },
+        {
+          "text": "looking",
+          "time": 161.78,
+          "endTime": 162.82,
+          "duration": 1.04
+        },
+        {
+          "text": "for",
+          "time": 162.82,
+          "endTime": 165.57,
+          "duration": 2.75
+        }
+      ]
+    },
+    {
+      "time": 162.04,
+      "endTime": 163.95,
+      "duration": 1.91,
+      "text": "That's what we all looking-",
+      "words": [
+        {
+          "text": "That's what",
+          "time": 162.04,
+          "endTime": 162.39,
+          "duration": 0.35
+        },
+        {
+          "text": "we",
+          "time": 162.39,
+          "endTime": 162.51,
+          "duration": 0.12
+        },
+        {
+          "text": "all",
+          "time": 162.51,
+          "endTime": 163.21,
+          "duration": 0.7
+        },
+        {
+          "text": "looking-",
+          "time": 163.21,
+          "endTime": 163.95,
+          "duration": 0.74
+        }
+      ]
+    },
+    {
+      "time": 164.15,
+      "endTime": 170.16,
+      "duration": 6.01,
+      "text": "For",
+      "words": [
+        {
+          "text": "For",
+          "time": 167.42,
+          "endTime": 170.16,
+          "duration": 2.74
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nCrash, smash, rock, mash up\nOoh, take what you want\n돈 멋 명예 Love and what?\nOoh, take what you want\nLife's too fast 뭘 더 참아 이젠 됐 어\nI want to see the whole world\n도장 찍어 나의 Passport\nWell 이마에 피도 안 말랐을 때 계획한 행 보\n바라던 걸 찾아 집을 떠나 What we came for\nCrash, smash, rock, mash up\nOoh, take what you want\n돈 멋 명예 Love and what?\nOoh, take what you want\n적당히론 배가 차지 않아\n들이켜 Yuh 마치 하마\nSmelling like a teen 마치 Nirvana\n소리쳐 Yuh, 'cause we wanna\nThat's what we all looking for\nThat's what we all looking for\nThat's what we all looking for\nThat's what we all looking-\nFor\n난 걍 돌아갈 바엔 바로 넘어버려 담 장\n난 원해 다시 뛰게 할 무언갈 나의 심 장\n야밤 새벽 배송 같은 Fresh song, I need that\nI want the whole world to wake up and realize\nSome people want\nSome people want\n나도 똑같아 17년 평생\n쫓았었던 Love\n쫓았었던 Fame\nSo now I want the whole world to know my name\nCrash, smash, rock, mash up\nOoh, take what you want\n돈 멋 명예 Love and what?\nOoh, take what you want\n적당히론 배가 차지 않아\n들이켜 Yuh 마치 하마\nSmelling like a teen 마치 Nirvana\n소리쳐 Yuh, 'cause we wanna\nThat's what we all looking for\nThat's what we all looking for\nThat's what we all looking for\nThat's what we all looking-\nFor"
+}

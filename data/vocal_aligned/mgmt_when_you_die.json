@@ -1,0 +1,1381 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 17.37,
+      "duration": 17.37,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 17.67,
+      "endTime": 20.04,
+      "duration": 2.37,
+      "text": "I'm not that nice",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 17.67,
+          "endTime": 18.03,
+          "duration": 0.36
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 18.03,
+          "endTime": 18.51,
+          "duration": 0.48
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 18.51,
+          "endTime": 18.9,
+          "duration": 0.39
+        },
+        {
+          "text": "nice",
+          "hasTrailingSpace": false,
+          "time": 18.9,
+          "endTime": 20.04,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 21.87,
+      "endTime": 25.23,
+      "duration": 3.36,
+      "text": "I'm mean and I'm evil",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 21.87,
+          "endTime": 22.29,
+          "duration": 0.42
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 22.29,
+          "endTime": 23.16,
+          "duration": 0.87
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 23.16,
+          "endTime": 23.7,
+          "duration": 0.54
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 23.7,
+          "endTime": 24.06,
+          "duration": 0.36
+        },
+        {
+          "text": "evil",
+          "hasTrailingSpace": false,
+          "time": 24.06,
+          "endTime": 25.23,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 26.1,
+      "endTime": 28.8,
+      "duration": 2.7,
+      "text": "Don't call me nice",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 26.1,
+          "endTime": 26.49,
+          "duration": 0.39
+        },
+        {
+          "text": "call",
+          "hasTrailingSpace": true,
+          "time": 26.49,
+          "endTime": 26.82,
+          "duration": 0.33
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 26.82,
+          "endTime": 27.39,
+          "duration": 0.57
+        },
+        {
+          "text": "nice",
+          "hasTrailingSpace": false,
+          "time": 27.39,
+          "endTime": 28.8,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 29.52,
+      "endTime": 32.61,
+      "duration": 3.09,
+      "text": "I'm gonna eat your heart out",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 29.52,
+          "endTime": 29.97,
+          "duration": 0.45
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 29.97,
+          "endTime": 30.81,
+          "duration": 0.84
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 30.81,
+          "endTime": 31.26,
+          "duration": 0.45
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 31.26,
+          "endTime": 31.62,
+          "duration": 0.36
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 31.62,
+          "endTime": 32.04,
+          "duration": 0.42
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 32.04,
+          "endTime": 32.61,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 32.97,
+      "endTime": 35.67,
+      "duration": 2.7,
+      "text": "I've got some work to do",
+      "words": [
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 32.97,
+          "endTime": 33.36,
+          "duration": 0.39
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 33.36,
+          "endTime": 33.72,
+          "duration": 0.36
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": true,
+          "time": 33.72,
+          "endTime": 34.2,
+          "duration": 0.48
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 34.2,
+          "endTime": 34.68,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 34.68,
+          "endTime": 34.86,
+          "duration": 0.18
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": false,
+          "time": 34.86,
+          "endTime": 35.67,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 35.85,
+      "endTime": 41.1,
+      "duration": 5.25,
+      "text": "Baby I'm ready I'm ready ready ready to blow my lid off",
+      "words": [
+        {
+          "text": "Baby",
+          "hasTrailingSpace": true,
+          "time": 35.85,
+          "endTime": 36.57,
+          "duration": 0.72
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 36.57,
+          "endTime": 36.78,
+          "duration": 0.21
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 36.78,
+          "endTime": 37.47,
+          "duration": 0.69
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 37.47,
+          "endTime": 37.68,
+          "duration": 0.21
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 37.68,
+          "endTime": 38.1,
+          "duration": 0.42
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 38.1,
+          "endTime": 38.52,
+          "duration": 0.42
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 38.52,
+          "endTime": 39,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 39,
+          "endTime": 39.12,
+          "duration": 0.12
+        },
+        {
+          "text": "blow",
+          "hasTrailingSpace": true,
+          "time": 39.12,
+          "endTime": 39.75,
+          "duration": 0.63
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 39.75,
+          "endTime": 40.02,
+          "duration": 0.27
+        },
+        {
+          "text": "lid",
+          "hasTrailingSpace": true,
+          "time": 40.02,
+          "endTime": 40.5,
+          "duration": 0.48
+        },
+        {
+          "text": "off",
+          "hasTrailingSpace": false,
+          "time": 40.5,
+          "endTime": 41.1,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 41.1,
+      "endTime": 72.03,
+      "duration": 30.93,
+      "text": "Go * * * * yourself",
+      "words": [
+        {
+          "text": "Go",
+          "hasTrailingSpace": true,
+          "time": 41.1,
+          "endTime": 42.48,
+          "duration": 1.38
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 42.48,
+          "endTime": 49.23,
+          "duration": 6.75
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 49.23,
+          "endTime": 55.98,
+          "duration": 6.75
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 55.98,
+          "endTime": 62.73,
+          "duration": 6.75
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 62.73,
+          "endTime": 69.51,
+          "duration": 6.78
+        },
+        {
+          "text": "yourself",
+          "hasTrailingSpace": false,
+          "time": 69.51,
+          "endTime": 72.03,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 72.06,
+      "endTime": 74.58,
+      "duration": 2.52,
+      "text": "You heard me right",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 72.06,
+          "endTime": 72.54,
+          "duration": 0.48
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 72.54,
+          "endTime": 72.99,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 72.99,
+          "endTime": 73.38,
+          "duration": 0.39
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 73.38,
+          "endTime": 74.58,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "time": 74.61,
+      "endTime": 79.59,
+      "duration": 4.98,
+      "text": "Don't call me nice again",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 74.61,
+          "endTime": 75.06,
+          "duration": 0.45
+        },
+        {
+          "text": "call",
+          "hasTrailingSpace": true,
+          "time": 75.06,
+          "endTime": 75.9,
+          "duration": 0.84
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 75.9,
+          "endTime": 76.74,
+          "duration": 0.84
+        },
+        {
+          "text": "nice",
+          "hasTrailingSpace": true,
+          "time": 76.74,
+          "endTime": 78.09,
+          "duration": 1.35
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 78.09,
+          "endTime": 79.59,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 80.97,
+      "endTime": 86.94,
+      "duration": 5.97,
+      "text": "Don't you have somewhere to be at seven thirty",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 80.97,
+          "endTime": 81.54,
+          "duration": 0.57
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 81.54,
+          "endTime": 81.84,
+          "duration": 0.3
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": true,
+          "time": 81.84,
+          "endTime": 82.26,
+          "duration": 0.42
+        },
+        {
+          "text": "somewhere",
+          "hasTrailingSpace": true,
+          "time": 82.26,
+          "endTime": 83.28,
+          "duration": 1.02
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 83.28,
+          "endTime": 83.4,
+          "duration": 0.12
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 83.4,
+          "endTime": 84.03,
+          "duration": 0.63
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 84.03,
+          "endTime": 84.36,
+          "duration": 0.33
+        },
+        {
+          "text": "seven",
+          "hasTrailingSpace": true,
+          "time": 84.36,
+          "endTime": 85.26,
+          "duration": 0.9
+        },
+        {
+          "text": "thirty",
+          "hasTrailingSpace": false,
+          "time": 85.26,
+          "endTime": 86.94,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 86.97,
+      "endTime": 92.16,
+      "duration": 5.19,
+      "text": "Baby I'm ready I'm ready ready ready to blow my brains out",
+      "words": [
+        {
+          "text": "Baby",
+          "hasTrailingSpace": true,
+          "time": 86.97,
+          "endTime": 87.69,
+          "duration": 0.72
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 87.69,
+          "endTime": 87.9,
+          "duration": 0.21
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 87.9,
+          "endTime": 88.53,
+          "duration": 0.63
+        },
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 88.53,
+          "endTime": 88.74,
+          "duration": 0.21
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 88.74,
+          "endTime": 89.16,
+          "duration": 0.42
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 89.16,
+          "endTime": 89.55,
+          "duration": 0.39
+        },
+        {
+          "text": "ready",
+          "hasTrailingSpace": true,
+          "time": 89.55,
+          "endTime": 90,
+          "duration": 0.45
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 90,
+          "endTime": 90.18,
+          "duration": 0.18
+        },
+        {
+          "text": "blow",
+          "hasTrailingSpace": true,
+          "time": 90.18,
+          "endTime": 90.81,
+          "duration": 0.63
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 90.81,
+          "endTime": 91.08,
+          "duration": 0.27
+        },
+        {
+          "text": "brains",
+          "hasTrailingSpace": true,
+          "time": 91.08,
+          "endTime": 91.59,
+          "duration": 0.51
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 91.59,
+          "endTime": 92.16,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 92.49,
+      "endTime": 93.72,
+      "duration": 1.23,
+      "text": "You die",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 92.49,
+          "endTime": 92.73,
+          "duration": 0.24
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 92.73,
+          "endTime": 93.72,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 94.5,
+      "endTime": 97.29,
+      "duration": 2.79,
+      "text": "And words don't do anything",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 94.5,
+          "endTime": 94.59,
+          "duration": 0.09
+        },
+        {
+          "text": "words",
+          "hasTrailingSpace": true,
+          "time": 94.59,
+          "endTime": 95.31,
+          "duration": 0.72
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 95.31,
+          "endTime": 95.91,
+          "duration": 0.6
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 95.91,
+          "endTime": 96.42,
+          "duration": 0.51
+        },
+        {
+          "text": "anything",
+          "hasTrailingSpace": false,
+          "time": 96.42,
+          "endTime": 97.29,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 97.92,
+      "endTime": 100.71,
+      "duration": 2.79,
+      "text": "It's permanently night",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 97.92,
+          "endTime": 98.07,
+          "duration": 0.15
+        },
+        {
+          "text": "permanently",
+          "hasTrailingSpace": true,
+          "time": 98.07,
+          "endTime": 99.54,
+          "duration": 1.47
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 99.54,
+          "endTime": 100.71,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 101.22,
+      "endTime": 104.4,
+      "duration": 3.18,
+      "text": "And I won't feel anything",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 101.22,
+          "endTime": 101.52,
+          "duration": 0.3
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 101.52,
+          "endTime": 102.09,
+          "duration": 0.57
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 102.09,
+          "endTime": 102.66,
+          "duration": 0.57
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 102.66,
+          "endTime": 103.26,
+          "duration": 0.6
+        },
+        {
+          "text": "anything",
+          "hasTrailingSpace": false,
+          "time": 103.26,
+          "endTime": 104.4,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 104.61,
+      "endTime": 108.75,
+      "duration": 4.14,
+      "text": "We'll all be laughing with you when you die",
+      "words": [
+        {
+          "text": "We'll",
+          "hasTrailingSpace": true,
+          "time": 104.61,
+          "endTime": 104.94,
+          "duration": 0.33
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 104.94,
+          "endTime": 105.3,
+          "duration": 0.36
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 105.3,
+          "endTime": 105.69,
+          "duration": 0.39
+        },
+        {
+          "text": "laughing",
+          "hasTrailingSpace": true,
+          "time": 105.69,
+          "endTime": 106.38,
+          "duration": 0.69
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 106.38,
+          "endTime": 106.77,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 106.77,
+          "endTime": 107.37,
+          "duration": 0.6
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 107.37,
+          "endTime": 107.85,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 107.85,
+          "endTime": 108.06,
+          "duration": 0.21
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 108.06,
+          "endTime": 108.75,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 109.98,
+      "endTime": 113.1,
+      "duration": 3.12,
+      "text": "Words don't do anything",
+      "words": [
+        {
+          "text": "Words",
+          "hasTrailingSpace": true,
+          "time": 109.98,
+          "endTime": 110.64,
+          "duration": 0.66
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 110.64,
+          "endTime": 111.24,
+          "duration": 0.6
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": true,
+          "time": 111.24,
+          "endTime": 111.75,
+          "duration": 0.51
+        },
+        {
+          "text": "anything",
+          "hasTrailingSpace": false,
+          "time": 111.75,
+          "endTime": 113.1,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 113.13,
+      "endTime": 116.13,
+      "duration": 3,
+      "text": "It's permanently night",
+      "words": [
+        {
+          "text": "It's",
+          "hasTrailingSpace": true,
+          "time": 113.13,
+          "endTime": 113.4,
+          "duration": 0.27
+        },
+        {
+          "text": "permanently",
+          "hasTrailingSpace": true,
+          "time": 113.4,
+          "endTime": 114.87,
+          "duration": 1.47
+        },
+        {
+          "text": "night",
+          "hasTrailingSpace": false,
+          "time": 114.87,
+          "endTime": 116.13,
+          "duration": 1.26
+        }
+      ]
+    },
+    {
+      "time": 116.64,
+      "endTime": 119.91,
+      "duration": 3.27,
+      "text": "And I won't feel anything",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 116.64,
+          "endTime": 116.88,
+          "duration": 0.24
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 116.88,
+          "endTime": 117.42,
+          "duration": 0.54
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 117.42,
+          "endTime": 117.99,
+          "duration": 0.57
+        },
+        {
+          "text": "feel",
+          "hasTrailingSpace": true,
+          "time": 117.99,
+          "endTime": 118.56,
+          "duration": 0.57
+        },
+        {
+          "text": "anything",
+          "hasTrailingSpace": false,
+          "time": 118.56,
+          "endTime": 119.91,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 119.94,
+      "endTime": 124.08,
+      "duration": 4.14,
+      "text": "We'll all be laughing with you when you die",
+      "words": [
+        {
+          "text": "We'll",
+          "hasTrailingSpace": true,
+          "time": 119.94,
+          "endTime": 120.24,
+          "duration": 0.3
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": true,
+          "time": 120.24,
+          "endTime": 120.63,
+          "duration": 0.39
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 120.63,
+          "endTime": 121.02,
+          "duration": 0.39
+        },
+        {
+          "text": "laughing",
+          "hasTrailingSpace": true,
+          "time": 121.02,
+          "endTime": 121.74,
+          "duration": 0.72
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 121.74,
+          "endTime": 122.1,
+          "duration": 0.36
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 122.1,
+          "endTime": 122.67,
+          "duration": 0.57
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 122.67,
+          "endTime": 123.12,
+          "duration": 0.45
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 123.12,
+          "endTime": 123.39,
+          "duration": 0.27
+        },
+        {
+          "text": "die",
+          "hasTrailingSpace": false,
+          "time": 123.39,
+          "endTime": 124.08,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 167.25,
+      "endTime": 173.22,
+      "duration": 5.97,
+      "text": "Go * * * * yourself",
+      "words": [
+        {
+          "text": "Go",
+          "hasTrailingSpace": true,
+          "time": 167.25,
+          "endTime": 167.7,
+          "duration": 0.45
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 167.7,
+          "endTime": 167.79,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 167.79,
+          "endTime": 167.88,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": false,
+          "time": 167.88,
+          "endTime": 167.97,
+          "duration": 0.09
+        },
+        {
+          "text": "*",
+          "hasTrailingSpace": true,
+          "time": 167.97,
+          "endTime": 168.09,
+          "duration": 0.12
+        },
+        {
+          "text": "yourself",
+          "hasTrailingSpace": false,
+          "time": 168.09,
+          "endTime": 173.22,
+          "duration": 5.13
+        }
+      ]
+    },
+    {
+      "time": 173.25,
+      "endTime": 175.95,
+      "duration": 2.7,
+      "text": "I'm mean not nice",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 173.25,
+          "endTime": 173.67,
+          "duration": 0.42
+        },
+        {
+          "text": "mean",
+          "hasTrailingSpace": true,
+          "time": 173.67,
+          "endTime": 174.51,
+          "duration": 0.84
+        },
+        {
+          "text": "not",
+          "hasTrailingSpace": true,
+          "time": 174.51,
+          "endTime": 175.32,
+          "duration": 0.81
+        },
+        {
+          "text": "nice",
+          "hasTrailingSpace": false,
+          "time": 175.32,
+          "endTime": 175.95,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 177.48,
+      "endTime": 180.12,
+      "duration": 2.64,
+      "text": "You said it twice",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 177.48,
+          "endTime": 177.75,
+          "duration": 0.27
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 177.75,
+          "endTime": 178.23,
+          "duration": 0.48
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 178.23,
+          "endTime": 178.71,
+          "duration": 0.48
+        },
+        {
+          "text": "twice",
+          "hasTrailingSpace": false,
+          "time": 178.71,
+          "endTime": 180.12,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 180.87,
+      "endTime": 182.7,
+      "duration": 1.83,
+      "text": "You said it twice",
+      "words": [
+        {
+          "text": "You",
+          "hasTrailingSpace": true,
+          "time": 180.87,
+          "endTime": 181.17,
+          "duration": 0.3
+        },
+        {
+          "text": "said",
+          "hasTrailingSpace": true,
+          "time": 181.17,
+          "endTime": 181.65,
+          "duration": 0.48
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 181.65,
+          "endTime": 182.16,
+          "duration": 0.51
+        },
+        {
+          "text": "twice",
+          "hasTrailingSpace": false,
+          "time": 182.16,
+          "endTime": 182.7,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 186.36,
+      "endTime": 192.12,
+      "duration": 5.76,
+      "text": "Don't you have somewhere to be at seven thirty",
+      "words": [
+        {
+          "text": "Don't",
+          "hasTrailingSpace": true,
+          "time": 186.36,
+          "endTime": 186.9,
+          "duration": 0.54
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 186.9,
+          "endTime": 187.23,
+          "duration": 0.33
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": true,
+          "time": 187.23,
+          "endTime": 187.65,
+          "duration": 0.42
+        },
+        {
+          "text": "somewhere",
+          "hasTrailingSpace": true,
+          "time": 187.65,
+          "endTime": 188.61,
+          "duration": 0.96
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 188.61,
+          "endTime": 188.73,
+          "duration": 0.12
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 188.73,
+          "endTime": 189.39,
+          "duration": 0.66
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 189.39,
+          "endTime": 189.78,
+          "duration": 0.39
+        },
+        {
+          "text": "seven",
+          "hasTrailingSpace": true,
+          "time": 189.78,
+          "endTime": 190.68,
+          "duration": 0.9
+        },
+        {
+          "text": "thirty",
+          "hasTrailingSpace": false,
+          "time": 190.68,
+          "endTime": 192.12,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 196.2,
+      "endTime": 199.92,
+      "duration": 3.72,
+      "text": "I've got some work to do",
+      "words": [
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 196.2,
+          "endTime": 196.65,
+          "duration": 0.45
+        },
+        {
+          "text": "got",
+          "hasTrailingSpace": true,
+          "time": 196.65,
+          "endTime": 197.01,
+          "duration": 0.36
+        },
+        {
+          "text": "some",
+          "hasTrailingSpace": true,
+          "time": 197.01,
+          "endTime": 197.55,
+          "duration": 0.54
+        },
+        {
+          "text": "work",
+          "hasTrailingSpace": true,
+          "time": 197.55,
+          "endTime": 198.03,
+          "duration": 0.48
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 198.03,
+          "endTime": 198.15,
+          "duration": 0.12
+        },
+        {
+          "text": "do",
+          "hasTrailingSpace": false,
+          "time": 198.15,
+          "endTime": 199.92,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 203.04,
+      "endTime": 207.6,
+      "duration": 4.56,
+      "text": "I'm gonna eat your heart out",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 203.04,
+          "endTime": 203.46,
+          "duration": 0.42
+        },
+        {
+          "text": "gonna",
+          "hasTrailingSpace": true,
+          "time": 203.46,
+          "endTime": 204.3,
+          "duration": 0.84
+        },
+        {
+          "text": "eat",
+          "hasTrailingSpace": true,
+          "time": 204.3,
+          "endTime": 204.75,
+          "duration": 0.45
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 204.75,
+          "endTime": 205.11,
+          "duration": 0.36
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 205.11,
+          "endTime": 205.53,
+          "duration": 0.42
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 205.53,
+          "endTime": 207.6,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 210.06,
+      "endTime": 214.11,
+      "duration": 4.05,
+      "text": "I heard you the first time",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 210.06,
+          "endTime": 211.92,
+          "duration": 1.86
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 211.92,
+          "endTime": 212.22,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 212.22,
+          "endTime": 212.43,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 212.43,
+          "endTime": 212.55,
+          "duration": 0.12
+        },
+        {
+          "text": "first",
+          "hasTrailingSpace": true,
+          "time": 212.55,
+          "endTime": 213.09,
+          "duration": 0.54
+        },
+        {
+          "text": "time",
+          "hasTrailingSpace": false,
+          "time": 213.09,
+          "endTime": 214.11,
+          "duration": 1.02
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI'm not that nice\nI'm mean and I'm evil\nDon't call me nice\nI'm gonna eat your heart out\nI've got some work to do\nBaby I'm ready I'm ready ready ready to blow my lid off\nGo * * * * yourself\nYou heard me right\nDon't call me nice again\nDon't you have somewhere to be at seven thirty\nBaby I'm ready I'm ready ready ready to blow my brains out\nYou die\nAnd words don't do anything\nIt's permanently night\nAnd I won't feel anything\nWe'll all be laughing with you when you die\nWords don't do anything\nIt's permanently night\nAnd I won't feel anything\nWe'll all be laughing with you when you die\nGo * * * * yourself\nI'm mean not nice\nYou said it twice\nYou said it twice\nDon't you have somewhere to be at seven thirty\nI've got some work to do\nI'm gonna eat your heart out\nI heard you the first time"
+}

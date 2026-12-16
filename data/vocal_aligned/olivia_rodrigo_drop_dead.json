@@ -1,0 +1,2826 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.75,
+      "duration": 14.75,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.05,
+      "endTime": 20.56,
+      "duration": 5.51,
+      "text": "i know that the bar closes at 11",
+      "words": [
+        {
+          "text": "i",
+          "time": 15.05,
+          "endTime": 15.52,
+          "duration": 0.47
+        },
+        {
+          "text": "know",
+          "time": 15.52,
+          "endTime": 16.02,
+          "duration": 0.5
+        },
+        {
+          "text": "that",
+          "time": 16.02,
+          "endTime": 16.44,
+          "duration": 0.42
+        },
+        {
+          "text": "the",
+          "time": 16.44,
+          "endTime": 16.7,
+          "duration": 0.26
+        },
+        {
+          "text": "bar",
+          "time": 16.7,
+          "endTime": 17.1,
+          "duration": 0.4
+        },
+        {
+          "text": "closes",
+          "time": 17.1,
+          "endTime": 17.79,
+          "duration": 0.69
+        },
+        {
+          "text": "at",
+          "time": 17.79,
+          "endTime": 18.26,
+          "duration": 0.47
+        },
+        {
+          "text": "11",
+          "time": 18.26,
+          "endTime": 20.56,
+          "duration": 2.3
+        }
+      ]
+    },
+    {
+      "time": 22.2,
+      "endTime": 27.96,
+      "duration": 5.76,
+      "text": "but i hope you never finish that beer",
+      "words": [
+        {
+          "text": "but",
+          "time": 22.2,
+          "endTime": 22.49,
+          "duration": 0.29
+        },
+        {
+          "text": "i",
+          "time": 22.49,
+          "endTime": 22.91,
+          "duration": 0.42
+        },
+        {
+          "text": "hope",
+          "time": 22.91,
+          "endTime": 23.34,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 23.34,
+          "endTime": 23.64,
+          "duration": 0.3
+        },
+        {
+          "text": "never",
+          "time": 23.64,
+          "endTime": 24.4,
+          "duration": 0.76
+        },
+        {
+          "text": "finish",
+          "time": 24.4,
+          "endTime": 25.39,
+          "duration": 0.99
+        },
+        {
+          "text": "that",
+          "time": 25.39,
+          "endTime": 25.88,
+          "duration": 0.49
+        },
+        {
+          "text": "beer",
+          "time": 25.88,
+          "endTime": 27.96,
+          "duration": 2.08
+        }
+      ]
+    },
+    {
+      "time": 29.77,
+      "endTime": 34.98,
+      "duration": 5.21,
+      "text": "you know all the words to \"just like heaven\"",
+      "words": [
+        {
+          "text": "you",
+          "time": 29.77,
+          "endTime": 30.25,
+          "duration": 0.48
+        },
+        {
+          "text": "know",
+          "time": 30.25,
+          "endTime": 30.72,
+          "duration": 0.47
+        },
+        {
+          "text": "all",
+          "time": 30.72,
+          "endTime": 31.15,
+          "duration": 0.43
+        },
+        {
+          "text": "the",
+          "time": 31.15,
+          "endTime": 31.42,
+          "duration": 0.27
+        },
+        {
+          "text": "words",
+          "time": 31.42,
+          "endTime": 31.97,
+          "duration": 0.55
+        },
+        {
+          "text": "to",
+          "time": 31.97,
+          "endTime": 32.33,
+          "duration": 0.36
+        },
+        {
+          "text": "\"just",
+          "time": 32.33,
+          "endTime": 32.78,
+          "duration": 0.45
+        },
+        {
+          "text": "like",
+          "time": 32.78,
+          "endTime": 33.23,
+          "duration": 0.45
+        },
+        {
+          "text": "heaven\"",
+          "time": 33.23,
+          "endTime": 34.98,
+          "duration": 1.75
+        }
+      ]
+    },
+    {
+      "time": 35.16,
+      "endTime": 37.87,
+      "duration": 2.71,
+      "text": "and i know why he wrote them",
+      "words": [
+        {
+          "text": "and",
+          "time": 35.16,
+          "endTime": 35.41,
+          "duration": 0.25
+        },
+        {
+          "text": "i",
+          "time": 35.41,
+          "endTime": 35.68,
+          "duration": 0.27
+        },
+        {
+          "text": "know",
+          "time": 35.68,
+          "endTime": 36.13,
+          "duration": 0.45
+        },
+        {
+          "text": "why",
+          "time": 36.13,
+          "endTime": 36.51,
+          "duration": 0.38
+        },
+        {
+          "text": "he",
+          "time": 36.51,
+          "endTime": 37,
+          "duration": 0.49
+        },
+        {
+          "text": "wrote",
+          "time": 37,
+          "endTime": 37.46,
+          "duration": 0.46
+        },
+        {
+          "text": "them",
+          "time": 37.46,
+          "endTime": 37.87,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 37.87,
+      "endTime": 43.36,
+      "duration": 5.49,
+      "text": "now that you're standing right here",
+      "words": [
+        {
+          "text": "now",
+          "time": 37.87,
+          "endTime": 38.38,
+          "duration": 0.51
+        },
+        {
+          "text": "that",
+          "time": 38.38,
+          "endTime": 38.77,
+          "duration": 0.39
+        },
+        {
+          "text": "you're",
+          "time": 38.84,
+          "endTime": 39.29,
+          "duration": 0.45
+        },
+        {
+          "text": "standing",
+          "time": 39.29,
+          "endTime": 40.17,
+          "duration": 0.88
+        },
+        {
+          "text": "right",
+          "time": 40.17,
+          "endTime": 40.69,
+          "duration": 0.52
+        },
+        {
+          "text": "here",
+          "time": 40.69,
+          "endTime": 43.36,
+          "duration": 2.67
+        }
+      ]
+    },
+    {
+      "time": 43.64,
+      "endTime": 47.91,
+      "duration": 4.27,
+      "text": "oh, one night i was bored in bed",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 43.64,
+          "endTime": 44.52,
+          "duration": 0.88
+        },
+        {
+          "text": "one",
+          "time": 44.52,
+          "endTime": 45.01,
+          "duration": 0.49
+        },
+        {
+          "text": "night",
+          "time": 45.01,
+          "endTime": 45.51,
+          "duration": 0.5
+        },
+        {
+          "text": "i",
+          "time": 45.51,
+          "endTime": 45.94,
+          "duration": 0.43
+        },
+        {
+          "text": "was",
+          "time": 45.94,
+          "endTime": 46.42,
+          "duration": 0.48
+        },
+        {
+          "text": "bored",
+          "time": 46.42,
+          "endTime": 46.91,
+          "duration": 0.49
+        },
+        {
+          "text": "in",
+          "time": 46.91,
+          "endTime": 47.34,
+          "duration": 0.43
+        },
+        {
+          "text": "bed",
+          "time": 47.34,
+          "endTime": 47.91,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 47.91,
+      "endTime": 51.48,
+      "duration": 3.57,
+      "text": "and stalked you on the internet",
+      "words": [
+        {
+          "text": "and",
+          "time": 47.91,
+          "endTime": 48.29,
+          "duration": 0.38
+        },
+        {
+          "text": "stalked",
+          "time": 48.29,
+          "endTime": 48.72,
+          "duration": 0.43
+        },
+        {
+          "text": "you",
+          "time": 48.72,
+          "endTime": 49.18,
+          "duration": 0.46
+        },
+        {
+          "text": "on",
+          "time": 49.18,
+          "endTime": 49.63,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "time": 49.63,
+          "endTime": 50.09,
+          "duration": 0.46
+        },
+        {
+          "text": "internet",
+          "time": 50.09,
+          "endTime": 51.48,
+          "duration": 1.39
+        }
+      ]
+    },
+    {
+      "time": 51.48,
+      "endTime": 55.2,
+      "duration": 3.72,
+      "text": "it's feminine intuition",
+      "words": [
+        {
+          "text": "it's",
+          "time": 51.48,
+          "endTime": 51.89,
+          "duration": 0.41
+        },
+        {
+          "text": "feminine",
+          "time": 51.94,
+          "endTime": 53.32,
+          "duration": 1.38
+        },
+        {
+          "text": "intuition",
+          "time": 53.32,
+          "endTime": 55.2,
+          "duration": 1.88
+        }
+      ]
+    },
+    {
+      "time": 55.2,
+      "endTime": 59,
+      "duration": 3.8,
+      "text": "'cause i always had a vision of us standing like this",
+      "words": [
+        {
+          "text": "'cause",
+          "time": 55.2,
+          "endTime": 55.47,
+          "duration": 0.27
+        },
+        {
+          "text": "i",
+          "time": 55.47,
+          "endTime": 55.67,
+          "duration": 0.2
+        },
+        {
+          "text": "always",
+          "time": 55.67,
+          "endTime": 56.12,
+          "duration": 0.45
+        },
+        {
+          "text": "had",
+          "time": 56.12,
+          "endTime": 56.35,
+          "duration": 0.23
+        },
+        {
+          "text": "a",
+          "time": 56.35,
+          "endTime": 56.58,
+          "duration": 0.23
+        },
+        {
+          "text": "vision",
+          "time": 56.58,
+          "endTime": 57,
+          "duration": 0.42
+        },
+        {
+          "text": "of",
+          "time": 57,
+          "endTime": 57.29,
+          "duration": 0.29
+        },
+        {
+          "text": "us",
+          "time": 57.29,
+          "endTime": 57.52,
+          "duration": 0.23
+        },
+        {
+          "text": "standing",
+          "time": 57.52,
+          "endTime": 57.95,
+          "duration": 0.43
+        },
+        {
+          "text": "like",
+          "time": 57.95,
+          "endTime": 58.43,
+          "duration": 0.48
+        },
+        {
+          "text": "this",
+          "time": 58.43,
+          "endTime": 59,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 59,
+      "endTime": 62.63,
+      "duration": 3.63,
+      "text": "all pressed up in the bathroom line",
+      "words": [
+        {
+          "text": "all",
+          "time": 59,
+          "endTime": 59.38,
+          "duration": 0.38
+        },
+        {
+          "text": "pressed",
+          "time": 59.38,
+          "endTime": 59.9,
+          "duration": 0.52
+        },
+        {
+          "text": "up",
+          "time": 59.9,
+          "endTime": 60.33,
+          "duration": 0.43
+        },
+        {
+          "text": "in",
+          "time": 60.33,
+          "endTime": 60.77,
+          "duration": 0.44
+        },
+        {
+          "text": "the",
+          "time": 60.77,
+          "endTime": 61.22,
+          "duration": 0.45
+        },
+        {
+          "text": "bathroom",
+          "time": 61.22,
+          "endTime": 62.12,
+          "duration": 0.9
+        },
+        {
+          "text": "line",
+          "time": 62.12,
+          "endTime": 62.63,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 62.63,
+      "endTime": 66.31,
+      "duration": 3.68,
+      "text": "you're looking like an angel on the walls of versailles",
+      "words": [
+        {
+          "text": "you're",
+          "time": 62.63,
+          "endTime": 63.1,
+          "duration": 0.47
+        },
+        {
+          "text": "looking",
+          "time": 63.1,
+          "endTime": 63.5,
+          "duration": 0.4
+        },
+        {
+          "text": "like",
+          "time": 63.5,
+          "endTime": 63.73,
+          "duration": 0.23
+        },
+        {
+          "text": "an",
+          "time": 63.73,
+          "endTime": 63.97,
+          "duration": 0.24
+        },
+        {
+          "text": "angel",
+          "time": 63.97,
+          "endTime": 64.4,
+          "duration": 0.43
+        },
+        {
+          "text": "on",
+          "time": 64.4,
+          "endTime": 64.67,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "time": 64.67,
+          "endTime": 64.92,
+          "duration": 0.25
+        },
+        {
+          "text": "walls",
+          "time": 64.92,
+          "endTime": 65.15,
+          "duration": 0.23
+        },
+        {
+          "text": "of",
+          "time": 65.15,
+          "endTime": 65.4,
+          "duration": 0.25
+        },
+        {
+          "text": "versailles",
+          "time": 65.4,
+          "endTime": 66.31,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 66.31,
+      "endTime": 70.03,
+      "duration": 3.72,
+      "text": "the most alive i've ever been",
+      "words": [
+        {
+          "text": "the",
+          "time": 66.31,
+          "endTime": 66.75,
+          "duration": 0.44
+        },
+        {
+          "text": "most",
+          "time": 66.75,
+          "endTime": 67.2,
+          "duration": 0.45
+        },
+        {
+          "text": "alive",
+          "time": 67.2,
+          "endTime": 68.12,
+          "duration": 0.92
+        },
+        {
+          "text": "i've",
+          "time": 68.12,
+          "endTime": 68.6,
+          "duration": 0.48
+        },
+        {
+          "text": "ever",
+          "time": 68.6,
+          "endTime": 69.48,
+          "duration": 0.88
+        },
+        {
+          "text": "been",
+          "time": 69.48,
+          "endTime": 70.03,
+          "duration": 0.55
+        }
+      ]
+    },
+    {
+      "time": 70.03,
+      "endTime": 73.93,
+      "duration": 3.9,
+      "text": "but kiss me and i might drop dead",
+      "words": [
+        {
+          "text": "but",
+          "time": 70.03,
+          "endTime": 70.48,
+          "duration": 0.45
+        },
+        {
+          "text": "kiss",
+          "time": 70.48,
+          "endTime": 70.91,
+          "duration": 0.43
+        },
+        {
+          "text": "me",
+          "time": 70.91,
+          "endTime": 71.38,
+          "duration": 0.47
+        },
+        {
+          "text": "and",
+          "time": 71.38,
+          "endTime": 71.79,
+          "duration": 0.41
+        },
+        {
+          "text": "i",
+          "time": 71.79,
+          "endTime": 72.23,
+          "duration": 0.44
+        },
+        {
+          "text": "might",
+          "time": 72.23,
+          "endTime": 72.71,
+          "duration": 0.48
+        },
+        {
+          "text": "drop",
+          "time": 72.71,
+          "endTime": 73.16,
+          "duration": 0.45
+        },
+        {
+          "text": "dead",
+          "time": 73.16,
+          "endTime": 73.93,
+          "duration": 0.77
+        }
+      ]
+    },
+    {
+      "time": 81.67,
+      "endTime": 83.4,
+      "duration": 1.73,
+      "text": "and i feel like i might throw up",
+      "words": [
+        {
+          "text": "and",
+          "time": 81.67,
+          "endTime": 81.8,
+          "duration": 0.13
+        },
+        {
+          "text": "i",
+          "time": 81.8,
+          "endTime": 81.92,
+          "duration": 0.12
+        },
+        {
+          "text": "feel",
+          "time": 81.92,
+          "endTime": 82.07,
+          "duration": 0.15
+        },
+        {
+          "text": "like",
+          "time": 82.07,
+          "endTime": 82.28,
+          "duration": 0.21
+        },
+        {
+          "text": "i",
+          "time": 82.28,
+          "endTime": 82.38,
+          "duration": 0.1
+        },
+        {
+          "text": "might",
+          "time": 82.38,
+          "endTime": 82.59,
+          "duration": 0.21
+        },
+        {
+          "text": "throw",
+          "time": 82.59,
+          "endTime": 82.86,
+          "duration": 0.27
+        },
+        {
+          "text": "up",
+          "time": 82.86,
+          "endTime": 83.4,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 83.51,
+      "endTime": 85.19,
+      "duration": 1.68,
+      "text": "left hook, right punch to the gut",
+      "words": [
+        {
+          "text": "left",
+          "time": 83.51,
+          "endTime": 83.8,
+          "duration": 0.29
+        },
+        {
+          "text": "hook,",
+          "time": 83.8,
+          "endTime": 84,
+          "duration": 0.2
+        },
+        {
+          "text": "right",
+          "time": 84,
+          "endTime": 84.22,
+          "duration": 0.22
+        },
+        {
+          "text": "punch",
+          "time": 84.22,
+          "endTime": 84.48,
+          "duration": 0.26
+        },
+        {
+          "text": "to",
+          "time": 84.48,
+          "endTime": 84.58,
+          "duration": 0.1
+        },
+        {
+          "text": "the",
+          "time": 84.58,
+          "endTime": 84.68,
+          "duration": 0.1
+        },
+        {
+          "text": "gut",
+          "time": 84.68,
+          "endTime": 85.19,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 85.37,
+      "endTime": 86.73,
+      "duration": 1.36,
+      "text": "you're so, so pretty, boy",
+      "words": [
+        {
+          "text": "you're",
+          "time": 85.37,
+          "endTime": 85.57,
+          "duration": 0.2
+        },
+        {
+          "text": "so,",
+          "time": 85.57,
+          "endTime": 85.82,
+          "duration": 0.25
+        },
+        {
+          "text": "so",
+          "time": 85.82,
+          "endTime": 86.08,
+          "duration": 0.26
+        },
+        {
+          "text": "pretty,",
+          "time": 86.08,
+          "endTime": 86.4,
+          "duration": 0.32
+        },
+        {
+          "text": "boy",
+          "time": 86.4,
+          "endTime": 86.73,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 86.73,
+      "endTime": 88.73,
+      "duration": 2,
+      "text": "i'm paranoid i made you up",
+      "words": [
+        {
+          "text": "i'm",
+          "time": 86.73,
+          "endTime": 86.91,
+          "duration": 0.18
+        },
+        {
+          "text": "paranoid",
+          "time": 86.91,
+          "endTime": 87.62,
+          "duration": 0.71
+        },
+        {
+          "text": "i",
+          "time": 87.62,
+          "endTime": 87.81,
+          "duration": 0.19
+        },
+        {
+          "text": "made",
+          "time": 87.81,
+          "endTime": 88.1,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 88.1,
+          "endTime": 88.31,
+          "duration": 0.21
+        },
+        {
+          "text": "up",
+          "time": 88.31,
+          "endTime": 88.73,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 88.99,
+      "endTime": 90.75,
+      "duration": 1.76,
+      "text": "yeah, i'd love it if you walked me home",
+      "words": [
+        {
+          "text": "yeah,",
+          "time": 88.99,
+          "endTime": 89.17,
+          "duration": 0.18
+        },
+        {
+          "text": "i'd",
+          "time": 89.17,
+          "endTime": 89.29,
+          "duration": 0.12
+        },
+        {
+          "text": "love",
+          "time": 89.29,
+          "endTime": 89.39,
+          "duration": 0.1
+        },
+        {
+          "text": "it",
+          "time": 89.39,
+          "endTime": 89.52,
+          "duration": 0.13
+        },
+        {
+          "text": "if",
+          "time": 89.52,
+          "endTime": 89.64,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "time": 89.64,
+          "endTime": 89.79,
+          "duration": 0.15
+        },
+        {
+          "text": "walked",
+          "time": 89.79,
+          "endTime": 90.07,
+          "duration": 0.28
+        },
+        {
+          "text": "me",
+          "time": 90.07,
+          "endTime": 90.22,
+          "duration": 0.15
+        },
+        {
+          "text": "home",
+          "time": 90.22,
+          "endTime": 90.75,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 90.85,
+      "endTime": 92.53,
+      "duration": 1.68,
+      "text": "if you promised we could go real slow",
+      "words": [
+        {
+          "text": "if",
+          "time": 90.85,
+          "endTime": 90.97,
+          "duration": 0.12
+        },
+        {
+          "text": "you",
+          "time": 90.97,
+          "endTime": 91.14,
+          "duration": 0.17
+        },
+        {
+          "text": "promised",
+          "time": 91.14,
+          "endTime": 91.35,
+          "duration": 0.21
+        },
+        {
+          "text": "we",
+          "time": 91.35,
+          "endTime": 91.52,
+          "duration": 0.17
+        },
+        {
+          "text": "could",
+          "time": 91.52,
+          "endTime": 91.65,
+          "duration": 0.13
+        },
+        {
+          "text": "go",
+          "time": 91.65,
+          "endTime": 91.82,
+          "duration": 0.17
+        },
+        {
+          "text": "real",
+          "time": 91.82,
+          "endTime": 92.05,
+          "duration": 0.23
+        },
+        {
+          "text": "slow",
+          "time": 92.05,
+          "endTime": 92.53,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 92.7,
+      "endTime": 94.09,
+      "duration": 1.39,
+      "text": "'cause i got chewing gum",
+      "words": [
+        {
+          "text": "'cause",
+          "time": 92.7,
+          "endTime": 92.94,
+          "duration": 0.24
+        },
+        {
+          "text": "i",
+          "time": 92.94,
+          "endTime": 93.08,
+          "duration": 0.14
+        },
+        {
+          "text": "got",
+          "time": 93.08,
+          "endTime": 93.39,
+          "duration": 0.31
+        },
+        {
+          "text": "chewing",
+          "time": 93.39,
+          "endTime": 93.69,
+          "duration": 0.3
+        },
+        {
+          "text": "gum",
+          "time": 93.69,
+          "endTime": 94.09,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 94.09,
+      "endTime": 95.92,
+      "duration": 1.83,
+      "text": "and a bunch of stuff i'd like to know",
+      "words": [
+        {
+          "text": "and",
+          "time": 94.09,
+          "endTime": 94.26,
+          "duration": 0.17
+        },
+        {
+          "text": "a",
+          "time": 94.26,
+          "endTime": 94.36,
+          "duration": 0.1
+        },
+        {
+          "text": "bunch",
+          "time": 94.36,
+          "endTime": 94.56,
+          "duration": 0.2
+        },
+        {
+          "text": "of",
+          "time": 94.56,
+          "endTime": 94.71,
+          "duration": 0.15
+        },
+        {
+          "text": "stuff",
+          "time": 94.71,
+          "endTime": 95.03,
+          "duration": 0.32
+        },
+        {
+          "text": "i'd",
+          "time": 95.03,
+          "endTime": 95.21,
+          "duration": 0.18
+        },
+        {
+          "text": "like",
+          "time": 95.21,
+          "endTime": 95.43,
+          "duration": 0.22
+        },
+        {
+          "text": "to",
+          "time": 95.43,
+          "endTime": 95.61,
+          "duration": 0.18
+        },
+        {
+          "text": "know",
+          "time": 95.61,
+          "endTime": 95.92,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "time": 95.92,
+      "endTime": 97.87,
+      "duration": 1.95,
+      "text": "like, have you ever been to japan?",
+      "words": [
+        {
+          "text": "like,",
+          "time": 95.92,
+          "endTime": 96.4,
+          "duration": 0.48
+        },
+        {
+          "text": "have",
+          "time": 96.47,
+          "endTime": 96.62,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "time": 96.62,
+          "endTime": 96.75,
+          "duration": 0.13
+        },
+        {
+          "text": "ever",
+          "time": 96.75,
+          "endTime": 96.88,
+          "duration": 0.13
+        },
+        {
+          "text": "been",
+          "time": 96.88,
+          "endTime": 97.13,
+          "duration": 0.25
+        },
+        {
+          "text": "to",
+          "time": 97.13,
+          "endTime": 97.33,
+          "duration": 0.2
+        },
+        {
+          "text": "japan?",
+          "time": 97.33,
+          "endTime": 97.87,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 97.87,
+      "endTime": 99.75,
+      "duration": 1.88,
+      "text": "or taken that eurostar to france?",
+      "words": [
+        {
+          "text": "or",
+          "time": 97.87,
+          "endTime": 98.08,
+          "duration": 0.21
+        },
+        {
+          "text": "taken",
+          "time": 98.08,
+          "endTime": 98.3,
+          "duration": 0.22
+        },
+        {
+          "text": "that",
+          "time": 98.3,
+          "endTime": 98.54,
+          "duration": 0.24
+        },
+        {
+          "text": "eurostar",
+          "time": 98.54,
+          "endTime": 99.07,
+          "duration": 0.53
+        },
+        {
+          "text": "to",
+          "time": 99.07,
+          "endTime": 99.25,
+          "duration": 0.18
+        },
+        {
+          "text": "france?",
+          "time": 99.25,
+          "endTime": 99.75,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 100.02,
+      "endTime": 101.43,
+      "duration": 1.41,
+      "text": "i've been dropping hints all night",
+      "words": [
+        {
+          "text": "i've",
+          "time": 100.02,
+          "endTime": 100.13,
+          "duration": 0.11
+        },
+        {
+          "text": "been",
+          "time": 100.13,
+          "endTime": 100.31,
+          "duration": 0.18
+        },
+        {
+          "text": "dropping",
+          "time": 100.31,
+          "endTime": 100.63,
+          "duration": 0.32
+        },
+        {
+          "text": "hints",
+          "time": 100.63,
+          "endTime": 100.89,
+          "duration": 0.26
+        },
+        {
+          "text": "all",
+          "time": 100.89,
+          "endTime": 101.11,
+          "duration": 0.22
+        },
+        {
+          "text": "night",
+          "time": 101.11,
+          "endTime": 101.43,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 101.43,
+      "endTime": 103.6,
+      "duration": 2.17,
+      "text": "that i'd love it if you held my hand, goddamn",
+      "words": [
+        {
+          "text": "that",
+          "time": 101.43,
+          "endTime": 101.58,
+          "duration": 0.15
+        },
+        {
+          "text": "i'd",
+          "time": 101.58,
+          "endTime": 101.69,
+          "duration": 0.11
+        },
+        {
+          "text": "love",
+          "time": 101.69,
+          "endTime": 101.83,
+          "duration": 0.14
+        },
+        {
+          "text": "it",
+          "time": 101.83,
+          "endTime": 101.95,
+          "duration": 0.12
+        },
+        {
+          "text": "if",
+          "time": 101.95,
+          "endTime": 102.12,
+          "duration": 0.17
+        },
+        {
+          "text": "you",
+          "time": 102.12,
+          "endTime": 102.24,
+          "duration": 0.12
+        },
+        {
+          "text": "held",
+          "time": 102.24,
+          "endTime": 102.44,
+          "duration": 0.2
+        },
+        {
+          "text": "my",
+          "time": 102.44,
+          "endTime": 102.66,
+          "duration": 0.22
+        },
+        {
+          "text": "hand,",
+          "time": 102.66,
+          "endTime": 102.85,
+          "duration": 0.19
+        },
+        {
+          "text": "goddamn",
+          "time": 102.85,
+          "endTime": 103.6,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 103.7,
+      "endTime": 105.42,
+      "duration": 1.72,
+      "text": "and then maybe we could make- makeout",
+      "words": [
+        {
+          "text": "and",
+          "time": 103.7,
+          "endTime": 103.87,
+          "duration": 0.17
+        },
+        {
+          "text": "then",
+          "time": 103.87,
+          "endTime": 103.97,
+          "duration": 0.1
+        },
+        {
+          "text": "maybe",
+          "time": 103.97,
+          "endTime": 104.17,
+          "duration": 0.2
+        },
+        {
+          "text": "we",
+          "time": 104.17,
+          "endTime": 104.31,
+          "duration": 0.14
+        },
+        {
+          "text": "could",
+          "time": 104.31,
+          "endTime": 104.47,
+          "duration": 0.16
+        },
+        {
+          "text": "make-",
+          "time": 104.47,
+          "endTime": 104.67,
+          "duration": 0.2
+        },
+        {
+          "text": "makeout",
+          "time": 104.67,
+          "endTime": 105.42,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 105.52,
+      "endTime": 107.1,
+      "duration": 1.58,
+      "text": "clothes off and fall to the ground",
+      "words": [
+        {
+          "text": "clothes",
+          "time": 105.52,
+          "endTime": 105.81,
+          "duration": 0.29
+        },
+        {
+          "text": "off",
+          "time": 105.81,
+          "endTime": 106.03,
+          "duration": 0.22
+        },
+        {
+          "text": "and",
+          "time": 106.03,
+          "endTime": 106.19,
+          "duration": 0.16
+        },
+        {
+          "text": "fall",
+          "time": 106.19,
+          "endTime": 106.44,
+          "duration": 0.25
+        },
+        {
+          "text": "to",
+          "time": 106.44,
+          "endTime": 106.59,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "time": 106.59,
+          "endTime": 106.69,
+          "duration": 0.1
+        },
+        {
+          "text": "ground",
+          "time": 106.69,
+          "endTime": 107.1,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 107.1,
+      "endTime": 108.72,
+      "duration": 1.62,
+      "text": "let's go steady, let's go out",
+      "words": [
+        {
+          "text": "let's",
+          "time": 107.1,
+          "endTime": 107.37,
+          "duration": 0.27
+        },
+        {
+          "text": "go",
+          "time": 107.37,
+          "endTime": 107.56,
+          "duration": 0.19
+        },
+        {
+          "text": "steady,",
+          "time": 107.56,
+          "endTime": 108.06,
+          "duration": 0.5
+        },
+        {
+          "text": "let's",
+          "time": 108.06,
+          "endTime": 108.27,
+          "duration": 0.21
+        },
+        {
+          "text": "go",
+          "time": 108.27,
+          "endTime": 108.47,
+          "duration": 0.2
+        },
+        {
+          "text": "out",
+          "time": 108.47,
+          "endTime": 108.72,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "time": 108.72,
+      "endTime": 110.78,
+      "duration": 2.06,
+      "text": "and tell the whole damn world how",
+      "words": [
+        {
+          "text": "and",
+          "time": 108.72,
+          "endTime": 108.95,
+          "duration": 0.23
+        },
+        {
+          "text": "tell",
+          "time": 108.95,
+          "endTime": 109.15,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 109.15,
+          "endTime": 109.35,
+          "duration": 0.2
+        },
+        {
+          "text": "whole",
+          "time": 109.35,
+          "endTime": 109.6,
+          "duration": 0.25
+        },
+        {
+          "text": "damn",
+          "time": 109.6,
+          "endTime": 109.9,
+          "duration": 0.3
+        },
+        {
+          "text": "world",
+          "time": 109.9,
+          "endTime": 110.31,
+          "duration": 0.41
+        },
+        {
+          "text": "how",
+          "time": 110.31,
+          "endTime": 110.78,
+          "duration": 0.47
+        }
+      ]
+    },
+    {
+      "time": 110.78,
+      "endTime": 114.04,
+      "duration": 3.26,
+      "text": "one night i was bored in bed",
+      "words": [
+        {
+          "text": "one",
+          "time": 110.78,
+          "endTime": 111.27,
+          "duration": 0.49
+        },
+        {
+          "text": "night",
+          "time": 111.27,
+          "endTime": 111.7,
+          "duration": 0.43
+        },
+        {
+          "text": "i",
+          "time": 111.7,
+          "endTime": 112.18,
+          "duration": 0.48
+        },
+        {
+          "text": "was",
+          "time": 112.18,
+          "endTime": 112.6,
+          "duration": 0.42
+        },
+        {
+          "text": "bored",
+          "time": 112.6,
+          "endTime": 113.08,
+          "duration": 0.48
+        },
+        {
+          "text": "in",
+          "time": 113.08,
+          "endTime": 113.55,
+          "duration": 0.47
+        },
+        {
+          "text": "bed",
+          "time": 113.55,
+          "endTime": 114.04,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 114.04,
+      "endTime": 117.69,
+      "duration": 3.65,
+      "text": "and stalked you on the internet",
+      "words": [
+        {
+          "text": "and",
+          "time": 114.04,
+          "endTime": 114.46,
+          "duration": 0.42
+        },
+        {
+          "text": "stalked",
+          "time": 114.46,
+          "endTime": 114.95,
+          "duration": 0.49
+        },
+        {
+          "text": "you",
+          "time": 114.95,
+          "endTime": 115.41,
+          "duration": 0.46
+        },
+        {
+          "text": "on",
+          "time": 115.41,
+          "endTime": 115.86,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "time": 115.86,
+          "endTime": 116.32,
+          "duration": 0.46
+        },
+        {
+          "text": "internet",
+          "time": 116.32,
+          "endTime": 117.69,
+          "duration": 1.37
+        }
+      ]
+    },
+    {
+      "time": 117.69,
+      "endTime": 121.4,
+      "duration": 3.71,
+      "text": "it's feminine intuition",
+      "words": [
+        {
+          "text": "it's",
+          "time": 117.69,
+          "endTime": 118.1,
+          "duration": 0.41
+        },
+        {
+          "text": "feminine",
+          "time": 118.17,
+          "endTime": 119.5,
+          "duration": 1.33
+        },
+        {
+          "text": "intuition",
+          "time": 119.5,
+          "endTime": 121.4,
+          "duration": 1.9
+        }
+      ]
+    },
+    {
+      "time": 121.4,
+      "endTime": 125.15,
+      "duration": 3.75,
+      "text": "'cause i always had a vision of us standing like this",
+      "words": [
+        {
+          "text": "'cause",
+          "time": 121.4,
+          "endTime": 121.63,
+          "duration": 0.23
+        },
+        {
+          "text": "i",
+          "time": 121.63,
+          "endTime": 121.85,
+          "duration": 0.22
+        },
+        {
+          "text": "always",
+          "time": 121.85,
+          "endTime": 122.26,
+          "duration": 0.41
+        },
+        {
+          "text": "had",
+          "time": 122.26,
+          "endTime": 122.53,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "time": 122.53,
+          "endTime": 122.75,
+          "duration": 0.22
+        },
+        {
+          "text": "vision",
+          "time": 122.75,
+          "endTime": 123.18,
+          "duration": 0.43
+        },
+        {
+          "text": "of",
+          "time": 123.18,
+          "endTime": 123.48,
+          "duration": 0.3
+        },
+        {
+          "text": "us",
+          "time": 123.48,
+          "endTime": 123.73,
+          "duration": 0.25
+        },
+        {
+          "text": "standing",
+          "time": 123.73,
+          "endTime": 124.16,
+          "duration": 0.43
+        },
+        {
+          "text": "like",
+          "time": 124.16,
+          "endTime": 124.63,
+          "duration": 0.47
+        },
+        {
+          "text": "this",
+          "time": 124.63,
+          "endTime": 125.15,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 125.15,
+      "endTime": 128.81,
+      "duration": 3.66,
+      "text": "all pressed up in the bathroom line",
+      "words": [
+        {
+          "text": "all",
+          "time": 125.15,
+          "endTime": 125.59,
+          "duration": 0.44
+        },
+        {
+          "text": "pressed",
+          "time": 125.59,
+          "endTime": 126.06,
+          "duration": 0.47
+        },
+        {
+          "text": "up",
+          "time": 126.06,
+          "endTime": 126.53,
+          "duration": 0.47
+        },
+        {
+          "text": "in",
+          "time": 126.53,
+          "endTime": 126.96,
+          "duration": 0.43
+        },
+        {
+          "text": "the",
+          "time": 126.96,
+          "endTime": 127.39,
+          "duration": 0.43
+        },
+        {
+          "text": "bathroom",
+          "time": 127.39,
+          "endTime": 128.32,
+          "duration": 0.93
+        },
+        {
+          "text": "line",
+          "time": 128.32,
+          "endTime": 128.81,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 128.81,
+      "endTime": 132.5,
+      "duration": 3.69,
+      "text": "you're looking like an angel on the walls of versailles",
+      "words": [
+        {
+          "text": "you're",
+          "time": 128.81,
+          "endTime": 129.27,
+          "duration": 0.46
+        },
+        {
+          "text": "looking",
+          "time": 129.27,
+          "endTime": 129.71,
+          "duration": 0.44
+        },
+        {
+          "text": "like",
+          "time": 129.71,
+          "endTime": 129.94,
+          "duration": 0.23
+        },
+        {
+          "text": "an",
+          "time": 129.94,
+          "endTime": 130.18,
+          "duration": 0.24
+        },
+        {
+          "text": "angel",
+          "time": 130.18,
+          "endTime": 130.61,
+          "duration": 0.43
+        },
+        {
+          "text": "on",
+          "time": 130.61,
+          "endTime": 130.86,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 130.86,
+          "endTime": 131.09,
+          "duration": 0.23
+        },
+        {
+          "text": "walls",
+          "time": 131.09,
+          "endTime": 131.34,
+          "duration": 0.25
+        },
+        {
+          "text": "of",
+          "time": 131.34,
+          "endTime": 131.57,
+          "duration": 0.23
+        },
+        {
+          "text": "versailles",
+          "time": 131.57,
+          "endTime": 132.5,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 132.51,
+      "endTime": 136.2,
+      "duration": 3.69,
+      "text": "the most alive i've ever been",
+      "words": [
+        {
+          "text": "the",
+          "time": 132.51,
+          "endTime": 132.96,
+          "duration": 0.45
+        },
+        {
+          "text": "most",
+          "time": 132.96,
+          "endTime": 133.41,
+          "duration": 0.45
+        },
+        {
+          "text": "alive",
+          "time": 133.41,
+          "endTime": 134.32,
+          "duration": 0.91
+        },
+        {
+          "text": "i've",
+          "time": 134.32,
+          "endTime": 134.78,
+          "duration": 0.46
+        },
+        {
+          "text": "ever",
+          "time": 134.78,
+          "endTime": 135.59,
+          "duration": 0.81
+        },
+        {
+          "text": "been",
+          "time": 135.59,
+          "endTime": 136.2,
+          "duration": 0.61
+        }
+      ]
+    },
+    {
+      "time": 136.2,
+      "endTime": 140.32,
+      "duration": 4.12,
+      "text": "but kiss me and i might—",
+      "words": [
+        {
+          "text": "but",
+          "time": 136.2,
+          "endTime": 136.57,
+          "duration": 0.37
+        },
+        {
+          "text": "kiss",
+          "time": 136.65,
+          "endTime": 137.08,
+          "duration": 0.43
+        },
+        {
+          "text": "me",
+          "time": 137.08,
+          "endTime": 137.53,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 137.53,
+          "endTime": 137.97,
+          "duration": 0.44
+        },
+        {
+          "text": "i",
+          "time": 137.97,
+          "endTime": 138.4,
+          "duration": 0.43
+        },
+        {
+          "text": "might—",
+          "time": 138.4,
+          "endTime": 140.32,
+          "duration": 1.92
+        }
+      ]
+    },
+    {
+      "time": 140.32,
+      "endTime": 143.54,
+      "duration": 3.22,
+      "text": "pisces and a gemini",
+      "words": [
+        {
+          "text": "pisces",
+          "time": 140.32,
+          "endTime": 141.38,
+          "duration": 1.06
+        },
+        {
+          "text": "and",
+          "time": 141.49,
+          "endTime": 141.81,
+          "duration": 0.32
+        },
+        {
+          "text": "a",
+          "time": 141.94,
+          "endTime": 142.16,
+          "duration": 0.22
+        },
+        {
+          "text": "gemini",
+          "time": 142.16,
+          "endTime": 143.54,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 143.54,
+      "endTime": 147.71,
+      "duration": 4.17,
+      "text": "but i think we might go really nice together",
+      "words": [
+        {
+          "text": "but",
+          "time": 143.54,
+          "endTime": 143.85,
+          "duration": 0.31
+        },
+        {
+          "text": "i",
+          "time": 143.85,
+          "endTime": 144.07,
+          "duration": 0.22
+        },
+        {
+          "text": "think",
+          "time": 144.07,
+          "endTime": 144.29,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 144.29,
+          "endTime": 144.5,
+          "duration": 0.21
+        },
+        {
+          "text": "might",
+          "time": 144.5,
+          "endTime": 145.01,
+          "duration": 0.51
+        },
+        {
+          "text": "go",
+          "time": 145.11,
+          "endTime": 145.41,
+          "duration": 0.3
+        },
+        {
+          "text": "really",
+          "time": 145.41,
+          "endTime": 145.86,
+          "duration": 0.45
+        },
+        {
+          "text": "nice",
+          "time": 145.86,
+          "endTime": 146.29,
+          "duration": 0.43
+        },
+        {
+          "text": "together",
+          "time": 146.29,
+          "endTime": 147.71,
+          "duration": 1.42
+        }
+      ]
+    },
+    {
+      "time": 147.71,
+      "endTime": 150.94,
+      "duration": 3.23,
+      "text": "if you let me stay the night",
+      "words": [
+        {
+          "text": "if",
+          "time": 147.71,
+          "endTime": 148.1,
+          "duration": 0.39
+        },
+        {
+          "text": "you",
+          "time": 148.1,
+          "endTime": 148.67,
+          "duration": 0.57
+        },
+        {
+          "text": "let",
+          "time": 148.85,
+          "endTime": 149.31,
+          "duration": 0.46
+        },
+        {
+          "text": "me",
+          "time": 149.31,
+          "endTime": 149.58,
+          "duration": 0.27
+        },
+        {
+          "text": "stay",
+          "time": 149.58,
+          "endTime": 150.01,
+          "duration": 0.43
+        },
+        {
+          "text": "the",
+          "time": 150.01,
+          "endTime": 150.49,
+          "duration": 0.48
+        },
+        {
+          "text": "night",
+          "time": 150.49,
+          "endTime": 150.94,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 150.94,
+      "endTime": 155.05,
+      "duration": 4.11,
+      "text": "well, i think i might just have to stay forever",
+      "words": [
+        {
+          "text": "well,",
+          "time": 150.94,
+          "endTime": 151.24,
+          "duration": 0.3
+        },
+        {
+          "text": "i",
+          "time": 151.24,
+          "endTime": 151.44,
+          "duration": 0.2
+        },
+        {
+          "text": "think",
+          "time": 151.44,
+          "endTime": 151.65,
+          "duration": 0.21
+        },
+        {
+          "text": "i",
+          "time": 151.65,
+          "endTime": 151.89,
+          "duration": 0.24
+        },
+        {
+          "text": "might",
+          "time": 151.89,
+          "endTime": 152.46,
+          "duration": 0.57
+        },
+        {
+          "text": "just",
+          "time": 152.5,
+          "endTime": 152.8,
+          "duration": 0.3
+        },
+        {
+          "text": "have",
+          "time": 152.8,
+          "endTime": 153.04,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "time": 153.04,
+          "endTime": 153.29,
+          "duration": 0.25
+        },
+        {
+          "text": "stay",
+          "time": 153.29,
+          "endTime": 153.67,
+          "duration": 0.38
+        },
+        {
+          "text": "forever",
+          "time": 153.67,
+          "endTime": 155.05,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 155.05,
+      "endTime": 158.31,
+      "duration": 3.26,
+      "text": "pisces and a gemini",
+      "words": [
+        {
+          "text": "pisces",
+          "time": 155.05,
+          "endTime": 156.11,
+          "duration": 1.06
+        },
+        {
+          "text": "and",
+          "time": 156.3,
+          "endTime": 156.7,
+          "duration": 0.4
+        },
+        {
+          "text": "a",
+          "time": 156.7,
+          "endTime": 156.95,
+          "duration": 0.25
+        },
+        {
+          "text": "gemini",
+          "time": 156.95,
+          "endTime": 158.31,
+          "duration": 1.36
+        }
+      ]
+    },
+    {
+      "time": 158.31,
+      "endTime": 162.46,
+      "duration": 4.15,
+      "text": "but i think we might go really nice together",
+      "words": [
+        {
+          "text": "but",
+          "time": 158.31,
+          "endTime": 158.63,
+          "duration": 0.32
+        },
+        {
+          "text": "i",
+          "time": 158.63,
+          "endTime": 158.84,
+          "duration": 0.21
+        },
+        {
+          "text": "think",
+          "time": 158.84,
+          "endTime": 159.06,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 159.06,
+          "endTime": 159.32,
+          "duration": 0.26
+        },
+        {
+          "text": "might",
+          "time": 159.32,
+          "endTime": 159.82,
+          "duration": 0.5
+        },
+        {
+          "text": "go",
+          "time": 159.94,
+          "endTime": 160.26,
+          "duration": 0.32
+        },
+        {
+          "text": "really",
+          "time": 160.26,
+          "endTime": 160.66,
+          "duration": 0.4
+        },
+        {
+          "text": "nice",
+          "time": 160.66,
+          "endTime": 161.02,
+          "duration": 0.36
+        },
+        {
+          "text": "together",
+          "time": 161.02,
+          "endTime": 162.46,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 162.46,
+      "endTime": 165.69,
+      "duration": 3.23,
+      "text": "if you let me stay the night",
+      "words": [
+        {
+          "text": "if",
+          "time": 162.46,
+          "endTime": 162.96,
+          "duration": 0.5
+        },
+        {
+          "text": "you",
+          "time": 162.96,
+          "endTime": 163.46,
+          "duration": 0.5
+        },
+        {
+          "text": "let",
+          "time": 163.65,
+          "endTime": 164.1,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "time": 164.1,
+          "endTime": 164.34,
+          "duration": 0.24
+        },
+        {
+          "text": "stay",
+          "time": 164.34,
+          "endTime": 164.78,
+          "duration": 0.44
+        },
+        {
+          "text": "the",
+          "time": 164.78,
+          "endTime": 165.21,
+          "duration": 0.43
+        },
+        {
+          "text": "night",
+          "time": 165.21,
+          "endTime": 165.69,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 165.69,
+      "endTime": 169.82,
+      "duration": 4.13,
+      "text": "well, i think i might just have to stay forever",
+      "words": [
+        {
+          "text": "well,",
+          "time": 165.69,
+          "endTime": 166.01,
+          "duration": 0.32
+        },
+        {
+          "text": "i",
+          "time": 166.01,
+          "endTime": 166.21,
+          "duration": 0.2
+        },
+        {
+          "text": "think",
+          "time": 166.21,
+          "endTime": 166.44,
+          "duration": 0.23
+        },
+        {
+          "text": "i",
+          "time": 166.44,
+          "endTime": 166.67,
+          "duration": 0.23
+        },
+        {
+          "text": "might",
+          "time": 166.67,
+          "endTime": 167.22,
+          "duration": 0.55
+        },
+        {
+          "text": "just",
+          "time": 167.29,
+          "endTime": 167.56,
+          "duration": 0.27
+        },
+        {
+          "text": "have",
+          "time": 167.56,
+          "endTime": 167.77,
+          "duration": 0.21
+        },
+        {
+          "text": "to",
+          "time": 167.77,
+          "endTime": 168.02,
+          "duration": 0.25
+        },
+        {
+          "text": "stay",
+          "time": 168.02,
+          "endTime": 168.46,
+          "duration": 0.44
+        },
+        {
+          "text": "forever",
+          "time": 168.46,
+          "endTime": 169.82,
+          "duration": 1.36
+        }
+      ]
+    },
+    {
+      "time": 183.72,
+      "endTime": 187.95,
+      "duration": 4.23,
+      "text": "oh, one night i was bored in bed",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 183.72,
+          "endTime": 184.68,
+          "duration": 0.96
+        },
+        {
+          "text": "one",
+          "time": 184.68,
+          "endTime": 185.16,
+          "duration": 0.48
+        },
+        {
+          "text": "night",
+          "time": 185.16,
+          "endTime": 185.59,
+          "duration": 0.43
+        },
+        {
+          "text": "i",
+          "time": 185.59,
+          "endTime": 186.06,
+          "duration": 0.47
+        },
+        {
+          "text": "was",
+          "time": 186.06,
+          "endTime": 186.49,
+          "duration": 0.43
+        },
+        {
+          "text": "bored",
+          "time": 186.49,
+          "endTime": 186.99,
+          "duration": 0.5
+        },
+        {
+          "text": "in",
+          "time": 186.99,
+          "endTime": 187.44,
+          "duration": 0.45
+        },
+        {
+          "text": "bed",
+          "time": 187.44,
+          "endTime": 187.95,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 187.95,
+      "endTime": 191.59,
+      "duration": 3.64,
+      "text": "and stalked you on the internet",
+      "words": [
+        {
+          "text": "and",
+          "time": 187.95,
+          "endTime": 188.34,
+          "duration": 0.39
+        },
+        {
+          "text": "stalked",
+          "time": 188.34,
+          "endTime": 188.86,
+          "duration": 0.52
+        },
+        {
+          "text": "you",
+          "time": 188.86,
+          "endTime": 189.35,
+          "duration": 0.49
+        },
+        {
+          "text": "on",
+          "time": 189.35,
+          "endTime": 189.71,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "time": 189.71,
+          "endTime": 190.28,
+          "duration": 0.57
+        },
+        {
+          "text": "internet",
+          "time": 190.28,
+          "endTime": 191.59,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 191.59,
+      "endTime": 195.25,
+      "duration": 3.66,
+      "text": "it's feminine intuition",
+      "words": [
+        {
+          "text": "it's",
+          "time": 191.59,
+          "endTime": 191.94,
+          "duration": 0.35
+        },
+        {
+          "text": "feminine",
+          "time": 192.08,
+          "endTime": 193.42,
+          "duration": 1.34
+        },
+        {
+          "text": "intuition",
+          "time": 193.42,
+          "endTime": 195.25,
+          "duration": 1.83
+        }
+      ]
+    },
+    {
+      "time": 195.25,
+      "endTime": 199.01,
+      "duration": 3.76,
+      "text": "'cause i always had a vision of us standing like this",
+      "words": [
+        {
+          "text": "'cause",
+          "time": 195.25,
+          "endTime": 195.55,
+          "duration": 0.3
+        },
+        {
+          "text": "i",
+          "time": 195.55,
+          "endTime": 195.7,
+          "duration": 0.15
+        },
+        {
+          "text": "always",
+          "time": 195.7,
+          "endTime": 196.15,
+          "duration": 0.45
+        },
+        {
+          "text": "had",
+          "time": 196.15,
+          "endTime": 196.4,
+          "duration": 0.25
+        },
+        {
+          "text": "a",
+          "time": 196.4,
+          "endTime": 196.63,
+          "duration": 0.23
+        },
+        {
+          "text": "vision",
+          "time": 196.63,
+          "endTime": 197.08,
+          "duration": 0.45
+        },
+        {
+          "text": "of",
+          "time": 197.08,
+          "endTime": 197.35,
+          "duration": 0.27
+        },
+        {
+          "text": "us",
+          "time": 197.35,
+          "endTime": 197.58,
+          "duration": 0.23
+        },
+        {
+          "text": "standing",
+          "time": 197.58,
+          "endTime": 198.03,
+          "duration": 0.45
+        },
+        {
+          "text": "like",
+          "time": 198.03,
+          "endTime": 198.47,
+          "duration": 0.44
+        },
+        {
+          "text": "this",
+          "time": 198.47,
+          "endTime": 199.01,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 199.01,
+      "endTime": 202.64,
+      "duration": 3.63,
+      "text": "all pressed up in the bathroom line",
+      "words": [
+        {
+          "text": "all",
+          "time": 199.01,
+          "endTime": 199.44,
+          "duration": 0.43
+        },
+        {
+          "text": "pressed",
+          "time": 199.44,
+          "endTime": 199.89,
+          "duration": 0.45
+        },
+        {
+          "text": "up",
+          "time": 199.89,
+          "endTime": 200.36,
+          "duration": 0.47
+        },
+        {
+          "text": "in",
+          "time": 200.36,
+          "endTime": 200.81,
+          "duration": 0.45
+        },
+        {
+          "text": "the",
+          "time": 200.81,
+          "endTime": 201.24,
+          "duration": 0.43
+        },
+        {
+          "text": "bathroom",
+          "time": 201.24,
+          "endTime": 202.13,
+          "duration": 0.89
+        },
+        {
+          "text": "line",
+          "time": 202.13,
+          "endTime": 202.64,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 202.64,
+      "endTime": 206.34,
+      "duration": 3.7,
+      "text": "you're looking like an angel on the walls of versailles",
+      "words": [
+        {
+          "text": "you're",
+          "time": 202.64,
+          "endTime": 203.13,
+          "duration": 0.49
+        },
+        {
+          "text": "looking",
+          "time": 203.13,
+          "endTime": 203.58,
+          "duration": 0.45
+        },
+        {
+          "text": "like",
+          "time": 203.58,
+          "endTime": 203.81,
+          "duration": 0.23
+        },
+        {
+          "text": "an",
+          "time": 203.81,
+          "endTime": 204.04,
+          "duration": 0.23
+        },
+        {
+          "text": "angel",
+          "time": 204.04,
+          "endTime": 204.48,
+          "duration": 0.44
+        },
+        {
+          "text": "on",
+          "time": 204.48,
+          "endTime": 204.74,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 204.74,
+          "endTime": 204.96,
+          "duration": 0.22
+        },
+        {
+          "text": "walls",
+          "time": 204.96,
+          "endTime": 205.19,
+          "duration": 0.23
+        },
+        {
+          "text": "of",
+          "time": 205.19,
+          "endTime": 205.42,
+          "duration": 0.23
+        },
+        {
+          "text": "versailles",
+          "time": 205.42,
+          "endTime": 206.34,
+          "duration": 0.92
+        }
+      ]
+    },
+    {
+      "time": 206.34,
+      "endTime": 210,
+      "duration": 3.66,
+      "text": "the most alive i've ever been",
+      "words": [
+        {
+          "text": "the",
+          "time": 206.34,
+          "endTime": 206.81,
+          "duration": 0.47
+        },
+        {
+          "text": "most",
+          "time": 206.81,
+          "endTime": 207.22,
+          "duration": 0.41
+        },
+        {
+          "text": "alive",
+          "time": 207.22,
+          "endTime": 208.21,
+          "duration": 0.99
+        },
+        {
+          "text": "i've",
+          "time": 208.21,
+          "endTime": 208.67,
+          "duration": 0.46
+        },
+        {
+          "text": "ever",
+          "time": 208.67,
+          "endTime": 209.47,
+          "duration": 0.8
+        },
+        {
+          "text": "been",
+          "time": 209.47,
+          "endTime": 210,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 210,
+      "endTime": 213.85,
+      "duration": 3.85,
+      "text": "but kiss me and i might—",
+      "words": [
+        {
+          "text": "but",
+          "time": 210,
+          "endTime": 210.48,
+          "duration": 0.48
+        },
+        {
+          "text": "kiss",
+          "time": 210.48,
+          "endTime": 210.93,
+          "duration": 0.45
+        },
+        {
+          "text": "me",
+          "time": 210.93,
+          "endTime": 211.38,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 211.38,
+          "endTime": 211.85,
+          "duration": 0.47
+        },
+        {
+          "text": "i",
+          "time": 211.85,
+          "endTime": 212.28,
+          "duration": 0.43
+        },
+        {
+          "text": "might—",
+          "time": 212.28,
+          "endTime": 213.85,
+          "duration": 1.57
+        }
+      ]
+    },
+    {
+      "time": 214.12,
+      "endTime": 217.62,
+      "duration": 3.5,
+      "text": "kiss me and i might—",
+      "words": [
+        {
+          "text": "kiss",
+          "time": 214.12,
+          "endTime": 214.7,
+          "duration": 0.58
+        },
+        {
+          "text": "me",
+          "time": 214.7,
+          "endTime": 215.12,
+          "duration": 0.42
+        },
+        {
+          "text": "and",
+          "time": 215.12,
+          "endTime": 215.49,
+          "duration": 0.37
+        },
+        {
+          "text": "i",
+          "time": 215.49,
+          "endTime": 215.9,
+          "duration": 0.41
+        },
+        {
+          "text": "might—",
+          "time": 215.9,
+          "endTime": 217.62,
+          "duration": 1.72
+        }
+      ]
+    },
+    {
+      "time": 217.81,
+      "endTime": 222.47,
+      "duration": 4.66,
+      "text": "kiss me and i might drop dead",
+      "words": [
+        {
+          "text": "kiss",
+          "time": 217.81,
+          "endTime": 218.33,
+          "duration": 0.52
+        },
+        {
+          "text": "me",
+          "time": 218.33,
+          "endTime": 218.78,
+          "duration": 0.45
+        },
+        {
+          "text": "and",
+          "time": 218.78,
+          "endTime": 219.23,
+          "duration": 0.45
+        },
+        {
+          "text": "i",
+          "time": 219.23,
+          "endTime": 219.64,
+          "duration": 0.41
+        },
+        {
+          "text": "might",
+          "time": 219.64,
+          "endTime": 220.16,
+          "duration": 0.52
+        },
+        {
+          "text": "drop",
+          "time": 220.16,
+          "endTime": 220.68,
+          "duration": 0.52
+        },
+        {
+          "text": "dead",
+          "time": 220.68,
+          "endTime": 222.47,
+          "duration": 1.79
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\ni know that the bar closes at 11\nbut i hope you never finish that beer\nyou know all the words to \"just like heaven\"\nand i know why he wrote them\nnow that you're standing right here\noh, one night i was bored in bed\nand stalked you on the internet\nit's feminine intuition\n'cause i always had a vision of us standing like this\nall pressed up in the bathroom line\nyou're looking like an angel on the walls of versailles\nthe most alive i've ever been\nbut kiss me and i might drop dead\nand i feel like i might throw up\nleft hook, right punch to the gut\nyou're so, so pretty, boy\ni'm paranoid i made you up\nyeah, i'd love it if you walked me home\nif you promised we could go real slow\n'cause i got chewing gum\nand a bunch of stuff i'd like to know\nlike, have you ever been to japan?\nor taken that eurostar to france?\ni've been dropping hints all night\nthat i'd love it if you held my hand, goddamn\nand then maybe we could make- makeout\nclothes off and fall to the ground\nlet's go steady, let's go out\nand tell the whole damn world how\none night i was bored in bed\nand stalked you on the internet\nit's feminine intuition\n'cause i always had a vision of us standing like this\nall pressed up in the bathroom line\nyou're looking like an angel on the walls of versailles\nthe most alive i've ever been\nbut kiss me and i might—\npisces and a gemini\nbut i think we might go really nice together\nif you let me stay the night\nwell, i think i might just have to stay forever\npisces and a gemini\nbut i think we might go really nice together\nif you let me stay the night\nwell, i think i might just have to stay forever\noh, one night i was bored in bed\nand stalked you on the internet\nit's feminine intuition\n'cause i always had a vision of us standing like this\nall pressed up in the bathroom line\nyou're looking like an angel on the walls of versailles\nthe most alive i've ever been\nbut kiss me and i might—\nkiss me and i might—\nkiss me and i might drop dead"
+}

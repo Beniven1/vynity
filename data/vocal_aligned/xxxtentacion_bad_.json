@@ -1,0 +1,1220 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 2.82,
+      "endTime": 3.39,
+      "duration": 0.57,
+      "text": "Yeah",
+      "words": [
+        {
+          "text": "Yeah",
+          "hasTrailingSpace": false,
+          "time": 2.82,
+          "endTime": 3.39,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 12.27,
+      "endTime": 15.72,
+      "duration": 3.45,
+      "text": "Shawty, heard you bad... word? So profane",
+      "words": [
+        {
+          "text": "Shawty,",
+          "hasTrailingSpace": false,
+          "time": 12.27,
+          "endTime": 12.9,
+          "duration": 0.63
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 12.9,
+          "endTime": 13.14,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 13.14,
+          "endTime": 13.23,
+          "duration": 0.09
+        },
+        {
+          "text": "bad...",
+          "hasTrailingSpace": false,
+          "time": 13.23,
+          "endTime": 14.43,
+          "duration": 1.2
+        },
+        {
+          "text": "word?",
+          "hasTrailingSpace": false,
+          "time": 14.43,
+          "endTime": 14.94,
+          "duration": 0.51
+        },
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 14.94,
+          "endTime": 15.18,
+          "duration": 0.24
+        },
+        {
+          "text": "profane",
+          "hasTrailingSpace": false,
+          "time": 15.18,
+          "endTime": 15.72,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 15.72,
+      "endTime": 19.08,
+      "duration": 3.36,
+      "text": "Somethin'like a bad, word, want your love",
+      "words": [
+        {
+          "text": "Somethin'like",
+          "hasTrailingSpace": true,
+          "time": 15.72,
+          "endTime": 16.47,
+          "duration": 0.75
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 16.47,
+          "endTime": 16.53,
+          "duration": 0.06
+        },
+        {
+          "text": "bad,",
+          "hasTrailingSpace": false,
+          "time": 16.53,
+          "endTime": 17.73,
+          "duration": 1.2
+        },
+        {
+          "text": "word,",
+          "hasTrailingSpace": false,
+          "time": 17.73,
+          "endTime": 18.27,
+          "duration": 0.54
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 18.27,
+          "endTime": 18.51,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 18.51,
+          "endTime": 18.66,
+          "duration": 0.15
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 18.66,
+          "endTime": 19.08,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 19.08,
+      "endTime": 23.37,
+      "duration": 4.29,
+      "text": "Call me when you can, girl, goin'up, goin'down",
+      "words": [
+        {
+          "text": "Call",
+          "hasTrailingSpace": true,
+          "time": 19.08,
+          "endTime": 19.32,
+          "duration": 0.24
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 19.32,
+          "endTime": 19.5,
+          "duration": 0.18
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 19.5,
+          "endTime": 19.74,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 19.74,
+          "endTime": 19.83,
+          "duration": 0.09
+        },
+        {
+          "text": "can,",
+          "hasTrailingSpace": false,
+          "time": 19.83,
+          "endTime": 21.12,
+          "duration": 1.29
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 21.12,
+          "endTime": 21.6,
+          "duration": 0.48
+        },
+        {
+          "text": "goin'up,",
+          "hasTrailingSpace": false,
+          "time": 21.6,
+          "endTime": 22.44,
+          "duration": 0.84
+        },
+        {
+          "text": "goin'down",
+          "hasTrailingSpace": false,
+          "time": 22.44,
+          "endTime": 23.37,
+          "duration": 0.93
+        }
+      ]
+    },
+    {
+      "time": 23.37,
+      "endTime": 25.08,
+      "duration": 1.71,
+      "text": "In and out, turn around",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 23.37,
+          "endTime": 23.55,
+          "duration": 0.18
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 23.55,
+          "endTime": 23.76,
+          "duration": 0.21
+        },
+        {
+          "text": "out,",
+          "hasTrailingSpace": false,
+          "time": 23.76,
+          "endTime": 24.06,
+          "duration": 0.3
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 24.06,
+          "endTime": 24.63,
+          "duration": 0.57
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 24.63,
+          "endTime": 25.08,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 25.5,
+      "endTime": 28.98,
+      "duration": 3.48,
+      "text": "Shawty, heard you bad... word? So profane",
+      "words": [
+        {
+          "text": "Shawty,",
+          "hasTrailingSpace": false,
+          "time": 25.5,
+          "endTime": 26.19,
+          "duration": 0.69
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 26.19,
+          "endTime": 26.4,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 26.4,
+          "endTime": 26.55,
+          "duration": 0.15
+        },
+        {
+          "text": "bad...",
+          "hasTrailingSpace": false,
+          "time": 26.55,
+          "endTime": 27.78,
+          "duration": 1.23
+        },
+        {
+          "text": "word?",
+          "hasTrailingSpace": false,
+          "time": 27.78,
+          "endTime": 28.26,
+          "duration": 0.48
+        },
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 28.26,
+          "endTime": 28.44,
+          "duration": 0.18
+        },
+        {
+          "text": "profane",
+          "hasTrailingSpace": false,
+          "time": 28.44,
+          "endTime": 28.98,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 29.01,
+      "endTime": 32.43,
+      "duration": 3.42,
+      "text": "Somethin'like a bad, word, want your love",
+      "words": [
+        {
+          "text": "Somethin'like",
+          "hasTrailingSpace": true,
+          "time": 29.01,
+          "endTime": 29.85,
+          "duration": 0.84
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 29.85,
+          "endTime": 29.91,
+          "duration": 0.06
+        },
+        {
+          "text": "bad,",
+          "hasTrailingSpace": false,
+          "time": 29.91,
+          "endTime": 31.08,
+          "duration": 1.17
+        },
+        {
+          "text": "word,",
+          "hasTrailingSpace": false,
+          "time": 31.08,
+          "endTime": 31.62,
+          "duration": 0.54
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 31.62,
+          "endTime": 31.83,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 31.83,
+          "endTime": 31.95,
+          "duration": 0.12
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 31.95,
+          "endTime": 32.43,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 32.43,
+      "endTime": 36.63,
+      "duration": 4.2,
+      "text": "Call me when you can, girl, goin'up, goin'down",
+      "words": [
+        {
+          "text": "Call",
+          "hasTrailingSpace": true,
+          "time": 32.43,
+          "endTime": 32.7,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 32.7,
+          "endTime": 32.82,
+          "duration": 0.12
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 32.82,
+          "endTime": 33.12,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 33.12,
+          "endTime": 33.21,
+          "duration": 0.09
+        },
+        {
+          "text": "can,",
+          "hasTrailingSpace": false,
+          "time": 33.21,
+          "endTime": 34.47,
+          "duration": 1.26
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 34.47,
+          "endTime": 34.95,
+          "duration": 0.48
+        },
+        {
+          "text": "goin'up,",
+          "hasTrailingSpace": false,
+          "time": 34.95,
+          "endTime": 35.79,
+          "duration": 0.84
+        },
+        {
+          "text": "goin'down",
+          "hasTrailingSpace": false,
+          "time": 35.79,
+          "endTime": 36.63,
+          "duration": 0.84
+        }
+      ]
+    },
+    {
+      "time": 36.69,
+      "endTime": 41.61,
+      "duration": 4.92,
+      "text": "In and out, turn around, love the way you movin'now",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 36.69,
+          "endTime": 36.93,
+          "duration": 0.24
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 36.93,
+          "endTime": 37.11,
+          "duration": 0.18
+        },
+        {
+          "text": "out,",
+          "hasTrailingSpace": false,
+          "time": 37.11,
+          "endTime": 37.47,
+          "duration": 0.36
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 37.47,
+          "endTime": 37.71,
+          "duration": 0.24
+        },
+        {
+          "text": "around,",
+          "hasTrailingSpace": false,
+          "time": 37.71,
+          "endTime": 38.25,
+          "duration": 0.54
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 38.25,
+          "endTime": 38.52,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 38.52,
+          "endTime": 38.7,
+          "duration": 0.18
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 38.7,
+          "endTime": 38.94,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 38.94,
+          "endTime": 39.03,
+          "duration": 0.09
+        },
+        {
+          "text": "movin'now",
+          "hasTrailingSpace": false,
+          "time": 39.03,
+          "endTime": 41.61,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 41.67,
+      "endTime": 43.29,
+      "duration": 1.62,
+      "text": "I might be insane, yeah",
+      "words": [
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 41.67,
+          "endTime": 41.79,
+          "duration": 0.12
+        },
+        {
+          "text": "might",
+          "hasTrailingSpace": true,
+          "time": 41.79,
+          "endTime": 42.06,
+          "duration": 0.27
+        },
+        {
+          "text": "be",
+          "hasTrailingSpace": true,
+          "time": 42.06,
+          "endTime": 42.27,
+          "duration": 0.21
+        },
+        {
+          "text": "insane,",
+          "hasTrailingSpace": false,
+          "time": 42.27,
+          "endTime": 42.87,
+          "duration": 0.6
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 42.87,
+          "endTime": 43.29,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 43.32,
+      "endTime": 44.94,
+      "duration": 1.62,
+      "text": "But I love the pain, yeah",
+      "words": [
+        {
+          "text": "But",
+          "hasTrailingSpace": true,
+          "time": 43.32,
+          "endTime": 43.53,
+          "duration": 0.21
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 43.53,
+          "endTime": 43.59,
+          "duration": 0.06
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 43.59,
+          "endTime": 43.95,
+          "duration": 0.36
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 43.95,
+          "endTime": 44.04,
+          "duration": 0.09
+        },
+        {
+          "text": "pain,",
+          "hasTrailingSpace": false,
+          "time": 44.04,
+          "endTime": 44.52,
+          "duration": 0.48
+        },
+        {
+          "text": "yeah",
+          "hasTrailingSpace": false,
+          "time": 44.52,
+          "endTime": 44.94,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 44.94,
+      "endTime": 48.6,
+      "duration": 3.66,
+      "text": "Feel it in the brain, yeah-ahh",
+      "words": [
+        {
+          "text": "Feel",
+          "hasTrailingSpace": true,
+          "time": 44.94,
+          "endTime": 45.3,
+          "duration": 0.36
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 45.3,
+          "endTime": 45.48,
+          "duration": 0.18
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 45.48,
+          "endTime": 45.63,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 45.63,
+          "endTime": 45.72,
+          "duration": 0.09
+        },
+        {
+          "text": "brain,",
+          "hasTrailingSpace": false,
+          "time": 45.72,
+          "endTime": 46.23,
+          "duration": 0.51
+        },
+        {
+          "text": "yeah-ahh",
+          "hasTrailingSpace": false,
+          "time": 46.23,
+          "endTime": 48.6,
+          "duration": 2.37
+        }
+      ]
+    },
+    {
+      "time": 49.05,
+      "endTime": 51.57,
+      "duration": 2.52,
+      "text": "Realize she just want me hit it right",
+      "words": [
+        {
+          "text": "Realize",
+          "hasTrailingSpace": true,
+          "time": 49.05,
+          "endTime": 49.37,
+          "duration": 0.32
+        },
+        {
+          "text": "she",
+          "hasTrailingSpace": true,
+          "time": 49.37,
+          "endTime": 49.68,
+          "duration": 0.32
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 49.68,
+          "endTime": 50,
+          "duration": 0.32
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 50,
+          "endTime": 50.31,
+          "duration": 0.32
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 50.31,
+          "endTime": 50.63,
+          "duration": 0.32
+        },
+        {
+          "text": "hit",
+          "hasTrailingSpace": true,
+          "time": 50.63,
+          "endTime": 50.94,
+          "duration": 0.32
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 50.94,
+          "endTime": 51.26,
+          "duration": 0.32
+        },
+        {
+          "text": "right",
+          "hasTrailingSpace": false,
+          "time": 51.26,
+          "endTime": 51.57,
+          "duration": 0.32
+        }
+      ]
+    },
+    {
+      "time": 51.6,
+      "endTime": 52.56,
+      "duration": 0.96,
+      "text": "'Cause I get'em goin'right",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 51.6,
+          "endTime": 51.87,
+          "duration": 0.27
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 51.87,
+          "endTime": 52.02,
+          "duration": 0.15
+        },
+        {
+          "text": "get'em",
+          "hasTrailingSpace": true,
+          "time": 52.02,
+          "endTime": 52.35,
+          "duration": 0.33
+        },
+        {
+          "text": "goin'right",
+          "hasTrailingSpace": false,
+          "time": 52.35,
+          "endTime": 52.56,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "time": 52.56,
+      "endTime": 55.71,
+      "duration": 3.15,
+      "text": "Shawty, heard you bad... word? So profane",
+      "words": [
+        {
+          "text": "Shawty,",
+          "hasTrailingSpace": false,
+          "time": 52.56,
+          "endTime": 53.07,
+          "duration": 0.51
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 53.07,
+          "endTime": 53.16,
+          "duration": 0.09
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 53.16,
+          "endTime": 53.25,
+          "duration": 0.09
+        },
+        {
+          "text": "bad...",
+          "hasTrailingSpace": false,
+          "time": 53.25,
+          "endTime": 54.42,
+          "duration": 1.17
+        },
+        {
+          "text": "word?",
+          "hasTrailingSpace": false,
+          "time": 54.42,
+          "endTime": 54.96,
+          "duration": 0.54
+        },
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 54.96,
+          "endTime": 55.17,
+          "duration": 0.21
+        },
+        {
+          "text": "profane",
+          "hasTrailingSpace": false,
+          "time": 55.17,
+          "endTime": 55.71,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 55.71,
+      "endTime": 59.07,
+      "duration": 3.36,
+      "text": "Somethin'like a bad, word, want your love",
+      "words": [
+        {
+          "text": "Somethin'like",
+          "hasTrailingSpace": true,
+          "time": 55.71,
+          "endTime": 56.46,
+          "duration": 0.75
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 56.46,
+          "endTime": 56.52,
+          "duration": 0.06
+        },
+        {
+          "text": "bad,",
+          "hasTrailingSpace": false,
+          "time": 56.52,
+          "endTime": 57.72,
+          "duration": 1.2
+        },
+        {
+          "text": "word,",
+          "hasTrailingSpace": false,
+          "time": 57.72,
+          "endTime": 58.29,
+          "duration": 0.57
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 58.29,
+          "endTime": 58.53,
+          "duration": 0.24
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 58.53,
+          "endTime": 58.65,
+          "duration": 0.12
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 58.65,
+          "endTime": 59.07,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 59.07,
+      "endTime": 63.3,
+      "duration": 4.23,
+      "text": "Call me when you can, girl, goin'up, goin'down",
+      "words": [
+        {
+          "text": "Call",
+          "hasTrailingSpace": true,
+          "time": 59.07,
+          "endTime": 59.34,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 59.34,
+          "endTime": 59.49,
+          "duration": 0.15
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 59.49,
+          "endTime": 59.73,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 59.73,
+          "endTime": 59.85,
+          "duration": 0.12
+        },
+        {
+          "text": "can,",
+          "hasTrailingSpace": false,
+          "time": 59.85,
+          "endTime": 61.11,
+          "duration": 1.26
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 61.11,
+          "endTime": 61.62,
+          "duration": 0.51
+        },
+        {
+          "text": "goin'up,",
+          "hasTrailingSpace": false,
+          "time": 61.62,
+          "endTime": 62.43,
+          "duration": 0.81
+        },
+        {
+          "text": "goin'down",
+          "hasTrailingSpace": false,
+          "time": 62.43,
+          "endTime": 63.3,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 63.33,
+      "endTime": 65.16,
+      "duration": 1.83,
+      "text": "In and out, turn around",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 63.33,
+          "endTime": 63.54,
+          "duration": 0.21
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 63.54,
+          "endTime": 63.78,
+          "duration": 0.24
+        },
+        {
+          "text": "out,",
+          "hasTrailingSpace": false,
+          "time": 63.78,
+          "endTime": 64.05,
+          "duration": 0.27
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 64.05,
+          "endTime": 64.65,
+          "duration": 0.6
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 64.65,
+          "endTime": 65.16,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 65.49,
+      "endTime": 69.03,
+      "duration": 3.54,
+      "text": "Shawty, heard you bad... word? So profane",
+      "words": [
+        {
+          "text": "Shawty,",
+          "hasTrailingSpace": false,
+          "time": 65.49,
+          "endTime": 66.18,
+          "duration": 0.69
+        },
+        {
+          "text": "heard",
+          "hasTrailingSpace": true,
+          "time": 66.18,
+          "endTime": 66.39,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 66.39,
+          "endTime": 66.57,
+          "duration": 0.18
+        },
+        {
+          "text": "bad...",
+          "hasTrailingSpace": false,
+          "time": 66.57,
+          "endTime": 67.8,
+          "duration": 1.23
+        },
+        {
+          "text": "word?",
+          "hasTrailingSpace": false,
+          "time": 67.8,
+          "endTime": 68.28,
+          "duration": 0.48
+        },
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 68.28,
+          "endTime": 68.46,
+          "duration": 0.18
+        },
+        {
+          "text": "profane",
+          "hasTrailingSpace": false,
+          "time": 68.46,
+          "endTime": 69.03,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 69.03,
+      "endTime": 72.42,
+      "duration": 3.39,
+      "text": "Somethin'like a bad, word, want your love",
+      "words": [
+        {
+          "text": "Somethin'like",
+          "hasTrailingSpace": true,
+          "time": 69.03,
+          "endTime": 69.84,
+          "duration": 0.81
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 69.84,
+          "endTime": 69.93,
+          "duration": 0.09
+        },
+        {
+          "text": "bad,",
+          "hasTrailingSpace": false,
+          "time": 69.93,
+          "endTime": 71.1,
+          "duration": 1.17
+        },
+        {
+          "text": "word,",
+          "hasTrailingSpace": false,
+          "time": 71.1,
+          "endTime": 71.61,
+          "duration": 0.51
+        },
+        {
+          "text": "want",
+          "hasTrailingSpace": true,
+          "time": 71.61,
+          "endTime": 71.82,
+          "duration": 0.21
+        },
+        {
+          "text": "your",
+          "hasTrailingSpace": true,
+          "time": 71.82,
+          "endTime": 71.97,
+          "duration": 0.15
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": false,
+          "time": 71.97,
+          "endTime": 72.42,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 72.42,
+      "endTime": 76.65,
+      "duration": 4.23,
+      "text": "Call me when you can, girl, goin'up, goin'down",
+      "words": [
+        {
+          "text": "Call",
+          "hasTrailingSpace": true,
+          "time": 72.42,
+          "endTime": 72.69,
+          "duration": 0.27
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 72.69,
+          "endTime": 72.81,
+          "duration": 0.12
+        },
+        {
+          "text": "when",
+          "hasTrailingSpace": true,
+          "time": 72.81,
+          "endTime": 73.11,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 73.11,
+          "endTime": 73.2,
+          "duration": 0.09
+        },
+        {
+          "text": "can,",
+          "hasTrailingSpace": false,
+          "time": 73.2,
+          "endTime": 74.46,
+          "duration": 1.26
+        },
+        {
+          "text": "girl,",
+          "hasTrailingSpace": false,
+          "time": 74.46,
+          "endTime": 74.97,
+          "duration": 0.51
+        },
+        {
+          "text": "goin'up,",
+          "hasTrailingSpace": false,
+          "time": 74.97,
+          "endTime": 75.78,
+          "duration": 0.81
+        },
+        {
+          "text": "goin'down",
+          "hasTrailingSpace": false,
+          "time": 75.78,
+          "endTime": 76.65,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 76.68,
+      "endTime": 81.48,
+      "duration": 4.8,
+      "text": "In and out, turn around, love the way you movin'now",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 76.68,
+          "endTime": 76.92,
+          "duration": 0.24
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 76.92,
+          "endTime": 77.1,
+          "duration": 0.18
+        },
+        {
+          "text": "out,",
+          "hasTrailingSpace": false,
+          "time": 77.1,
+          "endTime": 77.46,
+          "duration": 0.36
+        },
+        {
+          "text": "turn",
+          "hasTrailingSpace": true,
+          "time": 77.46,
+          "endTime": 77.7,
+          "duration": 0.24
+        },
+        {
+          "text": "around,",
+          "hasTrailingSpace": false,
+          "time": 77.7,
+          "endTime": 78.24,
+          "duration": 0.54
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 78.24,
+          "endTime": 78.54,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 78.54,
+          "endTime": 78.69,
+          "duration": 0.15
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 78.69,
+          "endTime": 78.93,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 78.93,
+          "endTime": 79.05,
+          "duration": 0.12
+        },
+        {
+          "text": "movin'now",
+          "hasTrailingSpace": false,
+          "time": 79.05,
+          "endTime": 81.48,
+          "duration": 2.43
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "Yeah\nShawty, heard you bad... word? So profane\nSomethin'like a bad, word, want your love\nCall me when you can, girl, goin'up, goin'down\nIn and out, turn around\nShawty, heard you bad... word? So profane\nSomethin'like a bad, word, want your love\nCall me when you can, girl, goin'up, goin'down\nIn and out, turn around, love the way you movin'now\nI might be insane, yeah\nBut I love the pain, yeah\nFeel it in the brain, yeah-ahh\nRealize she just want me hit it right\n'Cause I get'em goin'right\nShawty, heard you bad... word? So profane\nSomethin'like a bad, word, want your love\nCall me when you can, girl, goin'up, goin'down\nIn and out, turn around\nShawty, heard you bad... word? So profane\nSomethin'like a bad, word, want your love\nCall me when you can, girl, goin'up, goin'down\nIn and out, turn around, love the way you movin'now"
+}

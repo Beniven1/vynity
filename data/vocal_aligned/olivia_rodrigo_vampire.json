@@ -1,0 +1,2690 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 14.22,
+      "duration": 14.22,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 14.52,
+      "endTime": 18.36,
+      "duration": 3.84,
+      "text": "hate to give the satisfaction asking how you're doing now",
+      "words": [
+        {
+          "text": "hate",
+          "time": 14.52,
+          "endTime": 15.22,
+          "duration": 0.7
+        },
+        {
+          "text": "to",
+          "time": 15.22,
+          "endTime": 15.33,
+          "duration": 0.11
+        },
+        {
+          "text": "give",
+          "time": 15.33,
+          "endTime": 15.63,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "time": 15.63,
+          "endTime": 15.73,
+          "duration": 0.1
+        },
+        {
+          "text": "satisfaction",
+          "time": 15.73,
+          "endTime": 16.64,
+          "duration": 0.91
+        },
+        {
+          "text": "asking",
+          "time": 16.64,
+          "endTime": 17.09,
+          "duration": 0.45
+        },
+        {
+          "text": "how",
+          "time": 17.09,
+          "endTime": 17.34,
+          "duration": 0.25
+        },
+        {
+          "text": "you're",
+          "time": 17.34,
+          "endTime": 17.51,
+          "duration": 0.17
+        },
+        {
+          "text": "doing",
+          "time": 17.51,
+          "endTime": 17.87,
+          "duration": 0.36
+        },
+        {
+          "text": "now",
+          "time": 17.87,
+          "endTime": 18.36,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 18.42,
+      "endTime": 21.83,
+      "duration": 3.41,
+      "text": "how's the castle built off people you pretend to care about?",
+      "words": [
+        {
+          "text": "how's",
+          "time": 18.42,
+          "endTime": 18.75,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "time": 18.75,
+          "endTime": 18.92,
+          "duration": 0.17
+        },
+        {
+          "text": "castle",
+          "time": 18.92,
+          "endTime": 19.38,
+          "duration": 0.46
+        },
+        {
+          "text": "built",
+          "time": 19.38,
+          "endTime": 19.6,
+          "duration": 0.22
+        },
+        {
+          "text": "off",
+          "time": 19.6,
+          "endTime": 19.81,
+          "duration": 0.21
+        },
+        {
+          "text": "people",
+          "time": 19.81,
+          "endTime": 20.28,
+          "duration": 0.47
+        },
+        {
+          "text": "you",
+          "time": 20.28,
+          "endTime": 20.51,
+          "duration": 0.23
+        },
+        {
+          "text": "pretend",
+          "time": 20.51,
+          "endTime": 21.01,
+          "duration": 0.5
+        },
+        {
+          "text": "to",
+          "time": 21.01,
+          "endTime": 21.13,
+          "duration": 0.12
+        },
+        {
+          "text": "care",
+          "time": 21.13,
+          "endTime": 21.35,
+          "duration": 0.22
+        },
+        {
+          "text": "about?",
+          "time": 21.35,
+          "endTime": 21.83,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 21.83,
+      "endTime": 23.2,
+      "duration": 1.37,
+      "text": "just what you wanted",
+      "words": [
+        {
+          "text": "just",
+          "time": 21.83,
+          "endTime": 22.04,
+          "duration": 0.21
+        },
+        {
+          "text": "what",
+          "time": 22.04,
+          "endTime": 22.21,
+          "duration": 0.17
+        },
+        {
+          "text": "you",
+          "time": 22.21,
+          "endTime": 22.44,
+          "duration": 0.23
+        },
+        {
+          "text": "wanted",
+          "time": 22.44,
+          "endTime": 23.2,
+          "duration": 0.76
+        }
+      ]
+    },
+    {
+      "time": 24.57,
+      "endTime": 27.38,
+      "duration": 2.81,
+      "text": "look at you, cool guy, you got it",
+      "words": [
+        {
+          "text": "look",
+          "time": 24.57,
+          "endTime": 24.82,
+          "duration": 0.25
+        },
+        {
+          "text": "at",
+          "time": 24.82,
+          "endTime": 25,
+          "duration": 0.18
+        },
+        {
+          "text": "you,",
+          "time": 25,
+          "endTime": 25.44,
+          "duration": 0.44
+        },
+        {
+          "text": "cool",
+          "time": 25.44,
+          "endTime": 25.76,
+          "duration": 0.32
+        },
+        {
+          "text": "guy,",
+          "time": 25.76,
+          "endTime": 26.2,
+          "duration": 0.44
+        },
+        {
+          "text": "you",
+          "time": 26.2,
+          "endTime": 26.4,
+          "duration": 0.2
+        },
+        {
+          "text": "got",
+          "time": 26.4,
+          "endTime": 26.8,
+          "duration": 0.4
+        },
+        {
+          "text": "it",
+          "time": 26.8,
+          "endTime": 27.38,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 28.86,
+      "endTime": 32.47,
+      "duration": 3.61,
+      "text": "i see the parties and the diamonds sometimes when i close my eyes",
+      "words": [
+        {
+          "text": "i",
+          "time": 28.86,
+          "endTime": 29.04,
+          "duration": 0.18
+        },
+        {
+          "text": "see",
+          "time": 29.04,
+          "endTime": 29.33,
+          "duration": 0.29
+        },
+        {
+          "text": "the",
+          "time": 29.33,
+          "endTime": 29.6,
+          "duration": 0.27
+        },
+        {
+          "text": "parties",
+          "time": 29.6,
+          "endTime": 30.12,
+          "duration": 0.52
+        },
+        {
+          "text": "and",
+          "time": 30.12,
+          "endTime": 30.25,
+          "duration": 0.13
+        },
+        {
+          "text": "the",
+          "time": 30.25,
+          "endTime": 30.35,
+          "duration": 0.1
+        },
+        {
+          "text": "diamonds",
+          "time": 30.35,
+          "endTime": 30.98,
+          "duration": 0.63
+        },
+        {
+          "text": "sometimes",
+          "time": 30.98,
+          "endTime": 31.42,
+          "duration": 0.44
+        },
+        {
+          "text": "when",
+          "time": 31.42,
+          "endTime": 31.6,
+          "duration": 0.18
+        },
+        {
+          "text": "i",
+          "time": 31.6,
+          "endTime": 31.7,
+          "duration": 0.1
+        },
+        {
+          "text": "close",
+          "time": 31.7,
+          "endTime": 31.97,
+          "duration": 0.27
+        },
+        {
+          "text": "my",
+          "time": 31.97,
+          "endTime": 32.12,
+          "duration": 0.15
+        },
+        {
+          "text": "eyes",
+          "time": 32.12,
+          "endTime": 32.47,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 32.47,
+      "endTime": 36.12,
+      "duration": 3.65,
+      "text": "six months of torture you sold as some forbidden paradise",
+      "words": [
+        {
+          "text": "six",
+          "time": 32.47,
+          "endTime": 32.67,
+          "duration": 0.2
+        },
+        {
+          "text": "months",
+          "time": 32.67,
+          "endTime": 32.87,
+          "duration": 0.2
+        },
+        {
+          "text": "of",
+          "time": 32.87,
+          "endTime": 33.05,
+          "duration": 0.18
+        },
+        {
+          "text": "torture",
+          "time": 33.05,
+          "endTime": 33.63,
+          "duration": 0.58
+        },
+        {
+          "text": "you",
+          "time": 33.63,
+          "endTime": 33.76,
+          "duration": 0.13
+        },
+        {
+          "text": "sold",
+          "time": 33.76,
+          "endTime": 34.24,
+          "duration": 0.48
+        },
+        {
+          "text": "as",
+          "time": 34.24,
+          "endTime": 34.47,
+          "duration": 0.23
+        },
+        {
+          "text": "some",
+          "time": 34.47,
+          "endTime": 34.69,
+          "duration": 0.22
+        },
+        {
+          "text": "forbidden",
+          "time": 34.69,
+          "endTime": 35.29,
+          "duration": 0.6
+        },
+        {
+          "text": "paradise",
+          "time": 35.29,
+          "endTime": 36.12,
+          "duration": 0.83
+        }
+      ]
+    },
+    {
+      "time": 36.12,
+      "endTime": 37.43,
+      "duration": 1.31,
+      "text": "i loved you truly",
+      "words": [
+        {
+          "text": "i",
+          "time": 36.12,
+          "endTime": 36.29,
+          "duration": 0.17
+        },
+        {
+          "text": "loved",
+          "time": 36.29,
+          "endTime": 36.58,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 36.58,
+          "endTime": 36.75,
+          "duration": 0.17
+        },
+        {
+          "text": "truly",
+          "time": 36.75,
+          "endTime": 37.43,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 38.81,
+      "endTime": 41.1,
+      "duration": 2.29,
+      "text": "gotta laugh at the stupidity",
+      "words": [
+        {
+          "text": "gotta",
+          "time": 38.81,
+          "endTime": 39.21,
+          "duration": 0.4
+        },
+        {
+          "text": "laugh",
+          "time": 39.21,
+          "endTime": 39.69,
+          "duration": 0.48
+        },
+        {
+          "text": "at",
+          "time": 39.69,
+          "endTime": 39.84,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "time": 39.84,
+          "endTime": 39.94,
+          "duration": 0.1
+        },
+        {
+          "text": "stupidity",
+          "time": 39.94,
+          "endTime": 41.1,
+          "duration": 1.16
+        }
+      ]
+    },
+    {
+      "time": 41.39,
+      "endTime": 44.96,
+      "duration": 3.57,
+      "text": "cuz i've made some real big mistakes",
+      "words": [
+        {
+          "text": "cuz",
+          "time": 41.39,
+          "endTime": 41.58,
+          "duration": 0.19
+        },
+        {
+          "text": "i've",
+          "time": 41.58,
+          "endTime": 41.96,
+          "duration": 0.38
+        },
+        {
+          "text": "made",
+          "time": 41.96,
+          "endTime": 42.34,
+          "duration": 0.38
+        },
+        {
+          "text": "some",
+          "time": 42.34,
+          "endTime": 42.7,
+          "duration": 0.36
+        },
+        {
+          "text": "real",
+          "time": 42.7,
+          "endTime": 43.33,
+          "duration": 0.63
+        },
+        {
+          "text": "big",
+          "time": 43.33,
+          "endTime": 43.79,
+          "duration": 0.46
+        },
+        {
+          "text": "mistakes",
+          "time": 43.79,
+          "endTime": 44.96,
+          "duration": 1.17
+        }
+      ]
+    },
+    {
+      "time": 44.97,
+      "endTime": 48.71,
+      "duration": 3.74,
+      "text": "but you make the worst one look fine",
+      "words": [
+        {
+          "text": "but",
+          "time": 44.97,
+          "endTime": 45.22,
+          "duration": 0.25
+        },
+        {
+          "text": "you",
+          "time": 45.22,
+          "endTime": 45.47,
+          "duration": 0.25
+        },
+        {
+          "text": "make",
+          "time": 45.47,
+          "endTime": 46.01,
+          "duration": 0.54
+        },
+        {
+          "text": "the",
+          "time": 46.01,
+          "endTime": 46.31,
+          "duration": 0.3
+        },
+        {
+          "text": "worst",
+          "time": 46.31,
+          "endTime": 46.8,
+          "duration": 0.49
+        },
+        {
+          "text": "one",
+          "time": 46.9,
+          "endTime": 47.32,
+          "duration": 0.42
+        },
+        {
+          "text": "look",
+          "time": 47.32,
+          "endTime": 47.69,
+          "duration": 0.37
+        },
+        {
+          "text": "fine",
+          "time": 47.69,
+          "endTime": 48.71,
+          "duration": 1.02
+        }
+      ]
+    },
+    {
+      "time": 48.71,
+      "endTime": 52.2,
+      "duration": 3.49,
+      "text": "i should've known it was strange",
+      "words": [
+        {
+          "text": "i",
+          "time": 48.71,
+          "endTime": 48.96,
+          "duration": 0.25
+        },
+        {
+          "text": "should've",
+          "time": 48.96,
+          "endTime": 49.98,
+          "duration": 1.02
+        },
+        {
+          "text": "known",
+          "time": 49.98,
+          "endTime": 50.47,
+          "duration": 0.49
+        },
+        {
+          "text": "it",
+          "time": 50.47,
+          "endTime": 50.89,
+          "duration": 0.42
+        },
+        {
+          "text": "was",
+          "time": 50.89,
+          "endTime": 51.33,
+          "duration": 0.44
+        },
+        {
+          "text": "strange",
+          "time": 51.33,
+          "endTime": 52.2,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 52.27,
+      "endTime": 55.94,
+      "duration": 3.67,
+      "text": "you only come out at night",
+      "words": [
+        {
+          "text": "you",
+          "time": 52.27,
+          "endTime": 52.55,
+          "duration": 0.28
+        },
+        {
+          "text": "only",
+          "time": 52.55,
+          "endTime": 53.54,
+          "duration": 0.99
+        },
+        {
+          "text": "come",
+          "time": 53.54,
+          "endTime": 54.14,
+          "duration": 0.6
+        },
+        {
+          "text": "out",
+          "time": 54.14,
+          "endTime": 54.56,
+          "duration": 0.42
+        },
+        {
+          "text": "at",
+          "time": 54.56,
+          "endTime": 54.93,
+          "duration": 0.37
+        },
+        {
+          "text": "night",
+          "time": 54.93,
+          "endTime": 55.94,
+          "duration": 1.01
+        }
+      ]
+    },
+    {
+      "time": 55.94,
+      "endTime": 59.2,
+      "duration": 3.26,
+      "text": "i used to think i was smart",
+      "words": [
+        {
+          "text": "i",
+          "time": 55.94,
+          "endTime": 56.33,
+          "duration": 0.39
+        },
+        {
+          "text": "used",
+          "time": 56.33,
+          "endTime": 56.73,
+          "duration": 0.4
+        },
+        {
+          "text": "to",
+          "time": 56.73,
+          "endTime": 56.97,
+          "duration": 0.24
+        },
+        {
+          "text": "think",
+          "time": 56.97,
+          "endTime": 57.51,
+          "duration": 0.54
+        },
+        {
+          "text": "i",
+          "time": 57.58,
+          "endTime": 57.98,
+          "duration": 0.4
+        },
+        {
+          "text": "was",
+          "time": 57.98,
+          "endTime": 58.32,
+          "duration": 0.34
+        },
+        {
+          "text": "smart",
+          "time": 58.32,
+          "endTime": 59.2,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 59.26,
+      "endTime": 63,
+      "duration": 3.74,
+      "text": "but you made me look so naïve",
+      "words": [
+        {
+          "text": "but",
+          "time": 59.26,
+          "endTime": 59.48,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 59.48,
+          "endTime": 59.75,
+          "duration": 0.27
+        },
+        {
+          "text": "made",
+          "time": 59.75,
+          "endTime": 60.3,
+          "duration": 0.55
+        },
+        {
+          "text": "me",
+          "time": 60.3,
+          "endTime": 60.73,
+          "duration": 0.43
+        },
+        {
+          "text": "look",
+          "time": 60.73,
+          "endTime": 61.13,
+          "duration": 0.4
+        },
+        {
+          "text": "so",
+          "time": 61.13,
+          "endTime": 61.66,
+          "duration": 0.53
+        },
+        {
+          "text": "naïve",
+          "time": 61.66,
+          "endTime": 63,
+          "duration": 1.34
+        }
+      ]
+    },
+    {
+      "time": 63,
+      "endTime": 66.42,
+      "duration": 3.42,
+      "text": "the way you sold me for parts",
+      "words": [
+        {
+          "text": "the",
+          "time": 63,
+          "endTime": 63.4,
+          "duration": 0.4
+        },
+        {
+          "text": "way",
+          "time": 63.4,
+          "endTime": 63.88,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "time": 63.88,
+          "endTime": 64.24,
+          "duration": 0.36
+        },
+        {
+          "text": "sold",
+          "time": 64.24,
+          "endTime": 64.72,
+          "duration": 0.48
+        },
+        {
+          "text": "me",
+          "time": 64.72,
+          "endTime": 65.12,
+          "duration": 0.4
+        },
+        {
+          "text": "for",
+          "time": 65.12,
+          "endTime": 65.54,
+          "duration": 0.42
+        },
+        {
+          "text": "parts",
+          "time": 65.54,
+          "endTime": 66.42,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 66.42,
+      "endTime": 71.25,
+      "duration": 4.83,
+      "text": "as you sunk your teeth into me, oh",
+      "words": [
+        {
+          "text": "as",
+          "time": 66.42,
+          "endTime": 66.64,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 66.64,
+          "endTime": 66.89,
+          "duration": 0.25
+        },
+        {
+          "text": "sunk",
+          "time": 66.89,
+          "endTime": 67.48,
+          "duration": 0.59
+        },
+        {
+          "text": "your",
+          "time": 67.48,
+          "endTime": 67.83,
+          "duration": 0.35
+        },
+        {
+          "text": "teeth",
+          "time": 67.83,
+          "endTime": 68.42,
+          "duration": 0.59
+        },
+        {
+          "text": "into",
+          "time": 68.42,
+          "endTime": 69.24,
+          "duration": 0.82
+        },
+        {
+          "text": "me,",
+          "time": 69.24,
+          "endTime": 70.2,
+          "duration": 0.96
+        },
+        {
+          "text": "oh",
+          "time": 70.2,
+          "endTime": 71.25,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 71.25,
+      "endTime": 74.8,
+      "duration": 3.55,
+      "text": "bloodsucker, famefucker",
+      "words": [
+        {
+          "text": "bloodsucker,",
+          "time": 71.25,
+          "endTime": 73.01,
+          "duration": 1.76
+        },
+        {
+          "text": "famefucker",
+          "time": 73.13,
+          "endTime": 74.8,
+          "duration": 1.67
+        }
+      ]
+    },
+    {
+      "time": 75,
+      "endTime": 79.06,
+      "duration": 4.06,
+      "text": "bleeding me dry like a goddamn vampire",
+      "words": [
+        {
+          "text": "bleeding",
+          "time": 75,
+          "endTime": 75.49,
+          "duration": 0.49
+        },
+        {
+          "text": "me",
+          "time": 75.49,
+          "endTime": 75.88,
+          "duration": 0.39
+        },
+        {
+          "text": "dry",
+          "time": 75.88,
+          "endTime": 76.4,
+          "duration": 0.52
+        },
+        {
+          "text": "like",
+          "time": 76.4,
+          "endTime": 76.61,
+          "duration": 0.21
+        },
+        {
+          "text": "a",
+          "time": 76.61,
+          "endTime": 76.79,
+          "duration": 0.18
+        },
+        {
+          "text": "goddamn",
+          "time": 76.79,
+          "endTime": 77.6,
+          "duration": 0.81
+        },
+        {
+          "text": "vampire",
+          "time": 77.6,
+          "endTime": 79.06,
+          "duration": 1.46
+        }
+      ]
+    },
+    {
+      "time": 82.29,
+      "endTime": 85.75,
+      "duration": 3.46,
+      "text": "every girl i ever talked to told me you were bad, bad news",
+      "words": [
+        {
+          "text": "every",
+          "time": 82.29,
+          "endTime": 82.85,
+          "duration": 0.56
+        },
+        {
+          "text": "girl",
+          "time": 82.85,
+          "endTime": 83.12,
+          "duration": 0.27
+        },
+        {
+          "text": "i",
+          "time": 83.12,
+          "endTime": 83.33,
+          "duration": 0.21
+        },
+        {
+          "text": "ever",
+          "time": 83.33,
+          "endTime": 83.62,
+          "duration": 0.29
+        },
+        {
+          "text": "talked",
+          "time": 83.62,
+          "endTime": 83.96,
+          "duration": 0.34
+        },
+        {
+          "text": "to",
+          "time": 83.96,
+          "endTime": 84.23,
+          "duration": 0.27
+        },
+        {
+          "text": "told",
+          "time": 84.23,
+          "endTime": 84.49,
+          "duration": 0.26
+        },
+        {
+          "text": "me",
+          "time": 84.49,
+          "endTime": 84.7,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 84.7,
+          "endTime": 84.83,
+          "duration": 0.13
+        },
+        {
+          "text": "were",
+          "time": 84.83,
+          "endTime": 84.94,
+          "duration": 0.11
+        },
+        {
+          "text": "bad,",
+          "time": 84.94,
+          "endTime": 85.26,
+          "duration": 0.32
+        },
+        {
+          "text": "bad",
+          "time": 85.26,
+          "endTime": 85.51,
+          "duration": 0.25
+        },
+        {
+          "text": "news",
+          "time": 85.51,
+          "endTime": 85.75,
+          "duration": 0.24
+        }
+      ]
+    },
+    {
+      "time": 85.75,
+      "endTime": 89.23,
+      "duration": 3.48,
+      "text": "you called them crazy god i hate the way i called them crazy too",
+      "words": [
+        {
+          "text": "you",
+          "time": 85.75,
+          "endTime": 85.95,
+          "duration": 0.2
+        },
+        {
+          "text": "called",
+          "time": 85.95,
+          "endTime": 86.22,
+          "duration": 0.27
+        },
+        {
+          "text": "them",
+          "time": 86.22,
+          "endTime": 86.45,
+          "duration": 0.23
+        },
+        {
+          "text": "crazy",
+          "time": 86.45,
+          "endTime": 86.83,
+          "duration": 0.38
+        },
+        {
+          "text": "god",
+          "time": 86.83,
+          "endTime": 87.1,
+          "duration": 0.27
+        },
+        {
+          "text": "i",
+          "time": 87.1,
+          "endTime": 87.31,
+          "duration": 0.21
+        },
+        {
+          "text": "hate",
+          "time": 87.31,
+          "endTime": 87.51,
+          "duration": 0.2
+        },
+        {
+          "text": "the",
+          "time": 87.51,
+          "endTime": 87.67,
+          "duration": 0.16
+        },
+        {
+          "text": "way",
+          "time": 87.67,
+          "endTime": 87.77,
+          "duration": 0.1
+        },
+        {
+          "text": "i",
+          "time": 87.77,
+          "endTime": 87.96,
+          "duration": 0.19
+        },
+        {
+          "text": "called",
+          "time": 87.96,
+          "endTime": 88.27,
+          "duration": 0.31
+        },
+        {
+          "text": "them",
+          "time": 88.27,
+          "endTime": 88.55,
+          "duration": 0.28
+        },
+        {
+          "text": "crazy",
+          "time": 88.55,
+          "endTime": 88.94,
+          "duration": 0.39
+        },
+        {
+          "text": "too",
+          "time": 88.94,
+          "endTime": 89.23,
+          "duration": 0.29
+        }
+      ]
+    },
+    {
+      "time": 89.23,
+      "endTime": 90.57,
+      "duration": 1.34,
+      "text": "you're so convincing",
+      "words": [
+        {
+          "text": "you're",
+          "time": 89.23,
+          "endTime": 89.48,
+          "duration": 0.25
+        },
+        {
+          "text": "so",
+          "time": 89.48,
+          "endTime": 89.66,
+          "duration": 0.18
+        },
+        {
+          "text": "convincing",
+          "time": 89.66,
+          "endTime": 90.57,
+          "duration": 0.91
+        }
+      ]
+    },
+    {
+      "time": 91.75,
+      "endTime": 94.19,
+      "duration": 2.44,
+      "text": "how do you lie without flinching?",
+      "words": [
+        {
+          "text": "how",
+          "time": 91.75,
+          "endTime": 91.97,
+          "duration": 0.22
+        },
+        {
+          "text": "do",
+          "time": 91.97,
+          "endTime": 92.16,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 92.16,
+          "endTime": 92.36,
+          "duration": 0.2
+        },
+        {
+          "text": "lie",
+          "time": 92.36,
+          "endTime": 92.71,
+          "duration": 0.35
+        },
+        {
+          "text": "without",
+          "time": 92.71,
+          "endTime": 93.22,
+          "duration": 0.51
+        },
+        {
+          "text": "flinching?",
+          "time": 93.22,
+          "endTime": 94.19,
+          "duration": 0.97
+        }
+      ]
+    },
+    {
+      "time": 95.48,
+      "endTime": 99.71,
+      "duration": 4.23,
+      "text": "oh, what a mesmerizing, paralyzing, fucked up little thrill",
+      "words": [
+        {
+          "text": "oh,",
+          "time": 95.48,
+          "endTime": 96.2,
+          "duration": 0.72
+        },
+        {
+          "text": "what",
+          "time": 96.2,
+          "endTime": 96.56,
+          "duration": 0.36
+        },
+        {
+          "text": "a",
+          "time": 96.56,
+          "endTime": 96.76,
+          "duration": 0.2
+        },
+        {
+          "text": "mesmerizing,",
+          "time": 96.76,
+          "endTime": 97.64,
+          "duration": 0.88
+        },
+        {
+          "text": "paralyzing,",
+          "time": 97.64,
+          "endTime": 98.47,
+          "duration": 0.83
+        },
+        {
+          "text": "fucked",
+          "time": 98.47,
+          "endTime": 98.78,
+          "duration": 0.31
+        },
+        {
+          "text": "up",
+          "time": 98.78,
+          "endTime": 98.99,
+          "duration": 0.21
+        },
+        {
+          "text": "little",
+          "time": 98.99,
+          "endTime": 99.19,
+          "duration": 0.2
+        },
+        {
+          "text": "thrill",
+          "time": 99.19,
+          "endTime": 99.71,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 99.73,
+      "endTime": 103.29,
+      "duration": 3.56,
+      "text": "can't figure out just how you do it and god knows i never will",
+      "words": [
+        {
+          "text": "can't",
+          "time": 99.73,
+          "endTime": 99.95,
+          "duration": 0.22
+        },
+        {
+          "text": "figure",
+          "time": 99.95,
+          "endTime": 100.27,
+          "duration": 0.32
+        },
+        {
+          "text": "out",
+          "time": 100.27,
+          "endTime": 100.6,
+          "duration": 0.33
+        },
+        {
+          "text": "just",
+          "time": 100.6,
+          "endTime": 100.83,
+          "duration": 0.23
+        },
+        {
+          "text": "how",
+          "time": 100.83,
+          "endTime": 101.04,
+          "duration": 0.21
+        },
+        {
+          "text": "you",
+          "time": 101.04,
+          "endTime": 101.24,
+          "duration": 0.2
+        },
+        {
+          "text": "do",
+          "time": 101.24,
+          "endTime": 101.4,
+          "duration": 0.16
+        },
+        {
+          "text": "it",
+          "time": 101.4,
+          "endTime": 101.57,
+          "duration": 0.17
+        },
+        {
+          "text": "and",
+          "time": 101.57,
+          "endTime": 101.76,
+          "duration": 0.19
+        },
+        {
+          "text": "god",
+          "time": 101.76,
+          "endTime": 101.97,
+          "duration": 0.21
+        },
+        {
+          "text": "knows",
+          "time": 101.97,
+          "endTime": 102.31,
+          "duration": 0.34
+        },
+        {
+          "text": "i",
+          "time": 102.31,
+          "endTime": 102.48,
+          "duration": 0.17
+        },
+        {
+          "text": "never",
+          "time": 102.48,
+          "endTime": 102.94,
+          "duration": 0.46
+        },
+        {
+          "text": "will",
+          "time": 102.94,
+          "endTime": 103.29,
+          "duration": 0.35
+        }
+      ]
+    },
+    {
+      "time": 103.29,
+      "endTime": 105.33,
+      "duration": 2.04,
+      "text": "went for me and not her",
+      "words": [
+        {
+          "text": "went",
+          "time": 103.29,
+          "endTime": 103.64,
+          "duration": 0.35
+        },
+        {
+          "text": "for",
+          "time": 103.64,
+          "endTime": 103.81,
+          "duration": 0.17
+        },
+        {
+          "text": "me",
+          "time": 103.81,
+          "endTime": 104.09,
+          "duration": 0.28
+        },
+        {
+          "text": "and",
+          "time": 104.09,
+          "endTime": 104.28,
+          "duration": 0.19
+        },
+        {
+          "text": "not",
+          "time": 104.28,
+          "endTime": 104.58,
+          "duration": 0.3
+        },
+        {
+          "text": "her",
+          "time": 104.58,
+          "endTime": 105.33,
+          "duration": 0.75
+        }
+      ]
+    },
+    {
+      "time": 106.16,
+      "endTime": 108.57,
+      "duration": 2.41,
+      "text": "cuz girls your age know better",
+      "words": [
+        {
+          "text": "cuz",
+          "time": 106.16,
+          "endTime": 106.33,
+          "duration": 0.17
+        },
+        {
+          "text": "girls",
+          "time": 106.33,
+          "endTime": 106.79,
+          "duration": 0.46
+        },
+        {
+          "text": "your",
+          "time": 106.79,
+          "endTime": 107.19,
+          "duration": 0.4
+        },
+        {
+          "text": "age",
+          "time": 107.19,
+          "endTime": 107.65,
+          "duration": 0.46
+        },
+        {
+          "text": "know",
+          "time": 107.65,
+          "endTime": 108.03,
+          "duration": 0.38
+        },
+        {
+          "text": "better",
+          "time": 108.03,
+          "endTime": 108.57,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 108.57,
+      "endTime": 111.78,
+      "duration": 3.21,
+      "text": "i've made some real big mistakes",
+      "words": [
+        {
+          "text": "i've",
+          "time": 108.57,
+          "endTime": 109.01,
+          "duration": 0.44
+        },
+        {
+          "text": "made",
+          "time": 109.01,
+          "endTime": 109.41,
+          "duration": 0.4
+        },
+        {
+          "text": "some",
+          "time": 109.41,
+          "endTime": 109.62,
+          "duration": 0.21
+        },
+        {
+          "text": "real",
+          "time": 109.62,
+          "endTime": 110.22,
+          "duration": 0.6
+        },
+        {
+          "text": "big",
+          "time": 110.22,
+          "endTime": 110.62,
+          "duration": 0.4
+        },
+        {
+          "text": "mistakes",
+          "time": 110.62,
+          "endTime": 111.78,
+          "duration": 1.16
+        }
+      ]
+    },
+    {
+      "time": 111.82,
+      "endTime": 115.48,
+      "duration": 3.66,
+      "text": "but you make the worst one look fine",
+      "words": [
+        {
+          "text": "but",
+          "time": 111.82,
+          "endTime": 112.06,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "time": 112.06,
+          "endTime": 112.36,
+          "duration": 0.3
+        },
+        {
+          "text": "make",
+          "time": 112.36,
+          "endTime": 112.82,
+          "duration": 0.46
+        },
+        {
+          "text": "the",
+          "time": 112.82,
+          "endTime": 113.1,
+          "duration": 0.28
+        },
+        {
+          "text": "worst",
+          "time": 113.1,
+          "endTime": 113.6,
+          "duration": 0.5
+        },
+        {
+          "text": "one",
+          "time": 113.73,
+          "endTime": 114.06,
+          "duration": 0.33
+        },
+        {
+          "text": "look",
+          "time": 114.06,
+          "endTime": 114.35,
+          "duration": 0.29
+        },
+        {
+          "text": "fine",
+          "time": 114.35,
+          "endTime": 115.48,
+          "duration": 1.13
+        }
+      ]
+    },
+    {
+      "time": 115.48,
+      "endTime": 118.79,
+      "duration": 3.31,
+      "text": "i should've known it was strange",
+      "words": [
+        {
+          "text": "i",
+          "time": 115.48,
+          "endTime": 115.77,
+          "duration": 0.29
+        },
+        {
+          "text": "should've",
+          "time": 115.77,
+          "endTime": 116.6,
+          "duration": 0.83
+        },
+        {
+          "text": "known",
+          "time": 116.6,
+          "endTime": 117.22,
+          "duration": 0.62
+        },
+        {
+          "text": "it",
+          "time": 117.22,
+          "endTime": 117.44,
+          "duration": 0.22
+        },
+        {
+          "text": "was",
+          "time": 117.44,
+          "endTime": 117.91,
+          "duration": 0.47
+        },
+        {
+          "text": "strange",
+          "time": 117.91,
+          "endTime": 118.79,
+          "duration": 0.88
+        }
+      ]
+    },
+    {
+      "time": 118.92,
+      "endTime": 122.44,
+      "duration": 3.52,
+      "text": "you only come out at night",
+      "words": [
+        {
+          "text": "you",
+          "time": 118.92,
+          "endTime": 119.21,
+          "duration": 0.29
+        },
+        {
+          "text": "only",
+          "time": 119.21,
+          "endTime": 120.17,
+          "duration": 0.96
+        },
+        {
+          "text": "come",
+          "time": 120.17,
+          "endTime": 120.63,
+          "duration": 0.46
+        },
+        {
+          "text": "out",
+          "time": 120.63,
+          "endTime": 121.03,
+          "duration": 0.4
+        },
+        {
+          "text": "at",
+          "time": 121.03,
+          "endTime": 121.45,
+          "duration": 0.42
+        },
+        {
+          "text": "night",
+          "time": 121.45,
+          "endTime": 122.44,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 122.44,
+      "endTime": 125.6,
+      "duration": 3.16,
+      "text": "i used to think i was smart",
+      "words": [
+        {
+          "text": "i",
+          "time": 122.44,
+          "endTime": 122.89,
+          "duration": 0.45
+        },
+        {
+          "text": "used",
+          "time": 122.89,
+          "endTime": 123.26,
+          "duration": 0.37
+        },
+        {
+          "text": "to",
+          "time": 123.26,
+          "endTime": 123.5,
+          "duration": 0.24
+        },
+        {
+          "text": "think",
+          "time": 123.5,
+          "endTime": 124.04,
+          "duration": 0.54
+        },
+        {
+          "text": "i",
+          "time": 124.17,
+          "endTime": 124.51,
+          "duration": 0.34
+        },
+        {
+          "text": "was",
+          "time": 124.51,
+          "endTime": 124.92,
+          "duration": 0.41
+        },
+        {
+          "text": "smart",
+          "time": 124.92,
+          "endTime": 125.6,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 125.71,
+      "endTime": 129.44,
+      "duration": 3.73,
+      "text": "but you made me look so naïve",
+      "words": [
+        {
+          "text": "but",
+          "time": 125.71,
+          "endTime": 125.88,
+          "duration": 0.17
+        },
+        {
+          "text": "you",
+          "time": 125.88,
+          "endTime": 126.2,
+          "duration": 0.32
+        },
+        {
+          "text": "made",
+          "time": 126.2,
+          "endTime": 126.82,
+          "duration": 0.62
+        },
+        {
+          "text": "me",
+          "time": 126.82,
+          "endTime": 127.22,
+          "duration": 0.4
+        },
+        {
+          "text": "look",
+          "time": 127.22,
+          "endTime": 127.6,
+          "duration": 0.38
+        },
+        {
+          "text": "so",
+          "time": 127.6,
+          "endTime": 128.05,
+          "duration": 0.45
+        },
+        {
+          "text": "naïve",
+          "time": 128.05,
+          "endTime": 129.44,
+          "duration": 1.39
+        }
+      ]
+    },
+    {
+      "time": 129.44,
+      "endTime": 132.69,
+      "duration": 3.25,
+      "text": "the way you sold me for parts",
+      "words": [
+        {
+          "text": "the",
+          "time": 129.44,
+          "endTime": 129.68,
+          "duration": 0.24
+        },
+        {
+          "text": "way",
+          "time": 129.68,
+          "endTime": 130.16,
+          "duration": 0.48
+        },
+        {
+          "text": "you",
+          "time": 130.16,
+          "endTime": 130.54,
+          "duration": 0.38
+        },
+        {
+          "text": "sold",
+          "time": 130.54,
+          "endTime": 131.08,
+          "duration": 0.54
+        },
+        {
+          "text": "me",
+          "time": 131.08,
+          "endTime": 131.46,
+          "duration": 0.38
+        },
+        {
+          "text": "for",
+          "time": 131.46,
+          "endTime": 131.87,
+          "duration": 0.41
+        },
+        {
+          "text": "parts",
+          "time": 131.87,
+          "endTime": 132.69,
+          "duration": 0.82
+        }
+      ]
+    },
+    {
+      "time": 132.69,
+      "endTime": 137.47,
+      "duration": 4.78,
+      "text": "as you sunk your teeth into me, oh",
+      "words": [
+        {
+          "text": "as",
+          "time": 132.69,
+          "endTime": 132.93,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "time": 132.93,
+          "endTime": 133.14,
+          "duration": 0.21
+        },
+        {
+          "text": "sunk",
+          "time": 133.14,
+          "endTime": 133.75,
+          "duration": 0.61
+        },
+        {
+          "text": "your",
+          "time": 133.75,
+          "endTime": 134.09,
+          "duration": 0.34
+        },
+        {
+          "text": "teeth",
+          "time": 134.09,
+          "endTime": 134.62,
+          "duration": 0.53
+        },
+        {
+          "text": "into",
+          "time": 134.62,
+          "endTime": 135.42,
+          "duration": 0.8
+        },
+        {
+          "text": "me,",
+          "time": 135.42,
+          "endTime": 136.28,
+          "duration": 0.86
+        },
+        {
+          "text": "oh",
+          "time": 136.28,
+          "endTime": 137.47,
+          "duration": 1.19
+        }
+      ]
+    },
+    {
+      "time": 137.47,
+      "endTime": 140.93,
+      "duration": 3.46,
+      "text": "bloodsucker, famefucker",
+      "words": [
+        {
+          "text": "bloodsucker,",
+          "time": 137.47,
+          "endTime": 139.1,
+          "duration": 1.63
+        },
+        {
+          "text": "famefucker",
+          "time": 139.19,
+          "endTime": 140.93,
+          "duration": 1.74
+        }
+      ]
+    },
+    {
+      "time": 141.15,
+      "endTime": 144.9,
+      "duration": 3.75,
+      "text": "bleeding me dry like a goddamn vampire",
+      "words": [
+        {
+          "text": "bleeding",
+          "time": 141.15,
+          "endTime": 141.7,
+          "duration": 0.55
+        },
+        {
+          "text": "me",
+          "time": 141.7,
+          "endTime": 142.03,
+          "duration": 0.33
+        },
+        {
+          "text": "dry",
+          "time": 142.03,
+          "endTime": 142.44,
+          "duration": 0.41
+        },
+        {
+          "text": "like",
+          "time": 142.44,
+          "endTime": 142.75,
+          "duration": 0.31
+        },
+        {
+          "text": "a",
+          "time": 142.75,
+          "endTime": 142.92,
+          "duration": 0.17
+        },
+        {
+          "text": "goddamn",
+          "time": 142.92,
+          "endTime": 143.62,
+          "duration": 0.7
+        },
+        {
+          "text": "vampire",
+          "time": 143.62,
+          "endTime": 144.9,
+          "duration": 1.28
+        }
+      ]
+    },
+    {
+      "time": 151.79,
+      "endTime": 153.48,
+      "duration": 1.69,
+      "text": "you said it was true love",
+      "words": [
+        {
+          "text": "you",
+          "time": 151.79,
+          "endTime": 151.95,
+          "duration": 0.16
+        },
+        {
+          "text": "said",
+          "time": 151.95,
+          "endTime": 152.2,
+          "duration": 0.25
+        },
+        {
+          "text": "it",
+          "time": 152.2,
+          "endTime": 152.32,
+          "duration": 0.12
+        },
+        {
+          "text": "was",
+          "time": 152.32,
+          "endTime": 152.65,
+          "duration": 0.33
+        },
+        {
+          "text": "true",
+          "time": 152.65,
+          "endTime": 152.94,
+          "duration": 0.29
+        },
+        {
+          "text": "love",
+          "time": 152.94,
+          "endTime": 153.48,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 153.51,
+      "endTime": 155.16,
+      "duration": 1.65,
+      "text": "but wouldn't that be hard",
+      "words": [
+        {
+          "text": "but",
+          "time": 153.51,
+          "endTime": 153.71,
+          "duration": 0.2
+        },
+        {
+          "text": "wouldn't",
+          "time": 153.71,
+          "endTime": 154.02,
+          "duration": 0.31
+        },
+        {
+          "text": "that",
+          "time": 154.02,
+          "endTime": 154.33,
+          "duration": 0.31
+        },
+        {
+          "text": "be",
+          "time": 154.33,
+          "endTime": 154.58,
+          "duration": 0.25
+        },
+        {
+          "text": "hard",
+          "time": 154.58,
+          "endTime": 155.16,
+          "duration": 0.58
+        }
+      ]
+    },
+    {
+      "time": 155.21,
+      "endTime": 156.56,
+      "duration": 1.35,
+      "text": "you can't love anyone",
+      "words": [
+        {
+          "text": "you",
+          "time": 155.21,
+          "endTime": 155.47,
+          "duration": 0.26
+        },
+        {
+          "text": "can't",
+          "time": 155.47,
+          "endTime": 155.72,
+          "duration": 0.25
+        },
+        {
+          "text": "love",
+          "time": 155.72,
+          "endTime": 155.88,
+          "duration": 0.16
+        },
+        {
+          "text": "anyone",
+          "time": 155.88,
+          "endTime": 156.56,
+          "duration": 0.68
+        }
+      ]
+    },
+    {
+      "time": 156.56,
+      "endTime": 158.66,
+      "duration": 2.1,
+      "text": "cuz that would mean you had a heart",
+      "words": [
+        {
+          "text": "cuz",
+          "time": 156.56,
+          "endTime": 156.8,
+          "duration": 0.24
+        },
+        {
+          "text": "that",
+          "time": 156.8,
+          "endTime": 157.02,
+          "duration": 0.22
+        },
+        {
+          "text": "would",
+          "time": 157.02,
+          "endTime": 157.2,
+          "duration": 0.18
+        },
+        {
+          "text": "mean",
+          "time": 157.2,
+          "endTime": 157.45,
+          "duration": 0.25
+        },
+        {
+          "text": "you",
+          "time": 157.45,
+          "endTime": 157.64,
+          "duration": 0.19
+        },
+        {
+          "text": "had",
+          "time": 157.64,
+          "endTime": 157.91,
+          "duration": 0.27
+        },
+        {
+          "text": "a",
+          "time": 157.91,
+          "endTime": 158.07,
+          "duration": 0.16
+        },
+        {
+          "text": "heart",
+          "time": 158.07,
+          "endTime": 158.66,
+          "duration": 0.59
+        }
+      ]
+    },
+    {
+      "time": 158.68,
+      "endTime": 160.32,
+      "duration": 1.64,
+      "text": "i tried to help you out",
+      "words": [
+        {
+          "text": "i",
+          "time": 158.68,
+          "endTime": 158.9,
+          "duration": 0.22
+        },
+        {
+          "text": "tried",
+          "time": 158.9,
+          "endTime": 159.21,
+          "duration": 0.31
+        },
+        {
+          "text": "to",
+          "time": 159.21,
+          "endTime": 159.31,
+          "duration": 0.1
+        },
+        {
+          "text": "help",
+          "time": 159.31,
+          "endTime": 159.61,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "time": 159.61,
+          "endTime": 159.79,
+          "duration": 0.18
+        },
+        {
+          "text": "out",
+          "time": 159.79,
+          "endTime": 160.32,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 160.43,
+      "endTime": 162.09,
+      "duration": 1.66,
+      "text": "now i know that i can't",
+      "words": [
+        {
+          "text": "now",
+          "time": 160.43,
+          "endTime": 160.64,
+          "duration": 0.21
+        },
+        {
+          "text": "i",
+          "time": 160.64,
+          "endTime": 160.74,
+          "duration": 0.1
+        },
+        {
+          "text": "know",
+          "time": 160.74,
+          "endTime": 161.05,
+          "duration": 0.31
+        },
+        {
+          "text": "that",
+          "time": 161.05,
+          "endTime": 161.2,
+          "duration": 0.15
+        },
+        {
+          "text": "i",
+          "time": 161.2,
+          "endTime": 161.46,
+          "duration": 0.26
+        },
+        {
+          "text": "can't",
+          "time": 161.46,
+          "endTime": 162.09,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 162.16,
+      "endTime": 171.03,
+      "duration": 8.87,
+      "text": "cuz how you think's the kind of thing i'll never understand",
+      "words": [
+        {
+          "text": "cuz",
+          "time": 162.16,
+          "endTime": 162.37,
+          "duration": 0.21
+        },
+        {
+          "text": "how",
+          "time": 162.37,
+          "endTime": 162.56,
+          "duration": 0.19
+        },
+        {
+          "text": "you",
+          "time": 162.56,
+          "endTime": 162.72,
+          "duration": 0.16
+        },
+        {
+          "text": "think's",
+          "time": 162.72,
+          "endTime": 163.05,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "time": 163.05,
+          "endTime": 163.24,
+          "duration": 0.19
+        },
+        {
+          "text": "kind",
+          "time": 163.24,
+          "endTime": 163.43,
+          "duration": 0.19
+        },
+        {
+          "text": "of",
+          "time": 163.43,
+          "endTime": 163.55,
+          "duration": 0.12
+        },
+        {
+          "text": "thing",
+          "time": 163.55,
+          "endTime": 163.87,
+          "duration": 0.32
+        },
+        {
+          "text": "i'll",
+          "time": 163.87,
+          "endTime": 164.06,
+          "duration": 0.19
+        },
+        {
+          "text": "never",
+          "time": 164.06,
+          "endTime": 164.52,
+          "duration": 0.46
+        },
+        {
+          "text": "understand",
+          "time": 164.52,
+          "endTime": 171.03,
+          "duration": 6.51
+        }
+      ]
+    },
+    {
+      "time": 171.03,
+      "endTime": 174.19,
+      "duration": 3.16,
+      "text": "i've made some real big mistakes",
+      "words": [
+        {
+          "text": "i've",
+          "time": 171.03,
+          "endTime": 171.42,
+          "duration": 0.39
+        },
+        {
+          "text": "made",
+          "time": 171.42,
+          "endTime": 171.83,
+          "duration": 0.41
+        },
+        {
+          "text": "some",
+          "time": 171.83,
+          "endTime": 172.07,
+          "duration": 0.24
+        },
+        {
+          "text": "real",
+          "time": 172.07,
+          "endTime": 172.61,
+          "duration": 0.54
+        },
+        {
+          "text": "big",
+          "time": 172.61,
+          "endTime": 173.04,
+          "duration": 0.43
+        },
+        {
+          "text": "mistakes",
+          "time": 173.04,
+          "endTime": 174.19,
+          "duration": 1.15
+        }
+      ]
+    },
+    {
+      "time": 174.26,
+      "endTime": 177.9,
+      "duration": 3.64,
+      "text": "but you make the worst one look fine",
+      "words": [
+        {
+          "text": "but",
+          "time": 174.26,
+          "endTime": 174.41,
+          "duration": 0.15
+        },
+        {
+          "text": "you",
+          "time": 174.41,
+          "endTime": 174.63,
+          "duration": 0.22
+        },
+        {
+          "text": "make",
+          "time": 174.63,
+          "endTime": 175.22,
+          "duration": 0.59
+        },
+        {
+          "text": "the",
+          "time": 175.22,
+          "endTime": 175.45,
+          "duration": 0.23
+        },
+        {
+          "text": "worst",
+          "time": 175.45,
+          "endTime": 175.99,
+          "duration": 0.54
+        },
+        {
+          "text": "one",
+          "time": 176.09,
+          "endTime": 176.51,
+          "duration": 0.42
+        },
+        {
+          "text": "look",
+          "time": 176.51,
+          "endTime": 176.87,
+          "duration": 0.36
+        },
+        {
+          "text": "fine",
+          "time": 176.87,
+          "endTime": 177.9,
+          "duration": 1.03
+        }
+      ]
+    },
+    {
+      "time": 177.9,
+      "endTime": 181.21,
+      "duration": 3.31,
+      "text": "i should've known it was strange",
+      "words": [
+        {
+          "text": "i",
+          "time": 177.9,
+          "endTime": 178.27,
+          "duration": 0.37
+        },
+        {
+          "text": "should've",
+          "time": 178.27,
+          "endTime": 179.05,
+          "duration": 0.78
+        },
+        {
+          "text": "known",
+          "time": 179.05,
+          "endTime": 179.54,
+          "duration": 0.49
+        },
+        {
+          "text": "it",
+          "time": 179.54,
+          "endTime": 179.9,
+          "duration": 0.36
+        },
+        {
+          "text": "was",
+          "time": 179.9,
+          "endTime": 180.32,
+          "duration": 0.42
+        },
+        {
+          "text": "strange",
+          "time": 180.32,
+          "endTime": 181.21,
+          "duration": 0.89
+        }
+      ]
+    },
+    {
+      "time": 181.35,
+      "endTime": 184.83,
+      "duration": 3.48,
+      "text": "you only come out at night",
+      "words": [
+        {
+          "text": "you",
+          "time": 181.35,
+          "endTime": 181.65,
+          "duration": 0.3
+        },
+        {
+          "text": "only",
+          "time": 181.65,
+          "endTime": 182.58,
+          "duration": 0.93
+        },
+        {
+          "text": "come",
+          "time": 182.58,
+          "endTime": 183.08,
+          "duration": 0.5
+        },
+        {
+          "text": "out",
+          "time": 183.08,
+          "endTime": 183.59,
+          "duration": 0.51
+        },
+        {
+          "text": "at",
+          "time": 183.59,
+          "endTime": 183.87,
+          "duration": 0.28
+        },
+        {
+          "text": "night",
+          "time": 183.87,
+          "endTime": 184.83,
+          "duration": 0.96
+        }
+      ]
+    },
+    {
+      "time": 184.83,
+      "endTime": 187.93,
+      "duration": 3.1,
+      "text": "i used to think i was smart",
+      "words": [
+        {
+          "text": "i",
+          "time": 184.83,
+          "endTime": 185.2,
+          "duration": 0.37
+        },
+        {
+          "text": "used",
+          "time": 185.2,
+          "endTime": 185.63,
+          "duration": 0.43
+        },
+        {
+          "text": "to",
+          "time": 185.63,
+          "endTime": 185.9,
+          "duration": 0.27
+        },
+        {
+          "text": "think",
+          "time": 185.9,
+          "endTime": 186.48,
+          "duration": 0.58
+        },
+        {
+          "text": "i",
+          "time": 186.58,
+          "endTime": 186.87,
+          "duration": 0.29
+        },
+        {
+          "text": "was",
+          "time": 186.87,
+          "endTime": 187.3,
+          "duration": 0.43
+        },
+        {
+          "text": "smart",
+          "time": 187.3,
+          "endTime": 187.93,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 188.02,
+      "endTime": 191.71,
+      "duration": 3.69,
+      "text": "but you made me look so naïve",
+      "words": [
+        {
+          "text": "but",
+          "time": 188.02,
+          "endTime": 188.25,
+          "duration": 0.23
+        },
+        {
+          "text": "you",
+          "time": 188.25,
+          "endTime": 188.53,
+          "duration": 0.28
+        },
+        {
+          "text": "made",
+          "time": 188.53,
+          "endTime": 189.11,
+          "duration": 0.58
+        },
+        {
+          "text": "me",
+          "time": 189.11,
+          "endTime": 189.63,
+          "duration": 0.52
+        },
+        {
+          "text": "look",
+          "time": 189.63,
+          "endTime": 189.93,
+          "duration": 0.3
+        },
+        {
+          "text": "so",
+          "time": 189.93,
+          "endTime": 190.36,
+          "duration": 0.43
+        },
+        {
+          "text": "naïve",
+          "time": 190.36,
+          "endTime": 191.71,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 191.71,
+      "endTime": 194.96,
+      "duration": 3.25,
+      "text": "the way you sold me for parts",
+      "words": [
+        {
+          "text": "the",
+          "time": 191.71,
+          "endTime": 192.07,
+          "duration": 0.36
+        },
+        {
+          "text": "way",
+          "time": 192.07,
+          "endTime": 192.51,
+          "duration": 0.44
+        },
+        {
+          "text": "you",
+          "time": 192.51,
+          "endTime": 192.84,
+          "duration": 0.33
+        },
+        {
+          "text": "sold",
+          "time": 192.84,
+          "endTime": 193.34,
+          "duration": 0.5
+        },
+        {
+          "text": "me",
+          "time": 193.34,
+          "endTime": 193.77,
+          "duration": 0.43
+        },
+        {
+          "text": "for",
+          "time": 193.77,
+          "endTime": 194.16,
+          "duration": 0.39
+        },
+        {
+          "text": "parts",
+          "time": 194.16,
+          "endTime": 194.96,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "time": 194.96,
+      "endTime": 199.77,
+      "duration": 4.81,
+      "text": "as you sunk your teeth into me, oh",
+      "words": [
+        {
+          "text": "as",
+          "time": 194.96,
+          "endTime": 195.2,
+          "duration": 0.24
+        },
+        {
+          "text": "you",
+          "time": 195.2,
+          "endTime": 195.42,
+          "duration": 0.22
+        },
+        {
+          "text": "sunk",
+          "time": 195.42,
+          "endTime": 196.04,
+          "duration": 0.62
+        },
+        {
+          "text": "your",
+          "time": 196.04,
+          "endTime": 196.39,
+          "duration": 0.35
+        },
+        {
+          "text": "teeth",
+          "time": 196.39,
+          "endTime": 196.92,
+          "duration": 0.53
+        },
+        {
+          "text": "into",
+          "time": 196.92,
+          "endTime": 197.73,
+          "duration": 0.81
+        },
+        {
+          "text": "me,",
+          "time": 197.73,
+          "endTime": 198.55,
+          "duration": 0.82
+        },
+        {
+          "text": "oh",
+          "time": 198.55,
+          "endTime": 199.77,
+          "duration": 1.22
+        }
+      ]
+    },
+    {
+      "time": 199.77,
+      "endTime": 203.23,
+      "duration": 3.46,
+      "text": "bloodsucker, famefucker",
+      "words": [
+        {
+          "text": "bloodsucker,",
+          "time": 199.77,
+          "endTime": 201.43,
+          "duration": 1.66
+        },
+        {
+          "text": "famefucker",
+          "time": 201.57,
+          "endTime": 203.23,
+          "duration": 1.66
+        }
+      ]
+    },
+    {
+      "time": 203.36,
+      "endTime": 207.29,
+      "duration": 3.93,
+      "text": "bleeding me dry like a goddamn vampire",
+      "words": [
+        {
+          "text": "bleeding",
+          "time": 203.36,
+          "endTime": 203.88,
+          "duration": 0.52
+        },
+        {
+          "text": "me",
+          "time": 203.88,
+          "endTime": 204.25,
+          "duration": 0.37
+        },
+        {
+          "text": "dry",
+          "time": 204.25,
+          "endTime": 204.69,
+          "duration": 0.44
+        },
+        {
+          "text": "like",
+          "time": 204.69,
+          "endTime": 204.99,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "time": 204.99,
+          "endTime": 205.2,
+          "duration": 0.21
+        },
+        {
+          "text": "goddamn",
+          "time": 205.2,
+          "endTime": 206.05,
+          "duration": 0.85
+        },
+        {
+          "text": "vampire",
+          "time": 206.05,
+          "endTime": 207.29,
+          "duration": 1.24
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nhate to give the satisfaction asking how you're doing now\nhow's the castle built off people you pretend to care about?\njust what you wanted\nlook at you, cool guy, you got it\ni see the parties and the diamonds sometimes when i close my eyes\nsix months of torture you sold as some forbidden paradise\ni loved you truly\ngotta laugh at the stupidity\ncuz i've made some real big mistakes\nbut you make the worst one look fine\ni should've known it was strange\nyou only come out at night\ni used to think i was smart\nbut you made me look so naïve\nthe way you sold me for parts\nas you sunk your teeth into me, oh\nbloodsucker, famefucker\nbleeding me dry like a goddamn vampire\nevery girl i ever talked to told me you were bad, bad news\nyou called them crazy god i hate the way i called them crazy too\nyou're so convincing\nhow do you lie without flinching?\noh, what a mesmerizing, paralyzing, fucked up little thrill\ncan't figure out just how you do it and god knows i never will\nwent for me and not her\ncuz girls your age know better\ni've made some real big mistakes\nbut you make the worst one look fine\ni should've known it was strange\nyou only come out at night\ni used to think i was smart\nbut you made me look so naïve\nthe way you sold me for parts\nas you sunk your teeth into me, oh\nbloodsucker, famefucker\nbleeding me dry like a goddamn vampire\nyou said it was true love\nbut wouldn't that be hard\nyou can't love anyone\ncuz that would mean you had a heart\ni tried to help you out\nnow i know that i can't\ncuz how you think's the kind of thing i'll never understand\ni've made some real big mistakes\nbut you make the worst one look fine\ni should've known it was strange\nyou only come out at night\ni used to think i was smart\nbut you made me look so naïve\nthe way you sold me for parts\nas you sunk your teeth into me, oh\nbloodsucker, famefucker\nbleeding me dry like a goddamn vampire"
+}

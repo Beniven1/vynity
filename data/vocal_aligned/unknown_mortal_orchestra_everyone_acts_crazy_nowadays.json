@@ -1,0 +1,696 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 33.68,
+      "duration": 33.68,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 33.98,
+      "endTime": 42,
+      "duration": 8.02,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+          "time": 33.98,
+          "endTime": 42,
+          "duration": 8.02
+        }
+      ]
+    },
+    {
+      "time": 42,
+      "endTime": 50.71,
+      "duration": 8.71,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+          "time": 42,
+          "endTime": 50.71,
+          "duration": 8.71
+        }
+      ]
+    },
+    {
+      "time": 50.71,
+      "endTime": 54.69,
+      "duration": 3.98,
+      "text": "We'regrowinginaviciousgarden",
+      "words": [
+        {
+          "text": "We'regrowinginaviciousgarden",
+          "time": 50.71,
+          "endTime": 54.69,
+          "duration": 3.98
+        }
+      ]
+    },
+    {
+      "time": 54.69,
+      "endTime": 59.48,
+      "duration": 4.79,
+      "text": "Wedon'tcomplainornothing",
+      "words": [
+        {
+          "text": "Wedon'tcomplainornothing",
+          "time": 54.69,
+          "endTime": 59.48,
+          "duration": 4.79
+        }
+      ]
+    },
+    {
+      "time": 59.48,
+      "endTime": 61.87,
+      "duration": 2.39,
+      "text": "Didyouhearthatsound ?",
+      "words": [
+        {
+          "text": "Didyouhearthatsound",
+          "time": 59.48,
+          "endTime": 61.45,
+          "duration": 1.97
+        },
+        {
+          "text": "?",
+          "time": 61.45,
+          "endTime": 61.87,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 61.87,
+      "endTime": 65.4,
+      "duration": 3.53,
+      "text": "Silence",
+      "words": [
+        {
+          "text": "Silence",
+          "time": 61.87,
+          "endTime": 65.4,
+          "duration": 3.53
+        }
+      ]
+    },
+    {
+      "time": 65.4,
+      "endTime": 67.96,
+      "duration": 2.56,
+      "text": "Kindajumpynow",
+      "words": [
+        {
+          "text": "Kindajumpynow",
+          "time": 65.4,
+          "endTime": 67.96,
+          "duration": 2.56
+        }
+      ]
+    },
+    {
+      "time": 67.96,
+      "endTime": 71.93,
+      "duration": 3.97,
+      "text": "Backwardsdespitethisfeeling",
+      "words": [
+        {
+          "text": "Backwardsdespitethisfeeling",
+          "time": 67.96,
+          "endTime": 71.93,
+          "duration": 3.97
+        }
+      ]
+    },
+    {
+      "time": 71.93,
+      "endTime": 75.99,
+      "duration": 4.06,
+      "text": "Backwardsdespitethisfeeling",
+      "words": [
+        {
+          "text": "Backwardsdespitethisfeeling",
+          "time": 71.93,
+          "endTime": 75.99,
+          "duration": 4.06
+        }
+      ]
+    },
+    {
+      "time": 75.99,
+      "endTime": 84.01,
+      "duration": 8.02,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+          "time": 75.99,
+          "endTime": 84.01,
+          "duration": 8.02
+        }
+      ]
+    },
+    {
+      "time": 84.01,
+      "endTime": 92.71,
+      "duration": 8.7,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+          "time": 84.01,
+          "endTime": 92.71,
+          "duration": 8.7
+        }
+      ]
+    },
+    {
+      "time": 92.71,
+      "endTime": 96.7,
+      "duration": 3.99,
+      "text": "We'regrowinginaviciousgarden",
+      "words": [
+        {
+          "text": "We'regrowinginaviciousgarden",
+          "time": 92.71,
+          "endTime": 96.7,
+          "duration": 3.99
+        }
+      ]
+    },
+    {
+      "time": 96.7,
+      "endTime": 101.45,
+      "duration": 4.75,
+      "text": "Wedon'tcomplainornothing",
+      "words": [
+        {
+          "text": "Wedon'tcomplainornothing",
+          "time": 96.7,
+          "endTime": 101.45,
+          "duration": 4.75
+        }
+      ]
+    },
+    {
+      "time": 101.45,
+      "endTime": 103.95,
+      "duration": 2.5,
+      "text": "Didyouhearthatsound ?",
+      "words": [
+        {
+          "text": "Didyouhearthatsound",
+          "time": 101.45,
+          "endTime": 103.69,
+          "duration": 2.24
+        },
+        {
+          "text": "?",
+          "time": 103.69,
+          "endTime": 103.95,
+          "duration": 0.26
+        }
+      ]
+    },
+    {
+      "time": 103.95,
+      "endTime": 107.38,
+      "duration": 3.43,
+      "text": "Mayday",
+      "words": [
+        {
+          "text": "Mayday",
+          "time": 103.95,
+          "endTime": 107.38,
+          "duration": 3.43
+        }
+      ]
+    },
+    {
+      "time": 107.38,
+      "endTime": 109.92,
+      "duration": 2.54,
+      "text": "Gonnachopitdown",
+      "words": [
+        {
+          "text": "Gonnachopitdown",
+          "time": 107.38,
+          "endTime": 109.92,
+          "duration": 2.54
+        }
+      ]
+    },
+    {
+      "time": 109.92,
+      "endTime": 113.96,
+      "duration": 4.04,
+      "text": "Forwarddespitethisfeeling",
+      "words": [
+        {
+          "text": "Forwarddespitethisfeeling",
+          "time": 109.92,
+          "endTime": 113.96,
+          "duration": 4.04
+        }
+      ]
+    },
+    {
+      "time": 113.96,
+      "endTime": 117.95,
+      "duration": 3.99,
+      "text": "Forwarddespitethisfeeling",
+      "words": [
+        {
+          "text": "Forwarddespitethisfeeling",
+          "time": 113.96,
+          "endTime": 117.95,
+          "duration": 3.99
+        }
+      ]
+    },
+    {
+      "time": 117.95,
+      "endTime": 121.95,
+      "duration": 4,
+      "text": "Everyoneactscrazynowadays",
+      "words": [
+        {
+          "text": "Everyoneactscrazynowadays",
+          "time": 117.95,
+          "endTime": 121.95,
+          "duration": 4
+        }
+      ]
+    },
+    {
+      "time": 121.95,
+      "endTime": 125.23,
+      "duration": 3.28,
+      "text": "Everyoneactscrazynow",
+      "words": [
+        {
+          "text": "Everyoneactscrazynow",
+          "time": 121.95,
+          "endTime": 125.23,
+          "duration": 3.28
+        }
+      ]
+    },
+    {
+      "time": 125.23,
+      "endTime": 129.9,
+      "duration": 4.67,
+      "text": "Buthavetakenallkindsof ****",
+      "words": [
+        {
+          "text": "Buthavetakenallkindsof",
+          "time": 125.23,
+          "endTime": 127.75,
+          "duration": 2.52
+        },
+        {
+          "text": "****",
+          "time": 127.88,
+          "endTime": 129.9,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 129.9,
+      "endTime": 133.98,
+      "duration": 4.08,
+      "text": "Takenallkindsof ****",
+      "words": [
+        {
+          "text": "Takenallkindsof",
+          "time": 129.9,
+          "endTime": 131.72,
+          "duration": 1.82
+        },
+        {
+          "text": "****",
+          "time": 131.88,
+          "endTime": 133.98,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "time": 133.98,
+      "endTime": 137.52,
+      "duration": 3.54,
+      "text": "Everyoneactscrazynowadays",
+      "words": [
+        {
+          "text": "Everyoneactscrazynowadays",
+          "time": 133.98,
+          "endTime": 137.52,
+          "duration": 3.54
+        }
+      ]
+    },
+    {
+      "time": 137.52,
+      "endTime": 141.24,
+      "duration": 3.72,
+      "text": "Isaid , everyoneactscrazynow",
+      "words": [
+        {
+          "text": "Isaid",
+          "time": 137.52,
+          "endTime": 137.77,
+          "duration": 0.25
+        },
+        {
+          "text": ",",
+          "time": 137.77,
+          "endTime": 137.97,
+          "duration": 0.2
+        },
+        {
+          "text": "everyoneactscrazynow",
+          "time": 137.97,
+          "endTime": 141.24,
+          "duration": 3.27
+        }
+      ]
+    },
+    {
+      "time": 141.24,
+      "endTime": 145.91,
+      "duration": 4.67,
+      "text": "Buthavetakenallkindsof ****",
+      "words": [
+        {
+          "text": "Buthavetakenallkindsof",
+          "time": 141.24,
+          "endTime": 143.75,
+          "duration": 2.51
+        },
+        {
+          "text": "****",
+          "time": 143.89,
+          "endTime": 145.91,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 145.91,
+      "endTime": 149.98,
+      "duration": 4.07,
+      "text": "Takenallkindsof ****",
+      "words": [
+        {
+          "text": "Takenallkindsof",
+          "time": 145.91,
+          "endTime": 147.77,
+          "duration": 1.86
+        },
+        {
+          "text": "****",
+          "time": 147.87,
+          "endTime": 149.98,
+          "duration": 2.11
+        }
+      ]
+    },
+    {
+      "time": 149.98,
+      "endTime": 158.01,
+      "duration": 8.03,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis",
+          "time": 149.98,
+          "endTime": 158.01,
+          "duration": 8.03
+        }
+      ]
+    },
+    {
+      "time": 158.01,
+      "endTime": 166.71,
+      "duration": 8.7,
+      "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+      "words": [
+        {
+          "text": "I'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears",
+          "time": 158.01,
+          "endTime": 166.71,
+          "duration": 8.7
+        }
+      ]
+    },
+    {
+      "time": 166.71,
+      "endTime": 170.7,
+      "duration": 3.99,
+      "text": "We'regrowinginaviciousgarden",
+      "words": [
+        {
+          "text": "We'regrowinginaviciousgarden",
+          "time": 166.71,
+          "endTime": 170.7,
+          "duration": 3.99
+        }
+      ]
+    },
+    {
+      "time": 170.7,
+      "endTime": 175.46,
+      "duration": 4.76,
+      "text": "Wedon'tcomplainornothing",
+      "words": [
+        {
+          "text": "Wedon'tcomplainornothing",
+          "time": 170.7,
+          "endTime": 175.46,
+          "duration": 4.76
+        }
+      ]
+    },
+    {
+      "time": 175.46,
+      "endTime": 177.95,
+      "duration": 2.49,
+      "text": "Didyouhearthatsound ?",
+      "words": [
+        {
+          "text": "Didyouhearthatsound",
+          "time": 175.46,
+          "endTime": 177.68,
+          "duration": 2.22
+        },
+        {
+          "text": "?",
+          "time": 177.68,
+          "endTime": 177.95,
+          "duration": 0.27
+        }
+      ]
+    },
+    {
+      "time": 177.95,
+      "endTime": 181.38,
+      "duration": 3.43,
+      "text": "Mayday",
+      "words": [
+        {
+          "text": "Mayday",
+          "time": 177.95,
+          "endTime": 181.38,
+          "duration": 3.43
+        }
+      ]
+    },
+    {
+      "time": 181.38,
+      "endTime": 183.92,
+      "duration": 2.54,
+      "text": "Gonnachopitdown",
+      "words": [
+        {
+          "text": "Gonnachopitdown",
+          "time": 181.38,
+          "endTime": 183.92,
+          "duration": 2.54
+        }
+      ]
+    },
+    {
+      "time": 183.92,
+      "endTime": 187.97,
+      "duration": 4.05,
+      "text": "Forwarddespitethisfeeling",
+      "words": [
+        {
+          "text": "Forwarddespitethisfeeling",
+          "time": 183.92,
+          "endTime": 187.97,
+          "duration": 4.05
+        }
+      ]
+    },
+    {
+      "time": 187.97,
+      "endTime": 191.69,
+      "duration": 3.72,
+      "text": "Forwarddespitethisfeeling",
+      "words": [
+        {
+          "text": "Forwarddespitethisfeeling",
+          "time": 187.97,
+          "endTime": 191.69,
+          "duration": 3.72
+        }
+      ]
+    },
+    {
+      "time": 191.69,
+      "endTime": 195.96,
+      "duration": 4.27,
+      "text": "Everyoneactscrazynowadays",
+      "words": [
+        {
+          "text": "Everyoneactscrazynowadays",
+          "time": 191.69,
+          "endTime": 195.96,
+          "duration": 4.27
+        }
+      ]
+    },
+    {
+      "time": 195.96,
+      "endTime": 199.22,
+      "duration": 3.26,
+      "text": "Everyoneactscrazynow",
+      "words": [
+        {
+          "text": "Everyoneactscrazynow",
+          "time": 195.96,
+          "endTime": 199.22,
+          "duration": 3.26
+        }
+      ]
+    },
+    {
+      "time": 199.22,
+      "endTime": 203.91,
+      "duration": 4.69,
+      "text": "Buthavetakenallkindsof ****",
+      "words": [
+        {
+          "text": "Buthavetakenallkindsof",
+          "time": 199.22,
+          "endTime": 201.74,
+          "duration": 2.52
+        },
+        {
+          "text": "****",
+          "time": 201.89,
+          "endTime": 203.91,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 203.91,
+      "endTime": 207.89,
+      "duration": 3.98,
+      "text": "Takenallkindsof ****",
+      "words": [
+        {
+          "text": "Takenallkindsof",
+          "time": 203.91,
+          "endTime": 205.75,
+          "duration": 1.84
+        },
+        {
+          "text": "****",
+          "time": 205.87,
+          "endTime": 207.89,
+          "duration": 2.02
+        }
+      ]
+    },
+    {
+      "time": 207.89,
+      "endTime": 211.96,
+      "duration": 4.07,
+      "text": "Everyoneactscrazynowadays",
+      "words": [
+        {
+          "text": "Everyoneactscrazynowadays",
+          "time": 207.89,
+          "endTime": 211.96,
+          "duration": 4.07
+        }
+      ]
+    },
+    {
+      "time": 211.96,
+      "endTime": 215.24,
+      "duration": 3.28,
+      "text": "Everyoneactscrazynow",
+      "words": [
+        {
+          "text": "Everyoneactscrazynow",
+          "time": 211.96,
+          "endTime": 215.24,
+          "duration": 3.28
+        }
+      ]
+    },
+    {
+      "time": 215.24,
+      "endTime": 219.92,
+      "duration": 4.68,
+      "text": "Buthavetakenallkindsof ****",
+      "words": [
+        {
+          "text": "Buthavetakenallkindsof",
+          "time": 215.24,
+          "endTime": 217.75,
+          "duration": 2.51
+        },
+        {
+          "text": "****",
+          "time": 217.89,
+          "endTime": 219.92,
+          "duration": 2.03
+        }
+      ]
+    },
+    {
+      "time": 219.92,
+      "endTime": 224.87,
+      "duration": 4.95,
+      "text": "Takenallkindsof ****",
+      "words": [
+        {
+          "text": "Takenallkindsof",
+          "time": 219.92,
+          "endTime": 221.76,
+          "duration": 1.84
+        },
+        {
+          "text": "****",
+          "time": 221.87,
+          "endTime": 224.87,
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears\nWe'regrowinginaviciousgarden\nWedon'tcomplainornothing\nDidyouhearthatsound ?\nSilence\nKindajumpynow\nBackwardsdespitethisfeeling\nBackwardsdespitethisfeeling\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears\nWe'regrowinginaviciousgarden\nWedon'tcomplainornothing\nDidyouhearthatsound ?\nMayday\nGonnachopitdown\nForwarddespitethisfeeling\nForwarddespitethisfeeling\nEveryoneactscrazynowadays\nEveryoneactscrazynow\nButhavetakenallkindsof ****\nTakenallkindsof ****\nEveryoneactscrazynowadays\nIsaid , everyoneactscrazynow\nButhavetakenallkindsof ****\nTakenallkindsof ****\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondthis\nI'mcaughtbeyondthefeelingIwon'tlivefarbeyondtheseyears\nWe'regrowinginaviciousgarden\nWedon'tcomplainornothing\nDidyouhearthatsound ?\nMayday\nGonnachopitdown\nForwarddespitethisfeeling\nForwarddespitethisfeeling\nEveryoneactscrazynowadays\nEveryoneactscrazynow\nButhavetakenallkindsof ****\nTakenallkindsof ****\nEveryoneactscrazynowadays\nEveryoneactscrazynow\nButhavetakenallkindsof ****\nTakenallkindsof ****"
+}

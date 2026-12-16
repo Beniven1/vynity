@@ -1,0 +1,1075 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 23.01,
+      "duration": 23.01,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 23.31,
+      "endTime": 26.91,
+      "duration": 3.6,
+      "text": "The pain in my heart just won't end",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 23.31,
+          "endTime": 23.49,
+          "duration": 0.18
+        },
+        {
+          "text": "pain",
+          "hasTrailingSpace": true,
+          "time": 23.49,
+          "endTime": 24.33,
+          "duration": 0.84
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 24.33,
+          "endTime": 24.66,
+          "duration": 0.33
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 24.66,
+          "endTime": 25.05,
+          "duration": 0.39
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": true,
+          "time": 25.05,
+          "endTime": 25.47,
+          "duration": 0.42
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 25.47,
+          "endTime": 25.86,
+          "duration": 0.39
+        },
+        {
+          "text": "won't",
+          "hasTrailingSpace": true,
+          "time": 25.86,
+          "endTime": 26.22,
+          "duration": 0.36
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 26.22,
+          "endTime": 26.91,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 29.25,
+      "endTime": 34.53,
+      "duration": 5.28,
+      "text": "The words that I find just don't seem to compare",
+      "words": [
+        {
+          "text": "The",
+          "hasTrailingSpace": true,
+          "time": 29.25,
+          "endTime": 29.4,
+          "duration": 0.15
+        },
+        {
+          "text": "words",
+          "hasTrailingSpace": true,
+          "time": 29.4,
+          "endTime": 30.12,
+          "duration": 0.72
+        },
+        {
+          "text": "that",
+          "hasTrailingSpace": true,
+          "time": 30.12,
+          "endTime": 30.54,
+          "duration": 0.42
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 30.54,
+          "endTime": 30.81,
+          "duration": 0.27
+        },
+        {
+          "text": "find",
+          "hasTrailingSpace": true,
+          "time": 30.81,
+          "endTime": 31.32,
+          "duration": 0.51
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 31.32,
+          "endTime": 31.62,
+          "duration": 0.3
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 31.62,
+          "endTime": 31.86,
+          "duration": 0.24
+        },
+        {
+          "text": "seem",
+          "hasTrailingSpace": true,
+          "time": 31.86,
+          "endTime": 32.7,
+          "duration": 0.84
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 32.7,
+          "endTime": 33.03,
+          "duration": 0.33
+        },
+        {
+          "text": "compare",
+          "hasTrailingSpace": false,
+          "time": 33.03,
+          "endTime": 34.53,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 35.1,
+      "endTime": 38.55,
+      "duration": 3.45,
+      "text": "Waiting til, my death and the end",
+      "words": [
+        {
+          "text": "Waiting",
+          "hasTrailingSpace": true,
+          "time": 35.1,
+          "endTime": 35.97,
+          "duration": 0.87
+        },
+        {
+          "text": "til,",
+          "hasTrailingSpace": true,
+          "time": 35.97,
+          "endTime": 36.39,
+          "duration": 0.42
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 36.39,
+          "endTime": 36.75,
+          "duration": 0.36
+        },
+        {
+          "text": "death",
+          "hasTrailingSpace": true,
+          "time": 36.75,
+          "endTime": 37.23,
+          "duration": 0.48
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 37.23,
+          "endTime": 37.47,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 37.47,
+          "endTime": 37.89,
+          "duration": 0.42
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 37.89,
+          "endTime": 38.55,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 40.95,
+      "endTime": 46.17,
+      "duration": 5.22,
+      "text": "Alone, I must seek out the end to begin",
+      "words": [
+        {
+          "text": "Alone,",
+          "hasTrailingSpace": false,
+          "time": 40.95,
+          "endTime": 41.85,
+          "duration": 0.9
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 41.85,
+          "endTime": 42.21,
+          "duration": 0.36
+        },
+        {
+          "text": "must",
+          "hasTrailingSpace": true,
+          "time": 42.21,
+          "endTime": 42.48,
+          "duration": 0.27
+        },
+        {
+          "text": "seek",
+          "hasTrailingSpace": true,
+          "time": 42.48,
+          "endTime": 43.05,
+          "duration": 0.57
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": true,
+          "time": 43.05,
+          "endTime": 43.26,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 43.26,
+          "endTime": 43.83,
+          "duration": 0.57
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": true,
+          "time": 43.83,
+          "endTime": 44.43,
+          "duration": 0.6
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 44.43,
+          "endTime": 44.73,
+          "duration": 0.3
+        },
+        {
+          "text": "begin",
+          "hasTrailingSpace": false,
+          "time": 44.73,
+          "endTime": 46.17,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 46.41,
+      "endTime": 48,
+      "duration": 1.59,
+      "text": "So nobody wants death",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 46.41,
+          "endTime": 46.74,
+          "duration": 0.33
+        },
+        {
+          "text": "nobody",
+          "hasTrailingSpace": true,
+          "time": 46.74,
+          "endTime": 47.34,
+          "duration": 0.6
+        },
+        {
+          "text": "wants",
+          "hasTrailingSpace": true,
+          "time": 47.34,
+          "endTime": 47.7,
+          "duration": 0.36
+        },
+        {
+          "text": "death",
+          "hasTrailingSpace": false,
+          "time": 47.7,
+          "endTime": 48,
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "time": 48,
+      "endTime": 50.28,
+      "duration": 2.28,
+      "text": "'Cause nobody wants life to end",
+      "words": [
+        {
+          "text": "'Cause",
+          "hasTrailingSpace": true,
+          "time": 48,
+          "endTime": 48.24,
+          "duration": 0.24
+        },
+        {
+          "text": "nobody",
+          "hasTrailingSpace": true,
+          "time": 48.24,
+          "endTime": 48.75,
+          "duration": 0.51
+        },
+        {
+          "text": "wants",
+          "hasTrailingSpace": true,
+          "time": 48.75,
+          "endTime": 49.14,
+          "duration": 0.39
+        },
+        {
+          "text": "life",
+          "hasTrailingSpace": true,
+          "time": 49.14,
+          "endTime": 49.44,
+          "duration": 0.3
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 49.44,
+          "endTime": 49.65,
+          "duration": 0.21
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 49.65,
+          "endTime": 50.28,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 52.26,
+      "endTime": 53.85,
+      "duration": 1.59,
+      "text": "I'm the only one stressed",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 52.26,
+          "endTime": 52.53,
+          "duration": 0.27
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 52.53,
+          "endTime": 52.74,
+          "duration": 0.21
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 52.74,
+          "endTime": 53.04,
+          "duration": 0.3
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 53.04,
+          "endTime": 53.31,
+          "duration": 0.27
+        },
+        {
+          "text": "stressed",
+          "hasTrailingSpace": false,
+          "time": 53.31,
+          "endTime": 53.85,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 53.85,
+      "endTime": 57.54,
+      "duration": 3.69,
+      "text": "I'm the only one tired of having fake friends",
+      "words": [
+        {
+          "text": "I'm",
+          "hasTrailingSpace": true,
+          "time": 53.85,
+          "endTime": 54,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 54,
+          "endTime": 54.21,
+          "duration": 0.21
+        },
+        {
+          "text": "only",
+          "hasTrailingSpace": true,
+          "time": 54.21,
+          "endTime": 54.48,
+          "duration": 0.27
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 54.48,
+          "endTime": 54.78,
+          "duration": 0.3
+        },
+        {
+          "text": "tired",
+          "hasTrailingSpace": true,
+          "time": 54.78,
+          "endTime": 55.26,
+          "duration": 0.48
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 55.26,
+          "endTime": 55.32,
+          "duration": 0.06
+        },
+        {
+          "text": "having",
+          "hasTrailingSpace": true,
+          "time": 55.32,
+          "endTime": 55.98,
+          "duration": 0.66
+        },
+        {
+          "text": "fake",
+          "hasTrailingSpace": true,
+          "time": 55.98,
+          "endTime": 56.4,
+          "duration": 0.42
+        },
+        {
+          "text": "friends",
+          "hasTrailingSpace": false,
+          "time": 56.4,
+          "endTime": 57.54,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 57.84,
+      "endTime": 61.41,
+      "duration": 3.57,
+      "text": "Put the noose on my neck and the hole in my back, again",
+      "words": [
+        {
+          "text": "Put",
+          "hasTrailingSpace": true,
+          "time": 57.84,
+          "endTime": 58.14,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 58.14,
+          "endTime": 58.23,
+          "duration": 0.09
+        },
+        {
+          "text": "noose",
+          "hasTrailingSpace": true,
+          "time": 58.23,
+          "endTime": 58.56,
+          "duration": 0.33
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 58.56,
+          "endTime": 58.65,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 58.65,
+          "endTime": 58.95,
+          "duration": 0.3
+        },
+        {
+          "text": "neck",
+          "hasTrailingSpace": true,
+          "time": 58.95,
+          "endTime": 59.43,
+          "duration": 0.48
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 59.43,
+          "endTime": 59.58,
+          "duration": 0.15
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 59.58,
+          "endTime": 59.64,
+          "duration": 0.06
+        },
+        {
+          "text": "hole",
+          "hasTrailingSpace": true,
+          "time": 59.64,
+          "endTime": 59.97,
+          "duration": 0.33
+        },
+        {
+          "text": "in",
+          "hasTrailingSpace": true,
+          "time": 59.97,
+          "endTime": 60.06,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 60.06,
+          "endTime": 60.33,
+          "duration": 0.27
+        },
+        {
+          "text": "back,",
+          "hasTrailingSpace": false,
+          "time": 60.33,
+          "endTime": 60.84,
+          "duration": 0.51
+        },
+        {
+          "text": "again",
+          "hasTrailingSpace": false,
+          "time": 60.84,
+          "endTime": 61.41,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 63.57,
+      "endTime": 66.42,
+      "duration": 2.85,
+      "text": "I've been waiting on death with a smile on my face",
+      "words": [
+        {
+          "text": "I've",
+          "hasTrailingSpace": true,
+          "time": 63.57,
+          "endTime": 63.81,
+          "duration": 0.24
+        },
+        {
+          "text": "been",
+          "hasTrailingSpace": true,
+          "time": 63.81,
+          "endTime": 63.96,
+          "duration": 0.15
+        },
+        {
+          "text": "waiting",
+          "hasTrailingSpace": true,
+          "time": 63.96,
+          "endTime": 64.38,
+          "duration": 0.42
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 64.38,
+          "endTime": 64.62,
+          "duration": 0.24
+        },
+        {
+          "text": "death",
+          "hasTrailingSpace": true,
+          "time": 64.62,
+          "endTime": 65.01,
+          "duration": 0.39
+        },
+        {
+          "text": "with",
+          "hasTrailingSpace": true,
+          "time": 65.01,
+          "endTime": 65.16,
+          "duration": 0.15
+        },
+        {
+          "text": "a",
+          "hasTrailingSpace": true,
+          "time": 65.16,
+          "endTime": 65.22,
+          "duration": 0.06
+        },
+        {
+          "text": "smile",
+          "hasTrailingSpace": true,
+          "time": 65.22,
+          "endTime": 65.61,
+          "duration": 0.39
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": true,
+          "time": 65.61,
+          "endTime": 65.7,
+          "duration": 0.09
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 65.7,
+          "endTime": 65.94,
+          "duration": 0.24
+        },
+        {
+          "text": "face",
+          "hasTrailingSpace": false,
+          "time": 65.94,
+          "endTime": 66.42,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 66.54,
+      "endTime": 68.7,
+      "duration": 2.16,
+      "text": "This is the end",
+      "words": [
+        {
+          "text": "This",
+          "hasTrailingSpace": true,
+          "time": 66.54,
+          "endTime": 67.17,
+          "duration": 0.63
+        },
+        {
+          "text": "is",
+          "hasTrailingSpace": true,
+          "time": 67.17,
+          "endTime": 67.29,
+          "duration": 0.12
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 67.29,
+          "endTime": 67.83,
+          "duration": 0.54
+        },
+        {
+          "text": "end",
+          "hasTrailingSpace": false,
+          "time": 67.83,
+          "endTime": 68.7,
+          "duration": 0.87
+        }
+      ]
+    },
+    {
+      "time": 69.45,
+      "endTime": 72.03,
+      "duration": 2.58,
+      "text": "Waste of tears",
+      "words": [
+        {
+          "text": "Waste",
+          "hasTrailingSpace": true,
+          "time": 69.45,
+          "endTime": 70.38,
+          "duration": 0.93
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 70.38,
+          "endTime": 70.92,
+          "duration": 0.54
+        },
+        {
+          "text": "tears",
+          "hasTrailingSpace": false,
+          "time": 70.92,
+          "endTime": 72.03,
+          "duration": 1.11
+        }
+      ]
+    },
+    {
+      "time": 75.09,
+      "endTime": 80.25,
+      "duration": 5.16,
+      "text": "Waste of years and months",
+      "words": [
+        {
+          "text": "Waste",
+          "hasTrailingSpace": true,
+          "time": 75.09,
+          "endTime": 76.08,
+          "duration": 0.99
+        },
+        {
+          "text": "of",
+          "hasTrailingSpace": true,
+          "time": 76.08,
+          "endTime": 76.65,
+          "duration": 0.57
+        },
+        {
+          "text": "years",
+          "hasTrailingSpace": true,
+          "time": 76.65,
+          "endTime": 77.43,
+          "duration": 0.78
+        },
+        {
+          "text": "and",
+          "hasTrailingSpace": true,
+          "time": 77.43,
+          "endTime": 79.2,
+          "duration": 1.77
+        },
+        {
+          "text": "months",
+          "hasTrailingSpace": false,
+          "time": 79.2,
+          "endTime": 80.25,
+          "duration": 1.05
+        }
+      ]
+    },
+    {
+      "time": 80.64,
+      "endTime": 83.34,
+      "duration": 2.7,
+      "text": "Face my fears",
+      "words": [
+        {
+          "text": "Face",
+          "hasTrailingSpace": true,
+          "time": 80.64,
+          "endTime": 81.54,
+          "duration": 0.9
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 81.54,
+          "endTime": 82.2,
+          "duration": 0.66
+        },
+        {
+          "text": "fears",
+          "hasTrailingSpace": false,
+          "time": 82.2,
+          "endTime": 83.34,
+          "duration": 1.14
+        }
+      ]
+    },
+    {
+      "time": 86.31,
+      "endTime": 90.39,
+      "duration": 4.08,
+      "text": "Loving her for what I have",
+      "words": [
+        {
+          "text": "Loving",
+          "hasTrailingSpace": true,
+          "time": 86.31,
+          "endTime": 87.72,
+          "duration": 1.41
+        },
+        {
+          "text": "her",
+          "hasTrailingSpace": true,
+          "time": 87.72,
+          "endTime": 88.59,
+          "duration": 0.87
+        },
+        {
+          "text": "for",
+          "hasTrailingSpace": true,
+          "time": 88.59,
+          "endTime": 88.89,
+          "duration": 0.3
+        },
+        {
+          "text": "what",
+          "hasTrailingSpace": true,
+          "time": 88.89,
+          "endTime": 89.61,
+          "duration": 0.72
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 89.61,
+          "endTime": 89.7,
+          "duration": 0.09
+        },
+        {
+          "text": "have",
+          "hasTrailingSpace": false,
+          "time": 89.7,
+          "endTime": 90.39,
+          "duration": 0.69
+        }
+      ]
+    },
+    {
+      "time": 92.07,
+      "endTime": 94.26,
+      "duration": 2.19,
+      "text": "Hurt me",
+      "words": [
+        {
+          "text": "Hurt",
+          "hasTrailingSpace": true,
+          "time": 92.07,
+          "endTime": 92.91,
+          "duration": 0.84
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": false,
+          "time": 92.91,
+          "endTime": 94.26,
+          "duration": 1.35
+        }
+      ]
+    },
+    {
+      "time": 96.3,
+      "endTime": 98.73,
+      "duration": 2.43,
+      "text": "Break my heart",
+      "words": [
+        {
+          "text": "Break",
+          "hasTrailingSpace": true,
+          "time": 96.3,
+          "endTime": 96.99,
+          "duration": 0.69
+        },
+        {
+          "text": "my",
+          "hasTrailingSpace": true,
+          "time": 96.99,
+          "endTime": 97.74,
+          "duration": 0.75
+        },
+        {
+          "text": "heart",
+          "hasTrailingSpace": false,
+          "time": 97.74,
+          "endTime": 98.73,
+          "duration": 0.99
+        }
+      ]
+    },
+    {
+      "time": 103.29,
+      "endTime": 105.18,
+      "duration": 1.89,
+      "text": "Worthless",
+      "words": [
+        {
+          "text": "Worthless",
+          "hasTrailingSpace": false,
+          "time": 103.29,
+          "endTime": 105.18,
+          "duration": 1.89
+        }
+      ]
+    },
+    {
+      "time": 107.61,
+      "endTime": 112.56,
+      "duration": 4.95,
+      "text": "Can't keep love at all",
+      "words": [
+        {
+          "text": "Can't",
+          "hasTrailingSpace": true,
+          "time": 107.61,
+          "endTime": 108.3,
+          "duration": 0.69
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 108.3,
+          "endTime": 109.05,
+          "duration": 0.75
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 109.05,
+          "endTime": 111.54,
+          "duration": 2.49
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 111.54,
+          "endTime": 111.75,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": false,
+          "time": 111.75,
+          "endTime": 112.56,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 114.66,
+      "endTime": 121.29,
+      "duration": 6.63,
+      "text": "Turning, twist myself",
+      "words": [
+        {
+          "text": "Turning,",
+          "hasTrailingSpace": false,
+          "time": 114.66,
+          "endTime": 118.83,
+          "duration": 4.17
+        },
+        {
+          "text": "twist",
+          "hasTrailingSpace": true,
+          "time": 118.83,
+          "endTime": 119.67,
+          "duration": 0.84
+        },
+        {
+          "text": "myself",
+          "hasTrailingSpace": false,
+          "time": 119.67,
+          "endTime": 121.29,
+          "duration": 1.62
+        }
+      ]
+    },
+    {
+      "time": 125.94,
+      "endTime": 127.8,
+      "duration": 1.86,
+      "text": "Worthless",
+      "words": [
+        {
+          "text": "Worthless",
+          "hasTrailingSpace": false,
+          "time": 125.94,
+          "endTime": 127.8,
+          "duration": 1.86
+        }
+      ]
+    },
+    {
+      "time": 130.23,
+      "endTime": 134.91,
+      "duration": 4.68,
+      "text": "Can't keep love at all",
+      "words": [
+        {
+          "text": "Can't",
+          "hasTrailingSpace": true,
+          "time": 130.23,
+          "endTime": 130.92,
+          "duration": 0.69
+        },
+        {
+          "text": "keep",
+          "hasTrailingSpace": true,
+          "time": 130.92,
+          "endTime": 131.67,
+          "duration": 0.75
+        },
+        {
+          "text": "love",
+          "hasTrailingSpace": true,
+          "time": 131.67,
+          "endTime": 134.07,
+          "duration": 2.4
+        },
+        {
+          "text": "at",
+          "hasTrailingSpace": true,
+          "time": 134.07,
+          "endTime": 134.28,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": false,
+          "time": 134.28,
+          "endTime": 134.91,
+          "duration": 0.63
+        }
+      ]
+    },
+    {
+      "time": 136.98,
+      "endTime": 137.88,
+      "duration": 0.9,
+      "text": "At all",
+      "words": [
+        {
+          "text": "At",
+          "hasTrailingSpace": true,
+          "time": 136.98,
+          "endTime": 137.19,
+          "duration": 0.21
+        },
+        {
+          "text": "all",
+          "hasTrailingSpace": false,
+          "time": 137.19,
+          "endTime": 137.88,
+          "duration": 0.69
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nThe pain in my heart just won't end\nThe words that I find just don't seem to compare\nWaiting til, my death and the end\nAlone, I must seek out the end to begin\nSo nobody wants death\n'Cause nobody wants life to end\nI'm the only one stressed\nI'm the only one tired of having fake friends\nPut the noose on my neck and the hole in my back, again\nI've been waiting on death with a smile on my face\nThis is the end\nWaste of tears\nWaste of years and months\nFace my fears\nLoving her for what I have\nHurt me\nBreak my heart\nWorthless\nCan't keep love at all\nTurning, twist myself\nWorthless\nCan't keep love at all\nAt all"
+}

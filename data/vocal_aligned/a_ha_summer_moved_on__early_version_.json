@@ -1,0 +1,1399 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 15.62,
+      "duration": 15.62,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 15.92,
+      "endTime": 20.33,
+      "duration": 4.41,
+      "text": "Summer moved on",
+      "words": [
+        {
+          "text": "Summer",
+          "hasTrailingSpace": true,
+          "time": 15.92,
+          "endTime": 18.08,
+          "duration": 2.16
+        },
+        {
+          "text": "moved",
+          "hasTrailingSpace": true,
+          "time": 18.08,
+          "endTime": 18.56,
+          "duration": 0.48
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 18.56,
+          "endTime": 20.33,
+          "duration": 1.77
+        }
+      ]
+    },
+    {
+      "time": 20.72,
+      "endTime": 26.18,
+      "duration": 5.46,
+      "text": "And the way it goes you can't tag along",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 20.72,
+          "endTime": 21.05,
+          "duration": 0.33
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 21.05,
+          "endTime": 21.32,
+          "duration": 0.27
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 21.32,
+          "endTime": 22.1,
+          "duration": 0.78
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 22.1,
+          "endTime": 22.34,
+          "duration": 0.24
+        },
+        {
+          "text": "goes",
+          "hasTrailingSpace": true,
+          "time": 22.34,
+          "endTime": 23.3,
+          "duration": 0.96
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 23.3,
+          "endTime": 23.6,
+          "duration": 0.3
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 23.6,
+          "endTime": 24.32,
+          "duration": 0.72
+        },
+        {
+          "text": "tag",
+          "hasTrailingSpace": true,
+          "time": 24.32,
+          "endTime": 24.74,
+          "duration": 0.42
+        },
+        {
+          "text": "along",
+          "hasTrailingSpace": false,
+          "time": 24.74,
+          "endTime": 26.18,
+          "duration": 1.44
+        }
+      ]
+    },
+    {
+      "time": 26.21,
+      "endTime": 30.74,
+      "duration": 4.53,
+      "text": "Honey moved out",
+      "words": [
+        {
+          "text": "Honey",
+          "hasTrailingSpace": true,
+          "time": 26.21,
+          "endTime": 28.52,
+          "duration": 2.31
+        },
+        {
+          "text": "moved",
+          "hasTrailingSpace": true,
+          "time": 28.52,
+          "endTime": 29.06,
+          "duration": 0.54
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 29.06,
+          "endTime": 30.74,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 31.19,
+      "endTime": 36.92,
+      "duration": 5.73,
+      "text": "And the way it went leaves no doubt",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 31.19,
+          "endTime": 31.49,
+          "duration": 0.3
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 31.49,
+          "endTime": 31.79,
+          "duration": 0.3
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 31.79,
+          "endTime": 32.39,
+          "duration": 0.6
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 32.39,
+          "endTime": 32.78,
+          "duration": 0.39
+        },
+        {
+          "text": "went",
+          "hasTrailingSpace": true,
+          "time": 32.78,
+          "endTime": 34.1,
+          "duration": 1.32
+        },
+        {
+          "text": "leaves",
+          "hasTrailingSpace": true,
+          "time": 34.1,
+          "endTime": 34.82,
+          "duration": 0.72
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 34.82,
+          "endTime": 35.36,
+          "duration": 0.54
+        },
+        {
+          "text": "doubt",
+          "hasTrailingSpace": false,
+          "time": 35.36,
+          "endTime": 36.92,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 36.95,
+      "endTime": 41.42,
+      "duration": 4.47,
+      "text": "Moments will pass",
+      "words": [
+        {
+          "text": "Moments",
+          "hasTrailingSpace": true,
+          "time": 36.95,
+          "endTime": 39.08,
+          "duration": 2.13
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 39.08,
+          "endTime": 39.35,
+          "duration": 0.27
+        },
+        {
+          "text": "pass",
+          "hasTrailingSpace": false,
+          "time": 39.35,
+          "endTime": 41.42,
+          "duration": 2.07
+        }
+      ]
+    },
+    {
+      "time": 41.63,
+      "endTime": 47.39,
+      "duration": 5.76,
+      "text": "In the morning light I found out",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 41.63,
+          "endTime": 42.02,
+          "duration": 0.39
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 42.02,
+          "endTime": 42.23,
+          "duration": 0.21
+        },
+        {
+          "text": "morning",
+          "hasTrailingSpace": true,
+          "time": 42.23,
+          "endTime": 43.31,
+          "duration": 1.08
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": true,
+          "time": 43.31,
+          "endTime": 44.84,
+          "duration": 1.53
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 44.84,
+          "endTime": 45.26,
+          "duration": 0.42
+        },
+        {
+          "text": "found",
+          "hasTrailingSpace": true,
+          "time": 45.26,
+          "endTime": 46.01,
+          "duration": 0.75
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 46.01,
+          "endTime": 47.39,
+          "duration": 1.38
+        }
+      ]
+    },
+    {
+      "time": 47.42,
+      "endTime": 51.86,
+      "duration": 4.44,
+      "text": "Seasons can't last",
+      "words": [
+        {
+          "text": "Seasons",
+          "hasTrailingSpace": true,
+          "time": 47.42,
+          "endTime": 49.52,
+          "duration": 2.1
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 49.52,
+          "endTime": 49.91,
+          "duration": 0.39
+        },
+        {
+          "text": "last",
+          "hasTrailingSpace": false,
+          "time": 49.91,
+          "endTime": 51.86,
+          "duration": 1.95
+        }
+      ]
+    },
+    {
+      "time": 52.25,
+      "endTime": 57.77,
+      "duration": 5.52,
+      "text": "And there's just one thing left to ask",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 52.25,
+          "endTime": 52.49,
+          "duration": 0.24
+        },
+        {
+          "text": "there's",
+          "hasTrailingSpace": true,
+          "time": 52.49,
+          "endTime": 52.76,
+          "duration": 0.27
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 52.76,
+          "endTime": 53.27,
+          "duration": 0.51
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 53.27,
+          "endTime": 53.72,
+          "duration": 0.45
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": true,
+          "time": 53.72,
+          "endTime": 55.28,
+          "duration": 1.56
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 55.28,
+          "endTime": 56,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 56,
+          "endTime": 56.45,
+          "duration": 0.45
+        },
+        {
+          "text": "ask",
+          "hasTrailingSpace": false,
+          "time": 56.45,
+          "endTime": 57.77,
+          "duration": 1.32
+        }
+      ]
+    },
+    {
+      "time": 57.8,
+      "endTime": 65.27,
+      "duration": 7.47,
+      "text": "Stay don't just walk away",
+      "words": [
+        {
+          "text": "Stay",
+          "hasTrailingSpace": true,
+          "time": 57.8,
+          "endTime": 60.59,
+          "duration": 2.79
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 60.59,
+          "endTime": 61.1,
+          "duration": 0.51
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 61.1,
+          "endTime": 61.52,
+          "duration": 0.42
+        },
+        {
+          "text": "walk",
+          "hasTrailingSpace": true,
+          "time": 61.52,
+          "endTime": 62.69,
+          "duration": 1.17
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 62.69,
+          "endTime": 65.27,
+          "duration": 2.58
+        }
+      ]
+    },
+    {
+      "time": 65.54,
+      "endTime": 70.97,
+      "duration": 5.43,
+      "text": "And leave me another day",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 65.54,
+          "endTime": 65.78,
+          "duration": 0.24
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 65.78,
+          "endTime": 66.38,
+          "duration": 0.6
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 66.38,
+          "endTime": 66.83,
+          "duration": 0.45
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 66.83,
+          "endTime": 68.15,
+          "duration": 1.32
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": false,
+          "time": 68.15,
+          "endTime": 70.97,
+          "duration": 2.82
+        }
+      ]
+    },
+    {
+      "time": 70.97,
+      "endTime": 75.59,
+      "duration": 4.62,
+      "text": "A day just like today",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 70.97,
+          "endTime": 71.03,
+          "duration": 0.06
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 71.03,
+          "endTime": 71.6,
+          "duration": 0.57
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 71.6,
+          "endTime": 71.99,
+          "duration": 0.39
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 71.99,
+          "endTime": 73.07,
+          "duration": 1.08
+        },
+        {
+          "text": "today",
+          "hasTrailingSpace": false,
+          "time": 73.07,
+          "endTime": 75.59,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 75.89,
+      "endTime": 81.77,
+      "duration": 5.88,
+      "text": "With nobody else around",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 75.89,
+          "endTime": 76.31,
+          "duration": 0.42
+        },
+        {
+          "text": "nobody",
+          "hasTrailingSpace": true,
+          "time": 76.31,
+          "endTime": 77.75,
+          "duration": 1.44
+        },
+        {
+          "text": "else",
+          "hasTrailingSpace": true,
+          "time": 77.75,
+          "endTime": 78.41,
+          "duration": 0.66
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 78.41,
+          "endTime": 81.77,
+          "duration": 3.36
+        }
+      ]
+    },
+    {
+      "time": 84.08,
+      "endTime": 88.64,
+      "duration": 4.56,
+      "text": "Friendships move on",
+      "words": [
+        {
+          "text": "Friendships",
+          "hasTrailingSpace": true,
+          "time": 84.08,
+          "endTime": 86.15,
+          "duration": 2.07
+        },
+        {
+          "text": "move",
+          "hasTrailingSpace": true,
+          "time": 86.15,
+          "endTime": 86.66,
+          "duration": 0.51
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 86.66,
+          "endTime": 88.64,
+          "duration": 1.98
+        }
+      ]
+    },
+    {
+      "time": 89.09,
+      "endTime": 94.49,
+      "duration": 5.4,
+      "text": "Until the day you can't get along",
+      "words": [
+        {
+          "text": "Until",
+          "hasTrailingSpace": true,
+          "time": 89.09,
+          "endTime": 89.93,
+          "duration": 0.84
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 89.93,
+          "endTime": 90.38,
+          "duration": 0.45
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 90.38,
+          "endTime": 91.46,
+          "duration": 1.08
+        },
+        {
+          "text": "you",
+          "hasTrailingSpace": true,
+          "time": 91.46,
+          "endTime": 91.67,
+          "duration": 0.21
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 91.67,
+          "endTime": 92.36,
+          "duration": 0.69
+        },
+        {
+          "text": "get",
+          "hasTrailingSpace": true,
+          "time": 92.36,
+          "endTime": 92.81,
+          "duration": 0.45
+        },
+        {
+          "text": "along",
+          "hasTrailingSpace": false,
+          "time": 92.81,
+          "endTime": 94.49,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 94.52,
+      "endTime": 99.26,
+      "duration": 4.74,
+      "text": "Handshakes unfold",
+      "words": [
+        {
+          "text": "Handshakes",
+          "hasTrailingSpace": true,
+          "time": 94.52,
+          "endTime": 96.71,
+          "duration": 2.19
+        },
+        {
+          "text": "unfold",
+          "hasTrailingSpace": false,
+          "time": 96.71,
+          "endTime": 99.26,
+          "duration": 2.55
+        }
+      ]
+    },
+    {
+      "time": 99.47,
+      "endTime": 104.96,
+      "duration": 5.49,
+      "text": "And the way it goes no one knows",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 99.47,
+          "endTime": 99.68,
+          "duration": 0.21
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 99.68,
+          "endTime": 99.86,
+          "duration": 0.18
+        },
+        {
+          "text": "way",
+          "hasTrailingSpace": true,
+          "time": 99.86,
+          "endTime": 100.67,
+          "duration": 0.81
+        },
+        {
+          "text": "it",
+          "hasTrailingSpace": true,
+          "time": 100.67,
+          "endTime": 100.88,
+          "duration": 0.21
+        },
+        {
+          "text": "goes",
+          "hasTrailingSpace": true,
+          "time": 100.88,
+          "endTime": 102.11,
+          "duration": 1.23
+        },
+        {
+          "text": "no",
+          "hasTrailingSpace": true,
+          "time": 102.11,
+          "endTime": 102.74,
+          "duration": 0.63
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 102.74,
+          "endTime": 103.46,
+          "duration": 0.72
+        },
+        {
+          "text": "knows",
+          "hasTrailingSpace": false,
+          "time": 103.46,
+          "endTime": 104.96,
+          "duration": 1.5
+        }
+      ]
+    },
+    {
+      "time": 104.99,
+      "endTime": 109.82,
+      "duration": 4.83,
+      "text": "Moments will pass",
+      "words": [
+        {
+          "text": "Moments",
+          "hasTrailingSpace": true,
+          "time": 104.99,
+          "endTime": 107.18,
+          "duration": 2.19
+        },
+        {
+          "text": "will",
+          "hasTrailingSpace": true,
+          "time": 107.18,
+          "endTime": 107.42,
+          "duration": 0.24
+        },
+        {
+          "text": "pass",
+          "hasTrailingSpace": false,
+          "time": 107.42,
+          "endTime": 109.82,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "time": 109.82,
+      "endTime": 115.61,
+      "duration": 5.79,
+      "text": "In the morning light I found out",
+      "words": [
+        {
+          "text": "In",
+          "hasTrailingSpace": true,
+          "time": 109.82,
+          "endTime": 110.06,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "hasTrailingSpace": true,
+          "time": 110.06,
+          "endTime": 110.3,
+          "duration": 0.24
+        },
+        {
+          "text": "morning",
+          "hasTrailingSpace": true,
+          "time": 110.3,
+          "endTime": 111.23,
+          "duration": 0.93
+        },
+        {
+          "text": "light",
+          "hasTrailingSpace": true,
+          "time": 111.23,
+          "endTime": 112.94,
+          "duration": 1.71
+        },
+        {
+          "text": "I",
+          "hasTrailingSpace": true,
+          "time": 112.94,
+          "endTime": 113.36,
+          "duration": 0.42
+        },
+        {
+          "text": "found",
+          "hasTrailingSpace": true,
+          "time": 113.36,
+          "endTime": 114.05,
+          "duration": 0.69
+        },
+        {
+          "text": "out",
+          "hasTrailingSpace": false,
+          "time": 114.05,
+          "endTime": 115.61,
+          "duration": 1.56
+        }
+      ]
+    },
+    {
+      "time": 115.61,
+      "endTime": 119.6,
+      "duration": 3.99,
+      "text": "Reasons can't last",
+      "words": [
+        {
+          "text": "Reasons",
+          "hasTrailingSpace": true,
+          "time": 115.61,
+          "endTime": 117.56,
+          "duration": 1.95
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 117.56,
+          "endTime": 117.92,
+          "duration": 0.36
+        },
+        {
+          "text": "last",
+          "hasTrailingSpace": false,
+          "time": 117.92,
+          "endTime": 119.6,
+          "duration": 1.68
+        }
+      ]
+    },
+    {
+      "time": 120.02,
+      "endTime": 125.96,
+      "duration": 5.94,
+      "text": "So there's just one thing left to ask",
+      "words": [
+        {
+          "text": "So",
+          "hasTrailingSpace": true,
+          "time": 120.02,
+          "endTime": 120.47,
+          "duration": 0.45
+        },
+        {
+          "text": "there's",
+          "hasTrailingSpace": true,
+          "time": 120.47,
+          "endTime": 120.8,
+          "duration": 0.33
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 120.8,
+          "endTime": 121.31,
+          "duration": 0.51
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 121.31,
+          "endTime": 121.79,
+          "duration": 0.48
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": true,
+          "time": 121.79,
+          "endTime": 123.35,
+          "duration": 1.56
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 123.35,
+          "endTime": 124.04,
+          "duration": 0.69
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 124.04,
+          "endTime": 124.49,
+          "duration": 0.45
+        },
+        {
+          "text": "ask",
+          "hasTrailingSpace": false,
+          "time": 124.49,
+          "endTime": 125.96,
+          "duration": 1.47
+        }
+      ]
+    },
+    {
+      "time": 125.96,
+      "endTime": 133.37,
+      "duration": 7.41,
+      "text": "Stay don't just walk away",
+      "words": [
+        {
+          "text": "Stay",
+          "hasTrailingSpace": true,
+          "time": 125.96,
+          "endTime": 128.69,
+          "duration": 2.73
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 128.69,
+          "endTime": 129.17,
+          "duration": 0.48
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 129.17,
+          "endTime": 129.56,
+          "duration": 0.39
+        },
+        {
+          "text": "walk",
+          "hasTrailingSpace": true,
+          "time": 129.56,
+          "endTime": 130.82,
+          "duration": 1.26
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 130.82,
+          "endTime": 133.37,
+          "duration": 2.55
+        }
+      ]
+    },
+    {
+      "time": 133.58,
+      "endTime": 136.76,
+      "duration": 3.18,
+      "text": "And leave me another day",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 133.58,
+          "endTime": 133.79,
+          "duration": 0.21
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 133.79,
+          "endTime": 134.42,
+          "duration": 0.63
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 134.42,
+          "endTime": 134.96,
+          "duration": 0.54
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 134.96,
+          "endTime": 136.22,
+          "duration": 1.26
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": false,
+          "time": 136.22,
+          "endTime": 136.76,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 136.76,
+      "endTime": 145.91,
+      "duration": 9.15,
+      "text": "A day just like today",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 136.76,
+          "endTime": 139.07,
+          "duration": 2.31
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 139.07,
+          "endTime": 139.64,
+          "duration": 0.57
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 139.64,
+          "endTime": 140.06,
+          "duration": 0.42
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 140.06,
+          "endTime": 141.11,
+          "duration": 1.05
+        },
+        {
+          "text": "today",
+          "hasTrailingSpace": false,
+          "time": 141.11,
+          "endTime": 145.91,
+          "duration": 4.8
+        }
+      ]
+    },
+    {
+      "time": 146.78,
+      "endTime": 154.25,
+      "duration": 7.47,
+      "text": "Stay don't just walk away",
+      "words": [
+        {
+          "text": "Stay",
+          "hasTrailingSpace": true,
+          "time": 146.78,
+          "endTime": 149.57,
+          "duration": 2.79
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 149.57,
+          "endTime": 150.11,
+          "duration": 0.54
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 150.11,
+          "endTime": 150.5,
+          "duration": 0.39
+        },
+        {
+          "text": "walk",
+          "hasTrailingSpace": true,
+          "time": 150.5,
+          "endTime": 151.73,
+          "duration": 1.23
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 151.73,
+          "endTime": 154.25,
+          "duration": 2.52
+        }
+      ]
+    },
+    {
+      "time": 154.52,
+      "endTime": 157.55,
+      "duration": 3.03,
+      "text": "And leave me another day",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 154.52,
+          "endTime": 154.82,
+          "duration": 0.3
+        },
+        {
+          "text": "leave",
+          "hasTrailingSpace": true,
+          "time": 154.82,
+          "endTime": 155.39,
+          "duration": 0.57
+        },
+        {
+          "text": "me",
+          "hasTrailingSpace": true,
+          "time": 155.39,
+          "endTime": 155.93,
+          "duration": 0.54
+        },
+        {
+          "text": "another",
+          "hasTrailingSpace": true,
+          "time": 155.93,
+          "endTime": 157.16,
+          "duration": 1.23
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": false,
+          "time": 157.16,
+          "endTime": 157.55,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 157.55,
+      "endTime": 164.81,
+      "duration": 7.26,
+      "text": "A day just like today",
+      "words": [
+        {
+          "text": "A",
+          "hasTrailingSpace": true,
+          "time": 157.55,
+          "endTime": 160.01,
+          "duration": 2.46
+        },
+        {
+          "text": "day",
+          "hasTrailingSpace": true,
+          "time": 160.01,
+          "endTime": 160.61,
+          "duration": 0.6
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 160.61,
+          "endTime": 160.97,
+          "duration": 0.36
+        },
+        {
+          "text": "like",
+          "hasTrailingSpace": true,
+          "time": 160.97,
+          "endTime": 162.02,
+          "duration": 1.05
+        },
+        {
+          "text": "today",
+          "hasTrailingSpace": false,
+          "time": 162.02,
+          "endTime": 164.81,
+          "duration": 2.79
+        }
+      ]
+    },
+    {
+      "time": 164.93,
+      "endTime": 171.29,
+      "duration": 6.36,
+      "text": "With nobody else around",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 164.93,
+          "endTime": 165.29,
+          "duration": 0.36
+        },
+        {
+          "text": "nobody",
+          "hasTrailingSpace": true,
+          "time": 165.29,
+          "endTime": 166.7,
+          "duration": 1.41
+        },
+        {
+          "text": "else",
+          "hasTrailingSpace": true,
+          "time": 166.7,
+          "endTime": 167.51,
+          "duration": 0.81
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 167.51,
+          "endTime": 171.29,
+          "duration": 3.78
+        }
+      ]
+    },
+    {
+      "time": 194,
+      "endTime": 198.65,
+      "duration": 4.65,
+      "text": "Seasons can't last",
+      "words": [
+        {
+          "text": "Seasons",
+          "hasTrailingSpace": true,
+          "time": 194,
+          "endTime": 196.13,
+          "duration": 2.13
+        },
+        {
+          "text": "can't",
+          "hasTrailingSpace": true,
+          "time": 196.13,
+          "endTime": 196.49,
+          "duration": 0.36
+        },
+        {
+          "text": "last",
+          "hasTrailingSpace": false,
+          "time": 196.49,
+          "endTime": 198.65,
+          "duration": 2.16
+        }
+      ]
+    },
+    {
+      "time": 198.74,
+      "endTime": 225.41,
+      "duration": 26.67,
+      "text": "And there's just one thing left to ask",
+      "words": [
+        {
+          "text": "And",
+          "hasTrailingSpace": true,
+          "time": 198.74,
+          "endTime": 199.07,
+          "duration": 0.33
+        },
+        {
+          "text": "there's",
+          "hasTrailingSpace": true,
+          "time": 199.07,
+          "endTime": 199.37,
+          "duration": 0.3
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 199.37,
+          "endTime": 199.82,
+          "duration": 0.45
+        },
+        {
+          "text": "one",
+          "hasTrailingSpace": true,
+          "time": 199.82,
+          "endTime": 200.27,
+          "duration": 0.45
+        },
+        {
+          "text": "thing",
+          "hasTrailingSpace": true,
+          "time": 200.27,
+          "endTime": 203.21,
+          "duration": 2.94
+        },
+        {
+          "text": "left",
+          "hasTrailingSpace": true,
+          "time": 203.21,
+          "endTime": 203.93,
+          "duration": 0.72
+        },
+        {
+          "text": "to",
+          "hasTrailingSpace": true,
+          "time": 203.93,
+          "endTime": 225.32,
+          "duration": 21.39
+        },
+        {
+          "text": "ask",
+          "hasTrailingSpace": false,
+          "time": 225.32,
+          "endTime": 225.41,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "time": 225.41,
+      "endTime": 232.91,
+      "duration": 7.5,
+      "text": "Stay don't just walk away",
+      "words": [
+        {
+          "text": "Stay",
+          "hasTrailingSpace": true,
+          "time": 225.41,
+          "endTime": 227.96,
+          "duration": 2.55
+        },
+        {
+          "text": "don't",
+          "hasTrailingSpace": true,
+          "time": 227.96,
+          "endTime": 228.62,
+          "duration": 0.66
+        },
+        {
+          "text": "just",
+          "hasTrailingSpace": true,
+          "time": 228.62,
+          "endTime": 229.01,
+          "duration": 0.39
+        },
+        {
+          "text": "walk",
+          "hasTrailingSpace": true,
+          "time": 229.01,
+          "endTime": 230.24,
+          "duration": 1.23
+        },
+        {
+          "text": "away",
+          "hasTrailingSpace": false,
+          "time": 230.24,
+          "endTime": 232.91,
+          "duration": 2.67
+        }
+      ]
+    },
+    {
+      "time": 232.94,
+      "endTime": 239.3,
+      "duration": 6.36,
+      "text": "With nobody else around",
+      "words": [
+        {
+          "text": "With",
+          "hasTrailingSpace": true,
+          "time": 232.94,
+          "endTime": 233.33,
+          "duration": 0.39
+        },
+        {
+          "text": "nobody",
+          "hasTrailingSpace": true,
+          "time": 233.33,
+          "endTime": 234.8,
+          "duration": 1.47
+        },
+        {
+          "text": "else",
+          "hasTrailingSpace": true,
+          "time": 234.8,
+          "endTime": 235.46,
+          "duration": 0.66
+        },
+        {
+          "text": "around",
+          "hasTrailingSpace": false,
+          "time": 235.46,
+          "endTime": 239.3,
+          "duration": 3.84
+        }
+      ]
+    },
+    {
+      "time": 263.96,
+      "endTime": 272.54,
+      "duration": 8.58,
+      "text": "Summer moved on",
+      "words": [
+        {
+          "text": "Summer",
+          "hasTrailingSpace": true,
+          "time": 263.96,
+          "endTime": 265.07,
+          "duration": 1.11
+        },
+        {
+          "text": "moved",
+          "hasTrailingSpace": true,
+          "time": 265.07,
+          "endTime": 266.36,
+          "duration": 1.29
+        },
+        {
+          "text": "on",
+          "hasTrailingSpace": false,
+          "time": 266.36,
+          "endTime": 272.54,
+          "duration": 6.18
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nSummer moved on\nAnd the way it goes you can't tag along\nHoney moved out\nAnd the way it went leaves no doubt\nMoments will pass\nIn the morning light I found out\nSeasons can't last\nAnd there's just one thing left to ask\nStay don't just walk away\nAnd leave me another day\nA day just like today\nWith nobody else around\nFriendships move on\nUntil the day you can't get along\nHandshakes unfold\nAnd the way it goes no one knows\nMoments will pass\nIn the morning light I found out\nReasons can't last\nSo there's just one thing left to ask\nStay don't just walk away\nAnd leave me another day\nA day just like today\nStay don't just walk away\nAnd leave me another day\nA day just like today\nWith nobody else around\nSeasons can't last\nAnd there's just one thing left to ask\nStay don't just walk away\nWith nobody else around\nSummer moved on"
+}

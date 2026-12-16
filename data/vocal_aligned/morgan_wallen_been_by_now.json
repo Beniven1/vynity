@@ -1,0 +1,2890 @@
+{
+  "isSynced": true,
+  "isWordSynced": true,
+  "source": "vocal-stem-aligned",
+  "syncedLines": [
+    {
+      "time": 0,
+      "endTime": 7.31,
+      "duration": 7.31,
+      "text": "♪",
+      "isInstrumental": true,
+      "words": []
+    },
+    {
+      "time": 7.61,
+      "endTime": 9.5,
+      "duration": 1.89,
+      "text": "No need to act surprised",
+      "words": [
+        {
+          "text": "No",
+          "time": 7.61,
+          "endTime": 7.9,
+          "duration": 0.29
+        },
+        {
+          "text": "need",
+          "time": 7.9,
+          "endTime": 8.12,
+          "duration": 0.22
+        },
+        {
+          "text": "to",
+          "time": 8.12,
+          "endTime": 8.35,
+          "duration": 0.23
+        },
+        {
+          "text": "act",
+          "time": 8.35,
+          "endTime": 8.65,
+          "duration": 0.3
+        },
+        {
+          "text": "surprised",
+          "time": 8.65,
+          "endTime": 9.5,
+          "duration": 0.85
+        }
+      ]
+    },
+    {
+      "time": 9.64,
+      "endTime": 11.59,
+      "duration": 1.95,
+      "text": "I've seen it in your eyes",
+      "words": [
+        {
+          "text": "I've",
+          "time": 9.64,
+          "endTime": 9.93,
+          "duration": 0.29
+        },
+        {
+          "text": "seen",
+          "time": 9.93,
+          "endTime": 10.22,
+          "duration": 0.29
+        },
+        {
+          "text": "it",
+          "time": 10.22,
+          "endTime": 10.46,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "time": 10.46,
+          "endTime": 10.68,
+          "duration": 0.22
+        },
+        {
+          "text": "your",
+          "time": 10.68,
+          "endTime": 10.95,
+          "duration": 0.27
+        },
+        {
+          "text": "eyes",
+          "time": 10.95,
+          "endTime": 11.59,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 11.69,
+      "endTime": 15.51,
+      "duration": 3.82,
+      "text": "I feel it when we lie here worlds apart",
+      "words": [
+        {
+          "text": "I",
+          "time": 11.69,
+          "endTime": 11.93,
+          "duration": 0.24
+        },
+        {
+          "text": "feel",
+          "time": 11.93,
+          "endTime": 12.19,
+          "duration": 0.26
+        },
+        {
+          "text": "it",
+          "time": 12.19,
+          "endTime": 12.5,
+          "duration": 0.31
+        },
+        {
+          "text": "when",
+          "time": 12.5,
+          "endTime": 12.75,
+          "duration": 0.25
+        },
+        {
+          "text": "we",
+          "time": 12.75,
+          "endTime": 13.07,
+          "duration": 0.32
+        },
+        {
+          "text": "lie",
+          "time": 13.07,
+          "endTime": 13.64,
+          "duration": 0.57
+        },
+        {
+          "text": "here",
+          "time": 13.64,
+          "endTime": 14.15,
+          "duration": 0.51
+        },
+        {
+          "text": "worlds",
+          "time": 14.15,
+          "endTime": 14.7,
+          "duration": 0.55
+        },
+        {
+          "text": "apart",
+          "time": 14.7,
+          "endTime": 15.51,
+          "duration": 0.81
+        }
+      ]
+    },
+    {
+      "time": 15.92,
+      "endTime": 17.72,
+      "duration": 1.8,
+      "text": "It's easier to stay",
+      "words": [
+        {
+          "text": "It's",
+          "time": 15.92,
+          "endTime": 16.21,
+          "duration": 0.29
+        },
+        {
+          "text": "easier",
+          "time": 16.21,
+          "endTime": 16.85,
+          "duration": 0.64
+        },
+        {
+          "text": "to",
+          "time": 16.85,
+          "endTime": 17.05,
+          "duration": 0.2
+        },
+        {
+          "text": "stay",
+          "time": 17.05,
+          "endTime": 17.72,
+          "duration": 0.67
+        }
+      ]
+    },
+    {
+      "time": 17.94,
+      "endTime": 19.72,
+      "duration": 1.78,
+      "text": "It's easier to say",
+      "words": [
+        {
+          "text": "It's",
+          "time": 17.94,
+          "endTime": 18.2,
+          "duration": 0.26
+        },
+        {
+          "text": "easier",
+          "time": 18.2,
+          "endTime": 18.97,
+          "duration": 0.77
+        },
+        {
+          "text": "to",
+          "time": 18.97,
+          "endTime": 19.15,
+          "duration": 0.18
+        },
+        {
+          "text": "say",
+          "time": 19.15,
+          "endTime": 19.72,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 20.06,
+      "endTime": 23.78,
+      "duration": 3.72,
+      "text": "That there's gon' come a day it won't be this hard",
+      "words": [
+        {
+          "text": "That",
+          "time": 20.06,
+          "endTime": 20.34,
+          "duration": 0.28
+        },
+        {
+          "text": "there's",
+          "time": 20.34,
+          "endTime": 20.62,
+          "duration": 0.28
+        },
+        {
+          "text": "gon'",
+          "time": 20.62,
+          "endTime": 20.85,
+          "duration": 0.23
+        },
+        {
+          "text": "come",
+          "time": 20.85,
+          "endTime": 21.13,
+          "duration": 0.28
+        },
+        {
+          "text": "a",
+          "time": 21.13,
+          "endTime": 21.37,
+          "duration": 0.24
+        },
+        {
+          "text": "day",
+          "time": 21.37,
+          "endTime": 21.91,
+          "duration": 0.54
+        },
+        {
+          "text": "it",
+          "time": 21.91,
+          "endTime": 22.13,
+          "duration": 0.22
+        },
+        {
+          "text": "won't",
+          "time": 22.13,
+          "endTime": 22.41,
+          "duration": 0.28
+        },
+        {
+          "text": "be",
+          "time": 22.41,
+          "endTime": 22.72,
+          "duration": 0.31
+        },
+        {
+          "text": "this",
+          "time": 22.72,
+          "endTime": 23.26,
+          "duration": 0.54
+        },
+        {
+          "text": "hard",
+          "time": 23.26,
+          "endTime": 23.78,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 24.19,
+      "endTime": 28.07,
+      "duration": 3.88,
+      "text": "Nah, we don't even fight like we used to",
+      "words": [
+        {
+          "text": "Nah,",
+          "time": 24.19,
+          "endTime": 24.41,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 24.41,
+          "endTime": 24.7,
+          "duration": 0.29
+        },
+        {
+          "text": "don't",
+          "time": 24.7,
+          "endTime": 24.97,
+          "duration": 0.27
+        },
+        {
+          "text": "even",
+          "time": 24.97,
+          "endTime": 25.4,
+          "duration": 0.43
+        },
+        {
+          "text": "fight",
+          "time": 25.4,
+          "endTime": 25.98,
+          "duration": 0.58
+        },
+        {
+          "text": "like",
+          "time": 25.98,
+          "endTime": 26.22,
+          "duration": 0.24
+        },
+        {
+          "text": "we",
+          "time": 26.22,
+          "endTime": 26.45,
+          "duration": 0.23
+        },
+        {
+          "text": "used",
+          "time": 26.45,
+          "endTime": 26.76,
+          "duration": 0.31
+        },
+        {
+          "text": "to",
+          "time": 26.76,
+          "endTime": 28.07,
+          "duration": 1.31
+        }
+      ]
+    },
+    {
+      "time": 28.45,
+      "endTime": 32.01,
+      "duration": 3.56,
+      "text": "We don't even care enough to cry no more",
+      "words": [
+        {
+          "text": "We",
+          "time": 28.45,
+          "endTime": 28.83,
+          "duration": 0.38
+        },
+        {
+          "text": "don't",
+          "time": 28.83,
+          "endTime": 29.09,
+          "duration": 0.26
+        },
+        {
+          "text": "even",
+          "time": 29.09,
+          "endTime": 29.66,
+          "duration": 0.57
+        },
+        {
+          "text": "care",
+          "time": 29.66,
+          "endTime": 30.08,
+          "duration": 0.42
+        },
+        {
+          "text": "enough",
+          "time": 30.08,
+          "endTime": 30.47,
+          "duration": 0.39
+        },
+        {
+          "text": "to",
+          "time": 30.47,
+          "endTime": 30.65,
+          "duration": 0.18
+        },
+        {
+          "text": "cry",
+          "time": 30.65,
+          "endTime": 31.06,
+          "duration": 0.41
+        },
+        {
+          "text": "no",
+          "time": 31.06,
+          "endTime": 31.52,
+          "duration": 0.46
+        },
+        {
+          "text": "more",
+          "time": 31.52,
+          "endTime": 32.01,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 32.49,
+      "endTime": 36.23,
+      "duration": 3.74,
+      "text": "It's been a hundred nights since I knew you",
+      "words": [
+        {
+          "text": "It's",
+          "time": 32.49,
+          "endTime": 32.68,
+          "duration": 0.19
+        },
+        {
+          "text": "been",
+          "time": 32.68,
+          "endTime": 32.98,
+          "duration": 0.3
+        },
+        {
+          "text": "a",
+          "time": 32.98,
+          "endTime": 33.25,
+          "duration": 0.27
+        },
+        {
+          "text": "hundred",
+          "time": 33.25,
+          "endTime": 33.78,
+          "duration": 0.53
+        },
+        {
+          "text": "nights",
+          "time": 33.78,
+          "endTime": 34.24,
+          "duration": 0.46
+        },
+        {
+          "text": "since",
+          "time": 34.24,
+          "endTime": 34.63,
+          "duration": 0.39
+        },
+        {
+          "text": "I",
+          "time": 34.63,
+          "endTime": 34.8,
+          "duration": 0.17
+        },
+        {
+          "text": "knew",
+          "time": 34.8,
+          "endTime": 35.1,
+          "duration": 0.3
+        },
+        {
+          "text": "you",
+          "time": 35.1,
+          "endTime": 36.23,
+          "duration": 1.13
+        }
+      ]
+    },
+    {
+      "time": 36.52,
+      "endTime": 40.19,
+      "duration": 3.67,
+      "text": "How long we gonna keep looking at that door?",
+      "words": [
+        {
+          "text": "How",
+          "time": 36.52,
+          "endTime": 36.86,
+          "duration": 0.34
+        },
+        {
+          "text": "long",
+          "time": 36.86,
+          "endTime": 37.14,
+          "duration": 0.28
+        },
+        {
+          "text": "we",
+          "time": 37.14,
+          "endTime": 37.42,
+          "duration": 0.28
+        },
+        {
+          "text": "gonna",
+          "time": 37.42,
+          "endTime": 37.93,
+          "duration": 0.51
+        },
+        {
+          "text": "keep",
+          "time": 37.93,
+          "endTime": 38.47,
+          "duration": 0.54
+        },
+        {
+          "text": "looking",
+          "time": 38.47,
+          "endTime": 38.95,
+          "duration": 0.48
+        },
+        {
+          "text": "at",
+          "time": 38.95,
+          "endTime": 39.21,
+          "duration": 0.26
+        },
+        {
+          "text": "that",
+          "time": 39.21,
+          "endTime": 39.77,
+          "duration": 0.56
+        },
+        {
+          "text": "door?",
+          "time": 39.77,
+          "endTime": 40.19,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 40.67,
+      "endTime": 44.58,
+      "duration": 3.91,
+      "text": "If it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "If",
+          "time": 40.67,
+          "endTime": 40.96,
+          "duration": 0.29
+        },
+        {
+          "text": "it",
+          "time": 40.96,
+          "endTime": 41.2,
+          "duration": 0.24
+        },
+        {
+          "text": "was",
+          "time": 41.2,
+          "endTime": 41.43,
+          "duration": 0.23
+        },
+        {
+          "text": "meant",
+          "time": 41.43,
+          "endTime": 41.69,
+          "duration": 0.26
+        },
+        {
+          "text": "to",
+          "time": 41.69,
+          "endTime": 41.95,
+          "duration": 0.26
+        },
+        {
+          "text": "be,",
+          "time": 41.95,
+          "endTime": 42.55,
+          "duration": 0.6
+        },
+        {
+          "text": "we'd",
+          "time": 42.55,
+          "endTime": 42.87,
+          "duration": 0.32
+        },
+        {
+          "text": "have",
+          "time": 42.87,
+          "endTime": 43.16,
+          "duration": 0.29
+        },
+        {
+          "text": "been",
+          "time": 43.16,
+          "endTime": 43.62,
+          "duration": 0.46
+        },
+        {
+          "text": "by",
+          "time": 43.62,
+          "endTime": 44.1,
+          "duration": 0.48
+        },
+        {
+          "text": "now",
+          "time": 44.1,
+          "endTime": 44.58,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 44.85,
+      "endTime": 48.77,
+      "duration": 3.92,
+      "text": "We wouldn't have to keep tryna work things out",
+      "words": [
+        {
+          "text": "We",
+          "time": 44.85,
+          "endTime": 45.2,
+          "duration": 0.35
+        },
+        {
+          "text": "wouldn't",
+          "time": 45.2,
+          "endTime": 45.77,
+          "duration": 0.57
+        },
+        {
+          "text": "have",
+          "time": 45.77,
+          "endTime": 45.96,
+          "duration": 0.19
+        },
+        {
+          "text": "to",
+          "time": 45.96,
+          "endTime": 46.2,
+          "duration": 0.24
+        },
+        {
+          "text": "keep",
+          "time": 46.2,
+          "endTime": 46.68,
+          "duration": 0.48
+        },
+        {
+          "text": "tryna",
+          "time": 46.68,
+          "endTime": 47.24,
+          "duration": 0.56
+        },
+        {
+          "text": "work",
+          "time": 47.24,
+          "endTime": 47.77,
+          "duration": 0.53
+        },
+        {
+          "text": "things",
+          "time": 47.77,
+          "endTime": 48.2,
+          "duration": 0.43
+        },
+        {
+          "text": "out",
+          "time": 48.2,
+          "endTime": 48.77,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 48.96,
+      "endTime": 52.93,
+      "duration": 3.97,
+      "text": "Yeah, baby, we're a breeze when the lights go down",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 48.96,
+          "endTime": 49.25,
+          "duration": 0.29
+        },
+        {
+          "text": "baby,",
+          "time": 49.25,
+          "endTime": 49.78,
+          "duration": 0.53
+        },
+        {
+          "text": "we're",
+          "time": 49.78,
+          "endTime": 50.01,
+          "duration": 0.23
+        },
+        {
+          "text": "a",
+          "time": 50.01,
+          "endTime": 50.26,
+          "duration": 0.25
+        },
+        {
+          "text": "breeze",
+          "time": 50.26,
+          "endTime": 50.83,
+          "duration": 0.57
+        },
+        {
+          "text": "when",
+          "time": 50.83,
+          "endTime": 51.06,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 51.06,
+          "endTime": 51.35,
+          "duration": 0.29
+        },
+        {
+          "text": "lights",
+          "time": 51.35,
+          "endTime": 51.9,
+          "duration": 0.55
+        },
+        {
+          "text": "go",
+          "time": 51.9,
+          "endTime": 52.43,
+          "duration": 0.53
+        },
+        {
+          "text": "down",
+          "time": 52.43,
+          "endTime": 52.93,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 53.13,
+      "endTime": 57.07,
+      "duration": 3.94,
+      "text": "It wouldn't be so hard when we ain't in the dark",
+      "words": [
+        {
+          "text": "It",
+          "time": 53.13,
+          "endTime": 53.42,
+          "duration": 0.29
+        },
+        {
+          "text": "wouldn't",
+          "time": 53.42,
+          "endTime": 53.96,
+          "duration": 0.54
+        },
+        {
+          "text": "be",
+          "time": 53.96,
+          "endTime": 54.18,
+          "duration": 0.22
+        },
+        {
+          "text": "so",
+          "time": 54.18,
+          "endTime": 54.46,
+          "duration": 0.28
+        },
+        {
+          "text": "hard",
+          "time": 54.46,
+          "endTime": 54.92,
+          "duration": 0.46
+        },
+        {
+          "text": "when",
+          "time": 54.92,
+          "endTime": 55.25,
+          "duration": 0.33
+        },
+        {
+          "text": "we",
+          "time": 55.46,
+          "endTime": 55.74,
+          "duration": 0.28
+        },
+        {
+          "text": "ain't",
+          "time": 55.74,
+          "endTime": 56,
+          "duration": 0.26
+        },
+        {
+          "text": "in",
+          "time": 56,
+          "endTime": 56.24,
+          "duration": 0.24
+        },
+        {
+          "text": "the",
+          "time": 56.24,
+          "endTime": 56.5,
+          "duration": 0.26
+        },
+        {
+          "text": "dark",
+          "time": 56.5,
+          "endTime": 57.07,
+          "duration": 0.57
+        }
+      ]
+    },
+    {
+      "time": 57.07,
+      "endTime": 61.05,
+      "duration": 3.98,
+      "text": "If we were in the stars, they'd have lined right up",
+      "words": [
+        {
+          "text": "If",
+          "time": 57.07,
+          "endTime": 57.39,
+          "duration": 0.32
+        },
+        {
+          "text": "we",
+          "time": 57.5,
+          "endTime": 57.75,
+          "duration": 0.25
+        },
+        {
+          "text": "were",
+          "time": 57.75,
+          "endTime": 57.99,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "time": 57.99,
+          "endTime": 58.24,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 58.24,
+          "endTime": 58.43,
+          "duration": 0.19
+        },
+        {
+          "text": "stars,",
+          "time": 58.43,
+          "endTime": 59.07,
+          "duration": 0.64
+        },
+        {
+          "text": "they'd",
+          "time": 59.07,
+          "endTime": 59.34,
+          "duration": 0.27
+        },
+        {
+          "text": "have",
+          "time": 59.34,
+          "endTime": 59.64,
+          "duration": 0.3
+        },
+        {
+          "text": "lined",
+          "time": 59.64,
+          "endTime": 60.13,
+          "duration": 0.49
+        },
+        {
+          "text": "right",
+          "time": 60.13,
+          "endTime": 60.66,
+          "duration": 0.53
+        },
+        {
+          "text": "up",
+          "time": 60.66,
+          "endTime": 61.05,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 61.35,
+      "endTime": 65.35,
+      "duration": 4,
+      "text": "Yeah, maybe from the start, we been trying too much",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 61.35,
+          "endTime": 61.71,
+          "duration": 0.36
+        },
+        {
+          "text": "maybe",
+          "time": 61.71,
+          "endTime": 62.19,
+          "duration": 0.48
+        },
+        {
+          "text": "from",
+          "time": 62.19,
+          "endTime": 62.42,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 62.42,
+          "endTime": 62.65,
+          "duration": 0.23
+        },
+        {
+          "text": "start,",
+          "time": 62.65,
+          "endTime": 63.28,
+          "duration": 0.63
+        },
+        {
+          "text": "we",
+          "time": 63.28,
+          "endTime": 63.53,
+          "duration": 0.25
+        },
+        {
+          "text": "been",
+          "time": 63.53,
+          "endTime": 63.78,
+          "duration": 0.25
+        },
+        {
+          "text": "trying",
+          "time": 63.78,
+          "endTime": 64.32,
+          "duration": 0.54
+        },
+        {
+          "text": "too",
+          "time": 64.32,
+          "endTime": 64.75,
+          "duration": 0.43
+        },
+        {
+          "text": "much",
+          "time": 64.75,
+          "endTime": 65.35,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 65.54,
+      "endTime": 69.46,
+      "duration": 3.92,
+      "text": "I know you wanna think that it's what we found",
+      "words": [
+        {
+          "text": "I",
+          "time": 65.54,
+          "endTime": 65.79,
+          "duration": 0.25
+        },
+        {
+          "text": "know",
+          "time": 65.79,
+          "endTime": 66.01,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 66.01,
+          "endTime": 66.23,
+          "duration": 0.22
+        },
+        {
+          "text": "wanna",
+          "time": 66.23,
+          "endTime": 66.87,
+          "duration": 0.64
+        },
+        {
+          "text": "think",
+          "time": 66.87,
+          "endTime": 67.36,
+          "duration": 0.49
+        },
+        {
+          "text": "that",
+          "time": 67.36,
+          "endTime": 67.59,
+          "duration": 0.23
+        },
+        {
+          "text": "it's",
+          "time": 67.59,
+          "endTime": 67.86,
+          "duration": 0.27
+        },
+        {
+          "text": "what",
+          "time": 67.86,
+          "endTime": 68.47,
+          "duration": 0.61
+        },
+        {
+          "text": "we",
+          "time": 68.47,
+          "endTime": 68.97,
+          "duration": 0.5
+        },
+        {
+          "text": "found",
+          "time": 68.97,
+          "endTime": 69.46,
+          "duration": 0.49
+        }
+      ]
+    },
+    {
+      "time": 69.46,
+      "endTime": 73.53,
+      "duration": 4.07,
+      "text": "But if it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "But",
+          "time": 69.46,
+          "endTime": 69.78,
+          "duration": 0.32
+        },
+        {
+          "text": "if",
+          "time": 69.78,
+          "endTime": 70,
+          "duration": 0.22
+        },
+        {
+          "text": "it",
+          "time": 70,
+          "endTime": 70.25,
+          "duration": 0.25
+        },
+        {
+          "text": "was",
+          "time": 70.25,
+          "endTime": 70.5,
+          "duration": 0.25
+        },
+        {
+          "text": "meant",
+          "time": 70.5,
+          "endTime": 70.74,
+          "duration": 0.24
+        },
+        {
+          "text": "to",
+          "time": 70.74,
+          "endTime": 70.97,
+          "duration": 0.23
+        },
+        {
+          "text": "be,",
+          "time": 70.97,
+          "endTime": 71.56,
+          "duration": 0.59
+        },
+        {
+          "text": "we'd",
+          "time": 71.56,
+          "endTime": 71.83,
+          "duration": 0.27
+        },
+        {
+          "text": "have",
+          "time": 71.83,
+          "endTime": 72.06,
+          "duration": 0.23
+        },
+        {
+          "text": "been",
+          "time": 72.06,
+          "endTime": 72.57,
+          "duration": 0.51
+        },
+        {
+          "text": "by",
+          "time": 72.57,
+          "endTime": 73.1,
+          "duration": 0.53
+        },
+        {
+          "text": "now",
+          "time": 73.1,
+          "endTime": 73.53,
+          "duration": 0.43
+        }
+      ]
+    },
+    {
+      "time": 74.03,
+      "endTime": 77.87,
+      "duration": 3.84,
+      "text": "Been by now",
+      "words": [
+        {
+          "text": "Been",
+          "time": 74.03,
+          "endTime": 74.6,
+          "duration": 0.57
+        },
+        {
+          "text": "by",
+          "time": 74.6,
+          "endTime": 75.14,
+          "duration": 0.54
+        },
+        {
+          "text": "now",
+          "time": 75.14,
+          "endTime": 77.87,
+          "duration": 2.73
+        }
+      ]
+    },
+    {
+      "time": 82.06,
+      "endTime": 84.03,
+      "duration": 1.97,
+      "text": "If I could go and find",
+      "words": [
+        {
+          "text": "If",
+          "time": 82.06,
+          "endTime": 82.35,
+          "duration": 0.29
+        },
+        {
+          "text": "I",
+          "time": 82.35,
+          "endTime": 82.58,
+          "duration": 0.23
+        },
+        {
+          "text": "could",
+          "time": 82.58,
+          "endTime": 82.88,
+          "duration": 0.3
+        },
+        {
+          "text": "go",
+          "time": 82.88,
+          "endTime": 83.14,
+          "duration": 0.26
+        },
+        {
+          "text": "and",
+          "time": 83.14,
+          "endTime": 83.39,
+          "duration": 0.25
+        },
+        {
+          "text": "find",
+          "time": 83.39,
+          "endTime": 84.03,
+          "duration": 0.64
+        }
+      ]
+    },
+    {
+      "time": 84.2,
+      "endTime": 85.99,
+      "duration": 1.79,
+      "text": "The moment or the night",
+      "words": [
+        {
+          "text": "The",
+          "time": 84.2,
+          "endTime": 84.49,
+          "duration": 0.29
+        },
+        {
+          "text": "moment",
+          "time": 84.49,
+          "endTime": 85,
+          "duration": 0.51
+        },
+        {
+          "text": "or",
+          "time": 85,
+          "endTime": 85.22,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 85.22,
+          "endTime": 85.45,
+          "duration": 0.23
+        },
+        {
+          "text": "night",
+          "time": 85.45,
+          "endTime": 85.99,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "time": 86.19,
+      "endTime": 90.02,
+      "duration": 3.83,
+      "text": "My heart went cold as ice, I'd light the match",
+      "words": [
+        {
+          "text": "My",
+          "time": 86.19,
+          "endTime": 86.53,
+          "duration": 0.34
+        },
+        {
+          "text": "heart",
+          "time": 86.53,
+          "endTime": 86.79,
+          "duration": 0.26
+        },
+        {
+          "text": "went",
+          "time": 86.79,
+          "endTime": 87.08,
+          "duration": 0.29
+        },
+        {
+          "text": "cold",
+          "time": 87.08,
+          "endTime": 87.31,
+          "duration": 0.23
+        },
+        {
+          "text": "as",
+          "time": 87.31,
+          "endTime": 87.55,
+          "duration": 0.24
+        },
+        {
+          "text": "ice,",
+          "time": 87.55,
+          "endTime": 88.14,
+          "duration": 0.59
+        },
+        {
+          "text": "I'd",
+          "time": 88.14,
+          "endTime": 88.61,
+          "duration": 0.47
+        },
+        {
+          "text": "light",
+          "time": 88.61,
+          "endTime": 89.1,
+          "duration": 0.49
+        },
+        {
+          "text": "the",
+          "time": 89.1,
+          "endTime": 89.32,
+          "duration": 0.22
+        },
+        {
+          "text": "match",
+          "time": 89.32,
+          "endTime": 90.02,
+          "duration": 0.7
+        }
+      ]
+    },
+    {
+      "time": 90.29,
+      "endTime": 92.19,
+      "duration": 1.9,
+      "text": "Don't wanna draw the line",
+      "words": [
+        {
+          "text": "Don't",
+          "time": 90.29,
+          "endTime": 90.69,
+          "duration": 0.4
+        },
+        {
+          "text": "wanna",
+          "time": 90.69,
+          "endTime": 91.18,
+          "duration": 0.49
+        },
+        {
+          "text": "draw",
+          "time": 91.18,
+          "endTime": 91.44,
+          "duration": 0.26
+        },
+        {
+          "text": "the",
+          "time": 91.44,
+          "endTime": 91.68,
+          "duration": 0.24
+        },
+        {
+          "text": "line",
+          "time": 91.68,
+          "endTime": 92.19,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 92.37,
+      "endTime": 94.17,
+      "duration": 1.8,
+      "text": "Don't wanna say goodbye",
+      "words": [
+        {
+          "text": "Don't",
+          "time": 92.37,
+          "endTime": 92.76,
+          "duration": 0.39
+        },
+        {
+          "text": "wanna",
+          "time": 92.76,
+          "endTime": 93.16,
+          "duration": 0.4
+        },
+        {
+          "text": "say",
+          "time": 93.16,
+          "endTime": 93.51,
+          "duration": 0.35
+        },
+        {
+          "text": "goodbye",
+          "time": 93.51,
+          "endTime": 94.17,
+          "duration": 0.66
+        }
+      ]
+    },
+    {
+      "time": 94.46,
+      "endTime": 98.46,
+      "duration": 4,
+      "text": "But we're just wastin' time, girl, that we don't have",
+      "words": [
+        {
+          "text": "But",
+          "time": 94.46,
+          "endTime": 94.78,
+          "duration": 0.32
+        },
+        {
+          "text": "we're",
+          "time": 94.78,
+          "endTime": 95.03,
+          "duration": 0.25
+        },
+        {
+          "text": "just",
+          "time": 95.03,
+          "endTime": 95.35,
+          "duration": 0.32
+        },
+        {
+          "text": "wastin'",
+          "time": 95.35,
+          "endTime": 95.85,
+          "duration": 0.5
+        },
+        {
+          "text": "time,",
+          "time": 95.85,
+          "endTime": 96.35,
+          "duration": 0.5
+        },
+        {
+          "text": "girl,",
+          "time": 96.35,
+          "endTime": 96.6,
+          "duration": 0.25
+        },
+        {
+          "text": "that",
+          "time": 96.6,
+          "endTime": 96.84,
+          "duration": 0.24
+        },
+        {
+          "text": "we",
+          "time": 96.84,
+          "endTime": 97.13,
+          "duration": 0.29
+        },
+        {
+          "text": "don't",
+          "time": 97.13,
+          "endTime": 97.6,
+          "duration": 0.47
+        },
+        {
+          "text": "have",
+          "time": 97.6,
+          "endTime": 98.46,
+          "duration": 0.86
+        }
+      ]
+    },
+    {
+      "time": 98.62,
+      "endTime": 102.48,
+      "duration": 3.86,
+      "text": "If it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "If",
+          "time": 98.62,
+          "endTime": 98.95,
+          "duration": 0.33
+        },
+        {
+          "text": "it",
+          "time": 98.95,
+          "endTime": 99.2,
+          "duration": 0.25
+        },
+        {
+          "text": "was",
+          "time": 99.2,
+          "endTime": 99.44,
+          "duration": 0.24
+        },
+        {
+          "text": "meant",
+          "time": 99.44,
+          "endTime": 99.67,
+          "duration": 0.23
+        },
+        {
+          "text": "to",
+          "time": 99.67,
+          "endTime": 99.9,
+          "duration": 0.23
+        },
+        {
+          "text": "be,",
+          "time": 99.9,
+          "endTime": 100.48,
+          "duration": 0.58
+        },
+        {
+          "text": "we'd",
+          "time": 100.48,
+          "endTime": 100.75,
+          "duration": 0.27
+        },
+        {
+          "text": "have",
+          "time": 100.75,
+          "endTime": 101.06,
+          "duration": 0.31
+        },
+        {
+          "text": "been",
+          "time": 101.06,
+          "endTime": 101.58,
+          "duration": 0.52
+        },
+        {
+          "text": "by",
+          "time": 101.58,
+          "endTime": 102.09,
+          "duration": 0.51
+        },
+        {
+          "text": "now",
+          "time": 102.09,
+          "endTime": 102.48,
+          "duration": 0.39
+        }
+      ]
+    },
+    {
+      "time": 102.79,
+      "endTime": 106.67,
+      "duration": 3.88,
+      "text": "We wouldn't have to keep tryna work things out",
+      "words": [
+        {
+          "text": "We",
+          "time": 102.79,
+          "endTime": 103.13,
+          "duration": 0.34
+        },
+        {
+          "text": "wouldn't",
+          "time": 103.13,
+          "endTime": 103.64,
+          "duration": 0.51
+        },
+        {
+          "text": "have",
+          "time": 103.64,
+          "endTime": 103.85,
+          "duration": 0.21
+        },
+        {
+          "text": "to",
+          "time": 103.85,
+          "endTime": 104.11,
+          "duration": 0.26
+        },
+        {
+          "text": "keep",
+          "time": 104.11,
+          "endTime": 104.67,
+          "duration": 0.56
+        },
+        {
+          "text": "tryna",
+          "time": 104.67,
+          "endTime": 105.1,
+          "duration": 0.43
+        },
+        {
+          "text": "work",
+          "time": 105.1,
+          "endTime": 105.62,
+          "duration": 0.52
+        },
+        {
+          "text": "things",
+          "time": 105.62,
+          "endTime": 106.14,
+          "duration": 0.52
+        },
+        {
+          "text": "out",
+          "time": 106.14,
+          "endTime": 106.67,
+          "duration": 0.53
+        }
+      ]
+    },
+    {
+      "time": 106.86,
+      "endTime": 110.88,
+      "duration": 4.02,
+      "text": "Yeah, baby, we're a breeze when the lights go down",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 106.86,
+          "endTime": 107.19,
+          "duration": 0.33
+        },
+        {
+          "text": "baby,",
+          "time": 107.19,
+          "endTime": 107.7,
+          "duration": 0.51
+        },
+        {
+          "text": "we're",
+          "time": 107.7,
+          "endTime": 107.95,
+          "duration": 0.25
+        },
+        {
+          "text": "a",
+          "time": 107.95,
+          "endTime": 108.23,
+          "duration": 0.28
+        },
+        {
+          "text": "breeze",
+          "time": 108.23,
+          "endTime": 108.77,
+          "duration": 0.54
+        },
+        {
+          "text": "when",
+          "time": 108.77,
+          "endTime": 109.09,
+          "duration": 0.32
+        },
+        {
+          "text": "the",
+          "time": 109.09,
+          "endTime": 109.35,
+          "duration": 0.26
+        },
+        {
+          "text": "lights",
+          "time": 109.35,
+          "endTime": 109.81,
+          "duration": 0.46
+        },
+        {
+          "text": "go",
+          "time": 109.81,
+          "endTime": 110.38,
+          "duration": 0.57
+        },
+        {
+          "text": "down",
+          "time": 110.38,
+          "endTime": 110.88,
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "time": 111.07,
+      "endTime": 114.81,
+      "duration": 3.74,
+      "text": "It wouldn't be so hard when we ain't in the dark",
+      "words": [
+        {
+          "text": "It",
+          "time": 111.07,
+          "endTime": 111.42,
+          "duration": 0.35
+        },
+        {
+          "text": "wouldn't",
+          "time": 111.42,
+          "endTime": 111.91,
+          "duration": 0.49
+        },
+        {
+          "text": "be",
+          "time": 111.91,
+          "endTime": 112.14,
+          "duration": 0.23
+        },
+        {
+          "text": "so",
+          "time": 112.14,
+          "endTime": 112.37,
+          "duration": 0.23
+        },
+        {
+          "text": "hard",
+          "time": 112.37,
+          "endTime": 112.89,
+          "duration": 0.52
+        },
+        {
+          "text": "when",
+          "time": 112.89,
+          "endTime": 113.23,
+          "duration": 0.34
+        },
+        {
+          "text": "we",
+          "time": 113.44,
+          "endTime": 113.67,
+          "duration": 0.23
+        },
+        {
+          "text": "ain't",
+          "time": 113.67,
+          "endTime": 113.97,
+          "duration": 0.3
+        },
+        {
+          "text": "in",
+          "time": 113.97,
+          "endTime": 114.2,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 114.2,
+          "endTime": 114.44,
+          "duration": 0.24
+        },
+        {
+          "text": "dark",
+          "time": 114.44,
+          "endTime": 114.81,
+          "duration": 0.37
+        }
+      ]
+    },
+    {
+      "time": 114.95,
+      "endTime": 118.98,
+      "duration": 4.03,
+      "text": "If we were in the stars, they'd have lined right up",
+      "words": [
+        {
+          "text": "If",
+          "time": 114.95,
+          "endTime": 115.4,
+          "duration": 0.45
+        },
+        {
+          "text": "we",
+          "time": 115.54,
+          "endTime": 115.78,
+          "duration": 0.24
+        },
+        {
+          "text": "were",
+          "time": 115.78,
+          "endTime": 116,
+          "duration": 0.22
+        },
+        {
+          "text": "in",
+          "time": 116,
+          "endTime": 116.25,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 116.25,
+          "endTime": 116.53,
+          "duration": 0.28
+        },
+        {
+          "text": "stars,",
+          "time": 116.53,
+          "endTime": 117.03,
+          "duration": 0.5
+        },
+        {
+          "text": "they'd",
+          "time": 117.03,
+          "endTime": 117.29,
+          "duration": 0.26
+        },
+        {
+          "text": "have",
+          "time": 117.29,
+          "endTime": 117.6,
+          "duration": 0.31
+        },
+        {
+          "text": "lined",
+          "time": 117.6,
+          "endTime": 118.13,
+          "duration": 0.53
+        },
+        {
+          "text": "right",
+          "time": 118.13,
+          "endTime": 118.65,
+          "duration": 0.52
+        },
+        {
+          "text": "up",
+          "time": 118.65,
+          "endTime": 118.98,
+          "duration": 0.33
+        }
+      ]
+    },
+    {
+      "time": 119.26,
+      "endTime": 123.25,
+      "duration": 3.99,
+      "text": "Yeah, maybe from the start, we been trying too much",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 119.26,
+          "endTime": 119.65,
+          "duration": 0.39
+        },
+        {
+          "text": "maybe",
+          "time": 119.65,
+          "endTime": 120.15,
+          "duration": 0.5
+        },
+        {
+          "text": "from",
+          "time": 120.15,
+          "endTime": 120.38,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 120.38,
+          "endTime": 120.62,
+          "duration": 0.24
+        },
+        {
+          "text": "start,",
+          "time": 120.62,
+          "endTime": 121.12,
+          "duration": 0.5
+        },
+        {
+          "text": "we",
+          "time": 121.12,
+          "endTime": 121.31,
+          "duration": 0.19
+        },
+        {
+          "text": "been",
+          "time": 121.31,
+          "endTime": 121.62,
+          "duration": 0.31
+        },
+        {
+          "text": "trying",
+          "time": 121.62,
+          "endTime": 122.12,
+          "duration": 0.5
+        },
+        {
+          "text": "too",
+          "time": 122.12,
+          "endTime": 122.73,
+          "duration": 0.61
+        },
+        {
+          "text": "much",
+          "time": 122.73,
+          "endTime": 123.25,
+          "duration": 0.52
+        }
+      ]
+    },
+    {
+      "time": 123.46,
+      "endTime": 127.33,
+      "duration": 3.87,
+      "text": "I know you wanna think that it's what we found",
+      "words": [
+        {
+          "text": "I",
+          "time": 123.46,
+          "endTime": 123.76,
+          "duration": 0.3
+        },
+        {
+          "text": "know",
+          "time": 123.76,
+          "endTime": 124.03,
+          "duration": 0.27
+        },
+        {
+          "text": "you",
+          "time": 124.03,
+          "endTime": 124.31,
+          "duration": 0.28
+        },
+        {
+          "text": "wanna",
+          "time": 124.31,
+          "endTime": 124.8,
+          "duration": 0.49
+        },
+        {
+          "text": "think",
+          "time": 124.8,
+          "endTime": 125.33,
+          "duration": 0.53
+        },
+        {
+          "text": "that",
+          "time": 125.33,
+          "endTime": 125.55,
+          "duration": 0.22
+        },
+        {
+          "text": "it's",
+          "time": 125.55,
+          "endTime": 125.83,
+          "duration": 0.28
+        },
+        {
+          "text": "what",
+          "time": 125.83,
+          "endTime": 126.4,
+          "duration": 0.57
+        },
+        {
+          "text": "we",
+          "time": 126.4,
+          "endTime": 126.93,
+          "duration": 0.53
+        },
+        {
+          "text": "found",
+          "time": 126.93,
+          "endTime": 127.33,
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "time": 127.33,
+      "endTime": 131.44,
+      "duration": 4.11,
+      "text": "But if it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "But",
+          "time": 127.33,
+          "endTime": 127.75,
+          "duration": 0.42
+        },
+        {
+          "text": "if",
+          "time": 127.75,
+          "endTime": 127.94,
+          "duration": 0.19
+        },
+        {
+          "text": "it",
+          "time": 127.94,
+          "endTime": 128.2,
+          "duration": 0.26
+        },
+        {
+          "text": "was",
+          "time": 128.2,
+          "endTime": 128.47,
+          "duration": 0.27
+        },
+        {
+          "text": "meant",
+          "time": 128.47,
+          "endTime": 128.69,
+          "duration": 0.22
+        },
+        {
+          "text": "to",
+          "time": 128.69,
+          "endTime": 128.91,
+          "duration": 0.22
+        },
+        {
+          "text": "be,",
+          "time": 128.91,
+          "endTime": 129.38,
+          "duration": 0.47
+        },
+        {
+          "text": "we'd",
+          "time": 129.38,
+          "endTime": 129.71,
+          "duration": 0.33
+        },
+        {
+          "text": "have",
+          "time": 129.71,
+          "endTime": 130.01,
+          "duration": 0.3
+        },
+        {
+          "text": "been",
+          "time": 130.01,
+          "endTime": 130.48,
+          "duration": 0.47
+        },
+        {
+          "text": "by",
+          "time": 130.48,
+          "endTime": 130.99,
+          "duration": 0.51
+        },
+        {
+          "text": "now",
+          "time": 130.99,
+          "endTime": 131.44,
+          "duration": 0.45
+        }
+      ]
+    },
+    {
+      "time": 131.96,
+      "endTime": 135.81,
+      "duration": 3.85,
+      "text": "Been by now",
+      "words": [
+        {
+          "text": "Been",
+          "time": 131.96,
+          "endTime": 132.55,
+          "duration": 0.59
+        },
+        {
+          "text": "by",
+          "time": 132.55,
+          "endTime": 133.09,
+          "duration": 0.54
+        },
+        {
+          "text": "now",
+          "time": 133.09,
+          "endTime": 135.81,
+          "duration": 2.72
+        }
+      ]
+    },
+    {
+      "time": 139.98,
+      "endTime": 143.76,
+      "duration": 3.78,
+      "text": "Nah, we don't even fight like we used to",
+      "words": [
+        {
+          "text": "Nah,",
+          "time": 139.98,
+          "endTime": 140.35,
+          "duration": 0.37
+        },
+        {
+          "text": "we",
+          "time": 140.35,
+          "endTime": 140.6,
+          "duration": 0.25
+        },
+        {
+          "text": "don't",
+          "time": 140.6,
+          "endTime": 140.89,
+          "duration": 0.29
+        },
+        {
+          "text": "even",
+          "time": 140.89,
+          "endTime": 141.32,
+          "duration": 0.43
+        },
+        {
+          "text": "fight",
+          "time": 141.32,
+          "endTime": 141.94,
+          "duration": 0.62
+        },
+        {
+          "text": "like",
+          "time": 141.94,
+          "endTime": 142.16,
+          "duration": 0.22
+        },
+        {
+          "text": "we",
+          "time": 142.16,
+          "endTime": 142.41,
+          "duration": 0.25
+        },
+        {
+          "text": "used",
+          "time": 142.41,
+          "endTime": 142.7,
+          "duration": 0.29
+        },
+        {
+          "text": "to",
+          "time": 142.7,
+          "endTime": 143.76,
+          "duration": 1.06
+        }
+      ]
+    },
+    {
+      "time": 144.38,
+      "endTime": 147.72,
+      "duration": 3.34,
+      "text": "We don't even care enough to cry no more",
+      "words": [
+        {
+          "text": "We",
+          "time": 144.38,
+          "endTime": 144.66,
+          "duration": 0.28
+        },
+        {
+          "text": "don't",
+          "time": 144.66,
+          "endTime": 144.92,
+          "duration": 0.26
+        },
+        {
+          "text": "even",
+          "time": 144.92,
+          "endTime": 145.41,
+          "duration": 0.49
+        },
+        {
+          "text": "care",
+          "time": 145.41,
+          "endTime": 145.88,
+          "duration": 0.47
+        },
+        {
+          "text": "enough",
+          "time": 145.88,
+          "endTime": 146.29,
+          "duration": 0.41
+        },
+        {
+          "text": "to",
+          "time": 146.29,
+          "endTime": 146.51,
+          "duration": 0.22
+        },
+        {
+          "text": "cry",
+          "time": 146.51,
+          "endTime": 146.84,
+          "duration": 0.33
+        },
+        {
+          "text": "no",
+          "time": 146.84,
+          "endTime": 147.29,
+          "duration": 0.45
+        },
+        {
+          "text": "more",
+          "time": 147.29,
+          "endTime": 147.72,
+          "duration": 0.43
+        }
+      ]
+    },
+    {
+      "time": 148.27,
+      "endTime": 152.34,
+      "duration": 4.07,
+      "text": "It's been a hundred nights since I knew you",
+      "words": [
+        {
+          "text": "It's",
+          "time": 148.27,
+          "endTime": 148.61,
+          "duration": 0.34
+        },
+        {
+          "text": "been",
+          "time": 148.61,
+          "endTime": 148.89,
+          "duration": 0.28
+        },
+        {
+          "text": "a",
+          "time": 148.89,
+          "endTime": 149.14,
+          "duration": 0.25
+        },
+        {
+          "text": "hundred",
+          "time": 149.14,
+          "endTime": 149.64,
+          "duration": 0.5
+        },
+        {
+          "text": "nights",
+          "time": 149.64,
+          "endTime": 150.17,
+          "duration": 0.53
+        },
+        {
+          "text": "since",
+          "time": 150.17,
+          "endTime": 150.39,
+          "duration": 0.22
+        },
+        {
+          "text": "I",
+          "time": 150.39,
+          "endTime": 150.64,
+          "duration": 0.25
+        },
+        {
+          "text": "knew",
+          "time": 150.64,
+          "endTime": 150.93,
+          "duration": 0.29
+        },
+        {
+          "text": "you",
+          "time": 150.93,
+          "endTime": 152.34,
+          "duration": 1.41
+        }
+      ]
+    },
+    {
+      "time": 152.46,
+      "endTime": 156.51,
+      "duration": 4.05,
+      "text": "And I can't spend another looking at that door",
+      "words": [
+        {
+          "text": "And",
+          "time": 152.46,
+          "endTime": 152.71,
+          "duration": 0.25
+        },
+        {
+          "text": "I",
+          "time": 152.71,
+          "endTime": 152.95,
+          "duration": 0.24
+        },
+        {
+          "text": "can't",
+          "time": 152.95,
+          "endTime": 153.16,
+          "duration": 0.21
+        },
+        {
+          "text": "spend",
+          "time": 153.16,
+          "endTime": 153.54,
+          "duration": 0.38
+        },
+        {
+          "text": "another",
+          "time": 153.54,
+          "endTime": 154.24,
+          "duration": 0.7
+        },
+        {
+          "text": "looking",
+          "time": 154.24,
+          "endTime": 154.79,
+          "duration": 0.55
+        },
+        {
+          "text": "at",
+          "time": 154.79,
+          "endTime": 155.02,
+          "duration": 0.23
+        },
+        {
+          "text": "that",
+          "time": 155.02,
+          "endTime": 155.61,
+          "duration": 0.59
+        },
+        {
+          "text": "door",
+          "time": 155.61,
+          "endTime": 156.51,
+          "duration": 0.9
+        }
+      ]
+    },
+    {
+      "time": 156.6,
+      "endTime": 160.5,
+      "duration": 3.9,
+      "text": "If it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "If",
+          "time": 156.6,
+          "endTime": 156.88,
+          "duration": 0.28
+        },
+        {
+          "text": "it",
+          "time": 156.88,
+          "endTime": 157.1,
+          "duration": 0.22
+        },
+        {
+          "text": "was",
+          "time": 157.1,
+          "endTime": 157.34,
+          "duration": 0.24
+        },
+        {
+          "text": "meant",
+          "time": 157.34,
+          "endTime": 157.62,
+          "duration": 0.28
+        },
+        {
+          "text": "to",
+          "time": 157.62,
+          "endTime": 157.92,
+          "duration": 0.3
+        },
+        {
+          "text": "be,",
+          "time": 157.92,
+          "endTime": 158.43,
+          "duration": 0.51
+        },
+        {
+          "text": "we'd",
+          "time": 158.43,
+          "endTime": 158.69,
+          "duration": 0.26
+        },
+        {
+          "text": "have",
+          "time": 158.69,
+          "endTime": 158.95,
+          "duration": 0.26
+        },
+        {
+          "text": "been",
+          "time": 158.95,
+          "endTime": 159.45,
+          "duration": 0.5
+        },
+        {
+          "text": "by",
+          "time": 159.45,
+          "endTime": 159.99,
+          "duration": 0.54
+        },
+        {
+          "text": "now",
+          "time": 159.99,
+          "endTime": 160.5,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 160.73,
+      "endTime": 164.63,
+      "duration": 3.9,
+      "text": "We wouldn't have to keep tryna work things out",
+      "words": [
+        {
+          "text": "We",
+          "time": 160.73,
+          "endTime": 160.99,
+          "duration": 0.26
+        },
+        {
+          "text": "wouldn't",
+          "time": 160.99,
+          "endTime": 161.47,
+          "duration": 0.48
+        },
+        {
+          "text": "have",
+          "time": 161.47,
+          "endTime": 161.66,
+          "duration": 0.19
+        },
+        {
+          "text": "to",
+          "time": 161.66,
+          "endTime": 161.95,
+          "duration": 0.29
+        },
+        {
+          "text": "keep",
+          "time": 161.95,
+          "endTime": 162.45,
+          "duration": 0.5
+        },
+        {
+          "text": "tryna",
+          "time": 162.45,
+          "endTime": 163.07,
+          "duration": 0.62
+        },
+        {
+          "text": "work",
+          "time": 163.07,
+          "endTime": 163.59,
+          "duration": 0.52
+        },
+        {
+          "text": "things",
+          "time": 163.59,
+          "endTime": 164.12,
+          "duration": 0.53
+        },
+        {
+          "text": "out",
+          "time": 164.12,
+          "endTime": 164.63,
+          "duration": 0.51
+        }
+      ]
+    },
+    {
+      "time": 164.83,
+      "endTime": 168.81,
+      "duration": 3.98,
+      "text": "Yeah, baby, we're a breeze when the lights go down",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 164.83,
+          "endTime": 165.18,
+          "duration": 0.35
+        },
+        {
+          "text": "baby,",
+          "time": 165.18,
+          "endTime": 165.69,
+          "duration": 0.51
+        },
+        {
+          "text": "we're",
+          "time": 165.69,
+          "endTime": 165.89,
+          "duration": 0.2
+        },
+        {
+          "text": "a",
+          "time": 165.89,
+          "endTime": 166.21,
+          "duration": 0.32
+        },
+        {
+          "text": "breeze",
+          "time": 166.21,
+          "endTime": 166.77,
+          "duration": 0.56
+        },
+        {
+          "text": "when",
+          "time": 166.77,
+          "endTime": 166.99,
+          "duration": 0.22
+        },
+        {
+          "text": "the",
+          "time": 166.99,
+          "endTime": 167.25,
+          "duration": 0.26
+        },
+        {
+          "text": "lights",
+          "time": 167.25,
+          "endTime": 167.8,
+          "duration": 0.55
+        },
+        {
+          "text": "go",
+          "time": 167.8,
+          "endTime": 168.4,
+          "duration": 0.6
+        },
+        {
+          "text": "down",
+          "time": 168.4,
+          "endTime": 168.81,
+          "duration": 0.41
+        }
+      ]
+    },
+    {
+      "time": 168.99,
+      "endTime": 172.8,
+      "duration": 3.81,
+      "text": "It wouldn't be so hard when we ain't in the dark",
+      "words": [
+        {
+          "text": "It",
+          "time": 168.99,
+          "endTime": 169.24,
+          "duration": 0.25
+        },
+        {
+          "text": "wouldn't",
+          "time": 169.24,
+          "endTime": 169.74,
+          "duration": 0.5
+        },
+        {
+          "text": "be",
+          "time": 169.74,
+          "endTime": 169.95,
+          "duration": 0.21
+        },
+        {
+          "text": "so",
+          "time": 169.95,
+          "endTime": 170.26,
+          "duration": 0.31
+        },
+        {
+          "text": "hard",
+          "time": 170.26,
+          "endTime": 170.84,
+          "duration": 0.58
+        },
+        {
+          "text": "when",
+          "time": 170.84,
+          "endTime": 171.19,
+          "duration": 0.35
+        },
+        {
+          "text": "we",
+          "time": 171.41,
+          "endTime": 171.66,
+          "duration": 0.25
+        },
+        {
+          "text": "ain't",
+          "time": 171.66,
+          "endTime": 171.9,
+          "duration": 0.24
+        },
+        {
+          "text": "in",
+          "time": 171.9,
+          "endTime": 172.15,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 172.15,
+          "endTime": 172.38,
+          "duration": 0.23
+        },
+        {
+          "text": "dark",
+          "time": 172.38,
+          "endTime": 172.8,
+          "duration": 0.42
+        }
+      ]
+    },
+    {
+      "time": 172.8,
+      "endTime": 176.95,
+      "duration": 4.15,
+      "text": "If we were in the stars, they'd have lined right up",
+      "words": [
+        {
+          "text": "If",
+          "time": 172.8,
+          "endTime": 173.22,
+          "duration": 0.42
+        },
+        {
+          "text": "we",
+          "time": 173.48,
+          "endTime": 173.68,
+          "duration": 0.2
+        },
+        {
+          "text": "were",
+          "time": 173.68,
+          "endTime": 173.89,
+          "duration": 0.21
+        },
+        {
+          "text": "in",
+          "time": 173.89,
+          "endTime": 174.14,
+          "duration": 0.25
+        },
+        {
+          "text": "the",
+          "time": 174.14,
+          "endTime": 174.35,
+          "duration": 0.21
+        },
+        {
+          "text": "stars,",
+          "time": 174.35,
+          "endTime": 174.93,
+          "duration": 0.58
+        },
+        {
+          "text": "they'd",
+          "time": 174.93,
+          "endTime": 175.28,
+          "duration": 0.35
+        },
+        {
+          "text": "have",
+          "time": 175.28,
+          "endTime": 175.47,
+          "duration": 0.19
+        },
+        {
+          "text": "lined",
+          "time": 175.47,
+          "endTime": 176.02,
+          "duration": 0.55
+        },
+        {
+          "text": "right",
+          "time": 176.02,
+          "endTime": 176.57,
+          "duration": 0.55
+        },
+        {
+          "text": "up",
+          "time": 176.57,
+          "endTime": 176.95,
+          "duration": 0.38
+        }
+      ]
+    },
+    {
+      "time": 177.21,
+      "endTime": 181.31,
+      "duration": 4.1,
+      "text": "Yeah, maybe from the start, we been trying too much",
+      "words": [
+        {
+          "text": "Yeah,",
+          "time": 177.21,
+          "endTime": 177.54,
+          "duration": 0.33
+        },
+        {
+          "text": "maybe",
+          "time": 177.54,
+          "endTime": 177.97,
+          "duration": 0.43
+        },
+        {
+          "text": "from",
+          "time": 177.97,
+          "endTime": 178.2,
+          "duration": 0.23
+        },
+        {
+          "text": "the",
+          "time": 178.2,
+          "endTime": 178.42,
+          "duration": 0.22
+        },
+        {
+          "text": "start,",
+          "time": 178.42,
+          "endTime": 179.07,
+          "duration": 0.65
+        },
+        {
+          "text": "we",
+          "time": 179.07,
+          "endTime": 179.31,
+          "duration": 0.24
+        },
+        {
+          "text": "been",
+          "time": 179.31,
+          "endTime": 179.59,
+          "duration": 0.28
+        },
+        {
+          "text": "trying",
+          "time": 179.59,
+          "endTime": 180.13,
+          "duration": 0.54
+        },
+        {
+          "text": "too",
+          "time": 180.13,
+          "endTime": 180.71,
+          "duration": 0.58
+        },
+        {
+          "text": "much",
+          "time": 180.71,
+          "endTime": 181.31,
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "time": 181.42,
+      "endTime": 185.31,
+      "duration": 3.89,
+      "text": "I know you wanna think that it's what we found",
+      "words": [
+        {
+          "text": "I",
+          "time": 181.42,
+          "endTime": 181.73,
+          "duration": 0.31
+        },
+        {
+          "text": "know",
+          "time": 181.73,
+          "endTime": 181.95,
+          "duration": 0.22
+        },
+        {
+          "text": "you",
+          "time": 181.95,
+          "endTime": 182.26,
+          "duration": 0.31
+        },
+        {
+          "text": "wanna",
+          "time": 182.26,
+          "endTime": 182.74,
+          "duration": 0.48
+        },
+        {
+          "text": "think",
+          "time": 182.74,
+          "endTime": 183.24,
+          "duration": 0.5
+        },
+        {
+          "text": "that",
+          "time": 183.24,
+          "endTime": 183.49,
+          "duration": 0.25
+        },
+        {
+          "text": "it's",
+          "time": 183.49,
+          "endTime": 183.76,
+          "duration": 0.27
+        },
+        {
+          "text": "what",
+          "time": 183.76,
+          "endTime": 184.34,
+          "duration": 0.58
+        },
+        {
+          "text": "we",
+          "time": 184.34,
+          "endTime": 184.87,
+          "duration": 0.53
+        },
+        {
+          "text": "found",
+          "time": 184.87,
+          "endTime": 185.31,
+          "duration": 0.44
+        }
+      ]
+    },
+    {
+      "time": 185.31,
+      "endTime": 189.39,
+      "duration": 4.08,
+      "text": "But if it was meant to be, we'd have been by now",
+      "words": [
+        {
+          "text": "But",
+          "time": 185.31,
+          "endTime": 185.57,
+          "duration": 0.26
+        },
+        {
+          "text": "if",
+          "time": 185.57,
+          "endTime": 185.83,
+          "duration": 0.26
+        },
+        {
+          "text": "it",
+          "time": 185.83,
+          "endTime": 186.06,
+          "duration": 0.23
+        },
+        {
+          "text": "was",
+          "time": 186.06,
+          "endTime": 186.32,
+          "duration": 0.26
+        },
+        {
+          "text": "meant",
+          "time": 186.32,
+          "endTime": 186.6,
+          "duration": 0.28
+        },
+        {
+          "text": "to",
+          "time": 186.6,
+          "endTime": 186.9,
+          "duration": 0.3
+        },
+        {
+          "text": "be,",
+          "time": 186.9,
+          "endTime": 187.4,
+          "duration": 0.5
+        },
+        {
+          "text": "we'd",
+          "time": 187.4,
+          "endTime": 187.65,
+          "duration": 0.25
+        },
+        {
+          "text": "have",
+          "time": 187.65,
+          "endTime": 187.95,
+          "duration": 0.3
+        },
+        {
+          "text": "been",
+          "time": 187.95,
+          "endTime": 188.43,
+          "duration": 0.48
+        },
+        {
+          "text": "by",
+          "time": 188.43,
+          "endTime": 188.91,
+          "duration": 0.48
+        },
+        {
+          "text": "now",
+          "time": 188.91,
+          "endTime": 189.39,
+          "duration": 0.48
+        }
+      ]
+    },
+    {
+      "time": 189.89,
+      "endTime": 194.71,
+      "duration": 4.82,
+      "text": "Been by now",
+      "words": [
+        {
+          "text": "Been",
+          "time": 189.89,
+          "endTime": 190.49,
+          "duration": 0.6
+        },
+        {
+          "text": "by",
+          "time": 190.49,
+          "endTime": 191.01,
+          "duration": 0.52
+        },
+        {
+          "text": "now",
+          "time": 191.01,
+          "endTime": 194.71,
+          "duration": 3.7
+        }
+      ]
+    },
+    {
+      "time": 198.18,
+      "endTime": 199.83,
+      "duration": 1.65,
+      "text": "Been by now",
+      "words": [
+        {
+          "text": "Been",
+          "time": 198.18,
+          "endTime": 198.81,
+          "duration": 0.63
+        },
+        {
+          "text": "by",
+          "time": 198.81,
+          "endTime": 199.34,
+          "duration": 0.53
+        },
+        {
+          "text": "now",
+          "time": 199.34,
+          "endTime": 199.83,
+          "duration": 0.49
+        }
+      ]
+    }
+  ],
+  "plainLyrics": "♪\nNo need to act surprised\nI've seen it in your eyes\nI feel it when we lie here worlds apart\nIt's easier to stay\nIt's easier to say\nThat there's gon' come a day it won't be this hard\nNah, we don't even fight like we used to\nWe don't even care enough to cry no more\nIt's been a hundred nights since I knew you\nHow long we gonna keep looking at that door?\nIf it was meant to be, we'd have been by now\nWe wouldn't have to keep tryna work things out\nYeah, baby, we're a breeze when the lights go down\nIt wouldn't be so hard when we ain't in the dark\nIf we were in the stars, they'd have lined right up\nYeah, maybe from the start, we been trying too much\nI know you wanna think that it's what we found\nBut if it was meant to be, we'd have been by now\nBeen by now\nIf I could go and find\nThe moment or the night\nMy heart went cold as ice, I'd light the match\nDon't wanna draw the line\nDon't wanna say goodbye\nBut we're just wastin' time, girl, that we don't have\nIf it was meant to be, we'd have been by now\nWe wouldn't have to keep tryna work things out\nYeah, baby, we're a breeze when the lights go down\nIt wouldn't be so hard when we ain't in the dark\nIf we were in the stars, they'd have lined right up\nYeah, maybe from the start, we been trying too much\nI know you wanna think that it's what we found\nBut if it was meant to be, we'd have been by now\nBeen by now\nNah, we don't even fight like we used to\nWe don't even care enough to cry no more\nIt's been a hundred nights since I knew you\nAnd I can't spend another looking at that door\nIf it was meant to be, we'd have been by now\nWe wouldn't have to keep tryna work things out\nYeah, baby, we're a breeze when the lights go down\nIt wouldn't be so hard when we ain't in the dark\nIf we were in the stars, they'd have lined right up\nYeah, maybe from the start, we been trying too much\nI know you wanna think that it's what we found\nBut if it was meant to be, we'd have been by now\nBeen by now\nBeen by now"
+}
